@@ -61,12 +61,15 @@ SHORT = {
     "github":    ("https://github.com/travisvought-byte", "Open data on GitHub", "The data and code behind the guides."),
     "books":     ("https://www.amazon.com/stores/Travis-Vought/author/B0GMXWGX3B", "Books by Travis Vought",
                   "The Alpha to Omega series and other books by Travis Vought on Amazon."),
+    "voughtbooks": ("https://voughtbooks.com/", "Vought Books: novels by Edward and Eunice Vought",
+                  "Westerns, the Best Friends series and the 2nd Earth series by Edward and Eunice Vought."),
 }
 
 # The symbol from icons.svg shown on each short link's page, beside the words that name where it goes.
 ICON = {"vhg": "vhg", "guide": "guide", "veterans": "guide", "mobility": "mobility", "disability": "mobility",
         "moms": "moms", "bingo": "ohio-bingo", "weed": "ohioweed", "cannabis": "ohioweed", "mif": "mif",
-        "flyers": "print", "contact": "chat", "donate": "give", "sponsor": "give", "github": "data", "books": "book"}
+        "flyers": "print", "contact": "chat", "donate": "give", "sponsor": "give", "github": "data", "books": "book",
+        "voughtbooks": "book"}
 
 # One GoatCounter dashboard is shared by all the sites; every path here starts /travisvought.com
 # so the sites never mix. No query strings, no cookies.

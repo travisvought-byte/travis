@@ -21,6 +21,7 @@ Easy to say out loud, print on a flyer or put on a billboard. Each one forwards 
 | travisvought.com/sponsor | Sponsor a guide |
 | travisvought.com/github | github.com/travisvought-byte |
 | travisvought.com/books | Travis's books on Amazon |
+| travisvought.com/voughtbooks | voughtbooks.com, his parents' books |
 
 To add one, make a folder with the short name and copy any existing `index.html` into it, then change the address and title. Or add it to the list in `tools/build_assets.py` and run `python3 tools/build_assets.py . /tmp/render`, which also rebuilds the QR code, the 404 page and the robots and sitemap files. A newer version of segno can write a slightly different `qr.png` for the same address; if the address hasn't changed, keep the committed QR images (`git checkout qr.png qr.svg`).
 
