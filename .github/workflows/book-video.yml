@@ -1,0 +1,108 @@
+name: Book videos (ElevenLabs to YouTube)
+
+# Turns a book into narrated videos: one-minute Shorts, a full chapter, or the
+# whole book with chapter timestamps. Run it by hand from the Actions tab.
+#
+# Needs these repository secrets (Settings > Secrets and variables > Actions):
+#   ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID      to make the voice
+#   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET,
+#   YOUTUBE_REFRESH_TOKEN                        only to upload
+#   BOOK_TEXTS_REPO, BOOK_TEXTS_TOKEN            a private repo holding the full
+#                                                book texts (owner/name and a token
+#                                                that can read it)
+# Without the private repo, it uses tools/book-video/texts/<book>.md from this
+# public repo, which should only ever hold short excerpts.
+#
+# Uploads always go up as private. Making a video public is done by hand in
+# YouTube Studio. The finished files are also kept as a download on the run.
+
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: Which book
+        type: choice
+        options: [atlantis-to-eden, covenant-of-exit, weight-of-no-crown, elons-inheritance, asymmetric-libertarian, pushed-out]
+      kind:
+        description: What to make (plan only lists the chapters)
+        type: choice
+        options: [shorts, chapter, full, plan]
+        default: shorts
+      chapter:
+        description: Chapter number, for a chapter video
+        type: number
+        default: 1
+      count:
+        description: How many Shorts
+        type: number
+        default: 5
+      upload:
+        description: Upload to YouTube as private videos
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: book-video
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      HAS_TEXTS: ${{ secrets.BOOK_TEXTS_REPO != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the full book texts (private repo)
+        if: env.HAS_TEXTS == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.BOOK_TEXTS_REPO }}
+          token: ${{ secrets.BOOK_TEXTS_TOKEN }}
+          path: book-texts
+
+      - name: Install ffmpeg, fonts and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip install --quiet pillow
+
+      - name: Make the videos
+        env:
+          BOOK: ${{ inputs.book }}
+          KIND: ${{ inputs.kind }}
+          CHAPTER: ${{ inputs.chapter }}
+          COUNT: ${{ inputs.count }}
+          UPLOAD: ${{ inputs.upload }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          text=""
+          for f in "book-texts/$BOOK.md" "book-texts/$BOOK.txt" "tools/book-video/texts/$BOOK.md"; do
+            if [ -f "$f" ]; then text="$f"; break; fi
+          done
+          if [ -z "$text" ]; then
+            echo "::error::No text for $BOOK. Add $BOOK.md to the private texts repo, or excerpts to tools/book-video/texts/."
+            exit 1
+          fi
+          args=("$KIND" --book "$BOOK" --text "$text" --chapter "$CHAPTER" --count "$COUNT")
+          if [ "$UPLOAD" = "true" ]; then args+=(--upload --privacy private); fi
+          python3 tools/book-video/book_video.py "${args[@]}"
+
+      - name: Keep the finished videos as a download
+        if: inputs.kind != 'plan'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.book }}-${{ inputs.kind }}
+          path: |
+            tools/book-video/out/**/*.mp4
+            tools/book-video/out/**/*.json
+            tools/book-video/out/**/*.srt
+          retention-days: 14

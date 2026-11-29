@@ -59,7 +59,7 @@ SHORT = {
     "sponsor":   ("https://www.vethomeguard.org/sponsor.html", "Sponsor a guide",
                   "Sponsor a free guide through Veteran Home Guardians."),
     "github":    ("https://github.com/travisvought-byte", "Open data on GitHub", "The data and code behind the guides."),
-    "books":     ("https://www.amazon.com/stores/Travis-Vought/author/B0GMXWGX3B", "Books by Travis Vought",
+    "books":     ("https://www.amazon.com/stores/author/B0GMXWGX3B/allbooks", "Books by Travis Vought",
                   "The Alpha to Omega series and other books by Travis Vought on Amazon."),
     "voughtbooks": ("https://voughtbooks.com/", "Vought Books: novels by Edward and Eunice Vought",
                   "Westerns, the Best Friends series and the 2nd Earth series by Edward and Eunice Vought."),
