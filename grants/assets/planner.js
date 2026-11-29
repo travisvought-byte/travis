@@ -169,6 +169,9 @@
       h += "</ul></section>";
     }
 
+    if (a.t === "pc" || a.t === "church")
+      h += '<section class="rsec"><h3>' + ico("share") + 'Get your name out</h3><p class="rmore">Registered 501(c)(3)s doing community good can <a href="' + esc(D.featured) + '">ask to be highlighted</a> on the county or state page of the guide that fits their cause. Nothing goes up until you confirm it.</p></section>';
+
     h += '<div class="roadhelp">' + ico("chat") + '<p><strong>Need help? Ask us for a tailored road guide.</strong> Tell Travis about your organization at <a href="' + esc(D.contact) + '">travisvought.com/contact</a>.</p></div>';
     h += '<p class="rfine">A planning guide built from IRS, U.S. Department of Labor and Ohio Attorney General rules. Not legal or tax advice. <span class="unsourced">Field practice</span> marks practitioners\' judgment.</p>';
     h += '<div class="cta noprint"><button class="btn" type="button" id="rprint">' + ico("print") + 'Print my road guide</button> <button class="btn ghost" type="button" id="rcopy">' + ico("share") + 'Copy the link</button> <button class="btn ghost" type="button" id="redit">' + ico("pencil") + 'Change my answers</button></div><p class="noprint" id="rcopied" role="status"></p>';
