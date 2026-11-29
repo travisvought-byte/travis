@@ -135,7 +135,7 @@ LASTMOD = "2026-11-27"
     f'  <url><loc>{SITE}share/</loc><lastmod>2026-11-21</lastmod></url>\n'
     f'  <url><loc>{SITE}open-data/</loc><lastmod>2026-11-24</lastmod></url>\n'
     f'  <url><loc>{SITE}adults/</loc><lastmod>2026-11-26</lastmod></url>\n'
-    f'  <url><loc>{SITE}beekeepers/</loc><lastmod>2026-11-27</lastmod></url>\n'
+    f'  <url><loc>{SITE}beekeepers/</loc><lastmod>2026-11-29</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/</loc><lastmod>2026-11-28</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/ready.html</loc><lastmod>2026-11-28</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/find.html</loc><lastmod>2026-11-28</lastmod></url>\n'
