@@ -1,0 +1,44 @@
+{
+  "_note": "One entry per book. 'asin' is the Kindle edition, 'paperback' the print edition where one exists. 'cover' is an image URL or a path in this repo; without one the tool draws a title card. 'proceeds' is printed in every video description when set.",
+  "atlantis-to-eden": {
+    "title": "Atlantis to Eden",
+    "series": "Alpha to Omega, Book 1",
+    "asin": "B0GMD5DJTL",
+    "paperback": "B0GXRRTSBK",
+    "cover": "https://m.media-amazon.com/images/I/71TN9MLujWL._SL1248_.jpg",
+    "tags": ["Atlantis to Eden", "Travis Vought", "civic philosophy", "consent", "mutual aid", "human sovereignty", "audiobook"]
+  },
+  "covenant-of-exit": {
+    "title": "The Covenant of Exit",
+    "series": "Alpha to Omega, Book 2",
+    "asin": "B0GM68M1Q2",
+    "cover": "https://m.media-amazon.com/images/I/61tLL0dESbL._SL1248_.jpg",
+    "tags": ["The Covenant of Exit", "Travis Vought", "mythic fiction", "political allegory", "audiobook"]
+  },
+  "weight-of-no-crown": {
+    "title": "The Weight of No Crown",
+    "series": "Alpha to Omega, Book 3",
+    "asin": "B0GM8W4K4B",
+    "tags": ["The Weight of No Crown", "Travis Vought", "mythic fiction", "audiobook"]
+  },
+  "elons-inheritance": {
+    "title": "Elon's Inheritance: The Weight of Choosing",
+    "series": "Alpha to Omega, Book 4",
+    "asin": "B0GM943YMJ",
+    "tags": ["Elon's Inheritance", "Travis Vought", "speculative fiction", "Mars", "audiobook"]
+  },
+  "asymmetric-libertarian": {
+    "title": "The Asymmetric Libertarian",
+    "series": "A Field Manual for Winning in 2026",
+    "asin": "B0FLTGQSTD",
+    "paperback": "B0GVSF2N73",
+    "tags": ["The Asymmetric Libertarian", "Travis Vought", "libertarian", "campaigns", "audiobook"]
+  },
+  "pushed-out": {
+    "title": "Pushed Out",
+    "series": "Why Women Don't Lose in Court, They're Forced Out Before Justice Begins",
+    "asin": "B0FZMRQSFF",
+    "paperback": "B0GWK15VY9",
+    "tags": ["Pushed Out", "Travis Vought", "family court", "Ohio", "audiobook"]
+  }
+}
