@@ -170,6 +170,7 @@ page("index.html", "Grants for Real: how grant funding actually works",
 <li><a href="find.html">{ico("search")}<span><b>We're ready. Where's the money?</b><span>Federal, Ohio and other states, foundations and companies, and how to qualify a funder.</span></span></a></li>
 <li><a href="federal.html">{ico("flag")}<span><b>We're going federal</b><span>Registrations, how merit and risk review work, the 2024 money rules and the errors that sink applications.</span></span></a></li>
 <li><a href="write.html">{ico("pencil")}<span><b>We're writing one now</b><span>Each section of an application, what a reviewer is scoring, and where budgets go wrong.</span></span></a></li>
+<li><a href="featured.html">{ico("directory")}<span><b>Get our work highlighted</b><span>Registered 501(c)(3)s doing community good can ask to be featured on a county or state page.</span></span></a></li>
 <li><a href="play.html">{ico("play")}<span><b>Test yourself</b><span>Work the screening desk, then sit on a review panel and score a mock application.</span></span></a></li>
 </ul>
 {h2("money", "data", "Where charitable money comes from")}
@@ -706,6 +707,8 @@ page("funding.html", "Every way to fund a nonprofit, and the rules that come wit
 <thead><tr><th scope="col">Type</th><th scope="col">Are gifts tax-deductible?</th><th scope="col">Lobbying and politics</th><th scope="col">Ohio gaming</th></tr></thead>
 <tbody>{type_rows}</tbody></table></div>
 {src(*TYPE_SRC)}
+{h2("nameout", "share", "Getting your name out")}
+<p>Every stream above gets easier when people already know your work. If you're a registered 501(c)(3) doing community good, <a href="featured.html">ask to be highlighted</a> on the county or state page of the guide that fits your cause: veterans, disability, families or Native communities. We check your status with the IRS and confirm the entry with you before it goes up.</p>
 {"".join(stream_secs)}
 <div class="cta"><a class="btn" href="plan.html">{ico("compass")}Build your road guide</a></div>
 """)
@@ -803,6 +806,7 @@ PLAN = {
  "peers": [S["ppx"][0], S["ppx"][1]],
  "teos": [S["teos"][0], S["teos"][1]],
  "contact": "https://travisvought.com/contact/",
+ "featured": "featured.html",
 }
 page("plan.html", "Your funding road guide: a plan for your organization",
  "Answer six questions about your organization and get a printable one-page funding road guide: which funding streams fit your structure, mission and goals, the rules each carries, and how to plan for paying people.",
@@ -833,6 +837,62 @@ page("plan.html", "Your funding road guide: a plan for your organization",
 <section id="road" class="road" hidden tabindex="-1" aria-labelledby="road-h"></section>
 <script type="application/json" id="plandata">{json.dumps(PLAN)}</script>
 """, script='<script src="assets/planner.js" defer></script>\n')
+
+
+# ===================== featured (highlight request) =====================
+FEAT_CAUSES = [
+ ("veterans", "Veterans and military families", "https://www.vethomeguard.org/", "Veteran Home Guardians resource guide"),
+ ("disability", "Disability and mobility", "https://mobilitytalk.org/", "Mobility Talk"),
+ ("families", "Mothers, parents and families", "https://www.yogamomtalk.com/", "Yoga Mom Talk"),
+ ("native", "Native-led or serving Native communities", "https://ninas-map.com/", "Nina's Map"),
+ ("other", "Other community good", None, "the guide that fits best"),
+]
+cause_opts = "".join(f'<option value="{k}">{n}</option>' for k, n, _, _ in FEAT_CAUSES)
+cause_list = "".join(f'<li><b>{n}:</b> ' + (f'<a href="{u}">{g}</a>' if u else g) + '</li>' for k, n, u, g in FEAT_CAUSES)
+page("featured.html", "Get your nonprofit's work highlighted",
+ "Registered 501(c)(3) nonprofits doing community good can ask to be highlighted on the county or state page of the resource guide that fits their cause.",
+ "Get your work highlighted",
+ f"""<p class="lede">If you run a registered 501(c)(3) doing good in your community and you're working to get your name out, we're happy to highlight your work on the county or state page that fits.</p>
+{h2("how", "review", "How it works")}
+<ol class="steps">
+<li><b>Send a request</b> with the form below. It takes a couple of minutes.</li>
+<li><b>We check your EIN</b> on <a href="{S["teos"][1]}">IRS Tax Exempt Organization Search</a>. Registered 501(c)(3) organizations only.</li>
+<li><b>We write a short entry</b> about your work and send it to you. Nothing goes up until you confirm it.</li>
+<li><b>It goes live</b> on the county or state page of the guide that fits your cause.</li>
+</ol>
+{h2("where", "directory", "Where you'd appear")}
+<ul class="check">{cause_list}</ul>
+{h2("request", "pencil", "Ask to be highlighted")}
+<form class="planner" id="featform" novalidate data-email="travis@vethomeguard.org">
+<p id="featerr" class="planerr" role="alert" hidden></p>
+<fieldset><legend>Your organization</legend>
+<p class="field"><label for="f-name">Legal name</label><input id="f-name" name="name" type="text" maxlength="120" required autocomplete="organization"></p>
+<p class="field"><label for="f-ein">EIN</label><span class="hint" id="f-ein-hint">Nine digits, like 12-3456789.</span><input id="f-ein" name="ein" type="text" inputmode="numeric" maxlength="10" required aria-describedby="f-ein-hint"></p>
+<p class="field"><label for="f-url">Website or main social page</label><input id="f-url" name="url" type="url" maxlength="200" placeholder="https://" autocomplete="url"></p>
+<p class="field"><label for="f-cause">Your cause</label><select id="f-cause" name="cause" required><option value="">Choose one</option>{cause_opts}</select></p>
+<p class="field"><label for="f-sum">What you do, in a sentence or two</label><span class="hint" id="f-sum-hint">300 characters at most.</span><textarea id="f-sum" name="summary" rows="3" maxlength="300" required aria-describedby="f-sum-hint"></textarea></p>
+</fieldset>
+<fieldset><legend>Where you work</legend>
+<p class="field"><label for="f-city">City</label><input id="f-city" name="city" type="text" maxlength="80" autocomplete="address-level2"></p>
+<p class="field"><label for="f-county">County</label><span class="hint" id="f-county-hint">Leave blank if you serve a whole state.</span><input id="f-county" name="county" type="text" maxlength="80" aria-describedby="f-county-hint"></p>
+<p class="field"><label for="f-state">State</label><input id="f-state" name="state" type="text" maxlength="40" required autocomplete="address-level1"></p>
+</fieldset>
+<fieldset><legend>Who we confirm with</legend>
+<p class="field"><label for="f-contact">Your name and role</label><input id="f-contact" name="contact" type="text" maxlength="100" required autocomplete="name"></p>
+<p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" maxlength="120" required autocomplete="email"></p>
+</fieldset>
+<p><label class="opt" for="f-ok"><input type="checkbox" id="f-ok" required><span>We're a registered 501(c)(3), and I can speak for the organization on this request.</span></label></p>
+<div class="cta"><button class="btn" type="submit">{ico("share")}Write my request email</button></div>
+<p class="cite">This opens an email to travis@vethomeguard.org in your own mail app. Nothing is sent until you press send there.</p>
+<div id="featdone" hidden>
+<h3>If your mail app didn't open</h3>
+<p>Copy the text below and email it to <a href="mailto:travis@vethomeguard.org">travis@vethomeguard.org</a>.</p>
+<textarea id="feattext" rows="12" readonly aria-label="Your request, ready to email"></textarea>
+<p><button class="btn ghost" type="button" id="featcopy">{ico("share")}Copy request</button> <span id="featcopied" role="status"></span></p>
+</div>
+</form>
+<p>Not a 501(c)(3) yet? See <a href="sponsor.html">No 501(c)(3)?</a> or <a href="plan.html">build your road guide</a>.</p>
+""", script='<script src="assets/featured.js" defer></script>\n')
 
 
 # ===================== sources =====================

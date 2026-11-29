@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get your nonprofit&#x27;s work highlighted | Grants for Real</title>
+<meta name="description" content="Registered 501(c)(3) nonprofits doing community good can ask to be highlighted on the county or state page of the resource guide that fits their cause.">
+<link rel="canonical" href="https://travisvought.com/grants/featured.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grants for Real">
+<meta property="og:url" content="https://travisvought.com/grants/featured.html">
+<meta property="og:title" content="Get your nonprofit&#x27;s work highlighted">
+<meta property="og:description" content="Registered 501(c)(3) nonprofits doing community good can ask to be highlighted on the county or state page of the resource guide that fits their cause.">
+<meta property="og:image" content="https://travisvought.com/og.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#143229">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="https://travisvought.com/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#bank"/></svg>Grants for Real</a>
+<nav class="sitenav" aria-label="Grants for Real">
+<ul><li><a href="index.html">Start</a></li><li><a href="plan.html">Road guide</a></li><li><a href="pay.html">Run it like a business</a></li><li><a href="funding.html">Funding options</a></li><li><a href="ready.html">Get ready</a></li><li><a href="find.html">Find grants</a></li><li><a href="federal.html">Federal</a></li><li><a href="foundations.html">Foundations</a></li><li><a href="write.html">Write it</a></li><li><a href="sponsor.html">No 501(c)(3)?</a></li><li><a href="myths.html">Myths</a></li><li><a href="play.html">Practice round</a></li><li><a href="sources.html">Sources</a></li></ul>
+</nav>
+</header>
+<main id="main">
+<h1>Get your work highlighted</h1>
+<p class="lede">If you run a registered 501(c)(3) doing good in your community and you're working to get your name out, we're happy to highlight your work on the county or state page that fits.</p>
+<h2 id="how"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#review"/></svg>How it works</h2>
+<ol class="steps">
+<li><b>Send a request</b> with the form below. It takes a couple of minutes.</li>
+<li><b>We check your EIN</b> on <a href="https://www.irs.gov/charities-non-profits/tax-exempt-organization-search">IRS Tax Exempt Organization Search</a>. Registered 501(c)(3) organizations only.</li>
+<li><b>We write a short entry</b> about your work and send it to you. Nothing goes up until you confirm it.</li>
+<li><b>It goes live</b> on the county or state page of the guide that fits your cause.</li>
+</ol>
+<h2 id="where"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#directory"/></svg>Where you'd appear</h2>
+<ul class="check"><li><b>Veterans and military families:</b> <a href="https://www.vethomeguard.org/">Veteran Home Guardians resource guide</a></li><li><b>Disability and mobility:</b> <a href="https://mobilitytalk.org/">Mobility Talk</a></li><li><b>Mothers, parents and families:</b> <a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a></li><li><b>Native-led or serving Native communities:</b> <a href="https://ninas-map.com/">Nina's Map</a></li><li><b>Other community good:</b> the guide that fits best</li></ul>
+<h2 id="request"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#pencil"/></svg>Ask to be highlighted</h2>
+<form class="planner" id="featform" novalidate data-email="travis@vethomeguard.org">
+<p id="featerr" class="planerr" role="alert" hidden></p>
+<fieldset><legend>Your organization</legend>
+<p class="field"><label for="f-name">Legal name</label><input id="f-name" name="name" type="text" maxlength="120" required autocomplete="organization"></p>
+<p class="field"><label for="f-ein">EIN</label><span class="hint" id="f-ein-hint">Nine digits, like 12-3456789.</span><input id="f-ein" name="ein" type="text" inputmode="numeric" maxlength="10" required aria-describedby="f-ein-hint"></p>
+<p class="field"><label for="f-url">Website or main social page</label><input id="f-url" name="url" type="url" maxlength="200" placeholder="https://" autocomplete="url"></p>
+<p class="field"><label for="f-cause">Your cause</label><select id="f-cause" name="cause" required><option value="">Choose one</option><option value="veterans">Veterans and military families</option><option value="disability">Disability and mobility</option><option value="families">Mothers, parents and families</option><option value="native">Native-led or serving Native communities</option><option value="other">Other community good</option></select></p>
+<p class="field"><label for="f-sum">What you do, in a sentence or two</label><span class="hint" id="f-sum-hint">300 characters at most.</span><textarea id="f-sum" name="summary" rows="3" maxlength="300" required aria-describedby="f-sum-hint"></textarea></p>
+</fieldset>
+<fieldset><legend>Where you work</legend>
+<p class="field"><label for="f-city">City</label><input id="f-city" name="city" type="text" maxlength="80" autocomplete="address-level2"></p>
+<p class="field"><label for="f-county">County</label><span class="hint" id="f-county-hint">Leave blank if you serve a whole state.</span><input id="f-county" name="county" type="text" maxlength="80" aria-describedby="f-county-hint"></p>
+<p class="field"><label for="f-state">State</label><input id="f-state" name="state" type="text" maxlength="40" required autocomplete="address-level1"></p>
+</fieldset>
+<fieldset><legend>Who we confirm with</legend>
+<p class="field"><label for="f-contact">Your name and role</label><input id="f-contact" name="contact" type="text" maxlength="100" required autocomplete="name"></p>
+<p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" maxlength="120" required autocomplete="email"></p>
+</fieldset>
+<p><label class="opt" for="f-ok"><input type="checkbox" id="f-ok" required><span>We're a registered 501(c)(3), and I can speak for the organization on this request.</span></label></p>
+<div class="cta"><button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#share"/></svg>Write my request email</button></div>
+<p class="cite">This opens an email to travis@vethomeguard.org in your own mail app. Nothing is sent until you press send there.</p>
+<div id="featdone" hidden>
+<h3>If your mail app didn't open</h3>
+<p>Copy the text below and email it to <a href="mailto:travis@vethomeguard.org">travis@vethomeguard.org</a>.</p>
+<textarea id="feattext" rows="12" readonly aria-label="Your request, ready to email"></textarea>
+<p><button class="btn ghost" type="button" id="featcopy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#share"/></svg>Copy request</button> <span id="featcopied" role="status"></span></p>
+</div>
+</form>
+<p>Not a 501(c)(3) yet? See <a href="sponsor.html">No 501(c)(3)?</a> or <a href="plan.html">build your road guide</a>.</p>
+
+</main>
+<footer>
+<p>Grants for Real is a free guide. It explains rules and public data in plain words; it is not legal or tax advice, and no funder pays to be on it.</p>
+<p>Wrong, outdated or missing something? <a href="https://travisvought.com/contact/">Tell me</a> and I'll fix it. Pages checked against their sources on November 29, 2026.</p>
+<p>More free guides:</p>
+<ul class="sisters"><li><a href="https://travisvought.com/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#website"/></svg>All of Travis's guides</a></li><li><a href="https://earthrules.org/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#earth-rules"/></svg>Earth Rules</a></li><li><a href="https://mobilitytalk.org/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#mobility"/></svg>Mobility Talk</a></li><li><a href="https://vethomeguard.org/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#vhg"/></svg>Veteran Home Guardians</a></li></ul>
+<p>Made by Travis Vought, Marengo, Ohio. <a href="https://travisvought.com/privacy/">Privacy</a></p>
+</footer>
+</div>
+<script src="assets/featured.js" defer></script>
+<script>window.goatcounter={path:function(){return "/travisvought.com"+location.pathname},referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script><script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

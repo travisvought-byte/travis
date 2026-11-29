@@ -160,3 +160,9 @@ footer p{margin:0 0 .5rem}
 @media (forced-colors:active){.steps li::before,.bars .bar,.verdict,.unsourced{border:1px solid CanvasText}.bars .fill{background:Highlight;forced-color-adjust:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.sitenav,.jump,.game,.skip,.cta{display:none}body{background:#fff;color:#000}}
+.planner .field{margin:.6rem 0}
+.planner .field label{display:block;font-family:var(--display);font-weight:600}
+.planner .field .hint{display:block;font-size:.9rem;color:var(--slate)}
+.planner input[type=text],.planner input[type=url],.planner input[type=email],.planner select,.planner textarea{width:100%;min-height:44px;padding:.5rem .7rem;font:inherit;font-size:1rem;border:2px solid var(--slate);border-radius:.4rem;background:var(--paper);color:var(--spruce)}
+.planner [aria-invalid="true"]{border-color:var(--bad)}
+#featdone textarea{width:100%;font-family:ui-monospace,monospace;font-size:.9rem}
