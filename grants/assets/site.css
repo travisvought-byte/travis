@@ -96,6 +96,66 @@ footer p{margin:0 0 .5rem}
 .criteria{font-size:1rem}
 .criteria li{margin-bottom:.25rem}
 .score{font-family:var(--display);font-size:1.6rem;font-weight:800}
+/* stance, planner and road guide */
+.notice.stance{border-color:var(--brass);background:var(--sheet)}
+.paths li.lead{grid-column:1/-1}
+.paths li.lead a{border:2px solid var(--brass)}
+.streamline{font-size:1.05rem;color:var(--slate);margin-top:-.25rem}
+.stream h2{font-size:1.25rem}
+.planner fieldset{margin:0 0 1.25rem;padding:1rem 1.1rem;border:1px solid var(--rule);border-radius:.5rem;background:var(--sheet)}
+.planner fieldset.missing{border:2px solid var(--bad)}
+.planner legend{font-family:var(--display);font-weight:700;font-size:1.1rem;padding:0 .4rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.planner .qn{display:inline-grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:#143229;color:#f2f5ee;font-size:.95rem}
+.planner .hint{font-weight:400;font-size:.9rem;color:var(--slate)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.5rem;margin-top:.5rem}
+.opt{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem .75rem;min-height:44px;border:1px solid var(--rule);border-radius:.4rem;background:var(--paper);cursor:pointer;font-size:1rem;line-height:1.4}
+.opt input{flex:none;width:1.2rem;height:1.2rem;margin:.1rem 0 0;accent-color:#143229}
+.opt:has(input:checked){border:2px solid var(--spruce);background:var(--honey)}
+.opt:has(input:focus-visible){outline:3px solid var(--brass);outline-offset:2px}
+.planerr{font-family:var(--display);font-weight:700;color:var(--bad);background:var(--bad-bg);padding:.6rem .9rem;border-radius:.4rem}
+.road{margin:2rem 0;padding:1.25rem 1.4rem;background:var(--sheet);border:2px solid var(--spruce);border-radius:.6rem}
+.road:focus{outline:3px solid var(--brass);outline-offset:3px}
+.road svg{width:1.3rem;height:1.3rem;flex:none;color:var(--brass-ink)}
+.roadhead{display:flex;gap:.9rem;align-items:flex-start;border-bottom:2px solid var(--spruce);padding-bottom:.6rem}
+.roadhead>svg{width:2.4rem;height:2.4rem}
+.roadhead h2{margin:0;padding:0;border:0;font-size:1.6rem}
+.roadfor{margin:.2rem 0 0;font-family:var(--display);font-size:.95rem}
+.roaddate{margin:.1rem 0 0;font-size:.85rem;color:var(--slate)}
+.roadstance{margin:.8rem 0;padding:.5rem .8rem;border-left:5px solid var(--brass);background:var(--paper);font-size:1rem}
+.roadcols{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem}
+.rsec h3{display:flex;align-items:center;gap:.45rem;margin:1rem 0 .4rem;font-size:1.05rem}
+.rlead{list-style:none;margin:0;padding:0}
+.rlead li{display:flex;gap:.6rem;margin:0 0 .6rem}
+.rlead li>svg{width:1.7rem;height:1.7rem;margin-top:.1rem}
+.rlead b{display:block;font-family:var(--display)}
+.rlead span{display:block;font-size:.95rem;line-height:1.4}
+.rlead .rrule{color:var(--slate);font-size:.9rem}
+.rlist{margin:0;padding-left:1.1rem;font-size:.98rem;line-height:1.45}
+.rlist li{margin:0 0 .35rem}
+.rsteps{margin:0;padding-left:1.4rem;font-size:.98rem;line-height:1.45}
+.rsteps li{margin:0 0 .35rem}
+.rmore{font-size:.95rem;margin:.4rem 0}
+.rsrc{font-size:.82rem;color:var(--slate)}
+.roadhelp{display:flex;gap:.7rem;align-items:flex-start;margin:1rem 0 .5rem;padding:.7rem .9rem;border:2px dashed var(--brass);border-radius:.5rem}
+.roadhelp p{margin:0}
+.rfine{font-size:.82rem;color:var(--slate);margin:.4rem 0 0}
+@media (max-width:40rem){.roadcols{grid-template-columns:1fr}.road{padding:1rem}}
+@media print{
+ @page{margin:.45in}
+ body{font-size:10pt;line-height:1.3}
+ .noprint{display:none!important}
+ body:has(#road:not([hidden])) header.top,body:has(#road:not([hidden])) footer,body:has(#road:not([hidden])) main>h1{display:none}
+ .wrap{max-width:none;padding:0}
+ .road{margin:0;padding:0;border:0;background:#fff}
+ .road a{color:#000;text-decoration:none}
+ .rsrc{display:none}
+ .road .rmore .rsrc{display:none}
+ .rsec h3{margin:.45rem 0 .2rem;font-size:10.5pt}
+ .roadhead h2{font-size:15pt}
+ .rlead li{margin:0 0 .25rem}.rlist li,.rsteps li{margin:0 0 .12rem}
+ .roadstance,.roadhelp{background:#fff}
+ .rsec{break-inside:avoid}
+}
 @media (max-width:34rem){.bars li{grid-template-columns:1fr}.bars .val{grid-column:1}h1{font-size:2rem}}
 @media (forced-colors:active){.steps li::before,.bars .bar,.verdict,.unsourced{border:1px solid CanvasText}.bars .fill{background:Highlight;forced-color-adjust:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
