@@ -146,6 +146,9 @@ LASTMOD = "2026-11-27"
     f'  <url><loc>{SITE}grants/myths.html</loc><lastmod>2026-11-28</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/play.html</loc><lastmod>2026-11-28</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/sources.html</loc><lastmod>2026-11-28</lastmod></url>\n'
+    f'  <url><loc>{SITE}grants/plan.html</loc><lastmod>2026-11-29</lastmod></url>\n'
+    f'  <url><loc>{SITE}grants/pay.html</loc><lastmod>2026-11-29</lastmod></url>\n'
+    f'  <url><loc>{SITE}grants/funding.html</loc><lastmod>2026-11-29</lastmod></url>\n'
     f'  <url><loc>{SITE}shop/</loc><lastmod>2026-11-27</lastmod></url>\n'
     '</urlset>\n')
 (repo / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")

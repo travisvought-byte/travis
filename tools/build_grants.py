@@ -10,7 +10,7 @@ import os, html
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "grants")
 BASE = "https://travisvought.com/grants/"
-CHECKED = "November 27, 2026"
+CHECKED = "November 29, 2026"
 
 def ico(name, cls=""):
     c = f' class="{cls}"' if cls else ""
@@ -51,6 +51,30 @@ S = {
  "ohagsheet": ("Ohio Attorney General: online registration information sheet", "https://charitable.ohioago.gov/Charity-Registration/Publications/Online-Charitable-Registration-Information-Sheet"),
  "fs": ("Nonprofit Law Blog: do you really know what fiscal sponsorship is?", "https://nonprofitlawblog.com/do-you-really-know-what-fiscal-sponsorship-is/"),
  "candid": ("Candid: free access to Candid search", "https://candid.org/blogs/search-nonprofits-candid-free-access/"),
+ "dol14a": ("U.S. Department of Labor: Fact Sheet 14A, nonprofits and the FLSA", "https://www.dol.gov/agencies/whd/fact-sheets/14a-flsa-non-profits"),
+ "blsnp": ("Bureau of Labor Statistics: research data on the nonprofit sector", "https://www.bls.gov/bdm/nonprofits/nonprofits.htm"),
+ "blsmlr": ("Monthly Labor Review: nonprofit earnings and sectoral employment since 1994", "https://www.bls.gov/opub/mlr/2024/article/nonprofit-earnings-and-sectoral-employment-in-the-united-states-since-1994.htm"),
+ "p5835": ("IRS Publication 5835: excess benefit transactions", "https://www.irs.gov/pub/irs-pdf/p5835.pdf"),
+ "sanct": ("IRS: intermediate sanctions excise taxes", "https://www.irs.gov/charities-non-profits/charitable-organizations/intermediate-sanctions-excise-taxes"),
+ "overhead": ("BBB Wise Giving Alliance, GuideStar and Charity Navigator: letter to the donors of America (2013)", "https://www.charities.org/sites/default/files/OverheadMyth_Letter_July2013.pdf"),
+ "p598": ("IRS Publication 598: tax on unrelated business income", "https://www.irs.gov/publications/p598"),
+ "p3079": ("IRS Publication 3079: tax-exempt organizations and gaming", "https://www.irs.gov/pub/irs-pdf/p3079.pdf"),
+ "bingoex": ("IRS: exclusion of bingo from unrelated business activity", "https://www.irs.gov/charities-non-profits/exclusion-of-bingo-from-unrelated-business-activity"),
+ "ohgaming": ("Ohio Attorney General: charitable gaming", "https://charitable.ohioago.gov/Charitable-Gaming"),
+ "oh5q": ("Ohio Attorney General: five common questions about fundraising in Ohio", "https://charitable.ohioago.gov/Nonprofit-News/Spring-2018/Five-Common-Questions-About-Fundraising-in-Ohio?feed=Nonprofit-News-RSS"),
+ "lobby": ("IRS: lobbying by 501(c)(3) organizations", "https://www.irs.gov/charities-non-profits/lobbying"),
+ "campaign": ("IRS: the ban on political campaign activity by 501(c)(3) organizations", "https://www.irs.gov/charities-non-profits/charitable-organizations/restriction-of-political-campaign-intervention-by-section-501c3-tax-exempt-organizations"),
+ "p1828": ("IRS Publication 1828: tax guide for churches and religious organizations", "https://www.irs.gov/pub/irs-pdf/p1828.pdf"),
+ "churchfile": ("IRS: filing requirements for churches and religious organizations", "https://www.irs.gov/charities-non-profits/churches-religious-organizations/filing-requirements-for-churches-and-religious-organizations"),
+ "subst": ("IRS: substantiating charitable contributions", "https://www.irs.gov/charities-non-profits/substantiating-charitable-contributions"),
+ "solic": ("IRS: charitable solicitation, state requirements", "https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements"),
+ "nasco": ("National Association of State Charity Officials", "https://www.nasconet.org/"),
+ "daf": ("IRS: donor-advised funds", "https://www.irs.gov/charities-non-profits/charitable-organizations/donor-advised-funds"),
+ "deduct": ("IRS: charitable contribution deductions", "https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contribution-deductions"),
+ "c4": ("IRS: ongoing compliance for social welfare organizations", "https://www.irs.gov/charities-non-profits/other-non-profits/life-cycle-of-a-social-welfare-organization-ongoing-compliance"),
+ "bl": ("IRS: business leagues", "https://www.irs.gov/charities-non-profits/other-non-profits/business-leagues"),
+ "club": ("IRS: social clubs, support by membership dues", "https://www.irs.gov/charities-non-profits/other-non-profits/social-clubs-requirements-for-exemption-support-by-membership-dues"),
+ "vets": ("IRS: veterans' organizations", "https://www.irs.gov/charities-non-profits/other-non-profits/veterans-organizations"),
 }
 
 def src(*keys):
@@ -59,7 +83,7 @@ def src(*keys):
 def s(k, text=None):
     return a(S[k][1], text or S[k][0])
 
-NAV = [("index.html", "Start"), ("ready.html", "Get ready"), ("find.html", "Find grants"), ("federal.html", "Federal"),
+NAV = [("index.html", "Start"), ("plan.html", "Road guide"), ("pay.html", "Run it like a business"), ("funding.html", "Funding options"), ("ready.html", "Get ready"), ("find.html", "Find grants"), ("federal.html", "Federal"),
        ("foundations.html", "Foundations"), ("write.html", "Write it"), ("sponsor.html", "No 501(c)(3)?"),
        ("myths.html", "Myths"), ("play.html", "Practice round"), ("sources.html", "Sources")]
 
@@ -134,10 +158,13 @@ page("index.html", "Grants for Real: how grant funding actually works",
  "A free guide to grant writing and grant funding built from funders' own rules and public data: where grants come from, what reviewers score, what gets funded, myths versus reality, and a practice round.",
  "Grants for Real",
  f"""<p class="lede">How grant funding actually works, taken from the rules funders have to follow, their published review criteria, and public money data. Not opinions.</p>
+<div class="notice stance">{ico("wage")}<div><p><strong>Run it like a business, and pay the people who do the work.</strong> Working at a nonprofit should not mean working for free. Your mission decides what you're allowed to raise money for; it doesn't make the work worth less. <a href="pay.html">Where this guide stands, and what the rules say</a>.</p></div></div>
 <p>Most grant advice online is somebody's hunch repeated until it sounds like a rule. This guide sticks to what you can check: federal regulations, funders' own guidelines, IRS rules, state portals and the numbers on who gives what. Where something is experienced judgment and not a rule, it says so with a {FP} tag.</p>
 {CHK}
 {h2("start", "map", "Pick your starting point")}
 <ul class="paths">
+<li class="lead"><a href="plan.html">{ico("compass")}<span><b>Build our funding road guide</b><span>Six questions about your organization, then a printable plan: which funding streams fit, in what order, and the rules for each.</span></span></a></li>
+<li><a href="funding.html">{ico("bank")}<span><b>Show us every way to fund it</b><span>Donors, earned revenue, grants, events, bingo and raffles, sponsors, dues, contracts and more, with the rules for each.</span></span></a></li>
 <li><a href="ready.html">{ico("review")}<span><b>We're new to grants</b><span>The foundations a funder checks before it reads a word you wrote.</span></span></a></li>
 <li><a href="sponsor.html">{ico("give")}<span><b>We don't have a 501(c)(3)</b><span>How fiscal sponsorship lets a group take grant money, and the two common setups.</span></span></a></li>
 <li><a href="find.html">{ico("search")}<span><b>We're ready. Where's the money?</b><span>Federal, Ohio and other states, foundations and companies, and how to qualify a funder.</span></span></a></li>
@@ -515,6 +542,299 @@ page("play.html", "Practice round: the grant screening desk and review panel",
 </section>
 """, script='<script src="assets/game.js" defer></script>\n')
 
+# ===================== pay (stance) =====================
+page("pay.html", "Run it like a business: fair pay and nonprofit work",
+ "Grants for Real's stance: nonprofit work is work and deserves fair pay. What the labor rules say about volunteers, how the IRS defines reasonable pay, why overhead isn't waste, and how your mission sets your fundraising rules.",
+ "Run it like a business",
+ f"""<p class="lede">A nonprofit is a business with a public purpose. It earns, spends, hires and plans like any other business. What's different is where the surplus goes, and what the law lets you raise money for.</p>
+<div class="notice stance">{ico("wage")}<div><p><strong>Where this guide stands: working at a nonprofit should not mean working for free.</strong></p><p>Fair pay for the people who do the work, founders included, is a normal cost of delivering a mission. Plan for it from the first budget, not after the organization "takes off."</p></div></div>
+{CHK}
+{jump([("job","If it's a job"),("reasonable","What fair pay means"),("overhead","Overhead isn't waste"),("market","It's a real job market"),("mission","Mission sets the rules")])}
+{h2("job", "wage", "If it's a job, plan it as a job")}
+<p>Federal labor rules let people volunteer for charitable, religious, civic or humanitarian nonprofits, but only when they serve freely, for a public purpose, "without contemplation or receipt of compensation." Volunteers typically serve part time and don't replace paid staff.</p>
+<ul class="check">
+<li><b>Paid staff can't volunteer the same work.</b> A nonprofit's paid employees can't volunteer to do the kind of work they're paid to do for that same organization.</li>
+<li><b>Commercial work isn't volunteer work.</b> Volunteers generally can't staff a nonprofit's commercial activities, such as a gift shop.</li>
+<li><b>Working now, expecting pay later, isn't volunteering.</b> If you or a founder are putting in full-time hours expecting a salary once money comes in, that's a job waiting for a payroll line. Put it in the budget and the fundraising plan now.</li>
+</ul>
+{src("dol14a")}
+{h2("reasonable", "scale", "What fair pay means to the IRS")}
+<p>The IRS defines reasonable compensation as "the amount that would ordinarily be paid for like services by like enterprises (whether taxable or tax-exempt) under like circumstances." The same market test that limits pay also supports paying market rates: if comparable organizations pay it, it's reasonable.</p>
+<p>Paying an insider more than the value of the work is an excess benefit transaction. It applies to 501(c)(3) public charities, 501(c)(4) social welfare organizations and 501(c)(29) health insurance issuers. Private foundations have their own separate rules. The person who got the excess owes a 25% tax on it, rising to 200% if it isn't corrected. Board members who knowingly approved it can owe 10%, up to $20,000 per transaction.</p>
+<p>In practice: have the board set pay for the top people, using salaries from comparable organizations, and record it in the minutes. {FP}</p>
+{src("p5835","sanct")}
+{h2("overhead", "building", "Overhead is how the work gets done")}
+<p>In 2013 the heads of the BBB Wise Giving Alliance, GuideStar and Charity Navigator wrote to America's donors that overhead "is a poor measure of a charity's performance" and that "many charities should spend more on overhead." Rent, bookkeeping, payroll and leadership are what make programs run.</p>
+<p>Federal awards agree in their own way: an organization without a negotiated indirect cost rate may charge up to 15% of modified total direct costs with no justification. Ask foundations for their rate, or for general operating support.</p>
+{src("overhead","414")}
+{h2("market", "people", "Nonprofit work is a real job market")}
+<p>In 2022, more than 300,000 nonprofit establishments accounted for 12.8 million jobs, 9.9% of all private-sector jobs. Nonprofit workers earn more on average than for-profit workers, but once the Bureau of Labor Statistics controls for workers' skills, they earn less than for-profit or government workers doing comparable work.</p>
+<p>That gap is the hidden subsidy. Closing it is a fundraising and budgeting decision, not a law of nature.</p>
+{src("blsnp","blsmlr")}
+{h2("mission", "compass", "Your mission sets your fundraising rules")}
+<p>Run it like a business, but know what kind of business the law says you are. Your tax status decides whether gifts are deductible, whether you can hold a raffle, how much you can lobby and how much income can come from outsiders. Your mission decides which of those streams fit.</p>
+<div class="cta"><a class="btn" href="plan.html">{ico("compass")}Build your road guide</a> <a class="btn ghost" href="funding.html">{ico("bank")}See every funding option</a></div>
+""")
+
+# ===================== funding options =====================
+STREAMS = [
+ ("individual", "heart", "Individual donors", "Gifts from people, from $20 online to major gifts. The largest source of charitable money.",
+  f"""<p>Living individuals gave about 64% of the $617.20 billion Americans gave to charity in 2025. For most organizations this is the most dependable unrestricted money there is, and it's the one that can pay salaries without a project attached.</p>
+<ul class="check">
+<li><b>$250 or more:</b> the donor needs a written acknowledgment from you, sent at the time, saying whether you gave anything in return and, if you did, a good-faith estimate of its value.</li>
+<li><b>Over $75 with something in return:</b> you must tell the donor in writing that only the amount above the value of what they received is deductible, with a good-faith estimate of that value. The penalty is $10 per contribution, up to $5,000 per event or mailing.</li>
+<li><b>Register before you ask.</b> Most states require charities to register before soliciting their residents, and some require annual financial reports. Ohio's is the Attorney General's charity registration. For other states, the National Association of State Charity Officials points to each office.</li>
+<li><b>Deductible only for some.</b> Gifts are deductible as charitable contributions to 501(c)(3) organizations and a few others, such as war veterans' organizations. Gifts to most 501(c)(4) organizations generally aren't.</li>
+</ul>""", ("gusa","subst","solic","nasco","ohag","deduct","c4")),
+ ("earned", "store", "Earned revenue and fees", "Charging for services or goods tied to your mission: fees, sliding scales, training, sales.",
+  f"""<p>Charging for what you do is normal and often the steadiest money a nonprofit has. Income related to your exempt purpose isn't taxed. Income from a trade or business that's regularly carried on and not substantially related to your purpose is unrelated business income.</p>
+<ul class="check">
+<li><b>$1,000 test:</b> gross unrelated business income of $1,000 or more in a year means filing Form 990-T.</li>
+<li><b>Common exclusions:</b> businesses where substantially all the work is done by volunteers, businesses run mainly for the convenience of members, students, patients or employees, and selling donated merchandise.</li>
+<li><b>Price for full cost.</b> Fees set below what the service costs need a subsidy from somewhere; name it in the budget. {FP}</li>
+</ul>""", ("p598","p3079")),
+ ("grants", "bank", "Grants", "Foundation, corporate and government awards, usually for a defined purpose and period.",
+  f"""<p>Grants are a slice of private giving: foundations gave about 19% and companies about 7% in 2025. They're best for starting, testing or growing something specific, and for capacity like systems and staff training. Few organizations can run on grants alone.</p>
+<ul class="check">
+<li><b>Ask for operating support</b> where the funder offers it; it's the most valuable kind. See <a href="foundations.html">Foundations</a>.</li>
+<li><b>Price projects with their real overhead</b>, including the staff time that runs them. See <a href="write.html#budget">Write it</a>.</li>
+<li><b>Federal money brings the most rules.</b> See <a href="federal.html">Federal grants</a>.</li>
+</ul>""", ("gusa",)),
+ ("events", "ticket", "Events", "Galas, dinners, runs and auctions. Part gift, part purchase.",
+  f"""<p>An event ticket is usually part gift and part purchase, so the disclosure rules for anything over $75 apply to tickets, tables and auction items.</p>
+<ul class="check">
+<li><b>Disclose the value</b> of the dinner or item on the ticket or receipt, and the deductible amount above it.</li>
+<li><b>Serving alcohol in Ohio</b> may need a temporary permit from the Ohio Department of Commerce, Division of Liquor Control.</li>
+<li><b>Count the full cost,</b> staff time included. Events build relationships and visibility; per dollar raised they're often the most expensive stream. {FP}</li>
+</ul>""", ("subst","oh5q")),
+ ("gaming", "dice", "Bingo, raffles and games of chance", "Legal only where state law allows it, for the organizations the state names.",
+  f"""<p>State law decides whether gaming is legal at all. Federal tax law decides whether the money is taxed.</p>
+<h3>In Ohio</h3>
+<ul class="check">
+<li><b>Raffles:</b> only 501(c)(3), (c)(4), (c)(6), (c)(7), (c)(8), (c)(10) and (c)(19) organizations may hold them. No license is needed. Organizations other than 501(c)(3)s must give at least 50% of the net profit to a charitable purpose or a government entity. Keep records at least three years. Online raffles using a random number generator aren't allowed, and businesses and individuals may not hold raffles.</li>
+<li><b>Bingo</b> is licensed and regulated by the Attorney General.</li>
+<li><b>No one can be paid</b> to conduct charitable gaming or bingo.</li>
+</ul>
+<h3>Federal tax</h3>
+<ul class="check">
+<li><b>Weekly gaming is a business.</b> Gaming only at an annual fundraiser isn't "regularly carried on"; weekly gaming is, so its income is unrelated business income unless an exception applies.</li>
+<li><b>Exceptions:</b> traditional bingo that's legal where played and where for-profits don't regularly run bingo, and gaming run with substantially all volunteer labor. Instant bingo and pull-tabs don't get the bingo exception, and social clubs get no bingo exception.</li>
+<li><b>Prize reporting:</b> bingo prizes of $1,200 or more, and raffle prizes of $600 or more that are at least 300 times the ticket price, are reported on Form W-2G.</li>
+</ul>
+<p>Looking for halls or partners? See <a href="https://www.findbingo.org/">Find Bingo</a>.</p>""", ("ohgaming","oh5q","p3079","bingoex")),
+ ("sponsorship", "handshake", "Business sponsorships", "Companies paying to be thanked by name. Advertising is taxed differently.",
+  f"""<p>A qualified sponsorship payment is one where the business gets no substantial return beyond the use or acknowledgment of its name, logo or product lines. That's not unrelated business income.</p>
+<ul class="check">
+<li><b>It turns into advertising</b> when you promote the sponsor's products or services: comparative or qualitative language, endorsements, prices, or inducements to buy. Advertising income can be taxable.</li>
+<li><b>Write sponsorship agreements as acknowledgment:</b> name, logo, a neutral description, and nothing that tells people to buy. {FP}</li>
+</ul>""", ("p598",)),
+ ("membership", "people", "Membership and dues", "The core money for business leagues, social clubs and veterans' posts; a giving program for others.",
+  f"""<ul class="check">
+<li><b>Business leagues (501(c)(6))</b> may need to tell members how much of their dues went to lobbying or political activity, or pay a proxy tax.</li>
+<li><b>Social clubs (501(c)(7))</b> may receive up to 35% of gross receipts, investment income included, from outside their membership, and no more than 15% from the general public's use of club facilities or services.</li>
+<li><b>Charities with members:</b> if members get benefits, the over-$75 disclosure rule for gifts with something in return can apply to dues.</li>
+</ul>""", ("bl","club","subst")),
+ ("contracts", "contract", "Government contracts", "Paid to deliver a service a government buys, often by reimbursement after you deliver.",
+  f"""<p>Counties, states and federal agencies buy services from nonprofits: care, training, transportation, outreach. Unlike a grant, a contract pays for a defined service, and payment often arrives after the work is done. {FP}</p>
+<ul class="check">
+<li><b>Plan cash flow</b> for 60 to 90 days of costs before the first payment. {FP}</li>
+<li><b>Federal work needs an active SAM.gov registration,</b> renewed at least yearly.</li>
+</ul>""", ("25200",)),
+ ("daf", "give", "Donor-advised funds", "Grants a donor recommends from a fund held at a community foundation or other sponsor.",
+  f"""<p>A donor-advised fund is an account held by a 501(c)(3) sponsoring organization. Once the donor gives to it, the sponsor has legal control; the donor keeps advisory privileges over where grants go.</p>
+<ul class="check">
+<li><b>Ask the donor, receive from the sponsor.</b> Your thank-you goes to the donor; the grant comes from the sponsor.</li>
+<li><b>No benefits back to the donor.</b> The IRS watches for donor-advised grants that give donors or their families economic benefits. Don't let a fund grant pay for the donor's event tickets or anything else they get in return. {FP}</li>
+</ul>""", ("daf",)),
+ ("online", "globe", "Online giving and crowdfunding", "Giving pages, peer-to-peer campaigns and crowdfunding platforms.",
+  f"""<p>Online gifts are individual gifts with a platform in the middle, so the same acknowledgment and disclosure rules apply. Compare platform and card fees before you pick one. {FP}</p>
+<ul class="check">
+<li><b>State registration can be triggered online.</b> States differ on when online asks count as soliciting their residents; check with each office before a national push.</li>
+</ul>""", ("solic","nasco")),
+ ("planned", "legacy", "Bequests and planned gifts", "Gifts in wills and estate plans. Slow to arrive, large when they do.",
+  f"""<p>Bequests were about 10% of charitable giving in 2025, $62.19 billion. Start simply: a line in your materials telling people how to name you in a will, and a gift acceptance policy. {FP}</p>""", ("gusa",)),
+ ("endowment", "growth", "Endowment and investment income", "Returns on invested reserves; the main engine of private foundations.",
+  f"""<p>Private foundations usually live on investment income, and must pay out a minimum each year built from 5% of their non-charitable-use assets. Other organizations can build reserves and invest them under a board-approved policy. {FP}</p>""", ("mir","pfpay")),
+ ("investment", "growth", "Investors, loans and owner capital", "For LLCs and social enterprises: money that expects a return.",
+  f"""<p>A business with a social mission can take investment, borrow, and keep profits. Gifts to it aren't tax-deductible, and most foundations won't grant to it directly. A fiscal sponsor can carry a charitable program a business can't. {FP}</p>
+<p>See <a href="sponsor.html">No 501(c)(3)?</a></p>""", ("fs",)),
+]
+
+TYPES = [
+ ("pc", "501(c)(3) public charity", "Yes", "No campaign activity. Lobbying can't be a substantial part, or elect the 501(h) spending test.", "Yes, keeps 100% of raffle profit; bingo with a license",
+  ["individual","earned","grants","events","sponsorship","daf","online","planned","gaming","contracts","membership","endowment"]),
+ ("pf", "Private foundation", "Yes, but donors can deduct up to 30% of adjusted gross income instead of 50%", "No campaign activity; separate private foundation rules.", "Only through its 501(c)(3) status",
+  ["endowment","individual","planned"]),
+ ("c4", "501(c)(4) social welfare", "Generally no", "Political activity allowed only if it doesn't become the primary activity.", "Yes; at least 50% of raffle profit to charity",
+  ["individual","membership","events","earned","sponsorship","online","gaming","grants","contracts"]),
+ ("c6", "501(c)(6) business league", "Not as charitable gifts", "Lobbying related to its purpose is allowed; dues notices or a proxy tax may apply.", "Yes; at least 50% of raffle profit to charity",
+  ["membership","events","sponsorship","earned","gaming","online"]),
+ ("c7", "501(c)(7) social club", "Not as charitable gifts", "Check the IRS page for your type before any political spending.", "Yes; at least 50% to charity; no federal bingo exception",
+  ["membership","events","earned","gaming"]),
+ ("c19", "501(c)(19) veterans' organization", "Yes, if at least 90% of members are war veterans. To qualify at all, 75% of members must be current or former armed forces and 97.5% veterans, cadets or certain family", "Check the IRS page for your type before any political spending.", "Yes; at least 50% of raffle profit to charity",
+  ["membership","events","gaming","individual","sponsorship","earned","grants","online"]),
+ ("church", "Church or house of worship", "Yes. Exempt without applying, and no Form 990", "No campaign activity. Lobbying can't be a substantial part; can't elect the 501(h) test.", "Yes, as a 501(c)(3)",
+  ["individual","planned","events","daf","online","earned","gaming","grants"]),
+ ("fs", "Fiscally sponsored project", "Yes, as gifts to the sponsor", "The sponsor's status and rules apply.", "Only under the sponsor",
+  ["individual","grants","events","sponsorship","daf","online"]),
+ ("llc", "LLC or social enterprise", "No", "No exempt-status limits; ordinary business rules.", "No: businesses may not hold raffles",
+  ["earned","investment","contracts","sponsorship","online","grants"]),
+ ("group", "Unincorporated group", "Not unless through a sponsor", "Depends on how it organizes.", "No: individuals may not hold raffles",
+  ["individual","online","events"]),
+]
+TYPE_SRC = ("deduct","campaign","lobby","p1828","churchfile","c4","bl","club","vets","ohgaming","fs")
+
+SN = {k: (i, n, l) for k, i, n, l, _, _ in STREAMS}
+stream_secs = []
+for k, i, n, l, body, srcs in STREAMS:
+    stream_secs.append(f'<section class="stream" id="{k}">{h2(k+"-h", i, n)}<p class="streamline">{l}</p>{body}{src(*srcs)}</section>')
+type_rows = "".join(f'<tr><th scope="row">{n}</th><td>{d}</td><td>{p}</td><td>{g}</td></tr>' for _, n, d, p, g, _ in TYPES)
+stream_list = "".join(f'<li><a href="#{k}">{ico(i)}<span><b>{n}</b><span>{l}</span></span></a></li>' for k, i, n, l, _, _ in STREAMS)
+
+page("funding.html", "Every way to fund a nonprofit, and the rules that come with each",
+ "All the main funding streams for nonprofits and mission-driven groups: individual donors, earned revenue, grants, events, bingo and raffles, sponsorships, dues, contracts, donor-advised funds, online giving, bequests and investment, with the IRS and Ohio rules each one carries.",
+ "Every way to fund it",
+ f"""<p class="lede">Grants are one stream of thirteen. Here's each stream, who it fits, and the rules that come with it, so you can build a mix instead of chasing one source.</p>
+<p>Want this sorted for your organization? <a href="plan.html">Build your road guide</a> and it picks the streams that fit your structure, mission and goals.</p>
+{CHK}
+{h2("streams", "map", "The streams")}
+<ul class="paths">{stream_list}</ul>
+{h2("structure", "scale", "What your structure allows")}
+<p>Your tax status sets the outer limits. In this table, "Ohio gaming" covers raffles and bingo under Ohio law; other states differ.</p>
+<div class="tablewrap"><table>
+<caption>Funding rules by type of organization</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">Are gifts tax-deductible?</th><th scope="col">Lobbying and politics</th><th scope="col">Ohio gaming</th></tr></thead>
+<tbody>{type_rows}</tbody></table></div>
+{src(*TYPE_SRC)}
+{"".join(stream_secs)}
+<div class="cta"><a class="btn" href="plan.html">{ico("compass")}Build your road guide</a></div>
+""")
+
+# ===================== planner =====================
+import json
+RULE = {
+ "individual": "Gifts of $250 or more need a written acknowledgment; over $75 with a benefit needs a value disclosure.",
+ "earned": "Unrelated business income of $1,000 or more in a year means filing Form 990-T.",
+ "grants": "Ask for general operating support where offered; price projects with their share of salaries and overhead.",
+ "events": "Tickets are part gift: tell buyers the value of what they get and the deductible amount.",
+ "gaming": "State law decides if it's legal. In Ohio, no one can be paid to run charitable games.",
+ "sponsorship": "Thank sponsors by name and logo; promoting their products turns it into taxable advertising.",
+ "membership": "Dues that buy member benefits are only partly deductible as gifts.",
+ "contracts": "Contracts often pay after delivery; plan cash for the gap.",
+ "daf": "Thank the donor; the grant comes from the fund's sponsor. No donor benefits paid with fund money.",
+ "online": "Online asks can trigger other states' charity registration rules.",
+ "planned": "Add a line on how to name you in a will, and a gift acceptance policy.",
+ "endowment": "Invest reserves under a board-approved policy.",
+ "investment": "Investors expect a return, and gifts to a business aren't tax-deductible.",
+}
+NOTOPEN = {
+ "pc": [("investment", "A charity has no owners, so it can't take equity investors or pay out profits. Borrowing is still possible.")],
+ "pf": [("investment", "A foundation has no owners, so it can't take equity investors or pay out profits.")],
+ "c4": [("daf", "Donor-advised funds sit at 501(c)(3) sponsors, which grant mostly to charities."), ("investment", "No owners, so no equity investors.")],
+ "c6": [("individual", "Gifts aren't deductible as charitable contributions, so members pay dues instead."), ("grants", "Most foundations fund charities. A related 501(c)(3) can take grants for charitable work.")],
+ "c7": [("individual", "Gifts aren't deductible as charitable contributions."), ("grants", "Most foundations fund charities, not clubs.")],
+ "c19": [("investment", "No owners, so no equity investors.")],
+ "church": [("investment", "No owners, so no equity investors.")],
+ "fs": [("earned", "Earned income runs through the sponsor's books under its rules; ask the sponsor first."), ("gaming", "Raffles and bingo happen only under the sponsor, if it allows them.")],
+ "llc": [("individual", "Gifts to a business aren't tax-deductible, so donation appeals are a hard sell."), ("gaming", "Ohio doesn't let businesses hold raffles."), ("daf", "Donor-advised funds grant to charities. A fiscal sponsor can carry a charitable program for you.")],
+ "group": [("gaming", "Ohio doesn't let individuals hold raffles; organize first."), ("grants", "Most funders need a tax-exempt organization or a fiscal sponsor."), ("earned", "Selling as a loose group leaves members personally on the hook; form an entity first.")],
+}
+NOTOPEN_SRC = {"llc": ["deduct","ohgaming"], "group": ["ohgaming","fs"], "c6": ["deduct","bl"], "c7": ["deduct","club"]}
+
+def opt(k, label, boost=(), note=None, srcs=(), fp=False, link=None):
+    return {"k": k, "label": label, "boost": list(boost), "note": note, "src": [[S[x][0], S[x][1]] for x in srcs], "fp": fp, "link": link}
+
+Q = {
+ "m": [
+  opt("services", "Direct services to people: food, housing, care", ["individual","contracts","grants","earned"]),
+  opt("health", "Health or disability", ["contracts","earned","grants","individual"]),
+  opt("vets", "Veterans and military families", ["individual","gaming","membership","events"], "Veterans' posts that meet the IRS membership tests can receive deductible gifts when at least 90% of members are war veterans.", ["vets"]),
+  opt("youth", "Education, youth or child care", ["earned","grants","contracts"]),
+  opt("arts", "Arts, culture or history", ["earned","membership","individual","events"]),
+  opt("env", "Environment or animals", ["individual","online","membership","grants"]),
+  opt("community", "Community or economic development", ["contracts","grants","earned","sponsorship"]),
+  opt("advocacy", "Advocacy, policy or rights", ["individual","online","membership"], "A 501(c)(3) can't make lobbying a substantial part of its work and can't take part in campaigns. A 501(c)(4) can do more, but its donors generally can't deduct.", ["lobby","campaign","c4"]),
+  opt("faith", "Faith or religious work", ["individual","planned","events"], "Churches are exempt without applying and don't file Form 990, but can't elect the 501(h) lobbying test.", ["p1828","churchfile"]),
+  opt("members", "Serving members, a trade or a profession", ["membership","events","sponsorship"]),
+  opt("social", "Recreation or a social club", ["membership","events"]),
+ ],
+ "g": [
+  opt("start", "Get started: our first money in", ["individual","online","events"], "First money comes from people who already know you. Most funders want to see that community support before they give.", fp=True),
+  opt("staff", "Pay our first staff, or pay the founder", ["individual","earned","membership"], "Salaries need money without strings: individual gifts, dues, earned revenue and general operating grants. Project grants rarely cover a whole position.", fp=True),
+  opt("ops", "Steady money for operations", ["individual","earned","membership","contracts"], "Steady operations run on repeat money: monthly donors, dues, fees and contracts, not one-time grants.", fp=True),
+  opt("project", "Fund one project or program", ["grants","sponsorship","online"], "A defined project is what grants and sponsors fund best. Price it with its share of salaries and overhead; federal awards allow up to 15% indirect without a negotiated rate.", ["414"]),
+  opt("capital", "A building, vehicle or big purchase", ["individual","grants","planned"], "Big purchases usually take a capital campaign: a few large gifts first, then foundations, then the wider public.", fp=True),
+  opt("grow", "Grow or reach more people", ["contracts","earned","grants"], "Growth needs money that grows with you: contracts and fees paid per person served, plus grants for the cost of expanding.", fp=True),
+ ],
+ "s": [
+  opt("idea", "Not formed yet", [], "Pick your structure before you raise. A fiscal sponsor can let you take tax-deductible gifts and grants now.", ["fs"], link=["sponsor.html", "How fiscal sponsorship works"]),
+  opt("small", "Under $50,000 a year", ["individual","online"], "If gross receipts are normally $50,000 or less, the yearly IRS filing is the e-Postcard, Form 990-N. Miss three years in a row and exemption is revoked automatically.", ["irs990n","irsrev"]),
+  opt("mid", "$50,000 to $200,000 a year", [], "Above $50,000 in normal gross receipts, file Form 990-EZ or Form 990 instead of the e-Postcard.", ["irs990n"]),
+  opt("large", "$200,000 to $1 million a year", ["contracts"], "At this size funders expect a board-approved budget, clean books and financial statements.", fp=True),
+  opt("big", "Over $1 million a year", ["contracts","planned","endowment"], "Federal award recipients now hit the single audit threshold at $1,000,000 of federal spending in a year (it was $750,000).", ["epa24"]),
+ ],
+ "p": [
+  opt("none", "All volunteers, and that's the plan", [], "Volunteering works when people serve freely for a public purpose, usually part time, without expecting pay. If a role becomes regular, full time or commercial, budget it as a job.", ["dol14a"]),
+  opt("hire", "Planning our first paid hire", ["individual","earned"], "Budget the first hire at the rate similar organizations pay, plus payroll taxes and benefits, and raise for it before the start date.", fp=True),
+  opt("paid", "We have paid staff", [], "Have the board set top pay from comparable organizations' salaries and record it. Put full salaries and overhead in every grant budget.", ["p5835"]),
+  opt("founder", "The founder wants this to be a paid job", ["individual","earned"], "Say it early: this is meant to be a paid job. Put the founder's salary in the first budget at a fair rate, set by board members with no stake in it, using comparable salaries. Full-time work done expecting pay later isn't volunteering.", ["dol14a","p5835"]),
+ ],
+ "w": [
+  opt("oh", "Ohio", [], "Register with the Ohio Attorney General before soliciting Ohioans. Ohio raffle and bingo rules apply.", ["ohag","ohgaming"]),
+  opt("other", "Another state", [], "Register with your state's charity office before soliciting, and check your state's gaming law before any raffle or bingo.", ["solic","nasco"]),
+  opt("multi", "Several states, or online nationwide", ["online"], "Most states require registration before you solicit their residents. Plan a registration for each state you'll ask in.", ["solic","nasco"]),
+ ],
+ "x": [
+  opt("native", "Native-led or serving Native communities", link=["https://ninas-map.com/", "Nina's Map"]),
+  opt("vet", "Veterans or military families", link=["https://www.vethomeguard.org/", "Veteran Home Guardians"]),
+  opt("disability", "People with disabilities", link=["https://mobilitytalk.org/", "Mobility Talk"]),
+  opt("family", "Mothers, parents or families", link=["https://www.yogamomtalk.com/", "Yoga Mom Talk"]),
+  opt("bingo", "We run, or want to run, bingo", link=["https://www.ohiobingo.org/", "Ohio Bingo"]),
+ ],
+}
+
+PLAN = {
+ "streams": {k: {"icon": i, "name": n, "line": l, "rule": RULE[k]} for k, i, n, l, _, _ in STREAMS},
+ "types": {k: {"name": n, "deduct": d, "politics": p, "gaming": g, "streams": st,
+               "no": [[sk, r] for sk, r in NOTOPEN.get(k, [])],
+               "nosrc": [[S[x][0], S[x][1]] for x in NOTOPEN_SRC.get(k, [])]} for k, n, d, p, g, st in TYPES},
+ "typesrc": [[S[x][0], S[x][1]] for x in TYPE_SRC],
+ "q": Q,
+ "peers": [S["ppx"][0], S["ppx"][1]],
+ "teos": [S["teos"][0], S["teos"][1]],
+ "contact": "https://travisvought.com/contact/",
+}
+page("plan.html", "Your funding road guide: a plan for your organization",
+ "Answer six questions about your organization and get a printable one-page funding road guide: which funding streams fit your structure, mission and goals, the rules each carries, and how to plan for paying people.",
+ "Build your road guide",
+ f"""<div class="noprint">
+<p class="lede">Six questions. You get a one-page plan you can print: which funding streams fit, in what order, and the rules that come with each.</p>
+<p>Nothing you enter leaves your browser. Your answers are saved in the page address, so you can bookmark or share your plan.</p>
+<div class="notice stance">{ico("wage")}<div><p><strong>Run it like a business, and pay people.</strong> Working at a nonprofit should not mean working for free. <a href="pay.html">Why, and what the rules say</a>.</p></div></div>
+<form id="planner" class="planner" novalidate>
+<fieldset><legend><span class="qn">1</span>What kind of organization are you?</legend>
+<div class="opts" data-q="t"></div></fieldset>
+<fieldset><legend><span class="qn">2</span>What do you do?</legend>
+<div class="opts" data-q="m"></div></fieldset>
+<fieldset><legend><span class="qn">3</span>What are you trying to accomplish next?</legend>
+<div class="opts" data-q="g"></div></fieldset>
+<fieldset><legend><span class="qn">4</span>Where are you now?</legend>
+<div class="opts" data-q="s"></div></fieldset>
+<fieldset><legend><span class="qn">5</span>Who does the work?</legend>
+<div class="opts" data-q="p"></div></fieldset>
+<fieldset><legend><span class="qn">6</span>Where do you raise money?</legend>
+<div class="opts" data-q="w"></div></fieldset>
+<fieldset><legend><span class="qn">+</span>Anything else that applies? <span class="hint">Optional. Points you to sister guides.</span></legend>
+<div class="opts" data-q="x"></div></fieldset>
+<p id="planerr" class="planerr" role="alert" hidden></p>
+<div class="cta"><button class="btn" type="submit">{ico("compass")}Build my road guide</button></div>
+</form>
+</div>
+<section id="road" class="road" hidden tabindex="-1" aria-labelledby="road-h"></section>
+<script type="application/json" id="plandata">{json.dumps(PLAN)}</script>
+""", script='<script src="assets/planner.js" defer></script>\n')
+
+
 # ===================== sources =====================
 rows = "".join(f'<li>{a(u, t)}</li>' for t, u in S.values())
 page("sources.html", "Sources, method and gaps",
@@ -530,7 +850,7 @@ page("sources.html", "Sources, method and gaps",
 <p>It was built as an operational plan:</p>
 <ul class="check">
 <li><b>The problem.</b> Small and new organizations lose grants on things that have nothing to do with the quality of their work: status problems, registration delays, misread criteria, budgets that don't match, and advice that's opinion passed off as rule.</li>
-<li><b>Information needed.</b> What funders check, what reviewers score, the money rules, where opportunities are posted, who actually gives, and how groups without a 501(c)(3) can take part.</li>
+<li><b>Information needed.</b> How each kind of organization is allowed to raise money, what each funding stream requires, what labor and tax rules say about pay, what funders check, what reviewers score, the money rules, where opportunities are posted, who actually gives, and how groups without a 501(c)(3) can take part.</li>
 <li><b>Where it lives.</b> Federal regulation (2 CFR 200 and 25), Grants.gov and SAM.gov, IRS rules and data, the Ohio Office of Budget and Management and Attorney General, Giving USA, Candid, foundation tax returns, and professional ethics codes.</li>
 <li><b>Gaps.</b> Listed below.</li>
 </ul>
@@ -540,6 +860,8 @@ page("sources.html", "Sources, method and gaps",
 <li>Published success rates by federal program and foundation. Few funders publish them; where an agency does, it will be added.</li>
 <li>Fiscal sponsor fee data from a verifiable survey.</li>
 <li>A list of Ohio community foundations by county.</li>
+<li>Charity registration and gaming rules for states beyond Ohio. The road guide points to each state's office through NASCO for now.</li>
+<li>Salary benchmarks by role and region. Until then, compare the pay that similar organizations report on their Form 990 through ProPublica Nonprofit Explorer.</li>
 </ul>
 """)
 print("built", len(NAV), "pages into", os.path.abspath(ROOT))
