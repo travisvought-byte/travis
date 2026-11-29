@@ -789,6 +789,7 @@ Q = {
  ],
  "x": [
   opt("native", "Native-led or serving Native communities", link=["https://ninas-map.com/", "Nina's Map"]),
+  opt("black", "Black-led or serving Black communities", link=["https://afromaps.org/", "Afromaps"]),
   opt("vet", "Veterans or military families", link=["https://www.vethomeguard.org/", "Veteran Home Guardians"]),
   opt("disability", "People with disabilities", link=["https://mobilitytalk.org/", "Mobility Talk"]),
   opt("family", "Mothers, parents or families", link=["https://www.yogamomtalk.com/", "Yoga Mom Talk"]),
