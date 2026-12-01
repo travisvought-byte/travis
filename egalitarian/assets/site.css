@@ -100,3 +100,4 @@ th{font-family:var(--display);font-size:.9rem}
 .road h3 a:hover{text-decoration:underline}
 .road p{margin:0;font-size:1rem}
 .step{display:inline-block;font-family:var(--display);font-size:.78rem;font-weight:700;background:var(--mist);color:var(--spruce);border-radius:999px;padding:.15rem .65rem;margin-left:.25rem;vertical-align:middle}
+.emblem{display:block;width:5rem;height:5rem;color:var(--brass);margin:0 0 1rem}
