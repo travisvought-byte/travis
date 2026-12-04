@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Travis Vought | Free help guides for veterans, disability and moms</title>
-<meta name="description" content="Marine veteran Travis Vought builds free guides for veterans, people with disabilities, moms and communities. Find help, work with him, or get in touch.">
+<meta name="description" content="Marine veteran, neurodivergent, living with disabilities and an advocate for all peoples, Travis Vought builds free guides that help people find real help.">
 <link rel="canonical" href="https://travisvought.com/">
 <meta name="theme-color" content="#143229">
 <meta name="author" content="Travis Vought">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Travis Vought">
 <meta property="og:url" content="https://travisvought.com/">
-<meta property="og:title" content="Travis Vought: free guides, and the person behind them">
+<meta property="og:title" content="Travis Vought: Marine veteran, advocate and builder of free guides">
 <meta property="og:description" content="Free guides for veterans, people with disabilities, moms and communities, and the work Travis takes on with nonprofits, bingo halls, cannabis businesses and event organizers.">
 <meta property="og:image" content="https://travisvought.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="profile:first_name" content="Travis">
 <meta property="profile:last_name" content="Vought">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Travis Vought: free guides, and the person behind them">
+<meta name="twitter:title" content="Travis Vought: Marine veteran, advocate and builder of free guides">
 <meta name="twitter:description" content="Free guides for veterans, people with disabilities, moms and communities, and the work Travis takes on with nonprofits, bingo halls, cannabis businesses and event organizers.">
 <meta name="twitter:image" content="https://travisvought.com/og.png">
 
@@ -42,12 +42,12 @@
       "url": "https://travisvought.com/",
       "image": "https://travisvought.com/photos/travis-vought.jpg",
       "jobTitle": "Founder and Chair, Veteran Home Guardians",
-      "description": "Marine Corps veteran who builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help.",
+      "description": "Marine Corps veteran, neurodivergent and living with disabilities, cannabis advocate and advocate for the rights of all peoples, who builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help.",
       "address": {"@type": "PostalAddress", "addressLocality": "Marengo", "addressRegion": "OH", "addressCountry": "US"},
       "worksFor": {"@type": "NGO", "name": "Veteran Home Guardians", "url": "https://www.vethomeguard.org/"},
       "affiliation": [{"@type": "NGO", "name": "Mobility Independence Foundation", "url": "https://themif.org/"}],
       "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Certified Anti-Money Laundering Specialist (CAMS)"},
-      "knowsAbout": ["Veteran benefits and resources", "Disability resources", "Charitable bingo", "Ohio cannabis", "Anti-money laundering compliance", "Nonprofit planning", "Systems thinking"],
+      "knowsAbout": ["Veteran benefits and resources", "Disability resources", "Disability rights", "Neurodiversity", "Cannabis advocacy", "Charitable bingo", "Ohio cannabis", "Counterintelligence and human intelligence", "Anti-money laundering compliance", "Nonprofit planning", "Systems thinking"],
       "sameAs": ["https://www.amazon.com/stores/Travis-Vought/author/B0GMXWGX3B", "https://github.com/travisvought-byte"]
     },
     {
@@ -326,6 +326,18 @@ h2{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(
 .record .when{font-family:var(--display);font-weight:600;color:var(--brass);font-size:1rem;padding-top:.15rem}
 .record h3{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.25;margin:0 0 .25rem}
 .record p{margin:0;color:var(--mist);font-size:1.05rem}
+/* who I am: one card per side of him, each with its symbol */
+.kicker{font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brass);margin:2.75rem 0 1.1rem}
+.service .lede + .kicker{margin-top:0}
+.facets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1rem;max-width:64rem}
+.facets li{background:var(--spruce-2);border-top:.25rem solid var(--brass);padding:1.15rem 1.25rem 1.3rem}
+.facets .icon,.also-list .icon{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;border:2px solid var(--brass);color:var(--brass)}
+.facets .icon{margin-bottom:.7rem}
+.facets .icon svg,.also-list .icon svg{width:1.3rem;height:1.3rem}
+.facets h3{font-family:var(--display);font-weight:700;font-size:1.2rem;line-height:1.25;margin:0 0 .35rem;color:var(--paper)}
+.facets p{margin:0;color:var(--mist);font-size:1.02rem;line-height:1.55}
+.also-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:.9rem 2rem;max-width:64rem}
+.also-list li{display:flex;gap:.9rem;align-items:center;color:var(--mist);font-size:1.05rem;line-height:1.5}
 
 /* books: a loose stack of spines */
 .shelf{list-style:none;margin:0;padding:0;max-width:54rem}
@@ -383,6 +395,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   .site .url{grid-column:2}
   .offers{grid-template-columns:1fr;gap:2rem}
   .record li{grid-template-columns:1fr;padding-left:3.5rem}
+  .facets,.also-list{grid-template-columns:1fr}
   .record li::after{left:3.5rem}
   .intro{grid-template-columns:1fr;gap:1.5rem}
   .intro .say,.portrait{grid-column:1;grid-row:auto}
@@ -416,6 +429,9 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   .service .lede,.record p{color:#333}
   .record li::after,.record li::before{border-color:#ccc}
   .record .stop,.sym{background:#fff;color:#000;border:1px solid #999}
+  .facets li{background:#fff;border:1px solid #999}
+  .facets h3,.facets p,.also-list li,.kicker{color:#000}
+  .facets .icon,.also-list .icon{color:#000;border-color:#999}
   section{padding:1.5rem 0;break-inside:avoid-page}
   .hero{padding:0 0 1.5rem}
   .portrait img{box-shadow:none}
@@ -456,8 +472,8 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
           <img src="/photos/travis-vought.jpg" srcset="/photos/travis-vought-360.jpg 360w, /photos/travis-vought.jpg 720w" sizes="(max-width:46rem) 9rem, 17rem" width="720" height="720" alt="Travis Vought, in a gray suit and dark tie">
         </figure>
         <div class="say">
-      <p class="promise">You found the person behind the free guides. I build searchable guides that help people find real help close to home: veterans, people with disabilities, moms, and the halls and small organizations that hold a community together. Pick what brought you here and go straight to it.</p>
-      <p class="where">Marine Corps veteran, Staff Sergeant in counterintelligence and human intelligence. Eleven years in anti-money-laundering compliance at J.P. Morgan. Founder and Chair of Veteran Home Guardians. Author. Marengo, Ohio.</p>
+      <p class="promise">Marine veteran. Neurodivergent. Living with disabilities. Cannabis advocate, and an advocate for the rights of all peoples. I build free, searchable guides that help people find real help close to home: veterans, people with disabilities, moms, and the halls and small organizations that hold a community together. Pick what brought you here and go straight to it, or <a href="#background">read more about me</a>.</p>
+      <p class="where">Staff Sergeant, U.S. Marine Corps, in counterintelligence and human intelligence, with tours in Iraq and Afghanistan. Eleven years in anti-money-laundering compliance at J.P. Morgan. Eagle Scout. Founder and Chair of Veteran Home Guardians. Author. Marengo, Ohio.</p>
 
       <nav class="routes" aria-labelledby="routes-title">
         <h2 id="routes-title">I'm here…</h2>
@@ -661,26 +677,48 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   <div class="wrap">
     <h2>Background</h2>
     <p class="lede">Intelligence work and compliance work come down to one habit: find out what is true, write it down so someone else can check it, and act on it. The guides are that habit pointed at everyday problems.</p>
+    <p class="kicker" id="who-title">Who I am</p>
+    <ul class="facets" aria-labelledby="who-title">
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#flag"/></svg></span><h3>Marine Corps veteran</h3><p>Eight and a half years, finishing as a Staff Sergeant in counterintelligence and human intelligence, with tours in Fallujah, Iraq and Helmand, Afghanistan.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#infinity"/></svg></span><h3>Neurodivergent</h3><p>I think differently, and I build for people who do too, including <a href="https://earthrules.org/tardy-school/index.html">Tardy School</a>, for neurodivergent minds and unconventional thinkers.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#mobility"/></svg></span><h3>Living with disabilities</h3><p>A disabled veteran. I serve as Finance Officer of the <a href="https://themif.org/">Mobility Independence Foundation</a>, whose <a href="https://mobilitytalk.org/">Mobility Talk</a> guide covers disability help in every state.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#ohioweed"/></svg></span><h3>Cannabis advocate</h3><p>I publish plain, sourced cannabis answers at <a href="https://ohioweed.org/">OhioWeed</a> and <a href="https://the-reefer.com/">The Reefer</a>, from what is legal in each state to how to clear a record.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#egalitarian"/></svg></span><h3>Advocate for the rights of all peoples</h3><p>Every person is equal in worth from birth; no government hands that out. I keep a public record of officials who abuse public trust at <a href="https://abuseofoffice.org/">Abuse of Office</a> and wrote the belief down as <a href="/egalitarian/">Egalitarian</a>.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#book"/></svg></span><h3>Builder and author</h3><p>Free, searchable <a href="#guides">guides</a> for veterans, people with disabilities, moms and whole communities, and <a href="#books">books</a> of philosophy told as myth.</p></li>
+    </ul>
+    <p class="kicker" id="record-title">The record</p>
     <div class="served">
-    <ol class="record">
+    <ol class="record" aria-labelledby="record-title">
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#tent"/></svg></span><span class="when">Growing up</span>
         <div><h3>Upstate New York, Eagle Scout</h3><p>Raised around Horseheads and Elmira, one of six kids.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#flag"/></svg></span><span class="when">2003 to 2011</span>
         <div><h3>United States Marine Corps, Staff Sergeant</h3><p>Administration, then counterintelligence and human intelligence. Deployed to Fallujah, Iraq in 2007 and to Helmand, Afghanistan in 2009 and 2010 as a regimental intelligence chief.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#search"/></svg></span><span class="when">2011 to 2012</span>
-        <div><h3>Intelligence analyst, Helmand</h3><p>A further year in Afghanistan as a civilian contractor.</p></div></li>
+        <div><h3>Intelligence analyst, Helmand</h3><p>A further year in Afghanistan as a civilian contractor, doing all-source and human intelligence analysis.</p></div></li>
+      <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#guide"/></svg></span><span class="when">Degree</span>
+        <div><h3>Bachelor's degree</h3><p>Finished with research on hawala, the informal money networks in Afghanistan, drawn from counterintelligence work there.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#bank"/></svg></span><span class="when">Eleven years</span>
         <div><h3>J.P. Morgan Asset Management</h3><p>Anti-money-laundering and know-your-customer compliance, finishing as a vice president leading risk assessment. Certified Anti-Money Laundering Specialist. Chaired the firm's veterans group for two years and kept its cemetery cleanups going through COVID.</p></div></li>
+      <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#give"/></svg></span><span class="when">Three years</span>
+        <div><h3>American Legion, Marengo, Ohio</h3><p>Ran the Marengo post for three years.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#vhg"/></svg></span><span class="when">2025</span>
-        <div><h3>Founded Veteran Home Guardians</h3><p>An Ohio 501(c)(3) nonprofit built on paid veteran-to-veteran visits in long-term care. It also publishes free resource guides.</p></div></li>
+        <div><h3>Founded Veteran Home Guardians</h3><p>An Ohio 501(c)(3) nonprofit that pays veterans to visit veterans in long-term care, now in four facilities across two counties. It also publishes free resource guides.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#mif"/></svg></span><span class="when">2026</span>
         <div><h3>Finance Officer, Mobility Independence Foundation</h3><p>Elected by the board in July.</p></div></li>
+      <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#libertarian-enough"/></svg></span><span class="when">2026</span>
+        <div><h3>Ran for governor of Ohio</h3><p>Libertarian write-in candidate for governor, and a delegate to the Libertarian National Convention.</p></div></li>
     </ol>
     <figure class="scene">
       <img src="/photos/pow-mia-wreath.jpg" srcset="/photos/pow-mia-wreath-390.jpg 390w, /photos/pow-mia-wreath.jpg 780w" sizes="(max-width:46rem) 80vw, 19rem" width="780" height="1040" loading="lazy" decoding="async" alt="Travis Vought in an American Legion Post 710 shirt, holding a POW/MIA wreath that reads You Are Not Forgotten, in front of a wall of soldiers' names">
       <figcaption>Carrying the POW/MIA wreath on Veterans Day at the Soldiers' and Sailors' Monument in Cleveland.</figcaption>
     </figure>
     </div>
+    <p class="kicker" id="also-title">Also</p>
+    <ul class="also-list" aria-labelledby="also-title">
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#safety-ring"/></svg></span><span>Co-founder and board member of the Live. Stay. Project, a suicide prevention nonprofit.</span></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#data"/></svg></span><span>Founding strategic advisor to Pocono AI.</span></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#map"/></svg></span><span>Has lived in Japan.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -762,7 +800,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
     <div class="kit">
       <div>
         <blockquote class="bio" id="bio">
-          <p>Travis Vought is a Marine Corps veteran and the founder and chair of Veteran Home Guardians, an Ohio nonprofit. He served eight and a half years in the Marines, including intelligence work in Iraq and Afghanistan, then spent eleven years in anti-money-laundering compliance at J.P. Morgan Asset Management. Today he builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help close to home. He is also the author of the Alpha to Omega series, which begins with Atlantis to Eden. He lives in Marengo, Ohio.</p>
+          <p>Travis Vought is a Marine Corps veteran and the founder and chair of Veteran Home Guardians, an Ohio nonprofit. He served eight and a half years in the Marines, including intelligence work in Iraq and Afghanistan, then spent eleven years in anti-money-laundering compliance at J.P. Morgan Asset Management. Neurodivergent and living with disabilities, he is a cannabis advocate and an advocate for the rights of all peoples, and serves as Finance Officer of the Mobility Independence Foundation. Today he builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help close to home. He is also the author of the Alpha to Omega series, which begins with Atlantis to Eden. He lives in Marengo, Ohio.</p>
         </blockquote>
         <p class="actions">
           <button class="btn solid" type="button" id="copy-bio">Copy bio</button>
