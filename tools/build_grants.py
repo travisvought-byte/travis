@@ -75,6 +75,10 @@ S = {
  "bl": ("IRS: business leagues", "https://www.irs.gov/charities-non-profits/other-non-profits/business-leagues"),
  "club": ("IRS: social clubs, support by membership dues", "https://www.irs.gov/charities-non-profits/other-non-profits/social-clubs-requirements-for-exemption-support-by-membership-dues"),
  "vets": ("IRS: veterans' organizations", "https://www.irs.gov/charities-non-profits/other-non-profits/veterans-organizations"),
+ "nistrmf": ("NIST AI Risk Management Framework (AI RMF 1.0)", "https://www.nist.gov/itl/ai-risk-management-framework"),
+ "nist600": ("NIST AI 600-1: Generative AI Profile (July 2024)", "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"),
+ "nihai": ("NIH notice NOT-OD-25-132: fairness and originality in applications", "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html"),
+ "nsfai": ("NSF notice: generative AI in the merit review process", "https://www.nsf.gov/news/notice-to-the-research-community-on-ai"),
 }
 
 def src(*keys):
@@ -85,7 +89,7 @@ def s(k, text=None):
 
 NAV = [("index.html", "Start"), ("plan.html", "Road guide"), ("pay.html", "Run it like a business"), ("funding.html", "Funding options"), ("ready.html", "Get ready"), ("find.html", "Find grants"), ("federal.html", "Federal"),
        ("foundations.html", "Foundations"), ("write.html", "Write it"), ("sponsor.html", "No 501(c)(3)?"),
-       ("myths.html", "Myths"), ("play.html", "Practice round"), ("sources.html", "Sources")]
+       ("ai.html", "AI policy"), ("myths.html", "Myths"), ("play.html", "Practice round"), ("sources.html", "Sources")]
 
 SISTERS = [("https://travisvought.com/", "website", "All of Travis's guides"),
            ("https://earthrules.org/", "earth-rules", "Earth Rules"),
@@ -170,6 +174,7 @@ page("index.html", "Grants for Real: how grant funding actually works",
 <li><a href="find.html">{ico("search")}<span><b>We're ready. Where's the money?</b><span>Federal, Ohio and other states, foundations and companies, and how to qualify a funder.</span></span></a></li>
 <li><a href="federal.html">{ico("flag")}<span><b>We're going federal</b><span>Registrations, how merit and risk review work, the 2024 money rules and the errors that sink applications.</span></span></a></li>
 <li><a href="write.html">{ico("pencil")}<span><b>We're writing one now</b><span>Each section of an application, what a reviewer is scoring, and where budgets go wrong.</span></span></a></li>
+<li><a href="ai.html">{ico("scale")}<span><b>We're using AI</b><span>A standard ladder for nonprofit AI use: what's routine, what needs a second look, what stays with a person, and who signs off at each level.</span></span></a></li>
 <li><a href="featured.html">{ico("directory")}<span><b>Get our work highlighted</b><span>Registered 501(c)(3)s doing community good can ask to be featured on a county or state page.</span></span></a></li>
 <li><a href="play.html">{ico("play")}<span><b>Test yourself</b><span>Work the screening desk, then sit on a review panel and score a mock application.</span></span></a></li>
 </ul>
@@ -895,6 +900,137 @@ page("featured.html", "Get your nonprofit's work highlighted",
 <p>Not a 501(c)(3) yet? See <a href="sponsor.html">No 501(c)(3)?</a> or <a href="plan.html">build your road guide</a>.</p>
 """, script='<script src="assets/featured.js" defer></script>\n')
 
+
+# ===================== AI policy =====================
+def rung(n, name, badge, icon, what, examples, who, check):
+    cls = {"go": "v-true", "look": "v-half", "stop": "v-false"}[badge[0]]
+    return f'''<article class="myth rung" id="rung{n}">
+<h3><span class="rungn" aria-hidden="true">{n}</span>Level {n}: {name}</h3>
+<span class="verdict {cls}">{ico(icon)}{badge[1]}</span>
+<p>{what}</p>
+<p><b>Examples:</b> {examples}</p>
+<dl class="rungdl"><dt>Who can approve</dt><dd>{who}</dd><dt>Check before it's used</dt><dd>{check}</dd></dl>
+</article>'''
+
+R = [
+ rung(1, "Look things up and think out loud", ("go", "Routine"), "yes",
+  "Using AI on public information, or on your own ideas, where nothing leaves the building and nothing gets sent.",
+  "researching funders or a topic, summarizing a public report or funding notice, brainstorming program names, outlining a proposal, explaining a regulation in plain words.",
+  "Anyone on staff or any volunteer the organization has cleared to use its tools.",
+  "Facts, numbers and citations before they're reused anywhere. AI tools invent sources and figures that look real; NIST names this \"confabulation\" as a core generative AI risk. Open the source."),
+ rung(2, "Internal work product", ("go", "Routine, author checks"), "review",
+  "Drafts and working files that stay inside the organization and that a person will read before anyone acts on them.",
+  "meeting notes, internal memos, spreadsheet formulas, first drafts of a budget narrative, checklists, translating an internal document.",
+  "The person doing the work. They own it as if they wrote it.",
+  "The author reads the whole thing before it's saved as a record or handed to someone else."),
+ rung(3, "Goes out under your name", ("look", "Second set of eyes"), "people",
+  "Anything a funder, donor, partner or the public will read as the organization speaking.",
+  "grant narratives, letters of inquiry, donor thank-yous, newsletters, social posts, website copy, reports to funders, press releases.",
+  "The program or department lead for their area. Grant submissions: the official authorized to sign for the organization, who certifies it regardless of what tool helped.",
+  "A person other than the drafter reviews it. Check the funder's own AI rules first; some limit or forbid AI-written applications (see below). Never invented quotes, stories, outcomes or numbers."),
+ rung(4, "Touches people's information", ("look", "Approved tools only"), "contract",
+  "Putting non-public information about real people into an AI tool. The question is no longer the output; it's where the data goes and who keeps it.",
+  "donor lists and giving history, client or resident records, veterans' service records, health or disability details, volunteer background checks, staff files, confidential review materials.",
+  "The executive director approves the tool and the use. The board approves the list of tools allowed to hold this kind of data.",
+  "Only tools on the approved list, under business terms that bar training on your data and set retention. Minimum data needed, names stripped where they aren't needed. Free consumer chat tools: no."),
+ rung(5, "Acts without a person in between", ("stop", "Off by default"), "no",
+  "The AI does something in the world (sends, posts, pays, changes a record, decides) before a person sees it.",
+  "emails or texts sent unread, auto-posting, auto-replies to donors or clients, scheduling on someone's behalf, updating the donor database, sorting who gets served first.",
+  "Off unless the executive director writes a narrow exception (what it can do, to whom, how often) and the board is told. Each exception is logged and has an off switch someone owns.",
+  "A person reviews a sample of what it did, on a set schedule, and anyone can stop it. Moving money and decisions about people's eligibility or services stay with a person: no exceptions."),
+]
+
+page("ai.html", "AI policy for nonprofits: who can approve what",
+ "A standard AI governance ladder for nonprofits: five levels from routine research to automated actions, the questions that place a use on the ladder, who approves at each level, what funders like NIH and NSF require, and a one-page policy to adopt.",
+ "AI policy: who can approve what",
+ f"""<p class="lede">Every organization will use AI. Most won't write down how. This page is a standard way to decide, built on one idea: the closer a use gets to people, data and action, the more senior the person who signs off.</p>
+<div class="notice stance">{ico("scale")}<div><p><strong>AI supports the work. A named person is accountable for every result.</strong></p><p>This isn't a list of orders. It lays out the reasoning so your board and staff can place any use, including ones nobody has thought of yet, and know who decides.</p></div></div>
+<p class="checked">Federal funder rules and NIST guidance checked on {CHECKED}. The five-level ladder, roles and defaults are {FP}: a standard built on those sources, not a law.</p>
+{jump([("ladder","The ladder"),("place","Place a new use"),("never","Never"),("roles","Who does what"),("funders","What funders say"),("tools","Approving a tool"),("adopt","Adopt it")])}
+
+{h2("ladder", "growth", "The ladder: least to most intrusive")}
+<p>Five levels. Each step up adds one thing: the output leaves the building, real people's data goes in, or the AI acts on its own. Each step up raises who approves it.</p>
+<div class="tablewrap"><table>
+<caption>The five levels at a glance</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">What changes</th><th scope="col">Default</th><th scope="col">Approves</th></tr></thead>
+<tbody>
+<tr><th scope="row">1. Look things up</th><td>Public information, nothing sent</td><td>Routine</td><td>Anyone cleared</td></tr>
+<tr><th scope="row">2. Internal work</th><td>Stays inside, a person reads it</td><td>Routine</td><td>The author</td></tr>
+<tr><th scope="row">3. Goes out under your name</th><td>Others read it as you</td><td>Second set of eyes</td><td>Program lead; signing official for grants</td></tr>
+<tr><th scope="row">4. People's information</th><td>Non-public data goes in</td><td>Approved tools only</td><td>Executive director; board sets the tool list</td></tr>
+<tr><th scope="row">5. Acts on its own</th><td>No person in between</td><td>Off</td><td>Written exception from the executive director; board told</td></tr>
+</tbody></table></div>
+""" + "\n".join(R) + f"""
+{src("nist600","nistrmf")}
+
+{h2("place", "compass", "Place a new use: six questions")}
+<p>When someone proposes a use the ladder doesn't name, answer these. Start at level 1. Each yes moves it up at least one level; the highest level reached is where it lives.</p>
+<ol class="steps">
+<li><b>Will anyone outside the organization read it as us?</b> Yes means level 3 or higher.</li>
+<li><b>Does information about a real person go in that isn't already public?</b> Yes means level 4 or higher.</li>
+<li><b>Does it send, post, pay, change a record or decide anything before a person sees it?</b> Yes means level 5.</li>
+<li><b>Can it be undone?</b> A post can come down; a sent email, a payment or a turned-away client can't. If not, treat it one level higher than the other answers say.</li>
+<li><b>Does a funder, contract, law or the data's owner have a rule about it?</b> Their rule wins over this ladder. Read the funding notice and the grant agreement.</li>
+<li><b>What's the worst realistic mistake, and who pays for it?</b> If the answer is a client, a donor or a veteran rather than the organization, go up a level.</li>
+</ol>
+<p>This follows the shape of NIST's AI Risk Management Framework: govern (who owns it), map (what the use touches), measure (how you'll check it) and manage (what you do when it goes wrong). The framework is voluntary and written for any size of organization. {s("nistrmf","NIST AI RMF")}</p>
+
+{h2("never", "no", "Never, at any level")}
+<div class="notice">{ico("no")}<div>
+<ul class="check">
+<li><b>Invented proof.</b> No AI-made testimonials, client stories, quotes, photos of \"participants\" or outcome numbers presented as real.</li>
+<li><b>Pretending to be a person.</b> No AI writing as a named staff member, donor or client without that person's knowledge and approval.</li>
+<li><b>Other people's confidential material in public tools.</b> Including proposals you've been asked to review for a funder or a partner.</li>
+<li><b>Breaking a funder's rule.</b> If the notice limits AI use, that's the rule for that application.</li>
+<li><b>Machine-only decisions about people.</b> Who gets served, hired, let go or turned away is decided by a person, who can explain why.</li>
+</ul></div></div>
+
+{h2("roles", "people", "Who does what")}
+<p>Roles, not titles. In a small organization one person may hold several. The one rule that survives at any size: <b>at level 3 and above, the person who approves is not the person who made it.</b> In a two-person shop, a board member can be the second set of eyes. {FP}</p>
+<div class="tablewrap"><table>
+<caption>Roles and responsibilities</caption>
+<thead><tr><th scope="col">Role</th><th scope="col">Responsible for</th></tr></thead>
+<tbody>
+<tr><th scope="row">Board</th><td>Adopts the policy and reviews it once a year. Approves the list of tools allowed to hold people's information. Is told about every level 5 exception and every incident.</td></tr>
+<tr><th scope="row">Executive director</th><td>Owns the policy day to day. Approves tools and level 4 uses, writes and logs any level 5 exception, names who fills each role, and answers for incidents.</td></tr>
+<tr><th scope="row">Program or department leads</th><td>Approve level 3 work in their area. Make sure their people know the ladder.</td></tr>
+<tr><th scope="row">Signing official</th><td>Certifies grant applications and funder reports. Responsible for every word submitted, whoever or whatever drafted it.</td></tr>
+<tr><th scope="row">Data owner</th><td>Knows where people's information lives and which tools may touch it. Often the executive director in a small organization.</td></tr>
+<tr><th scope="row">Staff and volunteers</th><td>Use levels 1 and 2 freely, check what they use, ask before going up a level, and report mistakes right away without fear of blame for reporting.</td></tr>
+</tbody></table></div>
+
+{h2("funders", "flag", "What funders say about AI")}
+<p>Rules are arriving funder by funder. Two federal examples show where it's heading:</p>
+<ul class="check">
+<li><b>NIH (July 2025).</b> Applications substantially developed by AI, or with sections that are, are not treated as the applicant's original ideas. If found after award, NIH can refer it for a research misconduct review and take enforcement action, up to termination. NIH also capped principal investigators at six applications a year, citing applicants who used AI to file dozens. {s("nihai","NIH notice")}</li>
+<li><b>NSF (December 2023).</b> Reviewers may not upload proposal content to unapproved AI tools; NSF treats that as a confidentiality breach. Proposers are encouraged to say in the project description whether and how they used AI, and remain responsible for accuracy. {s("nsfai","NSF notice")}</li>
+</ul>
+<p>For everyone else: read the notice, the guidelines and the agreement. If a funder asks about AI use, answer plainly. If it doesn't ask and you're unsure, ask the program officer. {FP}</p>
+
+{h2("tools", "review", "Approving a tool")}
+<p>Before a tool goes on the approved list, the executive director (or whoever they name) gets written answers to these:</p>
+<ul class="check">
+<li><b>Does the vendor train on what you put in?</b> Can that be turned off, and is it off by default on your plan?</li>
+<li><b>How long do they keep it,</b> and can you delete it?</li>
+<li><b>Who in your organization has accounts,</b> and who removes access when someone leaves?</li>
+<li><b>Is there a record</b> of what was sent or done, for level 4 and 5 uses?</li>
+<li><b>What does it cost,</b> and who approved the spending?</li>
+</ul>
+<p>Keep a one-page log: tool, what it's approved for, highest level allowed, who approved it, date. Review it with the policy each year. {FP}</p>
+
+{h2("adopt", "contract", "Adopt it: a one-page policy")}
+<p>Copy this into your board minutes or handbook and fill in the names.</p>
+<div class="notice"><div>
+<p><strong>[Organization] AI use policy</strong></p>
+<p>[Organization] uses artificial intelligence to support its work, not to replace the judgment of the people accountable for it. A named person is responsible for every result.</p>
+<p>We follow the five-level Grants for Real AI ladder: (1) research and brainstorming, (2) internal work product, (3) anything published or sent under our name, (4) anything involving non-public information about people, (5) any action taken without a person reviewing it first. Levels 1 and 2 are routine. Level 3 requires review by someone other than the drafter. Level 4 is allowed only in tools on the board-approved list. Level 5 is off unless the executive director grants a written, logged exception and informs the board. Moving money and decisions about people's services or employment are always made by a person.</p>
+<p>Where a funder, contract or law sets a stricter rule, that rule applies.</p>
+<p>Policy owner: ____________ · Data owner: ____________ · Approved tools list kept by: ____________</p>
+<p>Adopted by the board on ____________. Reviewed every year.</p>
+</div></div>
+<p>Want this tailored to your organization's actual tools, roles and funders? <a href="https://travisvought.com/contact/">Get in touch</a>.</p>
+{src("nistrmf","nist600","nihai","nsfai")}
+""")
 
 # ===================== sources =====================
 rows = "".join(f'<li>{a(u, t)}</li>' for t, u in S.values())

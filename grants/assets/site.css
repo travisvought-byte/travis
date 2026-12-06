@@ -166,3 +166,11 @@ footer p{margin:0 0 .5rem}
 .planner input[type=text],.planner input[type=url],.planner input[type=email],.planner select,.planner textarea{width:100%;min-height:44px;padding:.5rem .7rem;font:inherit;font-size:1rem;border:2px solid var(--slate);border-radius:.4rem;background:var(--paper);color:var(--spruce)}
 .planner [aria-invalid="true"]{border-color:var(--bad)}
 #featdone textarea{width:100%;font-family:ui-monospace,monospace;font-size:.9rem}
+/* AI policy ladder */
+.rung h3{align-items:center}
+.rungn{display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--spruce);color:var(--paper);font-family:var(--display);font-size:1rem}
+.rungdl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:.5rem 0 0;font-size:1rem}
+.rungdl dt{font-family:var(--display);font-weight:700}
+.rungdl dd{margin:0}
+@media (max-width:36rem){.rungdl{grid-template-columns:1fr}.rungdl dd{margin-bottom:.4rem}}
+@media (forced-colors:active){.rungn{border:1px solid CanvasText}}

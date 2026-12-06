@@ -25,6 +25,7 @@ Small and new organizations lose grants for reasons unrelated to the quality of 
 | Who foundations fund | 990-PF grant lists via ProPublica Nonprofit Explorer; Candid search (free at 2,180+ locations) |
 | Ethics | AFP Standard 21; Standards for Excellence |
 | Scams | Grants.gov, FTC (March 2026), USAGov |
+| AI governance | NIST AI RMF 1.0 and AI 600-1; NIH NOT-OD-25-132; NSF generative AI notice (ai.html) |
 | Fiscal sponsorship | Nonprofit Law Blog (Takagi, 2025) |
 
 Anything drawn from practitioner judgment instead of a rule or dataset is tagged "Field practice" on the page.
