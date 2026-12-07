@@ -209,7 +209,7 @@ page("ready.html", "Get ready: what a funder checks before reading your proposal
 {jump([("legal","Legal and tax status"),("filings","Annual filings"),("ohio","Ohio registration"),("books","Books and board"),("federal","Federal-ready"),("selfcheck","Check yourself")])}
 {h2("legal", "review", "Legal and tax status")}
 <ul class="check">
-<li><b>A legal entity.</b> In Ohio, a nonprofit corporation is formed with the Secretary of State under Ohio Revised Code chapter 1702 (or 1745 for unincorporated associations). {s("ohag","Ohio AG overview")}</li>
+<li><b>A legal entity.</b> In Ohio, a nonprofit corporation is formed with the Secretary of State under Ohio Revised Code chapter 1702 (or 1745 for unincorporated associations). {s("ohag","Ohio AG overview")} Starting from scratch, in any state? <a href="https://earthrules.org/business/nonprofit.html">Earth Rules: the nonprofit path</a> walks through the board, articles, bylaws, EIN and Form 1023 in order.</li>
 <li><b>An IRS determination letter.</b> Most foundations grant only to 501(c)(3) public charities, or to others with extra paperwork. Your status and whether donors can deduct gifts to you show up in the IRS Tax Exempt Organization Search, which draws on Publication 78 data and the determination letters. {s("teos","IRS search")}</li>
 <li><b>No 501(c)(3) yet?</b> You can still take grant money through a fiscal sponsor. See <a href="sponsor.html">No 501(c)(3)?</a></li>
 </ul>
@@ -489,7 +489,7 @@ def myth(q, verdict, body, srcs):
 
 M = [
  myth("“The government gives free grant money to individuals for bills, debt or a new business.”", "false",
-  "<p>Government grants aren't awarded for personal needs. They fund specific programs, research and projects. Offers of personal \"free money\" from the government are scams. Individuals may qualify for benefits or loans, which are different things.</p>", src("usagov","ftc","ggscam")),
+  "<p>Government grants aren't awarded for personal needs. They fund specific programs, research and projects. Offers of personal \"free money\" from the government are scams. Individuals may qualify for benefits or loans, which are different things. Starting a business? <a href=\"https://earthrules.org/business/funding.html\">Earth Rules: paying for a business</a> covers the loans and programs that do exist.</p>", src("usagov","ftc","ggscam")),
  myth("“You pay a fee to apply for or receive a federal grant.”", "false",
   "<p>The government charges no fee to apply for a federal grant, and agencies won't demand payment to give you one. A fee request is the clearest sign of a scam.</p>", src("ggscam","ftc")),
  myth("“A good grant writer works for a percentage of the award.”", "false",
