@@ -460,7 +460,7 @@ page("sponsor.html", "No 501(c)(3)? How fiscal sponsorship works",
 <p>Fiscal sponsorship isn't defined in law. It describes a relationship between a tax-exempt nonprofit, the sponsor, and a project founder who wants to carry out charitable work. Two setups are common.</p>
 <div class="tablewrap"><table>
 <caption>The two common models</caption>
-<thead><tr><th scope="col"></th><th scope="col">Comprehensive (Model A)</th><th scope="col">Pre-approved grant (Model C)</th></tr></thead>
+<thead><tr><td></td><th scope="col">Comprehensive (Model A)</th><th scope="col">Pre-approved grant (Model C)</th></tr></thead>
 <tbody>
 <tr><th scope="row">What the project is</th><td>A program inside the sponsor, no different to a regulator from the sponsor's own projects</td><td>A separate grantee of the sponsor</td></tr>
 <tr><th scope="row">Who is in charge</th><td>Day-to-day management delegated to the project's director and committee, under the ultimate authority of the sponsor's board</td><td>The project runs itself; the sponsor is the grantmaker, after advance due diligence</td></tr>
@@ -485,7 +485,7 @@ page("sponsor.html", "No 501(c)(3)? How fiscal sponsorship works",
 # ===================== myths =====================
 def myth(q, verdict, body, srcs):
     v = {"false": ("v-false", "no", "Myth"), "true": ("v-true", "yes", "True"), "half": ("v-half", "myth", "Partly true")}[verdict]
-    return f'<article class="myth"><h3>{q}</h3><span class="verdict {v[0]}">{ico(v[1])}{v[2]}</span>{body}{srcs}</article>'
+    return f'<article class="myth"><h2>{q}</h2><span class="verdict {v[0]}">{ico(v[1])}{v[2]}</span>{body}{srcs}</article>'
 
 M = [
  myth("“The government gives free grant money to individuals for bills, debt or a new business.”", "false",

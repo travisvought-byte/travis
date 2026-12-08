@@ -29,13 +29,13 @@
 <style>
 @font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Source Serif 4";src:url(/fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
-:root{--spruce:#143229;--paper:#f2f5ee;--sheet:#fff;--brass:#c79a2b;--slate:#55665e;--rule:#cfd8cd;--display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif}
-@media (prefers-color-scheme:dark){:root{--spruce:#e4ece6;--paper:#0f1f1a;--sheet:#162b24;--slate:#a9b8b0;--rule:#2c4a3f}}
+:root{--spruce:#143229;--paper:#f2f5ee;--sheet:#fff;--brass:#c79a2b;--focus:#7a5a0a;--slate:#55665e;--rule:#cfd8cd;--display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--spruce:#e4ece6;--paper:#0f1f1a;--sheet:#162b24;--focus:#c79a2b;--slate:#a9b8b0;--rule:#2c4a3f}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--spruce);font-family:var(--body);font-size:1.125rem;line-height:1.6}
 a{color:inherit;text-underline-offset:.18em}
 a:hover{text-decoration-color:var(--brass)}
-:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .wrap{max-width:56rem;margin:0 auto;padding:1.5rem 1rem 3rem}
 .top{font-family:var(--display);font-weight:700;margin:0}
 .top a{text-decoration:none}
@@ -191,7 +191,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);color:v
 
 <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#website"/></svg>Put the guides on your website</h2>
 <p>Libraries, county offices, churches, senior centers, schools and nonprofits are welcome to list the guides. Copy this and paste it into your resources page.</p>
-<pre id="snippet">&lt;h2&gt;Free help guides&lt;/h2&gt;
+<pre id="snippet" tabindex="0" role="region" aria-label="Website code to copy">&lt;h2&gt;Free help guides&lt;/h2&gt;
 &lt;ul&gt;
   &lt;li&gt;&lt;a href=&quot;https://guide.vethomeguard.org/&quot;&gt;Veteran Resident Resource Guide&lt;/a&gt;: Veterans, especially older and disabled veterans, their families, and nursing home and VA staff.&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://mobilitytalk.org/&quot;&gt;Mobility Talk&lt;/a&gt;: People with disabilities and the people who help them, in every U.S. state and a growing list of countries.&lt;/li&gt;

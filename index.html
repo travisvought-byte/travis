@@ -210,6 +210,7 @@
   --sheet:#ffffff;
   --brass:#c79a2b;
   --brass-ink:#7a5a0a;
+  --focus:#7a5a0a;
   --slate:#55665e;
   --rule:#cfd8cd;
   --mist:#d5e0d6;
@@ -221,7 +222,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--spruce);font-family:var(--body);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
 a:hover{text-decoration-color:var(--brass)}
-:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 [id]{scroll-margin-top:1.5rem}
 .wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
 .skip{position:absolute;left:-999px;top:0}
@@ -311,7 +312,7 @@ h2{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(
 .btn:hover{background:var(--brass);border-color:var(--brass);color:var(--spruce)}
 
 /* background */
-.service{background:var(--spruce);color:var(--paper);border-top:0}
+.service{background:var(--spruce);color:var(--paper);border-top:0;--focus:var(--brass)}
 .service .lede{color:#c3d1c6}
 .service + section{border-top:0}
 .record{list-style:none;margin:0;padding:0;max-width:48rem}
@@ -692,7 +693,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#infinity"/></svg></span><h3>Neurodivergent</h3><p>I think differently, and I build for people who do too, including <a href="https://earthrules.org/tardy-school/index.html">Tardy School</a>, for neurodivergent minds and unconventional thinkers.</p></li>
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#mobility"/></svg></span><h3>Living with disabilities</h3><p>A disabled veteran. I serve as Finance Officer of the <a href="https://themif.org/">Mobility Independence Foundation</a>, whose <a href="https://mobilitytalk.org/">Mobility Talk</a> guide covers disability help in every state.</p></li>
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#ohioweed"/></svg></span><h3>Cannabis advocate</h3><p>I publish plain, sourced cannabis answers at <a href="https://ohioweed.org/">OhioWeed</a> and <a href="https://the-reefer.com/">The Reefer</a>, from what is legal in each state to how to clear a record.</p></li>
-      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#egalitarian"/></svg></span><h3>Advocate for the rights of all peoples</h3><p>Every person is equal in worth from birth; no government hands that out. I keep a public record of officials who abuse public trust at <a href="https://abuseofoffice.org/">Abuse of Office</a> and wrote the belief down as <a href="/egalitarian/">Egalitarian</a>.</p></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#egalitarian"/></svg></span><h3>Advocate for the rights of all peoples</h3><p>Every person is equal in worth from birth; no government hands that out. I keep a public record of officials who abuse public trust at Abuse of Office<!-- relink when abuseofoffice.org launches --><!-- was: https://abuseofoffice.org/ --> and wrote the belief down as <a href="/egalitarian/">Egalitarian</a>.</p></li>
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#book"/></svg></span><h3>Builder and author</h3><p>Free, searchable <a href="#guides">guides</a> for veterans, people with disabilities, moms and whole communities, and <a href="#books">books</a> of philosophy told as myth.</p></li>
     </ul>
     <p class="kicker" id="record-title">The record</p>
@@ -780,7 +781,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
         <b>Pushed Out</b><span class="go">On Amazon</span>
         <span class="blurb">Why women don’t lose in court: they’re forced out before justice begins.</span></a></li>
     </ul>
-    <p>In family court yourself? The free <a href="https://abuseofoffice.org/family-court-guide/">family court guide on Abuse of Office</a> walks mothers and fathers through each step, from before filing to appeals, with a page for every state.</p>
+    <p>In family court yourself? The free family court guide on Abuse of Office<!-- relink when abuseofoffice.org launches --><!-- was: https://abuseofoffice.org/family-court-guide/ --> walks mothers and fathers through each step, from before filing to appeals, with a page for every state.</p>
     <p class="actions"><a class="btn solid" href="https://www.amazon.com/stores/author/B0GMXWGX3B/allbooks">All my books on Amazon</a></p>
 
     <div class="family-books" id="parents-books">
