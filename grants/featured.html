@@ -59,8 +59,9 @@
 <p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" maxlength="120" required autocomplete="email"></p>
 </fieldset>
 <p><label class="opt" for="f-ok"><input type="checkbox" id="f-ok" required><span>We're a registered 501(c)(3), and I can speak for the organization on this request.</span></label></p>
-<div class="cta"><button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#share"/></svg>Write my request email</button></div>
-<p class="cite">This opens an email to travis@vethomeguard.org in your own mail app. Nothing is sent until you press send there.</p>
+<div class="cta"><button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icons.svg#share"/></svg>Send my request</button></div>
+<p id="featstatus" role="status" aria-live="polite"></p>
+<p class="cite">Sending saves your request straight to Travis. If that ever fails, an email to travis@vethomeguard.org opens in your own mail app instead.</p>
 <div id="featdone" hidden>
 <h3>If your mail app didn't open</h3>
 <p>Copy the text below and email it to <a href="mailto:travis@vethomeguard.org">travis@vethomeguard.org</a>.</p>
@@ -79,7 +80,7 @@
 <p>Made by Travis Vought, Marengo, Ohio. <a href="https://travisvought.com/privacy/">Privacy</a></p>
 </footer>
 </div>
-<script src="assets/featured.js" defer></script>
+<script src="assets/site-forms.js?v=20261209" defer></script><script src="assets/featured.js" defer></script>
 <script>window.goatcounter={path:function(){return "/travisvought.com"+location.pathname},referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script><script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

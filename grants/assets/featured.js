@@ -1,4 +1,5 @@
-/* Grants for Real: highlight request. Builds an email in the visitor's own mail app; nothing is sent from this page. */
+/* Grants for Real: highlight request. Saves the request to the shared intake (assets/site-forms.js).
+   If that fails, it builds the same email in the visitor's own mail app instead. */
 (function () {
   "use strict";
   var form = document.getElementById("featform");
@@ -47,8 +48,31 @@
       "Email: " + v("f-email") + "\n\n" +
       "We're a registered 501(c)(3), and I can speak for the organization on this request.\n";
     $("feattext").value = text;
-    $("featdone").hidden = false;
-    location.href = "mailto:" + to + "?subject=" + encodeURIComponent("Highlight request: " + v("f-name")) + "&body=" + encodeURIComponent(text);
+    var say = $("featstatus"), btn = form.querySelector("[type=submit]");
+    var byEmail = function () {
+      $("featdone").hidden = false;
+      location.href = "mailto:" + to + "?subject=" + encodeURIComponent("Highlight request: " + v("f-name")) + "&body=" + encodeURIComponent(text);
+    };
+    if (!window.SiteForms) { byEmail(); return; }
+    btn.disabled = true;
+    say.textContent = "Sending...";
+    var place = [v("f-city"), v("f-county") ? v("f-county") + " County" : "", v("f-state")].filter(Boolean).join(", ");
+    window.SiteForms.send({
+      type: "Grants for Real: highlight request",
+      name: v("f-contact"), email: v("f-email"), organization: v("f-name"),
+      place: place, website: v("f-url"), details: v("f-sum"),
+      fields: [["Organization", v("f-name")], ["EIN", ein.slice(0, 2) + "-" + ein.slice(2)], ["Website", v("f-url") || "none given"],
+        ["Cause", cause.options[cause.selectedIndex].text], ["What we do", v("f-sum")], ["City", v("f-city") || "not given"],
+        ["County", v("f-county") || "whole state"], ["State", v("f-state")], ["Contact", v("f-contact")], ["Email", v("f-email")],
+        ["501(c)(3) and can speak for it", "Yes"]]
+    }).then(function () {
+      form.reset();
+      $("featdone").hidden = true;
+      say.textContent = "Thank you. Your request is in. Travis will check your 501(c)(3) status and email you to confirm before anything goes live.";
+    }, function () {
+      say.textContent = "That did not go through, so your email app is opening with your request filled in. Press send there.";
+      byEmail();
+    }).then(function () { btn.disabled = false; });
   });
 
   $("featcopy").addEventListener("click", function () {
