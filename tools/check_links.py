@@ -7,6 +7,8 @@ looks parked, unpublished or broken (Wix and GitHub Pages error pages, domain
 for sale, coming soon). Prints a table and writes link-report.md.
 
 Run:  python3 tools/check_links.py        (exit code 0 always; it only reports)
+      python3 tools/check_links.py URL...  (check only these addresses, e.g. a
+                                            replacement before putting it in a page)
 """
 import concurrent.futures as cf
 import html
@@ -90,7 +92,7 @@ def judge(url, status, final, body, err):
 
 
 def main():
-    found = links()
+    found = {u: {"(command line)"} for u in sys.argv[1:]} or links()
     rows = []
     with cf.ThreadPoolExecutor(12) as ex:
         futs = {ex.submit(fetch, u): u for u in found}
