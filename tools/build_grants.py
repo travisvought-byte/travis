@@ -38,7 +38,7 @@ S = {
  "usagov": ("USAGov: avoid free money scams", "https://www.usa.gov/no-free-money"),
  "ftc": ("FTC consumer alert, March 2026", "https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-government-grant-scams-offer-free-money-personal-expenses"),
  "afp": ("AFP Code of Ethical Standards, Standard 21", "https://afpglobal.org/ethical-standard-deep-dive-standard-21"),
- "sfe": ("Standards for Excellence: paying a fundraiser a percentage", "https://marylandnonprofits.org/?p=2710"),
+ "sfe": ("Standards for Excellence: paying a fundraiser a percentage", "https://marylandnonprofits.org/?p=20998"),
  "irsrev": ("IRS: automatic revocation for not filing", "https://www.irs.gov/charities-non-profits/automatic-revocation-of-exemption-for-nonfiling-overview"),
  "irs990n": ("IRS: who must file Form 990-N", "https://www.irs.gov/charities-non-profits/annual-electronic-notice-form-990-n-for-small-organizations-faqs-who-must-file"),
  "teos": ("IRS Tax Exempt Organization Search", "https://www.irs.gov/charities-non-profits/tax-exempt-organization-search"),
