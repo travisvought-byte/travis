@@ -123,6 +123,15 @@ FAC = mailto("Facility order: adaptive aids", facility_lines)
 CUS = mailto("Custom aid request", custom_lines)
 SAM = mailto("Sample visit: adaptive aids", samples_lines)
 DESC = "Simple 3D-printed aids for eating, writing, dressing and getting around with weak grip, arthritis, tremor or limited reach. Printed to order in Marengo, Ohio, for nursing homes, families and individuals."
+import json
+LD = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Everyday aids, printed to order",
+    "url": "https://travisvought.com/shop/aids/", "description": DESC, "inLanguage": "en",
+    "isPartOf": {"@type": "WebSite", "name": "Travis Vought", "url": "https://travisvought.com/"},
+    "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Travis Vought", "item": "https://travisvought.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Made to order", "item": "https://travisvought.com/shop/"},
+        {"@type": "ListItem", "position": 3, "name": "Everyday aids", "item": "https://travisvought.com/shop/aids/"}]}},
+    ensure_ascii=False).replace("</", "<\\/")
 
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -145,6 +154,7 @@ page = f'''<!DOCTYPE html>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {style}
+<script type="application/ld+json">{LD}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>

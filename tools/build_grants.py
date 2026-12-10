@@ -6,7 +6,7 @@ Edit the page text here, then run from the repo root:
 Every link inside grants/ is relative, so the folder can move to its own
 repository and domain unchanged.
 """
-import os, html
+import os, html, json
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "grants")
 BASE = "https://travisvought.com/grants/"
@@ -101,6 +101,15 @@ def page(slug, title, desc, h1, body, script=""):
     sis = "".join(f'<li><a href="{u}">{ico(i)}{t}</a></li>' for u, i, t in SISTERS)
     url = BASE + ("" if slug == "index.html" else slug)
     full = f"{title} | Grants for Real" if slug != "index.html" else title
+    crumbs = [("Travis Vought", "https://travisvought.com/"), ("Grants for Real", BASE)]
+    if slug != "index.html":
+        crumbs.append((title, url))
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": full, "url": url,
+        "description": desc, "inLanguage": "en",
+        "isPartOf": {"@type": "WebSite", "name": "Travis Vought", "url": "https://travisvought.com/"},
+        "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(crumbs, 1)]}},
+        ensure_ascii=False).replace("</", "<\\/")
     out = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,6 +129,7 @@ def page(slug, title, desc, h1, body, script=""):
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="https://travisvought.com/favicon.ico" sizes="any">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
