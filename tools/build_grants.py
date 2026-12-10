@@ -38,7 +38,7 @@ S = {
  "usagov": ("USAGov: avoid free money scams", "https://www.usa.gov/no-free-money"),
  "ftc": ("FTC consumer alert, March 2026", "https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-government-grant-scams-offer-free-money-personal-expenses"),
  "afp": ("AFP Code of Ethical Standards, Standard 21", "https://afpglobal.org/ethical-standard-deep-dive-standard-21"),
- "sfe": ("Standards for Excellence: paying a fundraiser a percentage", "https://standardsforexcellence.org/digArticle/Can-My-Nonprofit-Pay-a-Fundraising-Consultant-a-Percentage-of-What-They-Bring-In"),
+ "sfe": ("Standards for Excellence: paying a fundraiser a percentage", "https://marylandnonprofits.org/?p=2710"),
  "irsrev": ("IRS: automatic revocation for not filing", "https://www.irs.gov/charities-non-profits/automatic-revocation-of-exemption-for-nonfiling-overview"),
  "irs990n": ("IRS: who must file Form 990-N", "https://www.irs.gov/charities-non-profits/annual-electronic-notice-form-990-n-for-small-organizations-faqs-who-must-file"),
  "teos": ("IRS Tax Exempt Organization Search", "https://www.irs.gov/charities-non-profits/tax-exempt-organization-search"),
@@ -888,8 +888,9 @@ page("featured.html", "Get your nonprofit's work highlighted",
 <p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" maxlength="120" required autocomplete="email"></p>
 </fieldset>
 <p><label class="opt" for="f-ok"><input type="checkbox" id="f-ok" required><span>We're a registered 501(c)(3), and I can speak for the organization on this request.</span></label></p>
-<div class="cta"><button class="btn" type="submit">{ico("share")}Write my request email</button></div>
-<p class="cite">This opens an email to travis@vethomeguard.org in your own mail app. Nothing is sent until you press send there.</p>
+<div class="cta"><button class="btn" type="submit">{ico("share")}Send my request</button></div>
+<p id="featstatus" role="status" aria-live="polite"></p>
+<p class="cite">Sending saves your request straight to Travis. If that ever fails, an email to travis@vethomeguard.org opens in your own mail app instead.</p>
 <div id="featdone" hidden>
 <h3>If your mail app didn't open</h3>
 <p>Copy the text below and email it to <a href="mailto:travis@vethomeguard.org">travis@vethomeguard.org</a>.</p>
@@ -898,7 +899,7 @@ page("featured.html", "Get your nonprofit's work highlighted",
 </div>
 </form>
 <p>Not a 501(c)(3) yet? See <a href="sponsor.html">No 501(c)(3)?</a> or <a href="plan.html">build your road guide</a>.</p>
-""", script='<script src="assets/featured.js" defer></script>\n')
+""", script='<script src="assets/site-forms.js?v=20261209" defer></script><script src="assets/featured.js" defer></script>\n')
 
 
 # ===================== AI policy =====================
