@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cannabis banking under FinCEN's 2026 guidance | Travis Vought</title>
+<meta name="description" content="Fixed-price help for Ohio cannabis businesses and the banks and credit unions that serve them, built on FinCEN's December 10, 2026 marijuana guidance.">
+<link rel="canonical" href="https://travisvought.com/banking/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Travis Vought">
+<meta property="og:url" content="https://travisvought.com/banking/">
+<meta property="og:title" content="Cannabis banking under FinCEN's 2026 guidance">
+<meta property="og:description" content="Fixed-price help for Ohio cannabis businesses and the banks and credit unions that serve them, built on FinCEN's December 10, 2026 marijuana guidance.">
+<meta property="og:image" content="https://travisvought.com/og.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#143229">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(/fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{--spruce:#143229;--paper:#f2f5ee;--sheet:#fff;--brass:#c79a2b;--brass-ink:#7a5a0a;--focus:#7a5a0a;--slate:#55665e;--rule:#cfd8cd;--honey:#f3dfa4;--display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--spruce:#e4ece6;--paper:#0f1f1a;--sheet:#162b24;--brass-ink:#d9b453;--focus:#c79a2b;--slate:#a9b8b0;--rule:#2c4a3f;--honey:#5a4614}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--spruce);font-family:var(--body);font-size:1.125rem;line-height:1.65}
+a{color:inherit;text-underline-offset:.18em}
+a:hover{text-decoration-color:var(--brass)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:48rem;margin:0 auto;padding:1.5rem}
+.top{font-family:var(--display);font-weight:700;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.top a{text-decoration:none}
+h1,h2,h3{font-family:var(--display);line-height:1.2}
+h1{font-size:2.4rem;margin:1.5rem 0 1rem;letter-spacing:-.02em}
+h2{font-size:1.4rem;margin:2.75rem 0 .75rem;padding-top:1rem;border-top:2px solid var(--spruce);display:flex;align-items:center;gap:.6rem}
+h2 svg{flex:none;width:1.6rem;height:1.6rem;color:var(--brass-ink)}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+.checked{font-family:var(--display);font-size:.95rem;color:var(--slate)}
+.jump{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.25rem 0 0}
+.jump a{display:inline-block;padding:.35rem .8rem;border:1px solid var(--rule);border-radius:2rem;background:var(--sheet);font-family:var(--display);font-size:.95rem;text-decoration:none}
+.jump a:hover,.jump a:focus-visible{background:var(--spruce);color:var(--paper)}
+.notice{display:flex;gap:1rem;align-items:flex-start;margin:0 0 1rem;padding:1rem 1.25rem;background:var(--sheet);border:2px solid var(--spruce);border-radius:.5rem}
+.notice svg{flex:none;width:2.25rem;height:2.25rem;color:var(--brass-ink);margin-top:.2rem}
+.notice p{margin:0 0 .5rem}.notice p:last-child{margin:0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.cards li{padding:.9rem 1.1rem;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem}
+.cards b{font-family:var(--display);font-size:1.1rem}
+.cards .where{display:block;font-family:var(--display);font-size:.9rem;color:var(--brass-ink)}
+.cards .what{display:block;font-size:1rem;line-height:1.5;color:var(--slate)}
+.cards .when{display:inline-block;margin-top:.35rem;padding:.1rem .55rem;border-radius:.3rem;background:var(--honey);color:var(--spruce);font-family:var(--display);font-size:.85rem}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 1rem 3.25rem;min-height:2.5rem}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2.3rem;height:2.3rem;border-radius:50%;display:grid;place-items:center;background:#143229;color:#f2f5ee;font-family:var(--display);font-weight:800}
+.steps b{font-family:var(--display)}
+.cite{font-size:.9rem;color:var(--slate)}
+.clubs{columns:2 16rem;column-gap:2rem;margin:.5rem 0 0;padding-left:1.2rem}
+.clubs li{break-inside:avoid;margin-bottom:.35rem;font-size:1rem}
+.clubs span{color:var(--slate)}
+.prices{list-style:none;margin:.5rem 0 0;padding:0}
+.prices li{display:grid;grid-template-columns:minmax(9rem,14rem) 1fr;gap:.3rem 1rem;align-items:center;margin:0 0 .9rem}
+.prices .label{font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.3}
+.prices .bar{position:relative;height:1.9rem;background:var(--sheet);border:1px solid var(--rule);border-radius:.3rem;overflow:hidden}
+.prices .fill{position:absolute;inset:0 auto 0 0;background:var(--brass)}
+.prices .val{grid-column:2;font-family:var(--display);font-size:.95rem}
+.prices .src{grid-column:2;font-size:.85rem;color:var(--slate);margin-top:-.2rem}
+.split{display:flex;height:2.6rem;margin:.75rem 0 .35rem;border:1px solid var(--rule);border-radius:.4rem;overflow:hidden;font-family:var(--display);font-weight:700}
+.split span{display:flex;align-items:center;padding:0 .8rem}
+.split .you{background:var(--brass);color:#143229}
+.split .me{background:var(--sheet);justify-content:flex-end}
+.ask{display:inline-block;margin:.25rem .75rem .25rem 0;padding:.6rem 1.2rem;border-radius:.4rem;background:var(--spruce);color:var(--paper);font-family:var(--display);font-weight:700;text-decoration:none}
+.ask:hover,.ask:focus-visible{background:var(--brass-ink);color:var(--paper)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);color:var(--slate);font-size:.95rem}
+footer p{margin:0 0 .4rem}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:1rem;top:1rem;background:#fff;color:#14303f;padding:.5rem 1rem;z-index:5;outline:3px solid #a07014}
+@media (max-width:34rem){.prices li{grid-template-columns:1fr}.prices .val,.prices .src{grid-column:1}h1{font-size:2rem}}
+@media (forced-colors:active){.steps li::before,.prices .bar,.cards .when,.split .me,.ask{border:1px solid CanvasText}.split .you{background:Highlight;color:HighlightText;forced-color-adjust:none}.prices .fill{background:Highlight;forced-color-adjust:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cannabis banking under FinCEN's 2026 guidance | Travis Vought", "url": "https://travisvought.com/banking/", "description": "Fixed-price help for Ohio cannabis businesses and the banks and credit unions that serve them, built on FinCEN's December 10, 2026 marijuana guidance.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Travis Vought", "url": "https://travisvought.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+<header class="top"><a href="/">Travis Vought</a><a href="/#guides">All guides</a></header>
+<main id="main">
+<h1>Cannabis banking under FinCEN's 2026 guidance</h1>
+<p>On December 10, 2026, FinCEN replaced its 2014 marijuana guidance. Banks and credit unions now sort cannabis customers into three groups, and the reporting for each group is different. A separate FinCEN statement says it won't bring Bank Secrecy Act enforcement actions for three years against institutions that serve DEA-registered or state-licensed medical marijuana businesses, as long as their own BSA programs hold up.</p>
+<p>That opens doors for Ohio operators and gives every institution in the business a rewrite. I spent eleven years in anti-money-laundering and know-your-customer work at J.P. Morgan Asset Management, finishing as a vice president leading risk assessment, and I hold the CAMS certification. I can help either side of the account get ready, for a fixed price.</p>
+<p class="checked">FinCEN's guidance and statement read December 17, 2026.</p>
+<div class="notice">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#bank"/></svg>
+  <div><p><strong>Free first step:</strong> the <a href="https://the-reefer.com/assessment.html">cannabis business self-check</a> asks 33 questions about banking, ownership, cash, vendors and records, and gives you an action plan on the spot.</p></div>
+</div>
+<nav aria-label="On this page">
+<ul class="jump">
+  <li><a href="#changed">What changed</a></li>
+  <li><a href="#operators">Operators</a></li>
+  <li><a href="#vendors">Vendors and landlords</a></li>
+  <li><a href="#institutions">Banks and credit unions</a></li>
+  <li><a href="#start">How to start</a></li>
+</ul>
+</nav>
+
+<h2 id="changed"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#review"/></svg>What changed on December 10</h2>
+<ol class="steps">
+  <li><b>Authorized under federal and state law.</b> If due diligence shows the business is authorized, no suspicious activity report is required for the marijuana activity alone.</li>
+  <li><b>Legal in Ohio, still federally prohibited.</b> A simplified report replaces the old "marijuana limited" narrative: who the business is, where it is, why it's federally prohibited, and that nothing else looks suspicious.</li>
+  <li><b>Prohibited under both.</b> A full suspicious activity report, as before.</li>
+</ol>
+<p>Businesses that serve cannabis companies, like landlords, vendors and service providers, are not treated as marijuana businesses just for having those customers, though a bank will still want to understand how they make their money.</p>
+<p>Ohio wrinkle: many Ohio operators hold dual-use certificates, so medical and adult-use money can run through one business, and the two can land in different groups. Keeping them apart on paper is most of the work.</p>
+<p class="cite">Sources: <a href="https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses">FinCEN announcement</a> · <a href="https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf">Guidance FIN-2026-G001 (PDF)</a> · <a href="https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf">Statement of enforcement policy (PDF)</a></p>
+
+<h2 id="operators"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#plan"/></svg>For Ohio cannabis operators: a bank-ready file</h2>
+<ul class="cards">
+  <li><b>$2,500, fixed price</b><span class="where">Introductory price of $1,500 for the first three Ohio operators who book by January 31, 2027</span><span class="what">Ready about ten business days after I have your documents.</span></li>
+</ul>
+<h3>What you get</h3>
+<ul>
+  <li>Your licenses, product lines and sales sorted into FinCEN's three groups, with the reasoning written down.</li>
+  <li>The file a bank's onboarding team asks for: ownership and control, licenses and registrations, expected cash and card volume, key vendors and where the money comes from.</li>
+  <li>A plan for keeping medical and adult-use money apart, if you hold a dual-use certificate.</li>
+  <li>A list of Ohio banks and credit unions that say on their own sites they serve cannabis businesses.</li>
+  <li>One call with your banker, if you want me on it.</li>
+</ul>
+
+<h2 id="vendors"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#pencil"/></svg>For vendors and landlords: a letter for your bank</h2>
+<ul class="cards">
+  <li><b>$450, fixed price</b><span class="where">Landlords, security and cash transport, staffing, accounting, packaging, marketing</span><span class="what">A one-page letter for your bank explaining which cannabis clients you serve, what you provide and how you're paid, plus a client worksheet you can keep current. Ready in about three business days.</span></li>
+</ul>
+
+<h2 id="institutions"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#bank"/></svg>For banks and credit unions: the 2026 program update</h2>
+<ul class="cards">
+  <li><b>From $6,000, fixed price</b><span class="where">Ohio institutions that bank cannabis businesses now, or plan to</span><span class="what">Quoted once I've seen your current policy and customer count.</span></li>
+</ul>
+<h3>What you get</h3>
+<ul>
+  <li>Your marijuana-related business policy and procedures rewritten from the 2014 guidance to FIN-2026-G001.</li>
+  <li>The three reporting lanes built into onboarding and monitoring, including what goes in the simplified report and the continuing reports.</li>
+  <li>A plain check of where you stand against the conditions in FinCEN's three-year enforcement statement.</li>
+  <li>An onboarding checklist keyed to Ohio Division of Cannabis Control license types.</li>
+  <li>A 90-minute training session for your BSA team.</li>
+</ul>
+<p>If I help build your program, I won't also do its independent test.</p>
+
+<h2 id="start"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#chat"/></svg>How to start</h2>
+<ol class="steps">
+  <li><b>Tell me who you are.</b> Email <a href="mailto:travis@vethomeguard.org?subject=Cannabis%20banking%20help">travis@vethomeguard.org</a> or text (614) 623-6330 with your business, your licenses or charter, and which of the three you need.</li>
+  <li><b>Fifteen-minute call.</b> We confirm the scope and the price. No charge.</li>
+  <li><b>Invoice and documents.</b> You get one invoice you can pay by card or bank transfer, and a short list of documents to send.</li>
+</ol>
+<p class="cite">This is compliance preparation, not legal advice, and it doesn't certify anyone. Your bank or credit union makes its own decisions.</p>
+</main>
+<footer>
+  <p>Something here out of date? <a href="mailto:travis@vethomeguard.org">Tell me</a> and I'll fix it.</p>
+  <p>Travis Vought, Marengo, Ohio, the Heart of America. Updated December 17, 2026.</p>
+  <p><a href="/">Back to all guides</a> · <a href="https://ohioweed.org/">OhioWeed</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+</div>
+<script>window.goatcounter={path:function(){return "/travisvought.com"+location.pathname},referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script><script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
