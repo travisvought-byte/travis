@@ -106,11 +106,11 @@
       if (v[k]) { var d = new Date(v[k] + 'T12:00:00'); if (!isNaN(d)) v[k] = esc(d.toLocaleDateString(undefined, {year: 'numeric', month: 'long', day: 'numeric'})); }
     });
     if (!v.compliance_lead && v.owner) v.compliance_lead = v.owner;
-    if (!v.regulator) {
-      var regs = [];
-      picked().forEach(function (id) { (cache[id].regulators || []).slice(0, 2).forEach(function (r) { if (regs.indexOf(r) < 0) regs.push(r); }); });
-      v.regulator = regs.length ? esc(regs.slice(0, 3).join(', ')) : 'your regulator';
-    }
+    // Template text reads "{regulator}" as one agency, so a blank stays generic; the cover lists the agencies.
+    var regs = [];
+    picked().forEach(function (id) { (cache[id].regulators || []).slice(0, 2).forEach(function (r) { if (regs.indexOf(r) < 0) regs.push(r); }); });
+    v._agencies = v.regulator || (regs.length ? esc(regs.slice(0, 4).join('; ')) : 'your regulators');
+    if (!v.regulator) v.regulator = 'your regulator';
     if (!v.state_name) v.state_name = 'your state';
     Object.keys(v).forEach(function (k) { if (!v[k]) v[k] = BLANK; });
     return v;
@@ -171,11 +171,11 @@
     var v = values(), big = ORDER.indexOf(sz) >= 2, today = new Date().toLocaleDateString(undefined, {year: 'numeric', month: 'long', day: 'numeric'});
     var items = chosen.map(findTemplate).filter(Boolean);
     var acts = ids.map(function (id) { return esc(cache[id].short); }).join(' · ') || 'General compliance program';
-    var h = '<h1>' + v.business + '</h1><p><strong>Policies and procedures manual</strong><br>' + acts + '<br>' + SIZE_NAME[sz] + ' · ' + v.state_name +
+    var h = '<h1>' + (v.business === BLANK ? 'Your business' : v.business) + '</h1><p><strong>Policies and procedures manual</strong><br>' + acts + '<br>' + SIZE_NAME[sz] + ' · ' + v.state_name +
       '<br>Licenses and registrations: ' + v.license + '<br>' + v.address + '<br>Effective ' + v.effective + ' · Next review ' + v.review_date +
       '<br>Compliance lead: ' + v.compliance_lead + ' · ' + v.phone + ' · ' + v.email + '</p>' +
       '<p><em>Built ' + esc(today) + ' with the free builder at travisvought.com/compliance/builder/. These are starting points to tailor to your business, not legal advice. ' +
-      'Check ' + v.regulator + '’s current rules, and follow the stricter rule wherever this manual and the law differ.</em></p>';
+      'Check the current rules of ' + v._agencies + ', and follow the stricter rule wherever this manual and the law differ.</em></p>';
     if (big) {
       h += '<h3>Document control</h3>' + table(['Version', 'Date', 'Approved by', 'What changed'], 3) +
         '<h3>Policy owners</h3><table><thead><tr><th scope="col">Policy</th><th scope="col">Owner</th><th scope="col">Approver</th><th scope="col">Next review</th></tr></thead><tbody>' +
