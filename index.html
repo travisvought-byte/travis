@@ -127,7 +127,7 @@
       "isPartOf": {"@id": "https://travisvought.com/#site"},
       "mainEntity": {"@id": "https://travisvought.com/#travis"},
       "primaryImageOfPage": "https://travisvought.com/photos/travis-vought.jpg",
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-19"
     },
     {
       "@type": "WebSite",
@@ -227,6 +227,7 @@
   --body:"Source Serif 4",Georgia,serif;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--spruce);font-family:var(--body);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
@@ -278,7 +279,7 @@ a:hover{text-decoration-color:var(--brass)}
 .company figcaption a{color:var(--spruce)}
 
 /* quick routes */
-.routes{margin:2.75rem 0 0}
+.routes{margin:1.75rem 0 0}
 .routes h2{font-family:var(--display);font-weight:600;font-size:1rem;letter-spacing:0;margin:0 0 .75rem;color:var(--slate)}
 .routes ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
 .routes a{display:inline-flex;align-items:center;min-height:2.9rem;padding:.55rem 1.05rem;font-family:var(--display);font-weight:650;font-size:1.05rem;text-decoration:none;background:var(--sheet);border:2px solid var(--spruce);transition:background .15s,color .15s}
@@ -286,6 +287,32 @@ a:hover{text-decoration-color:var(--brass)}
 .routes .also{margin:1rem 0 0;font-size:1.02rem;color:var(--slate)}
 .routes .also a{display:inline;min-height:0;padding:0;font:inherit;background:none;border:0;color:var(--spruce);text-decoration:underline}
 .routes .also a:hover,.routes .also a:focus-visible{background:none;color:var(--spruce);text-decoration-color:var(--brass)}
+
+/* free help by who you are */
+.finder{margin:2.5rem 0 0}
+.finder h2,.routes h2{font-family:var(--display);font-stretch:100%;font-weight:700;font-size:1.25rem;letter-spacing:0;line-height:1.3;margin:0 0 .85rem;color:var(--spruce)}
+.who{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr));gap:.6rem}
+.who a{display:flex;gap:.75rem;align-items:center;min-height:3.6rem;height:100%;padding:.6rem .8rem;text-decoration:none;background:var(--sheet);border:2px solid var(--spruce);transition:background .15s,color .15s}
+.who .ti{flex:none;width:2.4rem;height:2.4rem;border-radius:.7rem;display:grid;place-items:center;background:var(--spruce);color:var(--brass)}
+.who .ti svg{width:1.35rem;height:1.35rem}
+.who b{display:block;font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.25}
+.who b + span{display:block;font-family:var(--display);font-size:.9rem;line-height:1.3;color:var(--slate)}
+.who a:hover,.who a:focus-visible{background:var(--spruce);color:var(--paper)}
+.who a:hover b + span,.who a:focus-visible b + span{color:var(--mist)}
+.who a:hover .ti,.who a:focus-visible .ti{background:var(--brass);color:var(--spruce)}
+.finder .also{margin:1rem 0 0;font-size:1.02rem;color:var(--slate)}
+.finder .also a{color:var(--spruce)}
+/* filter the guide index */
+.gsearch{max-width:34rem;margin:0 0 .5rem}
+.gsearch label{display:block;font-family:var(--display);font-weight:700;font-size:1rem;margin:0 0 .35rem}
+.gsearch input{width:100%;min-height:2.9rem;padding:.55rem .8rem;font:inherit;font-size:1.05rem;color:var(--spruce);background:var(--sheet);border:2px solid var(--spruce);border-radius:0}
+.gcount{font-family:var(--display);font-size:.95rem;color:var(--slate);min-height:1.4em;margin:0}
+.gnone{margin:1.5rem 0 0}
+/* bio lengths */
+.lengths{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .9rem;padding:0;border:0}
+.lengths legend{font-family:var(--display);font-weight:700;font-size:1rem;margin:0 0 .4rem;padding:0;width:100%}
+.lengths button{min-height:2.6rem;padding:.4rem .9rem;font-family:var(--display);font-weight:650;font-size:.98rem;background:var(--sheet);color:var(--spruce);border:2px solid var(--spruce);cursor:pointer}
+.lengths button[aria-pressed="true"]{background:var(--spruce);color:var(--paper)}
 
 /* sections */
 section{padding:4.5rem 0}
@@ -406,6 +433,8 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   .group{grid-template-columns:1fr}
   .group h3{margin-bottom:.25rem}
   .site{grid-template-columns:auto 1fr}
+  .who{grid-template-columns:1fr 1fr;gap:.5rem}
+  .who a{flex-direction:column;align-items:flex-start;gap:.45rem;padding:.65rem}
   .site .url{grid-column:2}
   .offers{grid-template-columns:1fr;gap:2rem}
   .record li{grid-template-columns:1fr;padding-left:3.5rem}
@@ -438,7 +467,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
 }
 @media print{
   body{background:#fff;font-size:11pt}
-  .top nav,.skip,.routes,.actions,.status,.qr figcaption a{display:none!important}
+  .top nav,.skip,.routes,.finder,.gsearch,.gcount,.lengths,.actions,.status,.qr figcaption a{display:none!important}
   .service{background:#fff;color:#000}
   .service .lede,.record p{color:#333}
   .record li::after,.record li::before{border-color:#ccc}
@@ -466,6 +495,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   <header class="top">
     <a class="name" href="/">Travis Vought</a>
     <nav aria-label="Sections">
+      <a href="#find">Find help</a>
       <a href="#guides">Guides</a>
       <a href="/share/">Share a guide</a>
       <a href="#provide">What I provide</a>
@@ -497,21 +527,42 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
       <p class="promise">Neurodivergent. Living with disabilities. Cannabis advocate, and an advocate for the rights of all peoples. I build free, searchable guides that help people find real help close to home: veterans, people with disabilities, moms, and the halls and small organizations that hold a community together. Pick what brought you here and go straight to it, or <a href="#background">read more about me</a>.</p>
       <p class="where">Eagle Scout. Author. 2026 Libertarian write-in candidate for governor of Ohio. Marengo, Ohio, the Heart of America.</p>
 
+      <nav class="finder" id="find" aria-labelledby="find-title">
+        <h2 id="find-title">Free help, by who you are</h2>
+        <ul class="who">
+          <li><a href="https://guide.vethomeguard.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#guide"/></svg></span><span><b>Veterans and families</b><span>Benefits, care and local offices</span></span></a></li>
+          <li><a href="https://guide.vethomeguard.org/emily/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#guide"/></svg></span><span><b>Women veterans</b><span>Emily’s Guide, every state</span></span></a></li>
+          <li><a href="https://mobilitytalk.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#mobility"/></svg></span><span><b>People with disabilities</b><span>Mobility Talk</span></span></a></li>
+          <li><a href="https://www.yogamomtalk.com/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#moms"/></svg></span><span><b>Moms and parents</b><span>Yoga Mom Talk</span></span></a></li>
+          <li><a href="https://ninas-map.com/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#ninas-map"/></svg></span><span><b>Native and Indigenous people</b><span>Nina’s Map</span></span></a></li>
+          <li><a href="https://afromaps.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#afromaps"/></svg></span><span><b>Black communities</b><span>Afromaps</span></span></a></li>
+          <li><a href="https://www.yogamomtalk.com/latino/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#map"/></svg></span><span><b>Latino and Hispanic families</b><span>Yoga Mom Talk</span></span></a></li>
+          <li><a href="https://www.yogamomtalk.com/aapi/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#map"/></svg></span><span><b>Asian American and Pacific Islander families</b><span>Yoga Mom Talk</span></span></a></li>
+          <li><a href="https://abuseofoffice.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#abuse-of-office"/></svg></span><span><b>Police, courts and public officials</b><span>Abuse of Office</span></span></a></li>
+          <li><a href="https://the-reefer.com/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#reefer"/></svg></span><span><b>Cannabis, every state</b><span>The Reefer</span></span></a></li>
+          <li><a href="https://ohioweed.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#ohioweed"/></svg></span><span><b>Cannabis in Ohio</b><span>OhioWeed</span></span></a></li>
+          <li><a href="https://www.findbingo.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#find-bingo"/></svg></span><span><b>Bingo players</b><span>Find Bingo</span></span></a></li>
+          <li><a href="https://earthrules.org/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#earth-rules"/></svg></span><span><b>Everyday adult life</b><span>Earth Rules</span></span></a></li>
+          <li><a href="https://earthrules.org/tardy-school/index.html"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#infinity"/></svg></span><span><b>Neurodivergent minds</b><span>Tardy School</span></span></a></li>
+          <li><a href="/grants/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#bank"/></svg></span><span><b>Nonprofits looking for funding</b><span>Grants for Real</span></span></a></li>
+          <li><a href="/compliance/"><span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#review"/></svg></span><span><b>Businesses with rules to follow</b><span>Free Compliance School</span></span></a></li>
+        </ul>
+        <p class="also">Also free: <a href="https://earthrules.org/men/index.html">training, mutual aid and being a good ally, for men</a>, <a href="https://earthrules.org/ai/index.html">putting AI to work on letters, bills and paperwork</a>, <a href="https://earthrules.org/genealogy/index.html">tracing your family tree</a>, <a href="https://www.yogamomtalk.com/ohio/">help for Ohio moms</a>, <a href="https://www.ohiobingo.org/">Ohio bingo</a> and <a href="/beekeepers/">Ohio beekeeping</a>. Or <a href="#guides">see every guide</a>.</p>
+      </nav>
+
       <nav class="routes" aria-labelledby="routes-title">
-        <h2 id="routes-title">I'm here…</h2>
+        <h2 id="routes-title">Or I'm here…</h2>
         <ul>
-          <li><a href="https://guide.vethomeguard.org/">for help as a veteran or family</a></li>
-          <li><a href="https://guide.vethomeguard.org/emily/">for help as a woman veteran</a></li>
           <li><a href="#partners">for my nonprofit or a partnership</a></li>
           <li><a href="#bingo-halls">for my bingo hall</a></li>
           <li><a href="#cannabis">for my cannabis business</a></li>
+          <li><a href="/banking/">for cannabis banking help</a></li>
           <li><a href="#introduce">to plan an event</a></li>
           <li><a href="#press">from the press</a></li>
           <li><a href="#support">to support the work</a></li>
           <li><a href="/shop/">to order something handmade</a></li>
           <li><a href="#parents-books">for a good Western or family novel</a></li>
         </ul>
-        <p class="also">Other free help: <a href="https://mobilitytalk.org/">disability help</a>, <a href="https://www.yogamomtalk.com/">help for moms</a>, <a href="https://ninas-map.com/">help for First Peoples</a>, <a href="https://afromaps.org/">help for Black communities</a>, <a href="https://www.yogamomtalk.com/latino/">help for Latino and Hispanic families</a>, <a href="https://www.yogamomtalk.com/aapi/">help for Asian American and Pacific Islander families</a>, <a href="https://earthrules.org/">everyday adult life</a>, <a href="https://earthrules.org/tardy-school/index.html">Tardy School, for neurodivergent minds and unconventional thinkers</a>, <a href="https://earthrules.org/men/index.html">training, mutual aid and being a good ally, for men</a>, <a href="https://earthrules.org/ai/index.html">putting AI to work on letters, bills and paperwork</a>, <a href="https://earthrules.org/genealogy/index.html">tracing your family tree</a>, <a href="https://www.findbingo.org/">a bingo game near you</a>, <a href="https://ohioweed.org/">cannabis in Ohio</a>, <a href="/beekeepers/">Ohio beekeeping</a> and <a href="/grants/">grant funding</a>.</p>
       </nav>
         </div>
       </div>
@@ -521,6 +572,12 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
       <h2>Every guide, in one place</h2>
       <p class="lede">All of these are free to use. Each one is built from public sources and kept current by the people who use it. If something is wrong, tell me and I fix it.</p>
       <p class="lede">Know someone who needs one? <a href="/share/">Copy a ready reply, a QR code or a sheet to print</a>.</p>
+      <div class="gsearch" data-gsearch hidden>
+        <label for="gq">Search the guides</label>
+        <input id="gq" type="search" autocomplete="off" placeholder="Try food, VA, wheelchair, bingo or grants" aria-describedby="gcount">
+      </div>
+      <p class="gcount" id="gcount" role="status" aria-live="polite"></p>
+      <p class="gnone" data-gnone hidden>No guide matches that yet. Try another word, or <a href="#involved">tell me what you were looking for</a>.</p>
 
       <div class="group">
         <h3>Veterans and seniors</h3>
@@ -750,8 +807,6 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
         <div><h3>Founded Veteran Home Guardians</h3><p>An Ohio 501(c)(3) nonprofit that publishes free resource guides for veterans and their families, state by state, and visits veterans in long-term care.</p></div></li>
       <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#mif"/></svg></span><span class="when">2026</span>
         <div><h3>Finance Officer, Mobility Independence Foundation</h3><p>Elected by the board in July.</p></div></li>
-      <li><span class="stop" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#libertarian-enough"/></svg></span><span class="when">2026</span>
-        <div><h3>Ran for governor of Ohio</h3><p>Libertarian write-in candidate for governor, and a delegate to the Libertarian National Convention.</p></div></li>
     </ol>
     <figure class="scene">
       <img src="/photos/pow-mia-wreath.jpg" srcset="/photos/pow-mia-wreath-390.jpg 390w, /photos/pow-mia-wreath.jpg 780w" sizes="(max-width:46rem) 80vw, 19rem" width="780" height="1040" loading="lazy" decoding="async" alt="Travis Vought in an American Legion Post 710 shirt, holding a POW/MIA wreath that reads You Are Not Forgotten, in front of a wall of soldiers' names">
@@ -763,6 +818,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#safety-ring"/></svg></span><span>Co-founder and board member of the Live. Stay. Project, a suicide prevention nonprofit.</span></li>
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#data"/></svg></span><span>Founding strategic advisor to Pocono AI.</span></li>
       <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#map"/></svg></span><span>Has lived in Japan.</span></li>
+      <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/icons.svg#libertarian-enough"/></svg></span><span>Ran for governor of Ohio in 2026 as a Libertarian write-in candidate, and was a delegate to the Libertarian National Convention.</span></li>
     </ul>
   </div>
 </section>
@@ -774,7 +830,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
       <ul class="company">
         <li><figure>
           <img src="/photos/with-thomas-quiter.jpg" srcset="/photos/with-thomas-quiter-360.jpg 360w, /photos/with-thomas-quiter.jpg 720w" sizes="(max-width:46rem) 90vw, 20rem" width="720" height="900" loading="lazy" decoding="async" alt="Travis Vought standing beside Thomas Quiter, who is seated in a power wheelchair. Travis holds a signed poster for The Power to Move.">
-          <figcaption>With Thomas Quiter of the Mobility Independence Foundation, after he presented <a href="https://thepowertomovefilm.com/">The Power to Move</a> at Ohio's Libertarian convention in April 2026.</figcaption>
+          <figcaption>With Thomas Quiter of the Mobility Independence Foundation, after he presented <a href="https://thepowertomovefilm.com/">The Power to Move</a> in April 2026.</figcaption>
         </figure></li>
         <li><figure>
           <img src="/photos/with-deborah.jpg" srcset="/photos/with-deborah-360.jpg 360w, /photos/with-deborah.jpg 720w" sizes="(max-width:46rem) 90vw, 20rem" width="720" height="900" loading="lazy" decoding="async" alt="Travis and Deborah Vought smiling outside a storefront at night, with an American flag beside them.">
@@ -845,13 +901,22 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
     <p class="lede" id="press">For reporters, podcast hosts, event organizers and anyone passing my name along. Copy the bio, send the page, download the portrait, or print the code.</p>
     <div class="kit">
       <div>
+        <fieldset class="lengths" data-lengths hidden>
+          <legend>Bio length</legend>
+          <button type="button" data-len="full" aria-pressed="true">Full, about 140 words</button>
+          <button type="button" data-len="short" aria-pressed="false">Short, about 60 words</button>
+          <button type="button" data-len="line" aria-pressed="false">One line</button>
+        </fieldset>
         <blockquote class="bio" id="bio">
-          <p>Travis Vought is a Marine Corps veteran and the founder and chair of Veteran Home Guardians, an Ohio nonprofit. He served eight and a half years in the Marines, including intelligence work in Iraq and Afghanistan, then spent eleven years in anti-money-laundering compliance at J.P. Morgan Asset Management, finishing as a vice president leading risk assessment and developing the firm's Know Your Asset due diligence approach. Neurodivergent and living with disabilities, he is a cannabis advocate and an advocate for the rights of all peoples, and serves as Finance Officer of the Mobility Independence Foundation. Today he builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help close to home. He is also the author of the Alpha to Omega series, which begins with Atlantis to Eden. He lives in Marengo, Ohio.</p>
+          <p data-bio="full">Travis Vought is a Marine Corps veteran and the founder and chair of Veteran Home Guardians, an Ohio nonprofit. He served eight and a half years in the Marines, including intelligence work in Iraq and Afghanistan, then spent eleven years in anti-money-laundering compliance at J.P. Morgan Asset Management, finishing as a vice president leading risk assessment and developing the firm's Know Your Asset due diligence approach. Neurodivergent and living with disabilities, he is a cannabis advocate and an advocate for the rights of all peoples, and serves as Finance Officer of the Mobility Independence Foundation. Today he builds free, searchable guides that help veterans, people with disabilities, moms and local communities find real help close to home. He is also the author of the Alpha to Omega series, which begins with Atlantis to Eden. He lives in Marengo, Ohio.</p>
+          <p data-bio="short" hidden>Travis Vought is a Marine Corps veteran and the founder and chair of Veteran Home Guardians, an Ohio nonprofit. After intelligence work in Iraq and Afghanistan, he spent eleven years in anti-money-laundering compliance at J.P. Morgan Asset Management, finishing as a vice president. Today he builds free guides that help veterans, people with disabilities, moms and local communities find real help close to home.</p>
+          <p data-bio="line" hidden>Travis Vought is a Marine Corps veteran, a former J.P. Morgan compliance vice president, and the founder and chair of Veteran Home Guardians, an Ohio nonprofit that publishes free resource guides.</p>
         </blockquote>
         <p class="actions">
           <button class="btn solid" type="button" id="copy-bio">Copy bio</button>
           <button class="btn" type="button" id="share">Share this page</button>
           <a class="btn" href="/photos/travis-vought.jpg" download="travis-vought.jpg">Download the portrait</a>
+          <a class="btn" href="mailto:travis@vethomeguard.org?subject=Interview%20or%20event%20request">Email Travis</a>
         </p>
         <p class="status" id="status" role="status" aria-live="polite"></p>
       </div>
@@ -873,6 +938,7 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
     </ul>
     <p class="actions">
       <a class="btn solid" href="https://www.vethomeguard.org/contact.html">Get in touch</a>
+      <a class="btn" href="mailto:travis@vethomeguard.org">Email travis@vethomeguard.org</a>
       <a class="btn" href="https://www.vethomeguard.org/donate.html">Donate</a>
     </p>
   </section>
@@ -922,8 +988,62 @@ footer .elsewhere{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(-
   }
 
   document.getElementById('copy-bio').addEventListener('click', function () {
-    copy(document.querySelector('#bio p').textContent.trim(), 'Bio copied.');
+    copy(document.querySelector('#bio p:not([hidden])').textContent.trim(), 'Bio copied.');
   });
+
+  // Bio length: full, short or one line. Copy bio copies the one showing.
+  var lengths = document.querySelector('[data-lengths]');
+  if (lengths) {
+    lengths.hidden = false;
+    lengths.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-len]');
+      if (!b) { return; }
+      var len = b.getAttribute('data-len');
+      lengths.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      document.querySelectorAll('#bio [data-bio]').forEach(function (p) { p.hidden = p.getAttribute('data-bio') !== len; });
+    });
+  }
+
+  // Search the guides: hides the guides that do not match, right on the page. Nothing typed is sent or kept.
+  var gs = document.querySelector('[data-gsearch]');
+  if (gs) {
+    var gq = document.getElementById('gq');
+    var gcount = document.getElementById('gcount');
+    var gnone = document.querySelector('[data-gnone]');
+    var groups = Array.prototype.slice.call(document.querySelectorAll('#guides .group'));
+    var ALSO = {
+      vet: 'veteran', vets: 'veteran', va: 'veteran', military: 'veteran', army: 'veteran', navy: 'veteran', marine: 'veteran',
+      wheelchair: 'disabilit', disabled: 'disabilit', handicap: 'disabilit', blind: 'vision', deaf: 'hearing',
+      mom: 'moms', mother: 'moms', parent: 'moms', baby: 'moms', kids: 'moms', child: 'child care', food: 'food', wic: 'food',
+      native: 'first peoples', indigenous: 'first peoples', tribal: 'tribal', tribe: 'tribal', indian: 'first peoples',
+      black: 'black', african: 'black', weed: 'cannabis', marijuana: 'cannabis', dispensary: 'dispensar',
+      police: 'police', court: 'court', cop: 'police', judge: 'court', custody: 'family court',
+      money: 'grant', funding: 'grant', grants: 'grant', nonprofit: 'grant', business: 'compliance', policy: 'polic',
+      bees: 'bee', honey: 'honey', taxes: 'taxes', credit: 'credit', adhd: 'neurodivergent', autism: 'neurodivergent'
+    };
+    var items = Array.prototype.slice.call(document.querySelectorAll('#guides .sites li')).map(function (li) {
+      return { li: li, text: ' ' + (li.textContent + ' ' + li.closest('.group').querySelector('h3').textContent).toLowerCase().replace(/[^a-z0-9]+/g, ' ') };
+    });
+    var hit = function (text, t) {
+      return text.indexOf(' ' + t) !== -1 || (ALSO[t] && text.indexOf(ALSO[t]) !== -1) ||
+        (t.length > 3 && t.slice(-1) === 's' && text.indexOf(' ' + t.slice(0, -1)) !== -1);
+    };
+    var run = function () {
+      var terms = gq.value.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      var n = 0;
+      items.forEach(function (it) {
+        var ok = terms.every(function (t) { return hit(it.text, t); });
+        it.li.hidden = !ok;
+        if (ok) { n++; }
+      });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('.sites li:not([hidden])'); });
+      gnone.hidden = !terms.length || n > 0;
+      gcount.textContent = terms.length ? (n === 1 ? '1 guide matches.' : n + ' guides match.') : '';
+    };
+    gs.hidden = false;
+    gq.addEventListener('input', run);
+    gq.addEventListener('search', run);
+  }
 
   var page = {
     title: 'Travis Vought',
