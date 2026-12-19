@@ -11,7 +11,7 @@
    "name": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury",
    "level": "federal",
    "role": "Writes the Bank Secrecy Act rules (31 CFR Chapter X): MSB registration, AML programs, CTRs, SARs and recordkeeping. FinCEN or its delegates examine MSBs.",
-   "url": "https://www.fincen.gov/boi",
+   "url": "https://www.fincen.gov/",
    "source_ids": [
     "ecfr-1022-320",
     "fr-2026-07033"
