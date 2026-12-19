@@ -174,3 +174,53 @@ footer p{margin:0 0 .5rem}
 .rungdl dd{margin:0}
 @media (max-width:36rem){.rungdl{grid-template-columns:1fr}.rungdl dd{margin-bottom:.4rem}}
 @media (forced-colors:active){.rungn{border:1px solid CanvasText}}
+/* Open grants finder (open.html) */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.quick{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.quick a{display:flex;align-items:center;gap:.6rem;min-height:48px;padding:.55rem .85rem;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem;font-family:var(--display);font-weight:600;text-decoration:none}
+.quick a:hover,.quick a:focus-visible{border-color:var(--spruce)}
+.quick svg{flex:none;width:1.5rem;height:1.5rem;color:var(--brass-ink)}
+.finder{margin:1.25rem 0 1rem;padding:1rem;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem}
+.chips{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips legend{font-family:var(--display);font-weight:700;padding:0;margin-bottom:.5rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.4rem .8rem;border:1px solid var(--rule);border-radius:2rem;background:var(--paper);font-family:var(--display);font-size:.98rem;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip svg{flex:none;width:1.2rem;height:1.2rem;color:var(--brass-ink)}
+.chip:has(input:checked){background:var(--spruce);color:var(--paper);border-color:var(--spruce)}
+.chip:has(input:checked) svg{color:var(--paper)}
+.chip:has(input:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
+.sortrow{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.9rem;font-family:var(--display)}
+.sortrow select{min-height:44px;font:inherit;font-size:1rem;padding:.3rem .5rem;border:1px solid var(--spruce);border-radius:.4rem;background:var(--paper);color:var(--spruce)}
+.sortrow .btn{margin-left:auto}
+.count{margin:.75rem 0 0;font-family:var(--display);font-size:.95rem;color:var(--slate)}
+.grants{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.9rem}
+.grant{padding:1rem 1.1rem;background:var(--sheet);border:1px solid var(--rule);border-left:5px solid var(--brass);border-radius:.5rem}
+.grant h3{margin:0 0 .15rem;font-size:1.15rem}
+.grant p{margin:.45rem 0;font-size:1rem;line-height:1.55}
+.grant .by{margin:0;font-family:var(--display);font-size:.9rem;color:var(--brass-ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.5rem;margin:.7rem 0}
+.facts div{padding:.45rem .7rem;border-radius:.4rem;background:var(--paper);border:1px solid var(--rule)}
+.facts .dl-date{background:var(--honey);border-color:var(--brass)}
+.facts .dl-any{background:var(--good-bg);border-color:var(--good)}
+.facts dt{font-family:var(--display);font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.facts dd{margin:0;font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.35}
+.tags{list-style:none;margin:.3rem 0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.tags li{font-family:var(--display);font-size:.8rem;padding:.1rem .5rem;border:1px solid var(--rule);border-radius:1rem;color:var(--slate)}
+.gfoot{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;font-family:var(--display);font-size:.95rem}
+.gfoot a{font-weight:700}
+.gchk{color:var(--slate);font-size:.88rem}
+.sharebtn{margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;min-height:44px;padding:.3rem .8rem;font:600 .95rem var(--display);color:var(--spruce);background:var(--paper);border:1px solid var(--spruce);border-radius:.4rem;cursor:pointer}
+.sharebtn svg{width:1.1rem;height:1.1rem}
+.grant:target{outline:3px solid var(--brass);outline-offset:2px}
+@media (max-width:40rem){
+ .wrap{padding:1rem}
+ h1{font-size:1.9rem}
+ .sitenav ul{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.35rem;-webkit-overflow-scrolling:touch}
+ .sitenav li{flex:none}
+ .sitenav a{display:inline-block;padding:.35rem 0}
+ .sortrow .btn{margin-left:0}
+ .sharebtn{margin-left:0}
+}
+@media (forced-colors:active){.chip:has(input:checked){outline:3px solid CanvasText}.grant{border-left-color:CanvasText}}
+@media print{.finder,.sharebtn{display:none!important}.grant{break-inside:avoid}}
+.facts .left{display:block;font-weight:400;font-size:.9rem}
