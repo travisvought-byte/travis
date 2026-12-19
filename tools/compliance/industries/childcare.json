@@ -1,0 +1,2169 @@
+{
+ "id": "childcare",
+ "name": "Child care centers and family child care homes",
+ "short": "Child care providers",
+ "icon": "child",
+ "audience": "Child care centers, family child care homes (Type A and Type B in Ohio), preschools, before and after school programs and summer camps, plus parents choosing care.",
+ "as_of": "2026-12-19",
+ "summary": "States license child care, and the federal Child Care and Development Fund rules set a floor for background checks, health and safety training and yearly inspections. In Ohio the Department of Children and Youth licenses centers and homes under rules updated July 1, 2026. The things that trip small programs up are ratio gaps when rooms combine, starting staff before clearance, infant sleep, medication paperwork and same-day incident reports.",
+ "regulators": [
+  {
+   "name": "Ohio Department of Children and Youth (DCY)",
+   "level": "state",
+   "role": "Licenses and inspects Ohio child care centers and family child care homes; writes the Ohio Administrative Code 5180:2 child care rules",
+   "url": "https://childrenandyouth.ohio.gov/",
+   "source_ids": [
+    "dcy-tl-48",
+    "oac-ch-5180-2-12",
+    "orc-5104-013"
+   ]
+  },
+  {
+   "name": "HHS Administration for Children and Families, Office of Child Care",
+   "level": "federal",
+   "role": "Runs the Child Care and Development Fund (CCDF) and writes 45 CFR part 98, the federal health, safety, background check and inspection rules states must apply",
+   "url": "https://acf.gov/occ",
+   "source_ids": [
+    "fr-2026-09382",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "name": "U.S. Department of Justice, Civil Rights Division",
+   "level": "federal",
+   "role": "Enforces the Americans with Disabilities Act for private child care programs",
+   "url": "https://www.ada.gov/resources/child-care-centers",
+   "source_ids": [
+    "ada-childcare"
+   ]
+  },
+  {
+   "name": "U.S. Consumer Product Safety Commission (CPSC)",
+   "level": "federal",
+   "role": "Sets the mandatory crib standards child care facilities and family child care homes must meet",
+   "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Full-Size-Baby-Cribs/Crib-Information-Center-",
+   "source_ids": [
+    "cpsc-cribs"
+   ]
+  },
+  {
+   "name": "County public children services agency (PCSA) or law enforcement",
+   "level": "local",
+   "role": "Receives reports of suspected child abuse or neglect",
+   "url": null,
+   "source_ids": [
+    "orc-2151-421"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "ChildCare.gov: child care licensing resources for every state and territory (HHS Office of Child Care)",
+  "url": "https://childcare.gov/state-resource-type/child-care-licensing",
+  "source_ids": [
+   "childcaregov-licensing"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Figure out which kind of program you are",
+   "detail": "In Ohio a center cares for 7 or more children at one time outside the owner's home. A Type B home cares for 1 to 7 children at one time in the provider's own home (no more than 3 under age two). A Type A home cares for 8 to 14 (or 4 to 14 if 4 or more are under two).",
+   "citation": "R.C. 5104.01",
+   "source_ids": [
+    "orc-5104-01"
+   ]
+  },
+  {
+   "step": "Read your rule chapter",
+   "detail": "Centers follow Ohio Administrative Code Chapter 5180:2-12. Family child care homes (Type A and Type B) follow Chapter 5180:2-13. Most rules in both chapters were updated July 1, 2026.",
+   "citation": "OAC 5180:2-12; OAC 5180:2-13",
+   "source_ids": [
+    "oac-ch-5180-2-12",
+    "oac-ch-5180-2-13",
+    "dcy-tl-48"
+   ]
+  },
+  {
+   "step": "Run a background check on every owner, staff member and adult household member before they start",
+   "detail": "Make an Ohio Professional Registry (OPR) profile, send electronic fingerprints for BCI and FBI results to DCY, and submit the OPR request. A new hire may not be near children until DCY gives preliminary approval.",
+   "citation": "R.C. 5104.013; OAC 5180:2-12-09; 45 CFR 98.43",
+   "source_ids": [
+    "orc-5104-013",
+    "oac-5180-2-12-09",
+    "ecfr-98-43"
+   ]
+  },
+  {
+   "step": "Post your ratios and staff to them every minute you are open",
+   "detail": "Centers must post the ratio chart (Appendix A) where people can see it. When ages are mixed, the youngest child sets the ratio.",
+   "citation": "OAC 5180:2-12-18 and Appendix A",
+   "source_ids": [
+    "oac-5180-2-12-18",
+    "oac-5180-2-12-18-appa"
+   ]
+  },
+  {
+   "step": "Book first aid, CPR and child abuse training",
+   "detail": "Centers: first aid and CPR within 90 days of hire, child abuse and neglect recognition within 60 days, and at least one trained person on site in each building until everyone is current.",
+   "citation": "OAC 5180:2-12-10",
+   "source_ids": [
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "step": "Write your emergency preparedness and response plan",
+   "detail": "Cover medical, weather, lockdown, evacuation, outbreak and utility loss. Post emergency numbers and the evacuation diagram, train staff every year, and start the monthly drill log.",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "step": "Set up your paperwork before the first child arrives",
+   "detail": "Enrollment form (DCY 01234 or equal) on file by day one, immunization record within 30 days, medication permissions, incident report forms (DCY 01299) and a sign-in and release system.",
+   "citation": "OAC 5180:2-12-15; OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-15",
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "step": "Check every crib and sleep space",
+   "detail": "Cribs must meet the CPSC standards (16 CFR parts 1219 and 1220). Babies under 12 months sleep on their backs in a crib with nothing else in it unless a physician waiver is on file.",
+   "citation": "16 CFR 1219, 1220; OAC 5180:2-12-20",
+   "source_ids": [
+    "cpsc-cribs",
+    "oac-5180-2-12-20"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "childcare-who-is-regulated",
+   "title": "Who is regulated and by whom",
+   "plain": "Child care is licensed by the states. The federal government adds a floor of health, safety, background check and inspection rules that every state must apply to licensed providers and to anyone paid with Child Care and Development Fund (CCDF) money. In Ohio the Department of Children and Youth (DCY) licenses centers and family child care homes. Ohio sorts programs by where care happens and how many children are there at one time. The size limits for homes went up on September 30, 2025.",
+   "how": [
+    "Count the most children you will ever have at one time, including your own children under six who are on site.",
+    "Match that count to the Ohio type: center (7 or more, not your home), Type A home (8 to 14), Type B home (1 to 7).",
+    "Use Chapter 5180:2-12 if you are a center and Chapter 5180:2-13 if you are a home.",
+    "If you take children paid through publicly funded child care, expect the federal CCDF rules on top of Ohio's.",
+    "Keep the rule chapter's table of contents bookmarked; DCY reviews its rules every five years and sends transmittal letters when they change."
+   ],
+   "qa": [
+    {
+     "q": "Do my own kids count toward my home's limit?",
+     "a": "yes",
+     "detail": "In both Type A and Type B homes, children under six who are related to the provider and on the premises count. Related children 6 to 15 count only when their care is paid for.",
+     "citation": "R.C. 5104.01; OAC 5180:2-13-18",
+     "source_ids": [
+      "orc-5104-01",
+      "oac-5180-2-13-18"
+     ]
+    },
+    {
+     "q": "Can a Type B home in Ohio still only take six children?",
+     "a": "no",
+     "detail": "H.B. 96 raised the Type B maximum from 6 to 7 children at one time, with no more than 3 under age two. Type A went from 7-12 to 8-14.",
+     "citation": "R.C. 5104.01 (as amended by H.B. 96, effective September 30, 2025)",
+     "source_ids": [
+      "orc-5104-01",
+      "lsc-hb96"
+     ]
+    },
+    {
+     "q": "Did the 2026 federal rule change the health and safety rules?",
+     "a": "no",
+     "detail": "The May 2026 'Restoring Flexibility' rule (effective July 13, 2026) undid the 2024 rule's 7% family copay cap and its mandates for enrollment-based and prospective payment. It did not describe changes to background check, inspection or training rules.",
+     "citation": "91 FR 25796; 45 CFR 98.45",
+     "source_ids": [
+      "fr-2026-09382"
+     ]
+    },
+    {
+     "q": "Does a program run by a church need a license in Ohio?",
+     "a": "depends",
+     "detail": "Ohio's definition of a center leaves out some care by an organized religious body, but only when a parent is on the premises, care is no more than 30 days a year, and only preschool and school-age children are served.",
+     "citation": "R.C. 5104.01",
+     "source_ids": [
+      "orc-5104-01"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-5104-01",
+    "oac-ch-5180-2-12",
+    "oac-ch-5180-2-13",
+    "fr-2026-09382",
+    "lsc-hb96"
+   ]
+  },
+  {
+   "id": "childcare-ratios",
+   "title": "Ratios, group size and supervision",
+   "plain": "A ratio is how many children one staff member may watch. Group size is the most children allowed in one group. Ohio center ratios run from 1 staff to 5 young infants up to 1 to 20 for older school-agers. Ratios apply at all times, even during naps, meals and outdoor play; group-size limits relax during those times. No child may be left unsupervised, and staff must be close enough to respond.",
+   "how": [
+    "Post Appendix A in a spot parents and staff can see.",
+    "Plan each room's schedule so ratio holds at drop-off, lunch breaks and closing, the times centers most often fall short.",
+    "When you combine ages, staff to the youngest child in the group.",
+    "At nap time, centers may double the ratio for up to two hours only when every child is on a cot or mat, no infants are in the group, and the building still meets ratio.",
+    "Keep a working phone on site with a backup way to call for help.",
+    "Homes: never go over your licensed capacity, including on field trips."
+   ],
+   "qa": [
+    {
+     "q": "What is Ohio's ratio for infants under 12 months in a center?",
+     "a": "depends",
+     "detail": "1 staff to 5 infants, or 2 staff to 12 in the same room, with a maximum group of 12. Older infants (12 to 18 months) are 1:6.",
+     "citation": "OAC 5180:2-12-18, Appendix A",
+     "source_ids": [
+      "oac-5180-2-12-18-appa"
+     ]
+    },
+    {
+     "q": "What about 3- and 4-year-olds?",
+     "a": "depends",
+     "detail": "Young preschoolers (3 to under 4) are 1:12 with a group of 24. Older preschoolers (4 and not in kindergarten) are 1:14 with a group of 28.",
+     "citation": "OAC 5180:2-12-18, Appendix A",
+     "source_ids": [
+      "oac-5180-2-12-18-appa"
+     ]
+    },
+    {
+     "q": "If one toddler joins the preschool room, does the whole room go to the toddler ratio?",
+     "a": "yes",
+     "detail": "When age groups are combined, the youngest child sets the ratio. A narrow exception lets one child 2 1/2 or older join the next older group at that group's ratio.",
+     "citation": "OAC 5180:2-12-18",
+     "source_ids": [
+      "oac-5180-2-12-18"
+     ]
+    },
+    {
+     "q": "Can school-age kids use the restroom without a staff member?",
+     "a": "yes",
+     "detail": "Under set conditions, alone or in groups of up to six. Staff must check on K-3 children at least every five minutes and grade 4 and up at least every ten minutes.",
+     "citation": "OAC 5180:2-12-19",
+     "source_ids": [
+      "oac-5180-2-12-19"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5180-2-12-18",
+    "oac-5180-2-12-18-appa",
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-20",
+    "oac-5180-2-13-18"
+   ]
+  },
+  {
+   "id": "childcare-staff-checks-training",
+   "title": "Staff background checks and training",
+   "plain": "Every owner, staff member, substitute and adult who lives in a family child care home needs a fingerprint background check before starting and again every five years. The federal check covers FBI fingerprints, the national sex offender registry, and state criminal, sex offender and child abuse registries in every state the person lived in for five years. Ohio runs it through the Ohio Professional Registry and BCI. Staff also need first aid, CPR and child abuse training soon after hire, plus six hours of professional development each year.",
+   "how": [
+    "Before an offer, tell the applicant the background check fee if you will pass it on; Ohio lets you charge no more than you pay.",
+    "Have the person create an OPR profile, get electronic fingerprints sent to DCY, and submit the OPR request. Finish every step within 45 days or the process ends.",
+    "Do not let the person work near children until DCY gives preliminary approval; until the final DCY 01176 is on file, keep them supervised by someone who has one.",
+    "Put each person's five-year renewal date on the calendar.",
+    "Schedule first aid and CPR (with an in-person part) within 90 days of hire and child abuse training within 60 days.",
+    "Track six clock hours of professional development per person per fiscal year (July 1 to June 30)."
+   ],
+   "qa": [
+    {
+     "q": "Can a new hire start working while the FBI results are pending?",
+     "a": "depends",
+     "detail": "Federal rules let a state allow work after either the FBI or the state check clears, with constant supervision. Ohio's center rule says the person may not be near children until DCY gives preliminary approval.",
+     "citation": "45 CFR 98.43; OAC 5180:2-12-09",
+     "source_ids": [
+      "ecfr-98-43",
+      "oac-5180-2-12-09"
+     ]
+    },
+    {
+     "q": "Do volunteers need background checks?",
+     "a": "depends",
+     "detail": "In Ohio centers, volunteers and visitors who are not counted in ratio and are never alone with children are exempt. Anyone counted in ratio or left alone with children needs a check.",
+     "citation": "OAC 5180:2-12-09",
+     "source_ids": [
+      "oac-5180-2-12-09"
+     ]
+    },
+    {
+     "q": "If a staff member was cleared at another Ohio program last year, must they be fingerprinted again?",
+     "a": "no",
+     "detail": "If there is a current DCY determination from the past five years and the person worked or lived in a qualifying licensed program within 180 days, only an OPR request is needed.",
+     "citation": "OAC 5180:2-12-09; 45 CFR 98.43",
+     "source_ids": [
+      "oac-5180-2-12-09",
+      "ecfr-98-43"
+     ]
+    },
+    {
+     "q": "Does online-only CPR count?",
+     "a": "no",
+     "detail": "Audiovisual or electronic-only CPR does not count unless it has an in-person part.",
+     "citation": "OAC 5180:2-12-10",
+     "source_ids": [
+      "oac-5180-2-12-10"
+     ]
+    },
+    {
+     "q": "Can the state charge whatever it wants for background checks?",
+     "a": "no",
+     "detail": "Federal rules limit state fees to the actual cost of processing the checks.",
+     "citation": "45 CFR 98.43",
+     "source_ids": [
+      "ecfr-98-43"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-98-43",
+    "ecfr-98-44",
+    "orc-5104-013",
+    "oac-5180-2-12-09",
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "id": "childcare-health",
+   "title": "Medication, illness and injuries",
+   "plain": "You may give a child medicine, including over-the-counter products and lotions, only with written parent permission that lasts no more than 12 months. Prescription and some other products also need instructions from a doctor, dentist, PA or APRN unless the pharmacy label covers it. The first dose must be given at home, except emergency medicine. Every dose is written down right away. Sick children are separated and sent home, and every injury needing first aid, any bump to the head, or any unusual incident gets a written report to the parent the same day.",
+   "how": [
+    "Use a permission form (DCY 01236 is optional) that names the medicine, dose, times and end date.",
+    "Store medicine as soon as it arrives, in its original labeled container, out of children's reach.",
+    "Log each dose on its own record: child, medicine, dose, date, time, staff signature.",
+    "Post the DCY 08087 Communicable Disease Chart and follow it.",
+    "Fill out a DCY 01299 incident report the same day and give the parent a copy at pickup.",
+    "Report serious incidents (a death, an injury or illness needing professional medical care, an unusual incident that threatens safety) in the Ohio licensing system by the next business day."
+   ],
+   "qa": [
+    {
+     "q": "Can I give the first dose of a new antibiotic at the center?",
+     "a": "no",
+     "detail": "The child must have had a first dose at home to rule out a reaction. Emergency medications are the exception.",
+     "citation": "OAC 5180:2-12-25",
+     "source_ids": [
+      "oac-5180-2-12-25"
+     ]
+    },
+    {
+     "q": "Do I need permission for sunscreen?",
+     "a": "yes",
+     "detail": "Topical products and lotions need written parent permission. They do not have to be logged each time. Lip balm, and hand sanitizer for children over 24 months, need no permission.",
+     "citation": "OAC 5180:2-12-25",
+     "source_ids": [
+      "oac-5180-2-12-25"
+     ]
+    },
+    {
+     "q": "A child bumped their head but seems fine. Do I still write a report?",
+     "a": "yes",
+     "detail": "Any head bump or blow gets a DCY 01299 the same day, with a copy to the parent that day. Keep copies at least one year.",
+     "citation": "OAC 5180:2-12-16",
+     "source_ids": [
+      "oac-5180-2-12-16"
+     ]
+    },
+    {
+     "q": "Do I tell other parents when a child has a contagious disease?",
+     "a": "yes",
+     "detail": "Notify parents of children exposed to a listed disease by the end of the next business day, and report reportable diseases to the local health department by the end of the next business day.",
+     "citation": "OAC 5180:2-12-16",
+     "source_ids": [
+      "oac-5180-2-12-16"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5180-2-12-25",
+    "oac-5180-2-12-16",
+    "oac-5180-2-12-15",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "id": "childcare-safe-sleep",
+   "title": "Safe sleep and cribs",
+   "plain": "Safe sleep is one of the federal training topics every state must require. In Ohio, babies under 12 months sleep on their backs, alone, in their own labeled crib, with no blankets, bumpers or soft items. They may not sleep in swings, car seats or bassinets unless a physician documents a medical need. Cribs must meet federal CPSC standards; child care programs had to meet them by December 28, 2012.",
+   "how": [
+    "Check each crib's manufacture date label. Cribs made on or after June 28, 2011 are presumed to meet the CPSC standard; older ones need a Children's Product Certificate or lab test report on file.",
+    "Space cribs at least two feet apart or use a see-through, unbreakable divider taller than a standing infant.",
+    "Use one-piece sleepers or wearable blankets instead of loose blankets for babies under 12 months.",
+    "Swaddle only babies who cannot roll over yet.",
+    "Keep a physician-signed sleep position waiver (DCY 01235) on file if a baby must sleep other than on the back; it lasts one year.",
+    "Move a child out of a crib when they can climb out, reach 35 inches tall, or (12 months or older) a parent gives written permission for a cot or mat."
+   ],
+   "qa": [
+    {
+     "q": "Can a baby nap in a car seat if they fell asleep on the ride?",
+     "a": "no",
+     "detail": "Infants sleep in cribs, not car seats, swings or bassinets, unless a physician documents a medical need.",
+     "citation": "OAC 5180:2-12-20",
+     "source_ids": [
+      "oac-5180-2-12-20"
+     ]
+    },
+    {
+     "q": "Is a store receipt proof my crib is compliant?",
+     "a": "no",
+     "detail": "CPSC says receipts alone do not show compliance. Use the manufacture date label, a Children's Product Certificate or a test report.",
+     "citation": "16 CFR 1219, 1220 (CPSC guidance)",
+     "source_ids": [
+      "cpsc-cribs"
+     ]
+    },
+    {
+     "q": "Can a parent ask me to put their baby to sleep on the tummy?",
+     "a": "depends",
+     "detail": "Only with a physician-signed waiver on the DCY 01235, valid for one year.",
+     "citation": "OAC 5180:2-12-20",
+     "source_ids": [
+      "oac-5180-2-12-20"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5180-2-12-20",
+    "cpsc-cribs",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "id": "childcare-emergency",
+   "title": "Emergency plans and drills",
+   "plain": "Every Ohio center needs a written emergency preparedness and response plan (renamed from the disaster plan on July 1, 2026). It covers medical emergencies, weather, lockdown, evacuation, disease outbreaks and loss of utilities, and must now include how to help children with special needs or health conditions and a safe relocation site. Staff are trained on it every year. Drills follow a fixed calendar and each one is written down.",
+   "how": [
+    "Write the plan using the template below; name a relocation site and how families will be told.",
+    "Post emergency numbers (police, fire, hospital, poison control, local health department) in every room children use.",
+    "Post the weather and fire alert plan with an evacuation diagram.",
+    "Run fire drills monthly at different times of day, weather drills monthly March through September, and lockdown drills quarterly.",
+    "Keep the drill log and annual training records on site.",
+    "Keep a current copy of each child's enrollment form where you can grab it in an emergency."
+   ],
+   "qa": [
+    {
+     "q": "Do I need tornado drills in December?",
+     "a": "no",
+     "detail": "Weather drills are monthly from March through September. Fire drills are monthly all year.",
+     "citation": "OAC 5180:2-12-16",
+     "source_ids": [
+      "oac-5180-2-12-16"
+     ]
+    },
+    {
+     "q": "Is the plan only on paper, or do staff need training?",
+     "a": "yes",
+     "detail": "Staff must be trained on the plan every year, and training records are kept on site.",
+     "citation": "OAC 5180:2-12-16",
+     "source_ids": [
+      "oac-5180-2-12-16"
+     ]
+    },
+    {
+     "q": "Is emergency planning a federal requirement too?",
+     "a": "yes",
+     "detail": "Emergency preparedness and response planning is one of the health and safety topics every state must require.",
+     "citation": "45 CFR 98.41(a)(1)",
+     "source_ids": [
+      "ecfr-98-41"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5180-2-12-16",
+    "dcy-tl-48",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "id": "childcare-abuse-guidance",
+   "title": "Child abuse reporting and discipline",
+   "plain": "Child care center administrators and employees are mandated reporters in Ohio. If you know of or suspect abuse or neglect, report it right away to the county children services agency or police; an internal report to your boss does not replace it. Good-faith reports are protected from lawsuits and charges. Failing to report is a misdemeanor. Ohio's rules also list discipline methods that may never be used, require a written plan signed by the parent for behavior management, and require reporting behavior-related expulsions to DCY.",
+   "how": [
+    "Post the county children services agency number by every phone.",
+    "Train every staff member within 60 days of hire on recognizing and preventing abuse and neglect.",
+    "Tell staff in writing that they report directly and right away; no one needs a supervisor's permission.",
+    "File the serious incident report in the licensing system by the next business day when an incident is also a safety threat; the abuse report to children services is separate.",
+    "Write behavior plans with the parent and get their signature.",
+    "Report any expulsion for behavior in the Ohio licensing system."
+   ],
+   "qa": [
+    {
+     "q": "Can my director tell me to wait until they look into it?",
+     "a": "no",
+     "detail": "The duty is to report immediately to children services or police. The center rule says anyone with reasonable cause to suspect abuse or neglect must report immediately.",
+     "citation": "R.C. 2151.421; OAC 5180:2-12-19",
+     "source_ids": [
+      "orc-2151-421",
+      "oac-5180-2-12-19"
+     ]
+    },
+    {
+     "q": "Can I be sued if my report turns out to be wrong?",
+     "a": "no",
+     "detail": "A good-faith report is immune from civil and criminal liability. A report shown not to be in good faith can lead to paying the other side's attorney fees.",
+     "citation": "R.C. 2151.421",
+     "source_ids": [
+      "orc-2151-421"
+     ]
+    },
+    {
+     "q": "What is the penalty for not reporting?",
+     "a": "depends",
+     "detail": "Generally a fourth-degree misdemeanor; a first-degree misdemeanor if the child suffers or is threatened with the harm while in the person's care or supervision. The person can also owe damages to the child.",
+     "citation": "R.C. 2151.99(C); R.C. 2151.421",
+     "source_ids": [
+      "orc-2151-99",
+      "orc-2151-421"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2151-421",
+    "orc-2151-99",
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "id": "childcare-ada",
+   "title": "Children with disabilities (ADA)",
+   "plain": "Almost every private child care program, including small home-based ones, must follow Title III of the Americans with Disabilities Act. Programs actually run by religious organizations are exempt. You must look at each child as an individual, make reasonable changes to include them, and cannot charge the family extra for what the ADA requires. Federal tax breaks help small programs pay for access changes.",
+   "how": [
+    "Meet with the parents (and the child's doctor or therapists if the parents agree) before deciding you cannot serve a child.",
+    "Write down the specific accommodations you will make and who does them.",
+    "Follow written doctor and parent instructions for simple care such as blood sugar checks or giving parent-supplied epinephrine.",
+    "Do not add a fee for required accommodations.",
+    "If behavior is a concern, try reasonable steps with the parents first and document them.",
+    "Ask your tax preparer about the Section 44 credit and Section 190 deduction for access costs."
+   ],
+   "qa": [
+    {
+     "q": "Can I turn away a child with diabetes because we don't do medical care?",
+     "a": "no",
+     "detail": "Children with diabetes or severe allergies generally cannot be excluded. Follow written parent and physician directions for simple care.",
+     "citation": "ADA Title III (DOJ child care Q&A)",
+     "source_ids": [
+      "ada-childcare"
+     ]
+    },
+    {
+     "q": "Can I charge more to diaper a 4-year-old with a disability?",
+     "a": "no",
+     "detail": "You cannot charge extra for services the ADA requires. If you diaper younger children, you generally must diaper older children with disabilities.",
+     "citation": "ADA Title III (DOJ child care Q&A)",
+     "source_ids": [
+      "ada-childcare"
+     ]
+    },
+    {
+     "q": "Is there a tax credit for making my program accessible?",
+     "a": "yes",
+     "detail": "The Section 44 credit covers 50% of eligible access costs up to a $5,000 credit for businesses with $1,000,000 or less in revenue or 30 or fewer full-time staff. The Section 190 deduction allows up to $15,000 a year for barrier removal.",
+     "citation": "26 U.S.C. 44 and 190 (DOJ child care Q&A)",
+     "source_ids": [
+      "ada-childcare"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ada-childcare"
+   ]
+  },
+  {
+   "id": "childcare-parents",
+   "title": "For parents choosing care",
+   "plain": "Licensed programs must meet ratio, background check, safe sleep and reporting rules, and states must inspect licensed programs at least once a year without warning. Knowing a few of the rules lets you ask good questions on a tour. You can also ask to see the posted ratio chart, the emergency plan and how pickups are handled.",
+   "how": [
+    "Ask how many staff will be in your child's room at drop-off, lunch and closing, and compare it to the posted chart.",
+    "Ask whether every adult (including adults who live in a home program) has a current fingerprint background check.",
+    "For a baby, look at the cribs: back to sleep, nothing in the crib, cribs two feet apart.",
+    "Ask how you will learn about an injury; Ohio programs give you a written report the same day.",
+    "Ask who can pick up your child and how they check ID.",
+    "Ask how they include children with disabilities or allergies."
+   ],
+   "qa": [
+    {
+     "q": "Are licensed programs inspected every year?",
+     "a": "yes",
+     "detail": "Federal rules require states to do at least one unannounced inspection a year of licensed providers, plus a pre-licensing inspection.",
+     "citation": "45 CFR 98.42",
+     "source_ids": [
+      "ecfr-98-42"
+     ]
+    },
+    {
+     "q": "Will I be told if my child gets hurt?",
+     "a": "yes",
+     "detail": "In Ohio centers, injuries needing first aid, head bumps and unusual incidents get a written report given to the parent or pickup person the same day.",
+     "citation": "OAC 5180:2-12-16",
+     "source_ids": [
+      "oac-5180-2-12-16"
+     ]
+    },
+    {
+     "q": "Can the center release my child to anyone who says they know me?",
+     "a": "no",
+     "detail": "Children may be released only to a parent or a person the parent approved ahead of time.",
+     "citation": "OAC 5180:2-12-19",
+     "source_ids": [
+      "oac-5180-2-12-19"
+     ]
+    },
+    {
+     "q": "Will they give my child medicine I send in a plastic bag?",
+     "a": "no",
+     "detail": "Medicine must be in its original container with the child's name, with your written permission.",
+     "citation": "OAC 5180:2-12-25",
+     "source_ids": [
+      "oac-5180-2-12-25"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-98-42",
+    "oac-5180-2-12-16",
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-25"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "childcare-emergency-plan",
+   "required": "required",
+   "who": "Every licensed Ohio child care center (family homes have a parallel rule in Chapter 5180:2-13)",
+   "citation": "OAC 5180:2-12-16; 45 CFR 98.41(a)(1)",
+   "must_include": [
+    "Medical emergencies",
+    "Weather emergencies",
+    "Lockdown",
+    "Evacuation, with a posted diagram and a designated safe relocation site",
+    "Disease outbreaks",
+    "Loss of utilities",
+    "How staff will help children with special needs or health conditions",
+    "Posted emergency phone numbers",
+    "Annual staff training",
+    "Drill schedule and drill records"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-16",
+    "dcy-tl-48",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "template": "childcare-medication",
+   "required": "required",
+   "who": "Any licensed center that gives medicine, medical foods or topical products",
+   "citation": "OAC 5180:2-12-25",
+   "must_include": [
+    "Written parent permission, valid up to 12 months",
+    "Health-provider instructions when the rule requires them",
+    "First dose given at home except emergency medicine",
+    "Storage in original labeled container, out of reach",
+    "A record of each dose: child, medicine, dose, date, time, staff signature",
+    "Rules for school-age children carrying emergency medicine",
+    "Disposal of expired or unneeded medicine"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-25"
+   ]
+  },
+  {
+   "template": "childcare-incident-reporting",
+   "required": "required",
+   "who": "Every licensed Ohio center",
+   "citation": "OAC 5180:2-12-16",
+   "must_include": [
+    "Same-day DCY 01299 incident/injury report",
+    "Same-day copy to the parent",
+    "Serious incident report in the licensing system by the next business day",
+    "Isolating and sending home ill children",
+    "Communicable disease chart and health department reporting",
+    "Keeping reports at least one year"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "template": "childcare-abuse-reporting",
+   "required": "required",
+   "who": "Center administrators and employees (mandated reporters); expected of every provider",
+   "citation": "R.C. 2151.421; OAC 5180:2-12-19",
+   "must_include": [
+    "Immediate report to children services or law enforcement",
+    "No internal approval needed to report",
+    "Staff training within 60 days of hire",
+    "Separate licensing serious-incident report when needed",
+    "Prohibited discipline techniques"
+   ],
+   "source_ids": [
+    "orc-2151-421",
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "template": "childcare-safe-sleep",
+   "required": "required",
+   "who": "Any program caring for infants",
+   "citation": "OAC 5180:2-12-20; 16 CFR 1219, 1220",
+   "must_include": [
+    "Back to sleep for infants under 12 months unless a physician waiver is on file",
+    "Crib only, one per infant, labeled",
+    "Nothing in the crib; no blankets under 12 months",
+    "Crib spacing or dividers",
+    "CPSC-compliant cribs with proof on file for older cribs",
+    "When a child moves to a cot or mat"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-20",
+    "cpsc-cribs"
+   ]
+  },
+  {
+   "template": "childcare-staff-records",
+   "required": "required",
+   "who": "Every licensed provider and anyone receiving CCDF funds",
+   "citation": "R.C. 5104.013; OAC 5180:2-12-09; OAC 5180:2-12-10; 45 CFR 98.43; 45 CFR 98.44",
+   "must_include": [
+    "Fingerprint background check before the first day",
+    "Renewal every five years",
+    "Supervision until final eligibility is on file",
+    "First aid and CPR within 90 days; child abuse training within 60 days",
+    "Six clock hours of professional development each fiscal year",
+    "Copies of training records to staff within five business days of a request or separation"
+   ],
+   "source_ids": [
+    "orc-5104-013",
+    "oac-5180-2-12-09",
+    "oac-5180-2-12-10",
+    "ecfr-98-43",
+    "ecfr-98-44"
+   ]
+  },
+  {
+   "template": "childcare-release",
+   "required": "required",
+   "who": "Every licensed center",
+   "citation": "OAC 5180:2-12-19; OAC 5180:2-12-15",
+   "must_include": [
+    "Release only to a parent or a person the parent approved in advance",
+    "Enrollment form on file by the first day and reviewed yearly",
+    "How staff verify identity",
+    "What to do when an unapproved or impaired adult arrives"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-15"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Fingerprint background check for a new owner, staff member or substitute",
+   "when": "Before the person's first day; every step completed within 45 days or the request ends",
+   "citation": "OAC 5180:2-12-09",
+   "source_ids": [
+    "oac-5180-2-12-09"
+   ]
+  },
+  {
+   "what": "Repeat background check",
+   "when": "Every five years from the most recent BCI check",
+   "citation": "R.C. 5104.013; OAC 5180:2-12-09; 45 CFR 98.43",
+   "source_ids": [
+    "orc-5104-013",
+    "oac-5180-2-12-09",
+    "ecfr-98-43"
+   ]
+  },
+  {
+   "what": "Child abuse and neglect recognition training",
+   "when": "Within 60 days of hire",
+   "citation": "OAC 5180:2-12-10",
+   "source_ids": [
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "what": "First aid and CPR training",
+   "when": "Within 90 days of hire, then kept current",
+   "citation": "OAC 5180:2-12-10",
+   "source_ids": [
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "what": "Professional development",
+   "when": "Six clock hours per person each fiscal year (July 1 to June 30)",
+   "citation": "OAC 5180:2-12-10",
+   "source_ids": [
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "what": "Fire drill",
+   "when": "Monthly, at different times of day",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Tornado and weather drill",
+   "when": "Monthly, March through September",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Lockdown or emergency drill",
+   "when": "Once each quarter",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Emergency plan staff training",
+   "when": "Every year",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Incident or injury report to parent",
+   "when": "Same day as the incident",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Serious incident report to DCY",
+   "when": "By the next business day, in the Ohio statewide licensing system",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Reportable disease report to the local health department and exposure notice to parents",
+   "when": "By the end of the next business day",
+   "citation": "OAC 5180:2-12-16",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "what": "Suspected child abuse or neglect report",
+   "when": "Immediately",
+   "citation": "R.C. 2151.421",
+   "source_ids": [
+    "orc-2151-421"
+   ]
+  },
+  {
+   "what": "Child enrollment form",
+   "when": "On file by the first day, reviewed by the parent at least yearly",
+   "citation": "OAC 5180:2-12-15",
+   "source_ids": [
+    "oac-5180-2-12-15"
+   ]
+  },
+  {
+   "what": "Child immunization record",
+   "when": "Within 30 days of first attendance; updated at least every 13 months (not needed for kindergarten and up)",
+   "citation": "OAC 5180:2-12-15",
+   "source_ids": [
+    "oac-5180-2-12-15"
+   ]
+  },
+  {
+   "what": "Medication permission renewal",
+   "when": "At the end date the parent gives, no later than 12 months after signing",
+   "citation": "OAC 5180:2-12-25",
+   "source_ids": [
+    "oac-5180-2-12-25"
+   ]
+  },
+  {
+   "what": "Infant sleep position waiver renewal",
+   "when": "Every year",
+   "citation": "OAC 5180:2-12-20",
+   "source_ids": [
+    "oac-5180-2-12-20"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Letting a new hire work before clearance",
+   "detail": "In Ohio a new person may not do assigned duties, be near children or have access to them until DCY gives preliminary approval, and must be supervised until the final DCY 01176 is on file. Keep a hire checklist and do not put the person on the schedule until approval shows in OPR.",
+   "source_ids": [
+    "oac-5180-2-12-09"
+   ]
+  },
+  {
+   "title": "Falling out of ratio when rooms combine",
+   "detail": "At opening, closing and lunch breaks, rooms are often merged. The youngest child sets the ratio, so one toddler in a preschool room changes the count. Write a combining plan for each time of day.",
+   "source_ids": [
+    "oac-5180-2-12-18"
+   ]
+  },
+  {
+   "title": "Soft items or the wrong sleep spot for infants",
+   "detail": "Blankets for babies under 12 months, bumper pads, stacked cribs, or a baby left asleep in a car seat or swing are all against the Ohio rule. Do a crib check at the start of every nap.",
+   "source_ids": [
+    "oac-5180-2-12-20"
+   ]
+  },
+  {
+   "title": "Giving medicine without the paperwork",
+   "detail": "Common gaps: no first dose at home, permission past 12 months, medicine not in its original labeled container, or a dose given but not logged right away.",
+   "source_ids": [
+    "oac-5180-2-12-25"
+   ]
+  },
+  {
+   "title": "Missing the same-day injury report",
+   "detail": "Head bumps that look minor still need a DCY 01299 and a copy to the parent the same day. Keep the forms in every room.",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  },
+  {
+   "title": "Gaps in the drill log",
+   "detail": "Monthly fire drills, March to September weather drills and quarterly lockdown drills must each be written down. A missed month is easy to spot on inspection. Put the drills on the calendar for the year in January.",
+   "source_ids": [
+    "oac-5180-2-12-16"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Home-based providers are disappearing",
+   "who": "Family child care homes and the families, often rural or working odd hours, who rely on them",
+   "problem": "Licensed small family child care homes nationwide fell from 190,206 in 2005 to 99,614 in 2017, a 48% drop, while center capacity grew. The Federal Reserve Bank of Minneapolis reported in December 2026 that home providers average about $26,000 a year, that a 2025 Minnesota survey of former providers found many quit out of frustration with the regulatory process, and that licensing caps on enrollment limit how much a home can earn. It also notes states with fewer rules have seen declines, so rules are not the only cause.",
+   "reform_ideas": [
+    {
+     "idea": "Raise the number of children a licensed home may serve",
+     "example": "Ohio H.B. 96 (2025) raised Type B homes from 6 to 7 children and Type A homes from 7-12 to 8-14, effective September 30, 2025.",
+     "source_ids": [
+      "lsc-hb96",
+      "orc-5104-01"
+     ]
+    },
+    {
+     "idea": "Stop requiring quality-rating participation to take part in state funding programs",
+     "example": "Ohio H.B. 96 bars requiring Type A and licensed Type B homes to be Step Up To Quality rated to join the Child Care Choice Voucher Program, and bars requiring SUTQ for the Child Care Cred Program.",
+     "source_ids": [
+      "lsc-hb96"
+     ]
+    },
+    {
+     "idea": "Pay home providers the same rate structure as each other and on enrollment, not attendance",
+     "example": "Ohio H.B. 96 aligns Type A payment rates with Type B through June 30, 2027 and moves publicly funded child care to prospective, enrollment-based payment starting July 5, 2026. The 2026 federal rule made enrollment-based payment optional for states rather than required.",
+     "source_ids": [
+      "lsc-hb96",
+      "fr-2026-09382"
+     ]
+    }
+   ],
+   "source_ids": [
+    "acf-fcc-decline",
+    "mplsfed-2026",
+    "lsc-hb96"
+   ]
+  },
+  {
+   "title": "Ratios set the price of care",
+   "who": "Center owners, staff and parents paying tuition",
+   "problem": "Staff is the biggest cost in child care, and ratios fix how many staff a room needs. Ohio's center ratios are 1:5 for young infants, 1:7 for young toddlers and 1:12 for 3-year-olds. Ratios vary state to state; the First Five Years Fund compiles each state's center ratios from the 2025-2027 CCDF State Plans so people can compare.",
+   "reform_ideas": [
+    {
+     "idea": "Adjust ratios for older toddlers and preschoolers, or let 16- and 17-year-olds count for school-age care",
+     "example": "Iowa HF 2198 (signed June 2022) moved 2-year-olds from 1:6 to 1:7 and 3-year-olds from 1:8 to 1:10, and let 16- and 17-year-olds care for school-age children without extra supervision.",
+     "source_ids": [
+      "ipr-iowa-hf2198"
+     ]
+    },
+    {
+     "idea": "Compare Ohio's ratios with other states before asking DCY or lawmakers for a change in either direction",
+     "example": "First Five Years Fund's state-by-state ratio chart, built from each state's 2025-2027 CCDF State Plan.",
+     "source_ids": [
+      "ffyf-ratios"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5180-2-12-18-appa",
+    "ffyf-ratios"
+   ]
+  },
+  {
+   "title": "New hires wait for background checks",
+   "who": "Centers and homes trying to fill open positions; job seekers",
+   "problem": "Federal rules give states up to 45 days to finish a check. Ohio's center rule does not let a new hire be near children until DCY gives preliminary approval, the applicant must finish every step within 45 days or start over, and Ohio lets programs pass the BCI fee to the applicant. Until the final result is on file, the new person needs another cleared staff member with them, which costs a second paycheck.",
+   "reform_ideas": [
+    {
+     "idea": "Let new hires start under supervision once the first part of the check clears",
+     "example": "45 CFR 98.43 already lets states allow provisional work after a qualifying FBI or in-state result, with constant supervision until the rest is done.",
+     "source_ids": [
+      "ecfr-98-43",
+      "oac-5180-2-12-09"
+     ]
+    },
+    {
+     "idea": "Make clearances move with the worker",
+     "example": "Federal rules and Ohio's rule skip a new fingerprint check when a person was cleared in the state within five years and has not been out of child care for more than 180 days. People can ask DCY to widen this and to cover related programs.",
+     "source_ids": [
+      "ecfr-98-43",
+      "oac-5180-2-12-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-98-43",
+    "oac-5180-2-12-09",
+    "orc-5104-013"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "Ohio's licensing rules (OAC Chapters 5180:2-12 and 5180:2-13) are written by the Ohio Department of Children and Youth under Revised Code Chapter 5104, and DCY reviews each rule at least every five years. The federal floor (45 CFR part 98) is written by HHS's Administration for Children and Families under the Child Care and Development Block Grant Act. Federal ACF rule dockets are on regulations.gov (the 2026 CCDF rule was docket ACF-2026-0001). Ohio's proposed rule changes and public hearing notices are posted in the Register of Ohio (registerofohio.state.oh.us), and DCY sends transmittal letters when rules change.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": null,
+  "lawmakers": "In Ohio, the General Assembly writes the child care licensing law (Revised Code Chapter 5104) and sets home capacity and payment rules in the state budget, as it did in H.B. 96 in 2025; the legislature's Joint Committee on Agency Rule Review (JCARR) reviews DCY's proposed rules. In Congress, the committees that handle education and labor (the Senate HELP Committee and the House Education and Workforce Committee) oversee the Child Care and Development Block Grant, and appropriations committees set its funding.",
+  "source_ids": [
+   "dcy-tl-48",
+   "fr-2026-09382",
+   "lsc-hb96",
+   "orc-5104-01"
+  ]
+ },
+ "templates": [
+  {
+   "id": "childcare-emergency-plan",
+   "name": "Emergency preparedness and response plan, with drill log",
+   "icon": "shield",
+   "summary": "Tells every staff member what to do in a fire, storm, lockdown, medical emergency, outbreak or power or water loss, and keeps the drill record inspectors ask for.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This plan explains how {business} at {address} keeps children and staff safe in an emergency. It applies to every staff member, substitute and volunteer, during all hours of care and on field trips. {owner} ({owner_title}) owns this plan. It takes effect {effective} and will be reviewed by {review_date} and after any real emergency."
+      }
+     ]
+    },
+    {
+     "h": "Posted information",
+     "blocks": [
+      {
+       "ul": [
+        "Emergency numbers in every room children use: 911, the nearest hospital, Poison Control, the local health department, and {business}'s main line {phone}.",
+        "The fire and weather alert plan with an evacuation diagram showing two ways out of each room.",
+        "The name and address of our relocation site (written below)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Roles",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Decides to evacuate, shelter or lock down; calls 911; contacts families; reports serious incidents to {regulator} by the next business day."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps this plan current, schedules drills, keeps the drill log and training records."
+        ],
+        [
+         "Each lead teacher or caregiver",
+         "Takes the attendance sheet and emergency contact copies, counts children before leaving, at the safe spot and on return."
+        ],
+        [
+         "Assigned helper",
+         "Brings the first-aid kit, emergency medicines and any child's health care plan supplies."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: fire or evacuation",
+     "blocks": [
+      {
+       "ol": [
+        "Sound the alarm and call 911.",
+        "Each caregiver takes the attendance sheet and leaves by the nearest safe exit with their group. Infants go in evacuation cribs or carriers.",
+        "Close doors behind you. Do not stop for belongings.",
+        "Go to the outdoor meeting spot: ______. Count children against attendance and report the count to {owner}.",
+        "If the building cannot be re-entered, walk or drive to the relocation site: ______.",
+        "{owner} notifies families by phone or text and tells them where to pick up."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: tornado or severe weather",
+     "blocks": [
+      {
+       "ol": [
+        "When a warning is issued, move all children to the shelter area: ______ (lowest floor, interior room, away from windows).",
+        "Take attendance and emergency medicines.",
+        "Children sit low and cover their heads. Infants stay with an adult.",
+        "Stay until the warning ends. Count children again before returning."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: lockdown",
+     "blocks": [
+      {
+       "ol": [
+        "Any staff member who sees a threat calls 911 and announces lockdown by: ______.",
+        "Lock doors, turn off lights, move children away from doors and windows, keep them quiet.",
+        "Do not open the door until police or {owner} gives the all-clear in person.",
+        "Take attendance once safe."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: medical emergency, outbreak and utility loss",
+     "blocks": [
+      {
+       "ul": [
+        "Medical: give first aid or CPR, call 911, call the parent, send a copy of the child's enrollment form with any responder. Complete an incident report the same day.",
+        "Outbreak: follow the posted communicable disease chart, isolate sick children, notify exposed families and the local health department by the end of the next business day.",
+        "Utility loss (heat, water, power): if the space cannot stay safe and sanitary, call families for early pickup and move to the relocation site if needed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Children with special needs or health conditions",
+     "blocks": [
+      {
+       "p": "For each child with a disability or health condition, the lead caregiver lists how that child will be moved and what supplies go with them (for example medicines, a wheelchair, an inhaler). This list is kept with the attendance sheet."
+      },
+      {
+       "table": [
+        [
+         "Child (initials)",
+         "Room",
+         "Help needed in an emergency",
+         "Supplies",
+         "Staff assigned"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Drills and training",
+     "blocks": [
+      {
+       "ul": [
+        "Fire drills: every month, at different times of day.",
+        "Weather drills: every month from March through September.",
+        "Lockdown or other emergency drills: once each quarter.",
+        "All staff are trained on this plan when hired and every year after."
+       ]
+      },
+      {
+       "p": "Drill log (keep on site):"
+      },
+      {
+       "table": [
+        [
+         "Date",
+         "Time",
+         "Type of drill",
+         "Children present",
+         "Staff present",
+         "Time to clear building",
+         "Problems and fixes",
+         "Signed"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Review and sign-off",
+     "blocks": [
+      {
+       "p": "Reviewed and approved by {owner}, {owner_title}, on {effective}. Next review: {review_date}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "In a one-person home you are every role. Pre-pack a go-bag (attendance sheet, contact copies, medicines, phone charger) by the door, and line up a backup adult who can come help in an emergency; write their name and number in the plan.",
+    "small": "Assign each role by name, including who covers when the owner is out. Practice one drill a month with all ages present.",
+    "mid": "Name {compliance_lead} as the drill coordinator, rotate drill times across shifts, and review drill times and problems at a quarterly staff meeting.",
+    "large": "Each site keeps its own plan, shelter map and drill log with a site lead. A central reviewer compares drill logs across sites each quarter and tests the family notification system twice a year."
+   },
+   "records": [
+    "Drill log for each fire, weather and lockdown drill (kept on site; the rule sets no retention period, so keep at least through your next inspection)",
+    "Annual staff training record on this plan (kept on site)",
+    "Serious incident reports filed with the licensing system"
+   ],
+   "citations": [
+    "OAC 5180:2-12-16",
+    "45 CFR 98.41(a)(1)"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-16",
+    "dcy-tl-48",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "id": "childcare-medication",
+   "name": "Medication administration procedure",
+   "icon": "heart",
+   "summary": "Sets out how {business} accepts, stores, gives and records medicine so every dose is permitted, correct and written down.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure covers prescription and over-the-counter medicine, samples, medical foods, and topical products like sunscreen and diaper cream at {business}. Only staff named by {owner} ({owner_title}) may give medicine."
+      }
+     ]
+    },
+    {
+     "h": "Accepting medicine",
+     "blocks": [
+      {
+       "ol": [
+        "The parent fills out and signs a permission form naming the medicine, dose, times, how to give it and an end date no more than 12 months away.",
+        "For prescription medicine, samples, medical foods and aspirin products, check that the pharmacy label (child's full name, dose, directions) or written instructions from a physician, dentist, PA or APRN are present.",
+        "Confirm the child already had a first dose at home. Emergency medicines (such as an epinephrine auto-injector or inhaler) are the exception.",
+        "Medicine must be in its original container with the child's name. Over-the-counter products need the manufacturer's label with age or weight directions.",
+        "Store it right away, out of children's reach, following the label. Refrigerate it apart from food if needed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Giving medicine",
+     "blocks": [
+      {
+       "ol": [
+        "Wash hands. Check the five rights: right child, medicine, dose, time and way (by mouth, on skin, inhaled).",
+        "Give the medicine following the label or provider instructions only.",
+        "Write it on the child's medication record right away: child, medicine, dose, date, time, your signature.",
+        "Watch for reactions. If a reaction happens, follow the child's health care plan, call 911 if needed, call the parent, and fill out an incident report.",
+        "Sunscreen and other non-prescription topical products need permission but do not need to be logged each time."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "If a dose is missed or wrong",
+     "blocks": [
+      {
+       "ol": [
+        "Tell {owner} right away.",
+        "Call Poison Control or the child's doctor for advice and the parent at once.",
+        "Write an incident report the same day and give the parent a copy.",
+        "{owner} reviews what happened and changes the procedure if needed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "School-age children carrying their own emergency medicine",
+     "blocks": [
+      {
+       "p": "With documentation on file, a school-age child may carry emergency medicine on their person or keep it where only the child and staff can reach it. Staff still record each use."
+      }
+     ]
+    },
+    {
+     "h": "Ending and disposal",
+     "blocks": [
+      {
+       "p": "Return medicine to the parent when it is no longer needed or the permission ends. Discard expired medicine unless a physician documents continued use. No medicine is given past its end date."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a locked box and a single binder with one page per medicine. Give no medicine while you are alone with an infant who needs constant attention unless another child is safe.",
+    "small": "Limit medicine to two or three trained staff per shift and post their names near the medicine storage.",
+    "mid": "{compliance_lead} audits medication records and expiration dates monthly and reviews any errors at staff meetings.",
+    "large": "Each site has a named medication lead; an annual cross-site audit samples records; error reports roll up to the operator's leadership quarterly."
+   },
+   "records": [
+    "Signed medication permission forms (keep 12 months from signing or last update, even after the child leaves)",
+    "Medication administration record for each medicine",
+    "Health care plans for children with chronic conditions (reviewed yearly)",
+    "Medication error incident reports (at least one year)"
+   ],
+   "citations": [
+    "OAC 5180:2-12-25",
+    "OAC 5180:2-12-15",
+    "45 CFR 98.41(a)(1)"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-25",
+    "oac-5180-2-12-15",
+    "ecfr-98-41",
+    "ada-childcare"
+   ]
+  },
+  {
+   "id": "childcare-incident-reporting",
+   "name": "Incident, injury and illness reporting procedure",
+   "icon": "doc",
+   "summary": "Makes sure every injury, illness and unusual event is handled, written up and told to the family the same day, and that serious ones reach the state on time.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure tells staff at {business} what to do when a child is hurt, gets sick or is part of an unusual incident."
+      }
+     ]
+    },
+    {
+     "h": "When a child is hurt",
+     "blocks": [
+      {
+       "ol": [
+        "Give first aid. Call 911 for anything serious.",
+        "Call the parent for any injury needing more than basic first aid, any head bump, or emergency transport.",
+        "Fill out the incident/injury report (DCY 01299 in Ohio) the same day: what happened, when, where, who saw it, first aid given.",
+        "Give a copy to the parent or pickup person that day. Get their signature on the file copy.",
+        "Tell {owner} ({owner_title}) before the end of the shift."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "When a child gets sick",
+     "blocks": [
+      {
+       "ol": [
+        "Move the child away from other children, with an adult watching.",
+        "Call the parent to pick up.",
+        "Follow the posted communicable disease chart for when the child may return.",
+        "If the illness is a reportable disease, {owner} reports it to the local health department and notifies exposed families by the end of the next business day.",
+        "Staff who are sick or contagious go home."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Serious incidents",
+     "blocks": [
+      {
+       "p": "A serious incident is a child's death, an injury or illness needing professional medical care, or an unusual incident that threatens safety."
+      },
+      {
+       "ol": [
+        "{owner} reports it in the state licensing system ({regulator}) by the next business day.",
+        "If abuse or neglect is suspected, also follow the child abuse reporting policy; the licensing report does not replace it.",
+        "Keep all notes and witness statements with the report."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Review",
+     "blocks": [
+      {
+       "p": "Each month {compliance_lead} reviews all incident reports for patterns (same place, same time of day, same equipment) and fixes the cause."
+      },
+      {
+       "table": [
+        [
+         "Month",
+         "Number of reports",
+         "Pattern found",
+         "Fix made",
+         "Reviewed by"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep blank report forms by the door and use your phone to photo the signed copy. Review your own reports each month for patterns.",
+    "small": "One person per shift owns the reports; the owner signs off on each one daily.",
+    "mid": "{compliance_lead} tracks reports in a spreadsheet and brings trends to monthly leadership meetings.",
+    "large": "Use one reporting system across sites; site leads file serious incident reports, and a central safety reviewer looks at all reports each quarter."
+   },
+   "records": [
+    "Incident/injury reports (keep at least one year)",
+    "Serious incident reports filed in the licensing system",
+    "Communicable disease and health department reports",
+    "Monthly review log"
+   ],
+   "citations": [
+    "OAC 5180:2-12-16"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-16",
+    "dcy-tl-48"
+   ]
+  },
+  {
+   "id": "childcare-abuse-reporting",
+   "name": "Child abuse and neglect reporting policy",
+   "icon": "shield",
+   "summary": "Makes clear that every staff member reports suspected abuse or neglect right away, directly, and without needing permission.",
+   "sections": [
+    {
+     "h": "Policy",
+     "blocks": [
+      {
+       "p": "Every person who works or volunteers at {business} who knows of or suspects abuse or neglect of a child must report it immediately to the county public children services agency or law enforcement. No one needs permission from {owner} or anyone else to report. {business} will not punish anyone for a good-faith report."
+      }
+     ]
+    },
+    {
+     "h": "Who to call",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Agency",
+         "Phone"
+        ],
+        [
+         "County children services (where the child lives)",
+         "______"
+        ],
+        [
+         "Police or sheriff (emergency)",
+         "911"
+        ],
+        [
+         "Non-emergency police",
+         "______"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "If a child is in danger now, call 911.",
+        "Call children services right away. Give the child's name, age, address if known, what you saw or heard, and when.",
+        "Write down what you saw or what the child said, in their words, with the date and time. Do not question the child further or investigate.",
+        "Tell {owner} ({owner_title}) after you report, unless {owner} is the person suspected; then tell {compliance_lead}.",
+        "If the event is also a serious incident, {owner} files a report in the licensing system by the next business day.",
+        "Keep the report confidential. Share it only with people who need to know."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "If a staff member is the person suspected",
+     "blocks": [
+      {
+       "ol": [
+        "Remove the staff member from contact with children right away.",
+        "Report to children services and to {regulator}.",
+        "Cooperate with investigators. Do not discuss the case with other families."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Discipline and guidance",
+     "blocks": [
+      {
+       "p": "Staff use positive guidance only and never use the techniques the state lists as prohibited (posted with this policy). Behavior plans are written with the parent and signed by them. Any expulsion for behavior is reported to {regulator}."
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "p": "Every staff member completes child abuse and neglect recognition and prevention training within 60 days of hire and keeps it current."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You are the reporter. Keep the county number on your fridge and phone. If you suspect someone in your household, report and stop care until it is resolved.",
+    "small": "Post the policy and phone numbers in each room and go over it with each new hire on day one.",
+    "mid": "Include a yearly refresher, track training dates, and name a second contact when the owner is involved.",
+    "large": "Train site leads on supporting reporters, keep a confidential log of reports at the operator level, and have the board or owners review the policy every year."
+   },
+   "records": [
+    "Staff training records for child abuse recognition (copy to staff within five business days of request or separation)",
+    "Confidential notes of what was seen and when the report was made",
+    "Serious incident reports filed in the licensing system",
+    "Signed behavior plans"
+   ],
+   "citations": [
+    "R.C. 2151.421",
+    "R.C. 2151.99",
+    "OAC 5180:2-12-19",
+    "OAC 5180:2-12-10"
+   ],
+   "source_ids": [
+    "orc-2151-421",
+    "orc-2151-99",
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-10"
+   ]
+  },
+  {
+   "id": "childcare-safe-sleep",
+   "name": "Safe sleep policy for infants",
+   "icon": "child",
+   "summary": "Puts the back-to-sleep, empty-crib and crib-safety rules into a daily routine every caregiver follows.",
+   "sections": [
+    {
+     "h": "Policy",
+     "blocks": [
+      {
+       "p": "At {business}, every infant under 12 months sleeps on their back, alone, in their own labeled crib, with nothing else in it, unless a physician-signed waiver is on file."
+      }
+     ]
+    },
+    {
+     "h": "Every nap",
+     "blocks": [
+      {
+       "ol": [
+        "Place the baby on their back in their assigned crib.",
+        "Remove bibs, toys, pillows, bumpers and blankets. Use a one-piece sleeper or wearable blanket instead.",
+        "Swaddle only babies who cannot roll over.",
+        "If a baby falls asleep in a swing, car seat, bouncer or someone's arms, move them to their crib.",
+        "Keep the room light enough to see every baby. Check on sleeping babies often and listen for breathing.",
+        "If a baby rolls over on their own, they may stay that way, but always start them on their back."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Cribs and the room",
+     "blocks": [
+      {
+       "ul": [
+        "Each crib meets the CPSC crib standard. Cribs made on or after June 28, 2011 are presumed compliant; older cribs need a Children's Product Certificate or test report on file.",
+        "No stacked cribs. No crib used to store toys.",
+        "Cribs are at least two feet apart, or separated by a see-through, unbreakable, easy-to-clean divider taller than a standing infant.",
+        "Mattress fits tightly; no gaps."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Exceptions and moving out of the crib",
+     "blocks": [
+      {
+       "ul": [
+        "A different sleep position needs a physician waiver (DCY 01235 in Ohio), renewed every year.",
+        "A child moves to a cot or mat when they can climb out, reach 35 inches tall, or are 12 months or older and the parent gives written permission."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Daily crib check",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Room",
+         "Cribs clear and spaced",
+         "Babies on back",
+         "Checked by"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "In a home, the infant sleeps in a CPSC-compliant crib or play yard in a room you can see and hear. Never let a baby nap on a couch or adult bed.",
+    "small": "Post the safe sleep steps above each crib, in pictures as well as words.",
+    "mid": "{compliance_lead} does an unannounced crib check weekly and keeps the crib certificates file.",
+    "large": "Each infant room has a lead; safe sleep is part of every new-hire's first-week training; sites report crib check results monthly."
+   },
+   "records": [
+    "Crib compliance file (manufacture date or Children's Product Certificate for each crib)",
+    "Physician sleep position waivers (one year)",
+    "Daily crib check log",
+    "Safe sleep training records"
+   ],
+   "citations": [
+    "OAC 5180:2-12-20",
+    "16 CFR 1219",
+    "16 CFR 1220",
+    "45 CFR 98.41(a)(1)"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-20",
+    "cpsc-cribs",
+    "ecfr-98-41"
+   ]
+  },
+  {
+   "id": "childcare-staff-records",
+   "name": "Staff background check and training records procedure",
+   "icon": "people",
+   "summary": "Makes sure no one works with children before clearance, nobody's check or training lapses, and every record is ready for inspection.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure covers background checks and training for every owner, employee, substitute and (for family child care homes) every adult living in the home at {business}. {compliance_lead} keeps the records."
+      }
+     ]
+    },
+    {
+     "h": "Before the first day",
+     "blocks": [
+      {
+       "ol": [
+        "At the job offer, tell the applicant the background check fee if they will pay it. {business} will not charge more than it pays.",
+        "The applicant creates an Ohio Professional Registry (OPR) profile.",
+        "The applicant gets electronic fingerprints with BCI and FBI results sent to DCY.",
+        "{compliance_lead} submits the OPR background check request. All steps must be done within 45 days.",
+        "The person does not work, stand near children or have access to children until DCY gives preliminary approval.",
+        "Until the final eligibility letter (DCY 01176) is on file or in OPR, the person is always supervised by staff who have one, and is never alone with children."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Ongoing checks",
+     "blocks": [
+      {
+       "ul": [
+        "Renew every five years from the last BCI check. {compliance_lead} starts renewals 60 days early.",
+        "A person cleared at another Ohio licensed program within five years who has not been out of the field for more than 180 days needs only a new OPR request.",
+        "If someone is found ineligible, they may not work here. They may ask for a review within 14 business days and may not be on site during the review."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Training",
+         "Who",
+         "When"
+        ],
+        [
+         "Child abuse and neglect recognition and prevention",
+         "All staff",
+         "Within 60 days of hire; keep current"
+        ],
+        [
+         "Pediatric first aid and CPR (with an in-person part)",
+         "All staff",
+         "Within 90 days of hire; keep current"
+        ],
+        [
+         "Communicable disease management",
+         "At least one person on site in each building at all times",
+         "Keep current"
+        ],
+        [
+         "Emergency plan",
+         "All staff",
+         "At hire and every year"
+        ],
+        [
+         "Professional development",
+         "Administrator and all staff",
+         "6 clock hours each fiscal year (July 1 to June 30)"
+        ]
+       ]
+      },
+      {
+       "p": "Until everyone is trained, at least one trained person must be on site in each building during all hours for first aid/CPR and for child abuse recognition."
+      }
+     ]
+    },
+    {
+     "h": "Record tracker",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Name",
+         "Role",
+         "Check approved",
+         "Next check due",
+         "First aid/CPR expires",
+         "Abuse training",
+         "PD hours this year"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Staff access to their records",
+     "blocks": [
+      {
+       "p": "Any staff member can ask for copies of their training records not shown in OPR. {business} provides them within five business days of the request or of leaving the job."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "For a one-person home, your own check and the checks of every adult in the house are the whole file. Put your five-year renewal and CPR expiration dates on your phone calendar.",
+    "small": "Use one tracker sheet and check it on the first of every month.",
+    "mid": "{compliance_lead} runs a monthly report of expiring checks and trainings, and no one is scheduled without a cleared status.",
+    "large": "HR owns background checks across sites with a central tracker; site directors confirm cleared status before each new person's first shift; an internal audit samples files yearly."
+   },
+   "records": [
+    "Eligibility letter (DCY 01176) for each person, unless it shows in OPR",
+    "Training certificates or OPR records (copies to staff within five business days of request or separation)",
+    "Substitute workday log (keep 18 months)",
+    "Record tracker"
+   ],
+   "citations": [
+    "R.C. 5104.013",
+    "OAC 5180:2-12-09",
+    "OAC 5180:2-12-10",
+    "45 CFR 98.43",
+    "45 CFR 98.44"
+   ],
+   "source_ids": [
+    "orc-5104-013",
+    "oac-5180-2-12-09",
+    "oac-5180-2-12-10",
+    "ecfr-98-43",
+    "ecfr-98-44"
+   ]
+  },
+  {
+   "id": "childcare-release",
+   "name": "Child release and pick-up authorization procedure",
+   "icon": "check",
+   "summary": "Makes sure each child goes home only with a parent or an adult the parent approved, and that staff know what to do when something is off.",
+   "sections": [
+    {
+     "h": "Policy",
+     "blocks": [
+      {
+       "p": "{business} releases a child only to a parent or guardian, or to a person the parent named in writing ahead of time on the enrollment form or an authorization form."
+      }
+     ]
+    },
+    {
+     "h": "Setting it up",
+     "blocks": [
+      {
+       "ol": [
+        "The enrollment form, on file by the child's first day, lists every authorized pick-up person with name and phone.",
+        "Parents review and update the form at least once a year and whenever something changes.",
+        "If a court order limits a parent's contact, the parent gives {business} a copy, which goes in the child's file."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "At pick-up",
+     "blocks": [
+      {
+       "ol": [
+        "The staff member checks that the person is on the authorized list.",
+        "Ask for photo ID from anyone the staff member does not know by sight.",
+        "Sign the child out with the time and the adult's name or initials.",
+        "If the person is not on the list, do not release the child. Call the parent."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Problems at pick-up",
+     "blocks": [
+      {
+       "ul": [
+        "Adult appears impaired: do not hand over the child if it is unsafe. Offer to call another authorized adult. If the adult leaves with the child anyway, call 911.",
+        "Unauthorized adult insists: stay calm, keep the child inside, call the parent and {owner}. Call 911 if there is a threat.",
+        "No one comes by closing: call the parent and every emergency contact. Two staff stay with the child. If no one can be reached, call law enforcement."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Written permission for school-age outings",
+     "blocks": [
+      {
+       "p": "A school-age child may leave for a specific activity only with written parent permission that gives where, when and how the child will get there and back."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "In a home, keep the authorized list on a card by the door and ask for ID the first time you meet a new pick-up person.",
+    "small": "Use a sign-in and sign-out sheet at the door and train every staff member on the problem steps.",
+    "mid": "Consider an electronic check-in system with photos of authorized adults; {compliance_lead} spot-checks sign-out records weekly.",
+    "large": "Use one check-in system across sites, post a site-specific late pick-up procedure, and review any release incident at the operator level."
+   },
+   "records": [
+    "Enrollment forms with authorized pick-up lists (keep 12 months from signing or last update, even after the child leaves)",
+    "Daily sign-in and sign-out records",
+    "Court orders on file",
+    "Written permissions for school-age outings"
+   ],
+   "citations": [
+    "OAC 5180:2-12-19",
+    "OAC 5180:2-12-15"
+   ],
+   "source_ids": [
+    "oac-5180-2-12-19",
+    "oac-5180-2-12-15"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-98-41",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "45 CFR 98.41, Health and safety requirements",
+   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-98/subpart-E/section-98.41",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-98-42",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "45 CFR 98.42, Enforcement of licensing and health and safety requirements",
+   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-98/subpart-E/section-98.42",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-98-43",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "45 CFR 98.43, Criminal background checks",
+   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-98/subpart-E/section-98.43",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-98-44",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "45 CFR 98.44, Training and professional development",
+   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-98/subpart-E/section-98.44",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2026-09382",
+   "kind": "statute",
+   "publisher": "Federal Register (HHS, Administration for Children and Families)",
+   "title": "Restoring Flexibility in the Child Care and Development Fund (CCDF), final rule, 91 FR 25796 (FR Doc. 2026-09382)",
+   "url": "https://www.federalregister.gov/documents/2026/05/12/2026-09382/restoring-flexibility-in-the-child-care-and-development-fund-ccdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-ch-5180-2-12",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code Chapter 5180:2-12, Licensing of child care centers",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-5180:2-12",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-ch-5180-2-13",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code Chapter 5180:2-13, Licensed family child care",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-5180:2-13",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-09",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-09, Background check requirements for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-09",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-10",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-10, Training and professional development requirements for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-10",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-15",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-15, Child records",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-15",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-16",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-16, Emergency and health-related plans for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-16",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-18",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-18, Group size and ratios for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-18",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-18-appa",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Appendix A to the center ratio rule: staff/child ratios, age groups and maximum group size",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5101/2/12/5101$2-12-18_PH_FF_A_APP2_20211005_0839.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-19",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-19, Supervision of children and child guidance for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-19",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-20",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-20, Sleeping and napping requirements for a licensed child care center",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-20",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-12-25",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-12-25, Medication administration (licensed child care centers)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-25",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5180-2-13-18",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "OAC 5180:2-13-18, Group size and ratios for a licensed family child care provider",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-13-18",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-5104-01",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 5104.01, Child care definitions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5104.01",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-5104-013",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 5104.013, Criminal records checks",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5104.013",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-2151-421",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2151.421, Reporting child abuse or neglect",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2151.421",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-2151-99",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2151.99, Penalty",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2151.99",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "dcy-tl-48",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Children and Youth",
+   "title": "Transmittal Letter No. 48: five-year review of child care center rules, effective July 1, 2026 (June 18, 2026)",
+   "url": "https://dam.assets.ohio.gov/image/upload/childrenandyouth.ohio.gov/For%20Partners/Rules%20and%20Resources/2026/TL_48.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lsc-hb96",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "H.B. 96 (136th General Assembly) final bill analysis, Department of Children and Youth provisions",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-kid-bill-analysis-as-enacted-136th-general-assembly.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ada-childcare",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Justice, Civil Rights Division (ADA.gov)",
+   "title": "Commonly Asked Questions about Child Care Centers and the Americans with Disabilities Act",
+   "url": "https://www.ada.gov/resources/child-care-centers",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "cpsc-cribs",
+   "kind": "regulator",
+   "publisher": "U.S. Consumer Product Safety Commission",
+   "title": "Crib Information Center (full-size and non-full-size crib standards, 16 CFR parts 1219 and 1220)",
+   "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Full-Size-Baby-Cribs/Crib-Information-Center-",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "acf-fcc-decline",
+   "kind": "government",
+   "publisher": "HHS Administration for Children and Families, Office of Child Care",
+   "title": "The Decreasing Number of Family Child Care Providers in the United States (December 19, 2019)",
+   "url": "https://acf.gov/occ/news/decreasing-number-family-child-care-providers-united-states",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "mplsfed-2026",
+   "kind": "research",
+   "publisher": "Federal Reserve Bank of Minneapolis",
+   "title": "What is behind the disappearance of home day cares? (Tu-Uyen Tran, December 11, 2026)",
+   "url": "https://www.minneapolisfed.org/article/2026/what-is-behind-the-disappearance-of-home-day-cares",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ipr-iowa-hf2198",
+   "kind": "news",
+   "publisher": "Iowa Public Radio",
+   "title": "Reynolds signs bill allowing child care workers to watch more children (HF 2198, June 2022)",
+   "url": "https://www.iowapublicradio.org/state-government-news/2022-06-16/reynolds-signs-bill-allowing-child-care-workers-to-watch-more-children",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ffyf-ratios",
+   "kind": "compilation",
+   "publisher": "First Five Years Fund",
+   "title": "State Data: Child Care Ratios, adult-to-child ratios for center-based care from 2025-2027 CCDF State Plans (May 29, 2026)",
+   "url": "https://www.ffyf.org/2026/05/29/child-care-ratios/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "childcaregov-licensing",
+   "kind": "government",
+   "publisher": "HHS Administration for Children and Families, Office of Child Care (ChildCare.gov)",
+   "title": "Child Care Licensing: find state and territory licensing resources",
+   "url": "https://childcare.gov/state-resource-type/child-care-licensing",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1220",
+   "on": "2026-12-19",
+   "result": "Site error (client error); CPSC's own crib page used instead"
+  },
+  {
+   "url": "https://www.ffyf.org/wp-content/uploads/2026/05/Ratios-By-State.pdf",
+   "on": "2026-12-19",
+   "result": "Not fetched: session web-fetch limit reached"
+  },
+  {
+   "url": "https://www.nprillinois.org/illinois/2026-09-21/childcare-access-is-strained-in-illinois-the-states-slow-background-check-system-continues-to-threaten-it",
+   "on": "2026-12-19",
+   "result": "Not fetched: session web-fetch limit reached"
+  },
+  {
+   "url": "https://childrenandyouth.ohio.gov/",
+   "on": "2026-12-19",
+   "result": "Not fetched: session web-fetch limit reached"
+  }
+ ],
+ "gaps": [
+  "Family child care homes (Type A and Type B): the chapter 5180:2-13 rules on medication, incident reports, emergency plans, safe sleep and supervision were not opened one by one; this course quotes the center rules (5180:2-12) and assumes the home chapter has parallel rules. Check the matching 5180:2-13 rule before relying on a detail for a home.",
+  "Ohio's R.C. 5104.02 (when a home must be licensed, especially a private-pay Type B home) was not read, so this file does not say which homes may operate without a license.",
+  "R.C. 2151.421 names child care center administrators and employees as mandated reporters; the file did not confirm whether family child care providers are named or covered only by the licensing rule.",
+  "The 2026 federal 'Restoring Flexibility' rule (91 FR 25796, effective July 13, 2026) was read for its payment changes; the summary did not mention health, safety, background check, inspection or training changes, but the full rule text was not checked line by line. The 2024 rule (89 FR 15414) amended 45 CFR 98.43; which of its other provisions survive was not fully mapped.",
+  "Training: the Ohio family home training rule (5180:2-13-10) and medication administration training requirements were not confirmed; the center training rule does not address medication training.",
+  "The AAP safe sleep policy statement and the CPSC Safe Sleep for Babies Act rules (inclined sleepers, crib bumpers) were found in search but not read; the file relies on Ohio's rule and CPSC's crib page.",
+  "Background check wait times in Ohio: no official Ohio processing-time figure was found; an Illinois news report on slow checks could not be opened (fetch limit).",
+  "The First Five Years Fund state ratio chart (PDF) could not be opened, so no strictest/loosest state comparison is given; Iowa's 2022 change comes from a news report, not the bill text.",
+  "DCY's home page, a DCY feedback or ombudsman page, and the ACF Office of Child Care home page were not opened; regulator URLs use the agencies' domains as seen on pages that were read. feedback_url is left null.",
+  "Congressional and Ohio committee names in push_back are general; specific committee jurisdiction pages were not read. regulations.gov and the Register of Ohio URLs were not opened.",
+  "Ohio Publicly Funded Child Care and Step Up To Quality are mentioned only through the H.B. 96 analysis; their rules (OAC 5180:2-16 and others) were not reviewed.",
+  "Record retention: Ohio sets 12 months for child records and medication permissions, one year for incident reports and 18 months for substitute workday logs; no retention period was found for drill logs or staff background files."
+ ]
+}

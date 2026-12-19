@@ -1,0 +1,2105 @@
+{
+ "id": "aml",
+ "name": "Anti-money laundering, sanctions and money services",
+ "short": "AML and money services",
+ "icon": "bank",
+ "audience": "Check cashers, money transmitters, prepaid access sellers, currency exchangers and money order sellers, plus any business that takes large cash payments (car dealers, jewelers, pawn shops, contractors) and any U.S. business that needs to screen for sanctions.",
+ "as_of": "2026-12-19",
+ "summary": "FinCEN writes the Bank Secrecy Act rules for money services businesses: register with FinCEN, keep a written AML program, file cash and suspicious activity reports, and keep records for five years. Any business that gets more than $10,000 in cash files IRS Form 8300, and every U.S. person must avoid dealing with people and places on OFAC's sanctions lists, with records kept 10 years. Small operators most often trip on missed aggregation of several smaller cash payments, a compliance officer who audits their own work, and forgetting the January 31 customer statement for Form 8300.",
+ "regulators": [
+  {
+   "name": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury",
+   "level": "federal",
+   "role": "Writes the Bank Secrecy Act rules (31 CFR Chapter X): MSB registration, AML programs, CTRs, SARs and recordkeeping. FinCEN or its delegates examine MSBs.",
+   "url": "https://www.fincen.gov/boi",
+   "source_ids": [
+    "ecfr-1022-320",
+    "fr-2026-07033"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service (IRS)",
+   "level": "federal",
+   "role": "Runs Form 8300, the report any trade or business files when it receives more than $10,000 in cash (26 U.S.C. 6050I). Forms are e-filed through FinCEN's BSA E-Filing System.",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000",
+   "source_ids": [
+    "irs-8300",
+    "lii-26usc6050i"
+   ]
+  },
+  {
+   "name": "Office of Foreign Assets Control (OFAC), U.S. Treasury",
+   "level": "federal",
+   "role": "Runs U.S. sanctions programs and the SDN list. Sets reporting (blocked and rejected transactions) and 10-year recordkeeping rules in 31 CFR part 501.",
+   "url": "https://ofac.treasury.gov/media/16331/download",
+   "source_ids": [
+    "ofac-framework",
+    "ecfr-501-601"
+   ]
+  },
+  {
+   "name": "Ohio Superintendent of Financial Institutions (Ohio Department of Commerce)",
+   "level": "state",
+   "role": "Licenses, examines and disciplines money transmitters and check-cashing businesses in Ohio under Revised Code Chapter 1315.",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1315",
+   "source_ids": [
+    "orc-1315"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Work out which rules reach you",
+   "detail": "You are a money services business if you exchange currency, cash checks, or issue or sell money orders or traveler's checks over $1,000 for any one person in a day, or transmit money in any amount. Any business getting more than $10,000 cash files Form 8300. Every U.S. person must follow OFAC sanctions.",
+   "citation": "31 CFR 1010.100(ff); 31 CFR 1010.330",
+   "source_ids": [
+    "lii-1010-100",
+    "lii-1010-330"
+   ]
+  },
+  {
+   "step": "Check your state license before you open",
+   "detail": "FinCEN registration is required whether or not you hold a state license, and states license separately. In Ohio you need a license from the Superintendent of Financial Institutions to receive money for transmission or to run a check-cashing business. A money transmitter license needs at least $500,000 net worth and a security device of at least $300,000.",
+   "citation": "Ohio R.C. 1315.02, 1315.04, 1315.07, 1315.22; 31 CFR 1022.380",
+   "source_ids": [
+    "orc-1315",
+    "lii-1022-380"
+   ]
+  },
+  {
+   "step": "Register with FinCEN within 180 days",
+   "detail": "File the registration within 180 days starting the day after the business is established, then renew every two calendar years by December 31. Agents of another MSB do not register.",
+   "citation": "31 CFR 1022.380",
+   "source_ids": [
+    "lii-1022-380"
+   ]
+  },
+  {
+   "step": "Adopt a written AML program within 90 days",
+   "detail": "Name a compliance officer, write policies for customer ID, reports, records and law enforcement requests, train staff, and plan an independent review.",
+   "citation": "31 CFR 1022.210",
+   "source_ids": [
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "step": "Set up customer ID and records at the thresholds",
+   "detail": "Record ID for funds transfers of $3,000 or more, money order and traveler's check sales of $3,000 to $10,000 in cash, and currency exchanges over $1,000. Keep records five years.",
+   "citation": "31 CFR 1010.410(e); 1010.415; 1022.410; 1010.430(d)",
+   "source_ids": [
+    "lii-1010-410",
+    "lii-1010-415",
+    "lii-1022-410",
+    "lii-1010-430"
+   ]
+  },
+  {
+   "step": "Get ready to file CTRs and SARs",
+   "detail": "CTRs (cash over $10,000 in a business day for one person) are due in 15 days. SARs ($2,000 or more and suspicious) are due within 30 calendar days of first detection. Both are filed electronically with FinCEN.",
+   "citation": "31 CFR 1010.306; 1010.313; 1022.320",
+   "source_ids": [
+    "lii-1010-306",
+    "lii-1010-313",
+    "ecfr-1022-320"
+   ]
+  },
+  {
+   "step": "Start sanctions screening",
+   "detail": "Screen customers and counterparties against OFAC's lists before you complete the deal, keep the screening records 10 years, and know how to report a blocked or rejected transaction within 10 business days.",
+   "citation": "31 CFR 501.601, 501.603, 501.604",
+   "source_ids": [
+    "ecfr-501-601",
+    "lii-501-603",
+    "ecfr-501-604",
+    "ofac-framework"
+   ]
+  },
+  {
+   "step": "Train staff and book the independent review",
+   "detail": "Train everyone who handles customers before they work alone, then refresh at least yearly. Schedule an independent review by someone other than the compliance officer.",
+   "citation": "31 CFR 1022.210(d)(3)-(4)",
+   "source_ids": [
+    "ecfr-1022-210",
+    "ofac-framework"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "aml-who",
+   "title": "Who these rules cover",
+   "plain": "Federal anti-money laundering rules reach three groups. First, money services businesses (MSBs): currency exchangers, check cashers, and sellers or issuers of money orders or traveler's checks once they do more than $1,000 for any one person in a day, plus money transmitters at any dollar amount and providers and sellers of prepaid access. Banks and SEC- or CFTC-registered firms are not MSBs, and neither is a person who does these things now and then and not for profit. Second, any trade or business that receives more than $10,000 in cash files IRS Form 8300. Third, dealers in precious metals, stones and jewels that buy and sell more than $50,000 a year need their own AML program. On top of all of that, every U.S. person must follow OFAC sanctions.",
+   "how": [
+    "List every service you offer and check it against the MSB categories in 31 CFR 1010.100(ff).",
+    "Check the $1,000-per-person-per-day line for check cashing, currency exchange and money orders; money transmission has no dollar floor.",
+    "If you sell jewelry, gold or gems, add up last year's purchases and sales of covered goods against the $50,000 tests.",
+    "If you take cash for big-ticket sales (cars, boats, jewelry, construction jobs), plan for Form 8300.",
+    "Write down your conclusion and the date. Revisit it each year or when you add a service."
+   ],
+   "qa": [
+    {
+     "q": "I run a convenience store and cash a few paychecks a day, never more than $1,000 for one person in a day. Am I an MSB?",
+     "a": "no",
+     "detail": "Check cashing makes you an MSB only when you cash more than $1,000 for any one person on any day. Track it so you know if you cross the line.",
+     "citation": "31 CFR 1010.100(ff)(2)",
+     "source_ids": [
+      "lii-1010-100"
+     ]
+    },
+    {
+     "q": "Is there a minimum dollar amount before a money transmitter counts as an MSB?",
+     "a": "no",
+     "detail": "The money transmitter category has no dollar threshold. Accepting money from one person and sending it to another place or person is enough.",
+     "citation": "31 CFR 1010.100(ff)(5)",
+     "source_ids": [
+      "lii-1010-100"
+     ]
+    },
+    {
+     "q": "Do pawn shops need a precious metals dealer AML program?",
+     "a": "depends",
+     "detail": "A licensed pawnbroker is excluded from the dealer definition only for pawn transactions, including selling pawn collateral. Other buying and selling of gold or jewelry counts toward the $50,000 tests.",
+     "citation": "31 CFR 1027.100(b)(2)(ii)",
+     "source_ids": [
+      "lii-1027-100"
+     ]
+    },
+    {
+     "q": "Does a jewelry store that only sells to the public need a dealer AML program?",
+     "a": "depends",
+     "detail": "A retailer is a dealer only if it bought more than $50,000 of covered goods last year from people other than dealers or retailers (for example, the public). Its program then covers just those purchases.",
+     "citation": "31 CFR 1027.100(b)(2)(i); 1027.210",
+     "source_ids": [
+      "lii-1027-100",
+      "lii-1027-210"
+     ]
+    },
+    {
+     "q": "Does a precious metals dealer have to file SARs the way an MSB does?",
+     "a": "no",
+     "detail": "Part 1027 has no SAR filing section in force (1027.310 to 1027.320 are reserved). The dealer's AML program must still spot, look into and refuse suspicious deals, and Form 8300 still applies to cash over $10,000.",
+     "citation": "31 CFR part 1027; 1027.210",
+     "source_ids": [
+      "ecfr-1027",
+      "lii-1027-210"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1010-100",
+    "lii-1027-100",
+    "lii-1027-210",
+    "lii-1010-330",
+    "ecfr-1027"
+   ]
+  },
+  {
+   "id": "aml-registration",
+   "title": "Registering with FinCEN",
+   "plain": "Every MSB must register with FinCEN, even if the state already licenses it. The owner or controlling person is responsible, and one form covers the business. File within 180 days starting the day after you open. A registration lasts two calendar years, and the renewal is due by December 31 before the next period starts. Some changes force a new registration within 180 days: a change of control that your state treats as needing re-licensing, a transfer of more than 10% of the voting power or equity, or growing your number of agents by more than half. If you use agents, keep an agent list at your U.S. location and update it every January 1. You don't file the list; you show it when FinCEN or law enforcement asks.",
+   "how": [
+    "File the registration within 180 days of opening, through FinCEN's BSA E-Filing System.",
+    "Put the renewal date (December 31 of the second year) on your calendar.",
+    "Report branch locations as the form instructions say; branches do not file their own form.",
+    "If you have agents, build the agent list: name and DBA, address, phone, services, months over $100,000 in the last 12 months, the agent's bank, year it became an agent, and number of branches or subagents.",
+    "Update the agent list each January 1, with volume figures current within 45 days.",
+    "Keep a copy of the form, your registration number and the agent list for five years."
+   ],
+   "qa": [
+    {
+     "q": "I only sell money orders as an agent for a big provider. Do I register?",
+     "a": "no",
+     "detail": "A business that is an MSB only because it is an agent of another MSB does not register. If you also offer MSB services on your own account, you must register.",
+     "citation": "31 CFR 1022.380",
+     "source_ids": [
+      "lii-1022-380"
+     ]
+    },
+    {
+     "q": "Does a state money transmitter license take the place of FinCEN registration?",
+     "a": "no",
+     "detail": "The rule requires registration whether or not the business is licensed by a state.",
+     "citation": "31 CFR 1022.380",
+     "source_ids": [
+      "lii-1022-380"
+     ]
+    },
+    {
+     "q": "Do I need an Ohio license to cash checks for a fee?",
+     "a": "yes",
+     "detail": "Ohio bars running a check-cashing business without a license from the Superintendent of Financial Institutions. Banks, mortgage lenders and certain retail sellers are excluded from the definition.",
+     "citation": "Ohio R.C. 1315.21, 1315.22(A)",
+     "source_ids": [
+      "orc-1315"
+     ]
+    },
+    {
+     "q": "What happens if I operate without registering?",
+     "a": "depends",
+     "detail": "The civil penalty is $5,000 per violation, and each day counts as a separate violation. Unlicensed money transmitting can also be a federal crime under 18 U.S.C. 1960.",
+     "citation": "31 CFR 1022.380",
+     "source_ids": [
+      "lii-1022-380"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1022-380",
+    "lii-1010-430",
+    "orc-1315"
+   ]
+  },
+  {
+   "id": "aml-program",
+   "title": "Your written AML program",
+   "plain": "Every MSB needs a written anti-money laundering program, sized to its risks: where it is, how big it is, and what it sells. It must be in place within 90 days of opening. The rule sets four parts: written policies and controls (customer ID, filing reports, keeping records, answering law enforcement), a named compliance officer, staff training, and an independent review. The independent reviewer can be an employee, but not the compliance officer. If you are an agent, you and your principal may split who writes which procedures, but each of you is still responsible for carrying them out. Dealers in precious metals, stones and jewels have a similar program rule, which also asks for a written risk assessment and senior management approval.",
+   "how": [
+    "Write a short risk assessment: your services, customers, locations, transaction sizes and any links to high-risk places.",
+    "Write procedures for each report and record you must make (see the templates below).",
+    "Name a compliance officer in writing and give that person time and authority.",
+    "Train staff before they handle transactions alone, and keep sign-in sheets or certificates.",
+    "Arrange an independent review on a schedule that fits your risk, and fix what it finds.",
+    "Keep the program in writing and ready to show Treasury examiners."
+   ],
+   "qa": [
+    {
+     "q": "Do I need a written AML program if I am a small check casher over the $1,000 line?",
+     "a": "yes",
+     "detail": "Every MSB must have one, and it must be in writing. Its size and detail should match your risks.",
+     "citation": "31 CFR 1022.210(a), (c)",
+     "source_ids": [
+      "ecfr-1022-210"
+     ]
+    },
+    {
+     "q": "Can my compliance officer do the independent review?",
+     "a": "no",
+     "detail": "An employee or officer may do it, but not the person designated as compliance officer. For precious metals dealers, also not anyone involved in operating the program.",
+     "citation": "31 CFR 1022.210(d)(4); 31 CFR 1027.210",
+     "source_ids": [
+      "ecfr-1022-210",
+      "lii-1027-210"
+     ]
+    },
+    {
+     "q": "Does the rule say how often to train staff?",
+     "a": "no",
+     "detail": "The MSB rule says to train appropriate staff, including on spotting suspicious transactions, but sets no frequency. OFAC's sanctions framework expects training at least once a year, so yearly training is a common baseline.",
+     "citation": "31 CFR 1022.210(d)(3)",
+     "source_ids": [
+      "ecfr-1022-210",
+      "ofac-framework"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1022-210",
+    "lii-1027-210"
+   ]
+  },
+  {
+   "id": "aml-ctr",
+   "title": "Cash over $10,000: CTRs and structuring",
+   "plain": "An MSB files a Currency Transaction Report (CTR) for each cash deposit, withdrawal, exchange, payment or transfer of more than $10,000. Several cash transactions count as one if you know they are by or for the same person and total more than $10,000 in one business day. All your branches count as one business. The CTR is due within 15 days and you keep a copy for five years. Breaking cash into smaller amounts to dodge a report is called structuring. It is a federal crime for the customer and for anyone who helps, even if the money itself is clean. MSBs in certain ZIP codes along the Southwest border have been under a FinCEN order that lowers the CTR trigger; check whether it covers you.",
+   "how": [
+    "Keep a daily cash log by customer so staff can add up same-day transactions.",
+    "Treat night, weekend and holiday drops as received on the next business day.",
+    "Collect ID and the details the CTR needs before you finish the transaction.",
+    "File through the BSA E-Filing System within 15 days and save the confirmation with the form.",
+    "If a customer splits cash or asks how to avoid a report, do not coach them; review it for a SAR.",
+    "Check FinCEN's geographic targeting orders for your ZIP code."
+   ],
+   "qa": [
+    {
+     "q": "A customer buys $6,000 in money orders in the morning and $5,000 in the afternoon, all cash. Is that a CTR?",
+     "a": "yes",
+     "detail": "If you know both were by the same person in one business day, the $11,000 total is treated as one transaction over $10,000.",
+     "citation": "31 CFR 1010.313(b)",
+     "source_ids": [
+      "lii-1010-313"
+     ]
+    },
+    {
+     "q": "Is a cash transaction of exactly $10,000 reportable on a CTR?",
+     "a": "no",
+     "detail": "The rule covers transactions of more than $10,000. Exactly $10,000 does not trigger a CTR, though it may still need records or a SAR review.",
+     "citation": "31 CFR 1010.311",
+     "source_ids": [
+      "lii-1010-311"
+     ]
+    },
+    {
+     "q": "Is structuring a crime even if the money is legal?",
+     "a": "yes",
+     "detail": "31 U.S.C. 5324 makes structuring to evade a report a crime by itself: up to 5 years, or up to 10 years if it is part of a pattern over $100,000 in 12 months or tied to another crime.",
+     "citation": "31 U.S.C. 5324(a), (d)",
+     "source_ids": [
+      "lii-31usc5324"
+     ]
+    },
+    {
+     "q": "Does FinCEN currently require some border-area MSBs to file CTRs below $10,000?",
+     "a": "yes",
+     "detail": "FinCEN reissued its Southwest border order on September 2, 2026. Covered MSBs in named ZIP codes in New Mexico and Texas file CTRs for cash transactions between $1,000 and $10,000. The order runs 180 days from Federal Register publication.",
+     "citation": "FinCEN Southwest Border Geographic Targeting Order (Sept. 2026)",
+     "source_ids": [
+      "fincen-swb-gto-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1010-311",
+    "lii-1010-313",
+    "lii-1010-306",
+    "lii-1022-310",
+    "lii-31usc5324",
+    "fincen-swb-gto-2026"
+   ]
+  },
+  {
+   "id": "aml-sar",
+   "title": "Suspicious activity reports (SARs)",
+   "plain": "Most MSBs must file a SAR for a transaction of $2,000 or more (done or just attempted) when they know or suspect it involves crime money, is built to dodge BSA reports, has no apparent lawful purpose, or uses the business to help a crime. Money order and traveler's check issuers reviewing clearance records use a $5,000 line. The mandatory SAR rule covers currency exchangers, money order and traveler's check sellers and issuers, money transmitters, prepaid access, and the Postal Service; check cashers are not in its list, though they may file voluntarily. The SAR is due within 30 calendar days of first spotting the facts. For anything urgent, such as ongoing laundering, call law enforcement right away too. A SAR is confidential: never tell the customer, and you are protected from liability for filing.",
+   "how": [
+    "Teach staff the red flags and give them one simple way to escalate (a form or a log).",
+    "Have the compliance officer review each escalation and write down the decision either way.",
+    "File within 30 calendar days of the date the facts were first detected.",
+    "Keep the SAR and the original supporting papers for five years, treated as filed with the SAR.",
+    "If anyone subpoenas or asks about a SAR, decline, cite the rule, and notify FinCEN.",
+    "Review ongoing activity by the same customer and decide whether to keep serving them."
+   ],
+   "qa": [
+    {
+     "q": "A money transfer customer sends $2,500 and won't say who the receiver is or why, then cancels when asked for ID. Do I need a SAR?",
+     "a": "yes",
+     "detail": "Attempted transactions count. At $2,000 or more, if you suspect it has no lawful purpose or is meant to dodge recordkeeping, file within 30 calendar days.",
+     "citation": "31 CFR 1022.320",
+     "source_ids": [
+      "ecfr-1022-320"
+     ]
+    },
+    {
+     "q": "Can I tell a customer I filed a SAR on them?",
+     "a": "no",
+     "detail": "SARs and anything that would reveal one are confidential. You may share the underlying facts with law enforcement and regulators, but never tip off a person involved.",
+     "citation": "31 CFR 1022.320",
+     "source_ids": [
+      "ecfr-1022-320"
+     ]
+    },
+    {
+     "q": "Does a check casher have to file SARs?",
+     "a": "no",
+     "detail": "The mandatory MSB SAR rule lists every MSB type except check cashers. Check cashers may still file voluntarily, and filing is protected by the safe harbor.",
+     "citation": "31 CFR 1022.320",
+     "source_ids": [
+      "ecfr-1022-320",
+      "lii-1010-100"
+     ]
+    },
+    {
+     "q": "Does serving a state-licensed cannabis business by itself require a SAR?",
+     "a": "no",
+     "detail": "FinCEN's December 10, 2026 guidance replaced its 2014 marijuana guidance; marijuana activity alone does not require a SAR and ordinary suspicious activity standards apply. Activity illegal under both federal and state law still does. See the-reefer.com for cannabis compliance.",
+     "citation": "FinCEN guidance FIN-2026-G001 (Dec. 10, 2026)",
+     "source_ids": [
+      "fincen-mrb-2026",
+      "mofo-mrb"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1022-320",
+    "fincen-mrb-2026"
+   ]
+  },
+  {
+   "id": "aml-records",
+   "title": "Customer ID and recordkeeping",
+   "plain": "Three dollar lines decide when you must collect ID and keep records. Funds transfers of $3,000 or more: record the sender, amount, date, instructions and receiver; verify ID for walk-in senders and receivers who are not established customers. Selling money orders, traveler's checks or similar instruments for $3,000 to $10,000 in cash: record the buyer's name, address, Social Security number (or alien ID), date of birth, the date, and each instrument's serial number and amount; same-day purchases you know about add up. Currency exchanges over $1,000: record name, address, passport or taxpayer ID number, date, amount and currencies. Funds transfers also have a travel rule: pass the sender and receiver details along to the next institution. Keep everything five years and be able to pull it up within a reasonable time.",
+   "how": [
+    "Use one intake form that captures every field the three rules need.",
+    "Check a photo ID normally accepted for cashing checks, and write down the ID type and number.",
+    "File records so you can search funds transfers by the sender's or receiver's name.",
+    "Pass the required sender and receiver details with each $3,000+ transfer you send on.",
+    "Keep records five years (BSA) and sanctions screening records 10 years (OFAC).",
+    "Test once a quarter that you can find a given customer's records quickly."
+   ],
+   "qa": [
+    {
+     "q": "A walk-in customer wants to wire $3,200. Do I need to check ID?",
+     "a": "yes",
+     "detail": "For a sender who is not an established customer and is in person, verify ID before accepting the order and record name, address, ID type and number, and taxpayer ID (or passport or alien ID and country).",
+     "citation": "31 CFR 1010.410(e)(2)",
+     "source_ids": [
+      "lii-1010-410"
+     ]
+    },
+    {
+     "q": "A customer buys $1,500 and then $1,600 in money orders with cash at the same visit. Do I need the $3,000 record?",
+     "a": "yes",
+     "detail": "Contemporaneous purchases that total $3,000 or more are treated as one purchase.",
+     "citation": "31 CFR 1010.415",
+     "source_ids": [
+      "lii-1010-415"
+     ]
+    },
+    {
+     "q": "Do I keep BSA records longer than five years?",
+     "a": "no",
+     "detail": "BSA records are kept five years. OFAC sanctions records are different: 10 years since March 2025.",
+     "citation": "31 CFR 1010.430(d); 31 CFR 501.601",
+     "source_ids": [
+      "lii-1010-430",
+      "ecfr-501-601"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1010-410",
+    "lii-1010-415",
+    "lii-1022-410",
+    "lii-1010-430"
+   ]
+  },
+  {
+   "id": "aml-8300",
+   "title": "Form 8300: cash over $10,000 at any business",
+   "plain": "Any trade or business, not just MSBs, files IRS Form 8300 when it receives more than $10,000 in cash in one transaction or related transactions. Related means the same buyer within 24 hours, or a longer series you know or should know is connected. Cash includes U.S. and foreign currency. Cashier's checks, bank drafts, traveler's checks and money orders of $10,000 or less also count when used in the retail sale of a consumer durable (like a car), a collectible, or travel or entertainment, or when you know they are being used to dodge the report. File within 15 days. Installment payments add up over a year until they pass $10,000. By January 31 of the next year, give each person named a written statement. Keep a copy of each form five years. If you file 10 or more other information returns a year (W-2s, 1099s), you must e-file Form 8300.",
+   "how": [
+    "Train sales staff to flag any cash deal heading over $10,000, including payments spread over time.",
+    "Verify the payer's identity with a document normally accepted for cashing checks, or a passport for non-citizens.",
+    "File within 15 days through the BSA E-Filing System, or on paper if you are allowed to.",
+    "Save the filed form itself (not just the confirmation number) for five years.",
+    "Mail or hand each named person their statement by January 31.",
+    "You may voluntarily file for suspicious cash under $10,000."
+   ],
+   "qa": [
+    {
+     "q": "A car buyer pays $12,000 with a $9,000 cashier's check and $3,000 in bills. Do I file Form 8300?",
+     "a": "yes",
+     "detail": "A cashier's check of $10,000 or less counts as cash in the retail sale of a consumer durable, so the total is $12,000 in cash.",
+     "citation": "31 CFR 1010.330(c)(1)-(2)",
+     "source_ids": [
+      "lii-1010-330"
+     ]
+    },
+    {
+     "q": "A contractor gets $6,000 cash in March and $5,000 cash in June on the same job. Is that reportable?",
+     "a": "yes",
+     "detail": "Payments within one year of the first one are added up until the total passes $10,000. Report within 15 days of the payment that crosses the line.",
+     "citation": "31 CFR 1010.330(b)(2)",
+     "source_ids": [
+      "lii-1010-330"
+     ]
+    },
+    {
+     "q": "Is a cashier's check for $15,000 counted as cash for Form 8300?",
+     "a": "no",
+     "detail": "Only cashier's checks, bank drafts, traveler's checks and money orders with a face amount of $10,000 or less are treated as cash, because the bank already reports larger ones.",
+     "citation": "31 CFR 1010.330(c)(1)(ii)",
+     "source_ids": [
+      "lii-1010-330"
+     ]
+    },
+    {
+     "q": "Do I have to e-file Form 8300?",
+     "a": "depends",
+     "detail": "Since January 1, 2024, yes if you must file 10 or more other information returns in the year. Forms 8300 don't count toward the 10. A hardship waiver uses Form 8508.",
+     "citation": "IRS Form 8300 guidance",
+     "source_ids": [
+      "irs-8300"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300",
+    "lii-26usc6050i"
+   ]
+  },
+  {
+   "id": "aml-ofac",
+   "title": "Sanctions screening (OFAC)",
+   "plain": "OFAC sanctions apply to every U.S. person and business, licensed or not. You may not deal with people, companies or places that a sanctions program blocks, such as names on the Specially Designated Nationals (SDN) list. If you hold property of a blocked person, freeze it and report it within 10 business days, then file an annual report by September 30 covering what you held on June 30. If you turn down a transaction because it would break sanctions but there is nothing to block, file a rejected transaction report within 10 business days. Reports go through the OFAC Reporting System. Keep records of covered transactions for at least 10 years; OFAC raised this from five years effective March 12, 2025. OFAC's Framework for Compliance Commitments lists five parts of a good program: management commitment, risk assessment, internal controls, testing and auditing, and training.",
+   "how": [
+    "Screen new customers, receivers and counterparties before you complete the transaction.",
+    "Use screening that catches alternate spellings and is updated when OFAC changes its lists.",
+    "Have a person clear or escalate each possible match, and write down why.",
+    "Freeze and report true matches; reject and report prohibited deals within 10 business days.",
+    "Keep screening and transaction records 10 years.",
+    "Train staff at least once a year, and test your screening tool now and then."
+   ],
+   "qa": [
+    {
+     "q": "Do OFAC rules apply to a small business that is not a bank or MSB?",
+     "a": "yes",
+     "detail": "The recordkeeping and reporting rules reach any person engaging in a transaction subject to OFAC's regulations. Sanctions apply to U.S. persons generally.",
+     "citation": "31 CFR 501.601; 501.604",
+     "source_ids": [
+      "ecfr-501-601",
+      "ecfr-501-604"
+     ]
+    },
+    {
+     "q": "How long do I keep sanctions records now?",
+     "a": "depends",
+     "detail": "At least 10 years after the transaction. For blocked property, the whole time it is blocked plus at least 10 years after it is unblocked.",
+     "citation": "31 CFR 501.601",
+     "source_ids": [
+      "ecfr-501-601",
+      "fr-2025-04864"
+     ]
+    },
+    {
+     "q": "Is a written sanctions compliance program required by law?",
+     "a": "no",
+     "detail": "OFAC does not require one, but it strongly encourages one, and the lack of a formal program is the first root cause it lists for violations.",
+     "citation": "OFAC Framework for Compliance Commitments",
+     "source_ids": [
+      "ofac-framework"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-501-601",
+    "lii-501-603",
+    "ecfr-501-604",
+    "ofac-framework",
+    "fr-2025-04864"
+   ]
+  },
+  {
+   "id": "aml-recent",
+   "title": "What changed in 2025 and 2026",
+   "plain": "Beneficial ownership (BOI) reporting under the Corporate Transparency Act no longer applies to U.S. companies or U.S. persons: an interim rule in March 2025 exempted them and a final rule effective August 14, 2026 made it permanent. Only foreign companies registered to do business in a U.S. state still report. FinCEN proposed a rewrite of AML program rules in April 2026 (docket FINCEN-2026-0034) that would center on an effective, risk-based program with documented risk assessment; it withdrew the 2024 proposal. As of mid-December 2026 it is still a proposal. In November 2026 FinCEN proposed changes to the bank customer due diligence rule (comments due January 19, 2027); it does not cover MSBs. OFAC's 10-year recordkeeping rule took effect March 12, 2025. FinCEN replaced its 2014 marijuana banking guidance on December 10, 2026. The basic CTR ($10,000) and MSB SAR ($2,000) thresholds did not change in the regulations we checked.",
+   "how": [
+    "If you filed BOI reports for a U.S. company, you do not need to update them.",
+    "Read FinCEN's April 2026 proposal and plan your risk assessment now; it is likely to matter if finalized.",
+    "Move OFAC record retention to 10 years.",
+    "Watch FinCEN's Southwest border order if you operate in Texas or New Mexico."
+   ],
+   "qa": [
+    {
+     "q": "Does my Ohio LLC still have to file a beneficial ownership report with FinCEN?",
+     "a": "no",
+     "detail": "U.S. companies are exempt under FinCEN's final rule, effective August 14, 2026. Foreign companies registered to do business in the U.S. still report their foreign owners.",
+     "citation": "FinCEN BOI final rule (Aug. 2026)",
+     "source_ids": [
+      "fincen-boi",
+      "treasury-sb0603"
+     ]
+    },
+    {
+     "q": "Is FinCEN's new 'effective AML program' rule final?",
+     "a": "no",
+     "detail": "It was proposed April 10, 2026 with comments due June 9, 2026. A compliance tracker reported no final rule as of August 2026, and we found none as of December 19, 2026.",
+     "citation": "91 FR 18704 (Apr. 10, 2026)",
+     "source_ids": [
+      "fr-2026-07033",
+      "bdo-tracker"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fincen-boi",
+    "treasury-sb0603",
+    "fr-2026-07033",
+    "fr-2026-23614",
+    "fr-2025-04864",
+    "fincen-mrb-2026"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "msb-aml-program",
+   "required": "required",
+   "who": "Every money services business, including agents (agents may split drafting with their principal)",
+   "citation": "31 CFR 1022.210",
+   "must_include": [
+    "In writing, sized to the risks of your location, size, and services",
+    "Policies, procedures and internal controls for verifying customer ID, filing reports, creating and keeping records, and responding to law enforcement",
+    "For prepaid access: collecting and verifying name, date of birth, address and ID number",
+    "A named compliance officer who makes sure reports are filed, records kept, the program kept current, and staff trained",
+    "Training for appropriate staff, including spotting suspicious transactions",
+    "An independent review, scaled to risk, by someone other than the compliance officer",
+    "Copies available to Treasury on request"
+   ],
+   "source_ids": [
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "template": "msb-aml-program",
+   "required": "required",
+   "who": "Dealers in precious metals, precious stones or jewels that bought and sold more than $50,000 of covered goods last year (retailers only for purchases over $50,000 from the public)",
+   "citation": "31 CFR 1027.210",
+   "must_include": [
+    "A written risk assessment covering products, customers, suppliers, channels and locations",
+    "Approval by senior management",
+    "Procedures to spot, look into and refuse suspicious transactions",
+    "A compliance officer",
+    "Ongoing training",
+    "Independent testing by someone not running the program",
+    "In place within six months of becoming a dealer"
+   ],
+   "source_ids": [
+    "lii-1027-210",
+    "lii-1027-100"
+   ]
+  },
+  {
+   "template": "sar-procedure",
+   "required": "required",
+   "who": "Money transmitters, currency exchangers, money order and traveler's check issuers and sellers, prepaid access providers and sellers",
+   "citation": "31 CFR 1022.320",
+   "must_include": [
+    "Who reviews possible suspicious activity and how decisions are recorded",
+    "The $2,000 threshold (or $5,000 for issuer clearance-record reviews)",
+    "Filing within 30 calendar days of first detection, and calling law enforcement right away for urgent matters",
+    "Keeping the SAR and supporting papers five years",
+    "Confidentiality: no tipping off, how to answer a subpoena"
+   ],
+   "source_ids": [
+    "ecfr-1022-320"
+   ]
+  },
+  {
+   "template": "id-records-ctr",
+   "required": "required",
+   "who": "Every money services business",
+   "citation": "31 CFR 1010.311, 1010.313, 1010.410, 1010.415, 1022.410, 1010.430",
+   "must_include": [
+    "CTRs for cash over $10,000 per person per business day, within 15 days",
+    "ID and records for funds transfers of $3,000 or more, and the travel rule",
+    "ID and records for $3,000-$10,000 cash purchases of money orders and similar instruments",
+    "Records for currency exchanges over $1,000",
+    "Five-year retention, retrievable within a reasonable time"
+   ],
+   "source_ids": [
+    "lii-1010-311",
+    "lii-1010-313",
+    "lii-1010-410",
+    "lii-1010-415",
+    "lii-1022-410",
+    "lii-1010-430"
+   ]
+  },
+  {
+   "template": "form-8300-procedure",
+   "required": "required",
+   "who": "Any trade or business that receives more than $10,000 in cash",
+   "citation": "26 U.S.C. 6050I; 31 CFR 1010.330",
+   "must_include": [
+    "How staff spot single and related cash payments over $10,000, including installments within a year",
+    "What counts as cash, including cashier's checks and money orders of $10,000 or less in certain sales",
+    "ID verification",
+    "Filing within 15 days (e-file if you file 10+ other information returns)",
+    "Written statement to each named person by January 31",
+    "Five-year retention of each filed form"
+   ],
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300",
+    "lii-26usc6050i"
+   ]
+  },
+  {
+   "template": "ofac-screening",
+   "required": "expected",
+   "who": "Every U.S. business; OFAC expects a risk-based program, especially for MSBs and anyone sending money abroad",
+   "citation": "31 CFR part 501; OFAC Framework for Compliance Commitments",
+   "must_include": [
+    "Management commitment",
+    "Risk assessment",
+    "Internal controls: screening, escalation, blocking and rejecting, reporting within 10 business days",
+    "Testing and auditing",
+    "Training at least once a year",
+    "10-year recordkeeping"
+   ],
+   "source_ids": [
+    "ofac-framework",
+    "ecfr-501-601",
+    "lii-501-603",
+    "ecfr-501-604"
+   ]
+  },
+  {
+   "template": "aml-independent-review",
+   "required": "required",
+   "who": "Money services businesses and covered precious metals dealers",
+   "citation": "31 CFR 1022.210(d)(4); 31 CFR 1027.210",
+   "must_include": [
+    "Scope and frequency matched to risk",
+    "A reviewer who is not the compliance officer",
+    "Written findings and fixes"
+   ],
+   "source_ids": [
+    "ecfr-1022-210",
+    "lii-1027-210"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Adopt a written AML program (new MSB)",
+   "when": "Within 90 days starting the day after the business is established",
+   "citation": "31 CFR 1022.210(e)",
+   "source_ids": [
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "what": "Register with FinCEN (new MSB)",
+   "when": "Within 180 days starting the day after the business is established",
+   "citation": "31 CFR 1022.380",
+   "source_ids": [
+    "lii-1022-380"
+   ]
+  },
+  {
+   "what": "Renew FinCEN registration",
+   "when": "Every two calendar years, by December 31 of the year before the new period",
+   "citation": "31 CFR 1022.380",
+   "source_ids": [
+    "lii-1022-380"
+   ]
+  },
+  {
+   "what": "Re-register after a big change",
+   "when": "Within 180 days of a change of control under state law, a transfer of more than 10% of voting power or equity, or a more than 50% jump in agents",
+   "citation": "31 CFR 1022.380",
+   "source_ids": [
+    "lii-1022-380"
+   ]
+  },
+  {
+   "what": "Update the agent list",
+   "when": "Every January 1, covering the prior 12 months (volume data current within 45 days)",
+   "citation": "31 CFR 1022.380",
+   "source_ids": [
+    "lii-1022-380"
+   ]
+  },
+  {
+   "what": "Pay the Ohio money transmitter annual fee",
+   "when": "By July 1 each year (the license runs until surrendered, suspended or revoked)",
+   "citation": "Ohio R.C. 1315.04(E)",
+   "source_ids": [
+    "orc-1315"
+   ]
+  },
+  {
+   "what": "File a Currency Transaction Report",
+   "when": "Within 15 days after a cash transaction (or same-day total) over $10,000",
+   "citation": "31 CFR 1010.306(a)(1)",
+   "source_ids": [
+    "lii-1010-306"
+   ]
+  },
+  {
+   "what": "File a Suspicious Activity Report",
+   "when": "Within 30 calendar days after first detecting facts that may support a SAR; call law enforcement at once if urgent",
+   "citation": "31 CFR 1022.320",
+   "source_ids": [
+    "ecfr-1022-320"
+   ]
+  },
+  {
+   "what": "File IRS Form 8300",
+   "when": "Within 15 days after receiving cash that takes a transaction (or installments within a year) over $10,000",
+   "citation": "31 CFR 1010.330(b); 26 U.S.C. 6050I",
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300"
+   ]
+  },
+  {
+   "what": "Send Form 8300 statements to customers",
+   "when": "By January 31 of the year after the cash was received",
+   "citation": "26 U.S.C. 6050I(e)",
+   "source_ids": [
+    "lii-26usc6050i",
+    "irs-8300"
+   ]
+  },
+  {
+   "what": "Report blocked property to OFAC",
+   "when": "Within 10 business days after the property is blocked",
+   "citation": "31 CFR 501.603",
+   "source_ids": [
+    "lii-501-603"
+   ]
+  },
+  {
+   "what": "Annual report of blocked property to OFAC",
+   "when": "By September 30, covering property held as of June 30",
+   "citation": "31 CFR 501.603",
+   "source_ids": [
+    "lii-501-603"
+   ]
+  },
+  {
+   "what": "Report a rejected transaction to OFAC",
+   "when": "Within 10 business days after rejecting it",
+   "citation": "31 CFR 501.604",
+   "source_ids": [
+    "ecfr-501-604"
+   ]
+  },
+  {
+   "what": "Keep BSA records and report copies",
+   "when": "Five years",
+   "citation": "31 CFR 1010.430(d); 1010.306(a)(2)",
+   "source_ids": [
+    "lii-1010-430",
+    "lii-1010-306"
+   ]
+  },
+  {
+   "what": "Keep OFAC transaction records",
+   "when": "At least 10 years after the transaction (in effect since March 12, 2025)",
+   "citation": "31 CFR 501.601",
+   "source_ids": [
+    "ecfr-501-601",
+    "fr-2025-04864"
+   ]
+  },
+  {
+   "what": "Precious metals dealer AML program",
+   "when": "Within six months after becoming a dealer",
+   "citation": "31 CFR 1027.210",
+   "source_ids": [
+    "lii-1027-210"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Not adding up same-day cash",
+   "detail": "Two or three cash transactions under $10,000 by the same person in one business day still make one CTR if you know about them. GAO found filers find the aggregation rules unclear, so write down your own rule (one daily log per customer, all branches together).",
+   "source_ids": [
+    "lii-1010-313",
+    "gao-25-106500"
+   ]
+  },
+  {
+   "title": "The compliance officer reviews their own program",
+   "detail": "The independent review can be done in-house, but never by the designated compliance officer. A small shop can trade reviews with a peer business or hire an outside reviewer.",
+   "source_ids": [
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "title": "Keeping only the Form 8300 confirmation number",
+   "detail": "The IRS says a confirmation receipt alone does not meet the five-year recordkeeping rule. Save the filed form and link it to the confirmation. Also, don't forget the January 31 statement to the customer.",
+   "source_ids": [
+    "irs-8300"
+   ]
+  },
+  {
+   "title": "Tipping off a customer about a SAR",
+   "detail": "Telling a customer, or answering a subpoena with SAR details, breaks the confidentiality rule. Decline, cite 31 CFR 1022.320, and notify FinCEN.",
+   "source_ids": [
+    "ecfr-1022-320"
+   ]
+  },
+  {
+   "title": "Sanctions screening that misses names",
+   "detail": "OFAC lists screening software faults (outdated lists, missing alternate spellings and identifiers) and poor due diligence on ownership and counterparties as common root causes of violations.",
+   "source_ids": [
+    "ofac-framework"
+   ]
+  },
+  {
+   "title": "Still keeping sanctions records only five years",
+   "detail": "OFAC's retention period is 10 years since March 12, 2025, longer than the five-year BSA rule. Set separate retention for sanctions screening logs.",
+   "source_ids": [
+    "ecfr-501-601",
+    "fr-2025-04864"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Cash report thresholds set decades ago",
+   "who": "MSBs, banks and their customers; Form 8300 filers face the same $10,000 line",
+   "problem": "The $10,000 CTR threshold was set in regulation in 1972 and never indexed. GAO found it would have been about $72,880 in 2023 dollars, that institutions filed about 167 million CTRs in fiscal years 2014-2023, and that law enforcement accessed about 5.4% of them through FinCEN's portal. An inflation-adjusted threshold would have cut filings by at least 90% a year. Filers also told GAO the aggregation rules are unclear.",
+   "reform_ideas": [
+    {
+     "idea": "Raise or index the CTR threshold, or expand exemptions, based on which reports law enforcement rarely uses",
+     "example": "GAO-25-106500 (Dec. 2024) recommended FinCEN reduce unused CTRs, for example by raising the threshold or expanding exemptions; FinCEN agreed and the recommendation was still open.",
+     "source_ids": [
+      "gao-25-106500"
+     ]
+    },
+    {
+     "idea": "Drop CTR fields that are hard to fill and rarely used, and clarify aggregation",
+     "example": "GAO-25-106500 recommendations 1 and 2, which FinCEN agreed with.",
+     "source_ids": [
+      "gao-25-106500"
+     ]
+    },
+    {
+     "idea": "Ask FinCEN to finalize a risk-based program rule that lets small MSBs put effort where risk is highest",
+     "example": "FinCEN's April 2026 proposed rule (docket FINCEN-2026-0034) would let institutions shift resources toward higher-risk customers.",
+     "source_ids": [
+      "fr-2026-07033"
+     ]
+    }
+   ],
+   "source_ids": [
+    "gao-25-106500",
+    "fr-2026-07033"
+   ]
+  },
+  {
+   "title": "Banks closing MSB accounts (de-risking)",
+   "who": "Small money transmitters, especially those sending remittances to fragile or high-risk countries, and their customers",
+   "problem": "In GAO's 2018 work, all 12 money transmitters it studied that serve Haiti, Liberia, Nepal and Somalia said they or their agents lost bank accounts in the prior 10 years, and 29 of 193 banks surveyed had restricted money transmitter accounts. Banks told GAO the cost of due diligence often exceeds the revenue, and they fear examiner scrutiny and are unsure what regulators expect.",
+   "reform_ideas": [
+    {
+     "idea": "Clearer examiner expectations for banks that serve money transmitters",
+     "example": "GAO-20-46 recommended regulators improve examiners' ability to assess bank controls over money transmitter accounts; GAO reported the Federal Reserve and FDIC had done so by December 2021, but OCC and NCUA had not.",
+     "source_ids": [
+      "gao-22-104792"
+     ]
+    },
+    {
+     "idea": "Shared know-your-customer utilities to lower the cost of due diligence",
+     "example": "Reviewed as an option in GAO-22-104792 (Dec. 2021), with noted limits on cost, privacy and regulator buy-in.",
+     "source_ids": [
+      "gao-22-104792"
+     ]
+    }
+   ],
+   "source_ids": [
+    "gao-22-104792"
+   ]
+  },
+  {
+   "title": "Two different record clocks",
+   "who": "Every MSB and any business that screens for sanctions",
+   "problem": "BSA records are kept five years, but OFAC moved its retention to 10 years in March 2025, after Congress lengthened the statute of limitations for sanctions violations. Small shops now run two retention schedules, and commenters told OFAC that other countries' rules may require deleting records after five years.",
+   "reform_ideas": [
+    {
+     "idea": "Line up BSA and OFAC retention periods, or let one record set satisfy both",
+     "example": "OFAC adopted the 10-year rule without change in March 2025 after three comments, one raising conflicts with EU deletion rules; OFAC pointed to General Factor K of its Enforcement Guidelines for conflicts of law.",
+     "source_ids": [
+      "fr-2025-04864"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fr-2025-04864",
+    "lii-1010-430"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "FinCEN writes the Bank Secrecy Act regulations (31 CFR Chapter X). The IRS writes Form 8300 rules under 26 U.S.C. 6050I. OFAC writes sanctions reporting and recordkeeping rules (31 CFR part 501) under IEEPA and TWEA. In Ohio, the Division of Financial Institutions licenses money transmitters and check cashers under Ohio Revised Code Chapter 1315.",
+  "comment_url": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs",
+  "feedback_url": null,
+  "lawmakers": "In Congress, the committees that oversee Treasury's anti-money laundering and sanctions work (House Financial Services and Senate Banking). GAO's CTR report was written for Congress and its four open recommendations are a ready-made ask. In Ohio, write your state representative and senator about Chapter 1315 licensing.",
+  "source_ids": [
+   "fr-2026-07033",
+   "fr-2025-04864",
+   "gao-25-106500",
+   "lii-26usc6050i",
+   "orc-1315"
+  ]
+ },
+ "templates": [
+  {
+   "id": "msb-aml-program",
+   "name": "Anti-money laundering program (money services business)",
+   "icon": "shield",
+   "summary": "The written AML program every MSB must have: risk assessment, controls, compliance officer, training and independent review in one document.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This program explains how {business}, located at {address}, keeps its services from being used to launder money or finance terrorism, and how it meets the Bank Secrecy Act rules for money services businesses in 31 CFR Chapter X. It applies to every owner, employee and agent location. {business} adopted this program on {effective}. It will be reviewed by {review_date} and at least once a year."
+      },
+      {
+       "p": "{business} is registered with FinCEN and holds license {license} from {regulator} in {state_name}."
+      }
+     ]
+    },
+    {
+     "h": "Services we offer and our risk assessment",
+     "blocks": [
+      {
+       "p": "The compliance officer fills in this table when the program is adopted and updates it each year, or sooner when a service, location or customer group changes."
+      },
+      {
+       "table": [
+        [
+         "Risk factor",
+         "What we do or see",
+         "Risk (low / medium / high)",
+         "Extra controls"
+        ],
+        [
+         "Services (check cashing, money orders, money transfer, currency exchange, prepaid access)",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Customers (walk-in, regular, businesses, people sending abroad)",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Places money goes (countries and states)",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Typical and largest transaction size",
+         "",
+         "",
+         ""
+        ],
+        [
+         "How customers reach us (in person, phone, online)",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Agents or branches",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Compliance officer",
+     "blocks": [
+      {
+       "p": "{compliance_lead} is the compliance officer. If no one else is named, {owner} ({owner_title}) holds the role. The compliance officer can be reached at {phone} or {email}."
+      },
+      {
+       "ul": [
+        "Makes sure CTRs, SARs and other reports are filed on time and correctly.",
+        "Makes sure required records are created and kept for five years (10 years for sanctions records).",
+        "Updates this program when the law, FinCEN guidance or our business changes.",
+        "Runs training and keeps training records.",
+        "Keeps the FinCEN registration current and, if we use agents, the agent list.",
+        "Is the only person who answers law enforcement requests, subpoenas and FinCEN information requests, and logs each one."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Policies, procedures and internal controls",
+     "blocks": [
+      {
+       "ol": [
+        "Customer ID: staff follow the Customer ID, Recordkeeping and Cash Reporting procedure at every threshold ($1,000 currency exchange, $3,000 funds transfers and money orders, cash over $10,000).",
+        "Cash reports: staff log every cash transaction by customer each day so same-day totals over $10,000 are caught. The compliance officer files CTRs within 15 days.",
+        "Suspicious activity: any staff member who sees a red flag fills out an internal referral the same day. The compliance officer follows the Suspicious Activity Monitoring and SAR procedure.",
+        "Structuring: staff never tell customers how to stay under a reporting line and never split a transaction at a customer's request.",
+        "Sanctions: every funds transfer sender and receiver, and every new regular customer, is screened under the OFAC Sanctions Screening procedure before the transaction is completed.",
+        "Records: records are stored so they can be found by customer name within one business day and kept five years (10 years for sanctions).",
+        "Law enforcement requests: forwarded to the compliance officer the same day, logged, and answered within the deadline in the request.",
+        "Systems: where we use software for transactions, the thresholds and alerts in this program are set up in that software and tested once a year."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Agents (only if we use agents or act as one)",
+     "blocks": [
+      {
+       "p": "If {business} uses agents, each agent signs an agreement to follow this program, takes our training before starting, and is reviewed at least once a year. If {business} is an agent of another MSB, the written agreement with the principal says which of us writes which procedures. Each of us remains responsible for carrying them out."
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "ol": [
+        "New staff finish AML, cash reporting, SAR red flag and sanctions training before handling transactions alone.",
+        "All staff take refresher training at least once a year and when rules change.",
+        "Training covers this program, our thresholds, red flags, structuring, SAR confidentiality and how to escalate.",
+        "The compliance officer keeps a log of who was trained, on what, and when, signed by each person."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Independent review",
+     "blocks": [
+      {
+       "p": "The program is reviewed by someone other than the compliance officer, following the Independent Review plan. High-risk services (for example, transfers abroad) are reviewed at least once a year; lower-risk programs at least every two years. Findings go to {owner} in writing, and each finding gets an owner and a fix date."
+      }
+     ]
+    },
+    {
+     "h": "Approval",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Role",
+         "Name",
+         "Signature",
+         "Date"
+        ],
+        [
+         "Owner ({owner_title})",
+         "{owner}",
+         "",
+         "{effective}"
+        ],
+        [
+         "Compliance officer",
+         "{compliance_lead}",
+         "",
+         "{effective}"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner is usually the compliance officer and does every step, so the independent review must come from outside: a hired reviewer, an accountant who knows the BSA, or a peer business. Keep the risk table to one page.",
+    "small": "Name one compliance officer other than the cashier where you can. Use a shared daily cash log, a paper referral form, and one training session a year with sign-in sheets.",
+    "mid": "Use transaction software with threshold alerts. The compliance lead reports monthly to the owner, signs off on each SAR decision in writing, and runs quarterly spot checks of ID records and CTR timeliness.",
+    "large": "Report to the board or a compliance committee at least quarterly. Separate who files reports from who reviews alerts. Keep a program owner at each site, test monitoring rules each year, and have an outside firm do the independent review."
+   },
+   "records": [
+    "Risk assessment and each yearly update: keep five years",
+    "Compliance officer designation: keep while in effect plus five years",
+    "Training logs: keep five years",
+    "Independent review reports and fixes: keep five years",
+    "FinCEN registration copy, registration number and agent list: five years (31 CFR 1010.430)"
+   ],
+   "citations": [
+    "31 CFR 1022.210",
+    "31 CFR 1022.380",
+    "31 CFR 1010.430"
+   ],
+   "source_ids": [
+    "ecfr-1022-210",
+    "lii-1022-380",
+    "lii-1010-430"
+   ]
+  },
+  {
+   "id": "id-records-ctr",
+   "name": "Customer ID, recordkeeping and cash reporting (CTR) procedure",
+   "icon": "doc",
+   "summary": "Step-by-step rules for when to ask for ID, what to write down, and how to catch and file cash transactions over $10,000.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure tells {business} staff when to collect ID, what records to keep, and how to report cash over $10,000. The compliance officer, {compliance_lead}, owns it."
+      }
+     ]
+    },
+    {
+     "h": "When to collect ID and records",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Transaction",
+         "Line",
+         "What staff record"
+        ],
+        [
+         "Currency exchange",
+         "Over $1,000",
+         "Name, address, passport or taxpayer ID number, date, amount, each currency and its total"
+        ],
+        [
+         "Sending a funds transfer",
+         "$3,000 or more",
+         "Sender name and address, amount, date, instructions, receiver's institution, receiver name, address and account or ID. For walk-in senders who are not established customers: verify ID and record ID type and number and taxpayer ID (or passport or alien ID and country)"
+        ],
+        [
+         "Paying out a funds transfer",
+         "$3,000 or more",
+         "Same ID details for a receiver who is not an established customer"
+        ],
+        [
+         "Cash purchase of money orders, traveler's checks or similar instruments",
+         "$3,000 to $10,000",
+         "Name, address, Social Security number (or alien ID), date of birth, date, type, serial number and amount of each instrument"
+        ],
+        [
+         "Any cash in or out",
+         "Over $10,000 in one business day for one person",
+         "Everything the CTR asks for, collected before finishing"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: checking ID",
+     "blocks": [
+      {
+       "ol": [
+        "Ask for an unexpired photo ID of the kind normally accepted to cash a check, showing name and address. For non-U.S. persons, a passport, alien ID card or other official document showing nationality or residence.",
+        "Compare the photo and details to the customer.",
+        "Write the ID type, number and issuer in the record (or scan it into the system).",
+        "If the customer will not show ID when it is required, do not complete the transaction and complete an internal referral for the compliance officer.",
+        "If you know the person in front of you is acting for someone else, record that other person's details too, if known."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: daily cash log and CTRs",
+     "blocks": [
+      {
+       "ol": [
+        "Cashiers log every cash transaction with customer name, amount and time.",
+        "At close, the shift lead adds up each customer's cash in and cash out for the business day, across every location. Night drops, weekends and holidays count on the next business day.",
+        "Any total over $10,000 goes to the compliance officer that day.",
+        "The compliance officer files the CTR in the BSA E-Filing System within 15 days of the transaction and saves the filed report and confirmation together.",
+        "The compliance officer checks whether the ZIP code is under a FinCEN geographic targeting order with a lower line, and follows it if so.",
+        "If a customer seems to split cash to stay under $10,000 (or under $3,000), the compliance officer reviews it for a SAR."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: sending funds transfers on (travel rule)",
+     "blocks": [
+      {
+       "p": "For transfers of $3,000 or more, staff include the sender's name, account number (if any), address, amount, date, the receiver's institution and the receiver's details with the order sent to the next institution."
+      }
+     ]
+    },
+    {
+     "h": "Storing and finding records",
+     "blocks": [
+      {
+       "ol": [
+        "Keep records so they can be found by the sender's or receiver's name.",
+        "Keep every record and report copy for five years.",
+        "Once a quarter the compliance officer picks three customers at random and times how long it takes to pull their records. Aim for one business day."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A paper log book and a locked file cabinet work. Add up each customer's cash at close yourself and file CTRs the same week.",
+    "small": "Use a shared spreadsheet or point-of-sale report for the daily cash log, reviewed by someone other than the cashier.",
+    "mid": "Set your software to block a funds transfer or instrument sale until required ID fields are filled, and to alert on same-day cash totals across locations.",
+    "large": "Run automated aggregation across all sites and channels, a CTR quality check before filing, and monthly reporting of late or corrected CTRs."
+   },
+   "records": [
+    "Funds transfer records, $3,000+: five years (31 CFR 1010.410, 1010.430)",
+    "Money order and similar sales records, $3,000-$10,000: five years (31 CFR 1010.415)",
+    "Currency exchange records over $1,000: five years (31 CFR 1022.410, 1010.430)",
+    "CTR copies: five years from the report date (31 CFR 1010.306)",
+    "Daily cash logs: five years"
+   ],
+   "citations": [
+    "31 CFR 1010.311",
+    "31 CFR 1010.313",
+    "31 CFR 1010.306",
+    "31 CFR 1010.410",
+    "31 CFR 1010.415",
+    "31 CFR 1022.410",
+    "31 CFR 1010.430",
+    "31 U.S.C. 5324"
+   ],
+   "source_ids": [
+    "lii-1010-311",
+    "lii-1010-313",
+    "lii-1010-306",
+    "lii-1010-410",
+    "lii-1010-415",
+    "lii-1022-410",
+    "lii-1010-430",
+    "lii-31usc5324",
+    "fincen-swb-gto-2026"
+   ]
+  },
+  {
+   "id": "sar-procedure",
+   "name": "Suspicious activity monitoring and SAR procedure",
+   "icon": "target",
+   "summary": "How staff spot and escalate red flags, and how the compliance officer decides, files and keeps a SAR confidential.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure tells {business} staff how to spot unusual activity, how to report it inside the business, and how {compliance_lead} decides whether to file a Suspicious Activity Report (SAR) with FinCEN."
+      }
+     ]
+    },
+    {
+     "h": "Red flags staff watch for",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Red flag",
+         "Example",
+         "What staff do"
+        ],
+        [
+         "Splitting to avoid a report",
+         "Several money orders under $3,000, or cash under $10,000 across visits or locations",
+         "Complete a referral; do not explain reporting lines"
+        ],
+        [
+         "Won't give ID or information",
+         "Leaves or cancels when asked for ID or the reason for a transfer",
+         "Do not complete; complete a referral"
+        ],
+        [
+         "Unusual payment method",
+         "Large amounts of small bills, third-party payments, sequentially numbered money orders",
+         "Complete a referral"
+        ],
+        [
+         "No sensible purpose",
+         "Sends money to many unrelated people, or activity far bigger than the customer's job or business suggests",
+         "Complete a referral"
+        ],
+        [
+         "Requests for secrecy",
+         "Asks staff not to record the transaction or to use a different name",
+         "Complete a referral"
+        ],
+        [
+         "High-risk places",
+         "Money going to or from places on sanctions lists or named by Treasury for special measures",
+         "Screen under the OFAC procedure; complete a referral"
+        ],
+        [
+         "Someone else in control",
+         "A third person coaches the customer, holds their ID, or picks up many transfers",
+         "Complete a referral"
+        ],
+        [
+         "Scam victim signs",
+         "Elderly customer sending money to a new online friend, a 'government agent' or for a prize",
+         "Gently ask questions, complete a referral"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: from red flag to decision",
+     "blocks": [
+      {
+       "ol": [
+        "Any staff member who sees a red flag completes an internal referral before the end of the shift: date, customer, transaction numbers, amounts and what they saw.",
+        "Staff do not tell the customer that a referral or report is being made.",
+        "The compliance officer logs the referral and pulls the customer's other transactions for at least the last 90 days.",
+        "The compliance officer decides within 15 days whether the activity is suspicious and involves $2,000 or more (done or attempted), and writes down the decision and the reason either way.",
+        "If urgent (ongoing laundering, a threat, a victim at risk), the compliance officer calls law enforcement right away, and still files the SAR.",
+        "If a SAR is needed, the compliance officer files it in the BSA E-Filing System no later than 30 calendar days after the facts were first detected. The narrative says who, what, when, where, why it is suspicious, and how.",
+        "The compliance officer decides whether to keep serving the customer and reviews their later activity again within 90 days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Confidentiality",
+     "blocks": [
+      {
+       "ul": [
+        "Only the compliance officer and {owner} may know a SAR was filed.",
+        "If anyone, including a subpoena, asks for a SAR or whether one exists, the compliance officer declines, cites 31 CFR 1022.320, and notifies FinCEN.",
+        "Underlying facts and transaction records may be shared with law enforcement and examiners.",
+        "Filing in good faith is protected from liability."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Check cashing only",
+     "blocks": [
+      {
+       "p": "If {business} only cashes checks, the mandatory SAR rule does not list check cashers. {business} may still file SARs voluntarily, and follows this procedure for those filings."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a notebook of referrals with your decision on each one. You can do the 90-day lookback by hand from your log.",
+    "small": "Use a one-page referral form and a locked SAR file. Review open referrals weekly.",
+    "mid": "Use software alerts for structuring and repeat senders and receivers, plus staff referrals. Keep an alert log with due dates to stay under 30 days.",
+    "large": "Tune and test monitoring rules each year, use separate alert reviewers and SAR decision makers, track quality of narratives, and report SAR counts and timeliness to the committee."
+   },
+   "records": [
+    "Internal referrals and decision notes (including no-file decisions): five years",
+    "SAR copy and original supporting papers: five years from filing (31 CFR 1022.320)",
+    "Law enforcement contact log: five years"
+   ],
+   "citations": [
+    "31 CFR 1022.320",
+    "31 U.S.C. 5324",
+    "31 CFR 1027.210"
+   ],
+   "source_ids": [
+    "ecfr-1022-320",
+    "lii-31usc5324",
+    "lii-1027-210",
+    "lii-1010-100"
+   ]
+  },
+  {
+   "id": "ofac-screening",
+   "name": "OFAC sanctions screening procedure",
+   "icon": "lock",
+   "summary": "A risk-based sanctions program built on OFAC's five-part framework: who gets screened, how matches are cleared, what gets blocked or rejected, and what gets reported.",
+   "sections": [
+    {
+     "h": "Purpose and commitment",
+     "blocks": [
+      {
+       "p": "{business} will not deal with people, companies, or places blocked under U.S. sanctions. {owner} ({owner_title}) approves this procedure, gives {compliance_lead} the time and tools to run it, and reviews results at least once a year."
+      }
+     ]
+    },
+    {
+     "h": "Risk assessment",
+     "blocks": [
+      {
+       "p": "Once a year, {compliance_lead} writes down where sanctions risk shows up for {business}: customers, where money or goods go, suppliers and partners, products, and payment methods. Higher-risk areas get more screening and review."
+      }
+     ]
+    },
+    {
+     "h": "Who and what we screen",
+     "blocks": [
+      {
+       "table": [
+        [
+         "What",
+         "When",
+         "Against"
+        ],
+        [
+         "New customers and regular customers",
+         "Before the first transaction, then when OFAC lists change",
+         "OFAC's sanctions lists, including the SDN list"
+        ],
+        [
+         "Funds transfer senders and receivers",
+         "Before completing each transfer",
+         "Same, plus country of the receiver"
+        ],
+        [
+         "Vendors, partners and business customers, with their owners where known",
+         "At onboarding and once a year",
+         "Same"
+        ],
+        [
+         "Countries and regions",
+         "Each transaction",
+         "Places under comprehensive sanctions"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: possible matches",
+     "blocks": [
+      {
+       "ol": [
+        "Stop the transaction when the screening shows a possible match.",
+        "Compare full name, date of birth, address, ID numbers and nationality with the list entry.",
+        "If clearly a different person, clear it, and write down why and who cleared it.",
+        "If it may be a true match, do not complete it and escalate to {compliance_lead} the same day.",
+        "If the property must be blocked, hold it, and report to OFAC within 10 business days through the OFAC Reporting System.",
+        "If the deal is prohibited but nothing is blocked, reject it and file a rejected transaction report within 10 business days.",
+        "By September 30 each year, file the annual report of blocked property held on June 30.",
+        "Never tell the customer about a pending review beyond saying the transaction cannot be completed now."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Controls, testing and training",
+     "blocks": [
+      {
+       "ul": [
+        "Screening tools catch alternate spellings and identifiers and are updated when OFAC changes its lists.",
+        "At least once a year, someone outside the screening team tests the tool with known list names and spelling variations.",
+        "When testing finds a gap, add a manual check until the root cause is fixed.",
+        "All customer-facing staff and anyone who approves payments are trained at least once a year."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Search OFAC's free online sanctions list search by hand for each new customer and each transfer, and print or save the result with the date.",
+    "small": "Use a low-cost screening service or your money transfer provider's built-in screening, and keep a match log.",
+    "mid": "Use automated screening with fuzzy matching, a documented clearing process, and quarterly tests with sample names.",
+    "large": "Screen in real time across all channels, separate who clears alerts from who approves releases, test the tool's tuning each year, and report to the board."
+   },
+   "records": [
+    "Screening results and match clearing notes: at least 10 years (31 CFR 501.601)",
+    "Blocked and rejected transaction reports: keep a copy at least 10 years",
+    "Blocked property records: while blocked plus 10 years after unblocking",
+    "Training and testing records: 10 years"
+   ],
+   "citations": [
+    "31 CFR 501.601",
+    "31 CFR 501.603",
+    "31 CFR 501.604",
+    "OFAC Framework for Compliance Commitments"
+   ],
+   "source_ids": [
+    "ecfr-501-601",
+    "lii-501-603",
+    "ecfr-501-604",
+    "ofac-framework",
+    "fr-2025-04864"
+   ]
+  },
+  {
+   "id": "form-8300-procedure",
+   "name": "Form 8300 cash payment procedure (for any business)",
+   "icon": "store",
+   "summary": "For car dealers, jewelers, contractors and any business that may take more than $10,000 in cash: how to spot, file and follow up on Form 8300.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} files IRS Form 8300 whenever it receives more than $10,000 in cash in one deal or related deals. {compliance_lead} is responsible for this procedure. Questions go to {phone} or {email}."
+      }
+     ]
+    },
+    {
+     "h": "What counts as cash",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Payment",
+         "Counts as cash?"
+        ],
+        [
+         "U.S. or foreign bills and coins",
+         "Always"
+        ],
+        [
+         "Cashier's check, bank draft, traveler's check or money order of $10,000 or less",
+         "Yes in a retail sale of a consumer durable (like a car or boat), a collectible, or travel or entertainment, or when you know it is used to avoid the report"
+        ],
+        [
+         "Cashier's check over $10,000",
+         "No"
+        ],
+        [
+         "Personal check, card or wire",
+         "No"
+        ],
+        [
+         "Loan proceeds paid by a bank's cashier's check",
+         "No"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Sales staff tell {compliance_lead} the same day when a customer pays, or plans to pay, cash that could add up to more than $10,000 in one deal, in deals within 24 hours, or over a series of payments.",
+        "Staff check the payer's ID (a document normally accepted to cash a check, or a passport for non-citizens) and record name, address, date of birth, taxpayer ID and occupation.",
+        "If someone pays on another person's behalf, record both people.",
+        "For installments, keep a running total from the first payment. When cash payments within a year pass $10,000, file within 15 days of the payment that crossed the line.",
+        "{compliance_lead} files Form 8300 within 15 days of the payment. If {business} files 10 or more W-2s, 1099s or other information returns a year, file electronically through the BSA E-Filing System.",
+        "Save the filed form (not just the confirmation number) with the deal file.",
+        "By January 31 of the next year, send each person named a written statement with {business}'s name, address, contact person and phone, the total cash reported, and a note that it was reported to the IRS.",
+        "Staff never offer to split a payment or take part in cash and part another way to avoid the form. If a customer asks, tell {compliance_lead}, who may file a voluntary Form 8300 marked suspicious."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a simple cash-received log by customer and a January calendar reminder for statements. If you file fewer than 10 other information returns, you may file on paper.",
+    "small": "Train every salesperson and cashier once a year with this one-page procedure, and have the bookkeeper flag cash deposits over $10,000 by customer.",
+    "mid": "Add a cash-tender alert in your point-of-sale or deal software and a monthly check that every flagged deal has a filed form.",
+    "large": "Centralize filing with one team, reconcile cash deposits against filed forms each month, and include Form 8300 in internal audit."
+   },
+   "records": [
+    "Each filed Form 8300: five years from filing (31 CFR 1010.330)",
+    "Copy of each January 31 customer statement and proof of mailing: five years",
+    "Cash received log: five years"
+   ],
+   "citations": [
+    "26 U.S.C. 6050I",
+    "31 CFR 1010.330",
+    "31 U.S.C. 5324"
+   ],
+   "source_ids": [
+    "lii-26usc6050i",
+    "lii-1010-330",
+    "irs-8300",
+    "lii-31usc5324"
+   ]
+  },
+  {
+   "id": "aml-independent-review",
+   "name": "Independent review (AML audit) plan",
+   "icon": "check",
+   "summary": "A repeatable plan for testing the AML program, done by someone other than the compliance officer, with written findings and fixes.",
+   "sections": [
+    {
+     "h": "Purpose and reviewer",
+     "blocks": [
+      {
+       "p": "This plan sets out how {business}'s AML program is tested. The reviewer is independent of the program: never the compliance officer ({compliance_lead}) and, where possible, not anyone who runs daily transactions. The reviewer reports to {owner} ({owner_title})."
+      }
+     ]
+    },
+    {
+     "h": "How often",
+     "blocks": [
+      {
+       "p": "At least once a year for money transfer, prepaid access or currency exchange services, and at least every two years for lower-risk services. Also after a big change: a new service, a new location, a large rise in volume, or an exam finding. Next review due: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "What the reviewer tests",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Area",
+         "Test",
+         "Sample"
+        ],
+        [
+         "Risk assessment",
+         "Is it current and does it match our services?",
+         "Whole document"
+        ],
+        [
+         "Registration",
+         "FinCEN registration and renewal current; agent list updated January 1",
+         "Registration copy, agent list"
+        ],
+        [
+         "Customer ID and records",
+         "Required fields present at $1,000 and $3,000 lines",
+         "25 transactions near each line"
+        ],
+        [
+         "CTRs",
+         "Same-day totals over $10,000 caught and filed within 15 days",
+         "One month of cash logs"
+        ],
+        [
+         "SARs",
+         "Referrals decided and documented; SARs filed within 30 days; confidentiality kept",
+         "All referrals in the period"
+        ],
+        [
+         "Sanctions",
+         "Screening done before completion; matches cleared and documented; tool tested",
+         "25 transfers plus test names"
+        ],
+        [
+         "Training",
+         "Everyone trained on time",
+         "Training log vs. staff list"
+        ],
+        [
+         "Prior findings",
+         "Fixed as promised",
+         "Last review's action list"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "The reviewer sends a request list two weeks before the review.",
+        "The reviewer tests each area above and records what was tested, the sample, and the results.",
+        "The reviewer writes a report rating each area and listing findings.",
+        "{owner} assigns an owner and a fix date to each finding within 30 days.",
+        "The compliance officer tracks fixes and reports progress monthly until closed.",
+        "The next reviewer checks that past findings were fixed."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You cannot review yourself. Hire an outside reviewer, ask your accountant if they know BSA rules, or trade reviews with another small MSB owner.",
+    "small": "A trusted employee who does not run compliance can do it with this checklist, or use an outside reviewer every other year.",
+    "mid": "Use an outside firm or an internal auditor who reports to the owner, with written management responses to each finding.",
+    "large": "Use internal audit or an outside firm reporting to the board or audit committee, with risk-based sampling at every site and validation of monitoring and screening systems."
+   },
+   "records": [
+    "Review reports, workpapers and samples: five years",
+    "Action plans and proof each finding was fixed: five years"
+   ],
+   "citations": [
+    "31 CFR 1022.210",
+    "31 CFR 1027.210",
+    "OFAC Framework for Compliance Commitments"
+   ],
+   "source_ids": [
+    "ecfr-1022-210",
+    "lii-1027-210",
+    "ofac-framework"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-1022-210",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1022.210, Anti-money laundering programs for money services businesses",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-B/section-1022.210",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1022-380",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1022.380, Registration of money services businesses",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1022.380",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1022-320",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1022.320, Reports by money services businesses of suspicious transactions",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-C/section-1022.320",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-100",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.100, General definitions (including (ff) money services business)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.100",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-311",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.311, Filing obligations for reports of transactions in currency",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.311",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-306",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.306, Filing of reports",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.306",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-313",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.313, Aggregation (multiple branches and multiple transactions)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.313",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1022-310",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1022.310, Reports of transactions in currency (money services businesses)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1022.310",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-410",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.410, Records to be made and retained by financial institutions (funds transfers, travel rule)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.410",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-415",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.415, Purchases of bank checks and drafts, cashier's checks, money orders and traveler's checks",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.415",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1022-410",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1022.410, Additional records to be made and retained by dealers in foreign exchange",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1022.410",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-430",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.430, Nature of records and retention period",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.430",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-330",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.330, Reports relating to currency in excess of $10,000 received in a trade or business",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.330",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-8300",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Form 8300 and reporting cash payments of over $10,000",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-26usc6050i",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "26 U.S.C. 6050I, Returns relating to cash received in trade or business",
+   "url": "https://www.law.cornell.edu/uscode/text/26/6050I",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-31usc5324",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 U.S.C. 5324, Structuring transactions to evade reporting requirement prohibited",
+   "url": "https://www.law.cornell.edu/uscode/text/31/5324",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-501-601",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 501.601, Records and recordkeeping requirements (OFAC)",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-501/subpart-C/section-501.601",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-501-604",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 501.604, Reports on rejected transactions (OFAC)",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-501/subpart-C/section-501.604",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-501-603",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 501.603, Reports of blocked property (OFAC)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/501.603",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2025-04864",
+   "kind": "statute",
+   "publisher": "Federal Register (govinfo.gov)",
+   "title": "OFAC final rule, Reporting, Procedures and Penalties Regulations: 10-year recordkeeping (90 FR 13286, Mar. 21, 2025)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-21/html/2025-04864.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ofac-framework",
+   "kind": "regulator",
+   "publisher": "Office of Foreign Assets Control, U.S. Treasury",
+   "title": "A Framework for OFAC Compliance Commitments",
+   "url": "https://ofac.treasury.gov/media/16331/download",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fincen-boi",
+   "kind": "regulator",
+   "publisher": "FinCEN",
+   "title": "Beneficial Ownership Information Reporting",
+   "url": "https://www.fincen.gov/boi",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "treasury-sb0603",
+   "kind": "government",
+   "publisher": "U.S. Department of the Treasury",
+   "title": "FinCEN Permanently Ends Beneficial Ownership Reporting Requirements for Millions of Small Business Owners (Aug. 11, 2026)",
+   "url": "https://home.treasury.gov/news/press-releases/sb0603",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2026-07033",
+   "kind": "government",
+   "publisher": "Federal Register",
+   "title": "FinCEN proposed rule, Anti-Money Laundering and Countering the Financing of Terrorism Programs (91 FR 18704, Apr. 10, 2026; docket FINCEN-2026-0034)",
+   "url": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2026-23614",
+   "kind": "government",
+   "publisher": "Federal Register (govinfo.gov)",
+   "title": "FinCEN proposed rule, Customer Due Diligence Requirements for Covered Financial Institutions (Nov. 19, 2026; docket FINCEN-2026-0298)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23614.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "bdo-tracker",
+   "kind": "organization",
+   "publisher": "BDO USA",
+   "title": "2026 U.S. AML/CFT regulatory developments tracker (current as of August 2026)",
+   "url": "https://www.bdo.com/insights/advisory/2026-u-s-aml-cft-regulatory-developments-tracker",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fincen-mrb-2026",
+   "kind": "regulator",
+   "publisher": "FinCEN",
+   "title": "FinCEN Issues Guidance and Statement of Enforcement Policy Concerning BSA Obligations for Financial Institutions Serving Marijuana-Related Businesses (Dec. 10, 2026)",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "mofo-mrb",
+   "kind": "organization",
+   "publisher": "Morrison Foerster (law firm)",
+   "title": "Marijuana Banking: FinCEN Replaces 2014 Guidance and Adopts a Limited Three-Year Enforcement Safe Harbor",
+   "url": "https://www.mofo.com/resources/insights/261218-marijuana-banking-fincen-replaces-guidance",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fincen-swb-gto-2026",
+   "kind": "regulator",
+   "publisher": "FinCEN",
+   "title": "FinCEN Reissues Order Requiring Transparency from MSBs Along the Southwest Border (Sept. 2, 2026)",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-reissues-order-requiring-transparency-msbs-along-southwest-border",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1027-100",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1027.100, Definitions (dealers in precious metals, precious stones, or jewels)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1027.100",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1027-210",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1027.210, Anti-money laundering programs for dealers in precious metals, precious stones, or jewels",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1027.210",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1027",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR part 1027 (table of sections; 1027.310-1027.320 reserved)",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1027",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-1315",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code Chapter 1315, Transmitters of Money; Check-Cashing Businesses",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1315",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "gao-25-106500",
+   "kind": "government",
+   "publisher": "U.S. Government Accountability Office",
+   "title": "GAO-25-106500, Currency Transaction Reports: Improvements Could Reduce Filer Burden While Still Providing Useful Information to Law Enforcement (Dec. 2024)",
+   "url": "https://www.gao.gov/products/gao-25-106500",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "gao-22-104792",
+   "kind": "government",
+   "publisher": "U.S. Government Accountability Office",
+   "title": "GAO-22-104792, Bank Secrecy Act: Views on Proposals to Improve Banking Access for Entities Transferring Funds to High-Risk Countries (Dec. 2021)",
+   "url": "https://www.gao.gov/assets/gao-22-104792.pdf",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-D/section-1022.380",
+   "on": "2026-12-19",
+   "result": "client error; used Cornell LII copy instead"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-501/subpart-C/section-501.603",
+   "on": "2026-12-19",
+   "result": "client error; used Cornell LII copy instead"
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision",
+   "on": "2026-12-19",
+   "result": "client error; used FinCEN BOI page and Treasury press release instead"
+  },
+  {
+   "url": "https://www.congress.gov/committee-report/119th-congress/house-report/556/1",
+   "on": "2026-12-19",
+   "result": "refused (robots disallowed / host not allowed)"
+  },
+  {
+   "url": "https://www.law.cornell.edu/cfr/text/31/1027.320",
+   "on": "2026-12-19",
+   "result": "client error; eCFR part 1027 table shows it reserved"
+  }
+ ],
+ "gaps": [
+  "Ohio: only the Chapter 1315 table of sections and key licensing sections (1315.02-1315.07, 1315.21-1315.22) were read; check-cashing renewal (R.C. 1315.23 and later) and the Ohio Administrative Code fee rules were not read, so no Ohio fee amounts are given.",
+  "state_directory left null: the CSBS non-depository regulator directory and the NMLS state licensing pages were found in search but not read.",
+  "FinCEN's MSB registration form number (commonly FinCEN Form 107) was not confirmed from a page read; the regulation says only 'such form as FinCEN may specify'.",
+  "Several eCFR and Cornell pages were served from the research tool's cached copies dated October to December 2026; no amendments to these sections after those dates were found, but a same-day check of each was not possible.",
+  "FinCEN's April 2026 AML/CFT program proposal: no final rule found as of December 19, 2026 (latest third-party tracker reviewed was current to August 2026). MSB-specific text of the proposal was not read.",
+  "Form 8300 and digital assets: 26 U.S.C. 6050I counts digital assets as cash for returns due after December 31, 2023, but IRS implementing guidance was not checked, so this course does not tell readers to report crypto on Form 8300.",
+  "The FinCEN Southwest border order's ZIP code list, endpoints, and Federal Register expiry date were not read; readers in Texas and New Mexico should check FinCEN's order directly.",
+  "Whether FinCEN's December 10, 2026 marijuana guidance and safe harbor apply to MSBs (not only banks) was not confirmed from the guidance text.",
+  "No FinCEN or OFAC small-business feedback or ombudsman page was read, so push_back.feedback_url is null.",
+  "No SBA Office of Advocacy letter on BSA burden was checked."
+ ]
+}

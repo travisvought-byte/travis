@@ -1,0 +1,2449 @@
+{
+  "id": "data-security",
+  "name": "Customer data, payments and cybersecurity",
+  "short": "Customer data and payments",
+  "icon": "lock",
+  "audience": "Any small business that keeps customer information or takes card payments, and especially businesses the FTC counts as \"financial institutions\" without their knowing it: tax preparers, mortgage brokers, payday and title lenders, finance companies, check cashers, collection agencies and auto dealers that finance or lease.",
+  "as_of": "2026-12-19",
+  "summary": "The FTC's Safeguards Rule requires tax preparers, lenders, brokers, check cashers and other non-bank \"financial institutions\" to keep a written information security program with a named person in charge, multi-factor login, encryption, vendor checks and an incident plan, and to tell the FTC within 30 days about a breach of 500 or more people. Every business that holds names with Social Security, license or account numbers must notify people after a breach (in Ohio, within 45 days), and anyone taking cards must follow the card networks' PCI rules and print short card numbers on receipts. Small businesses trip up because they don't think the \"financial institution\" label fits them, they assume their IT vendor or card processor handles it, and they have nothing in writing when something goes wrong.",
+  "regulators": [
+    {
+      "name": "Federal Trade Commission (FTC)",
+      "level": "federal",
+      "role": "Writes and enforces the Safeguards Rule (16 CFR part 314) for non-bank financial institutions, the Red Flags identity theft rule (16 CFR part 681) and the CAN-SPAM email rules; takes cases against unreasonable data security.",
+      "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+      "source_ids": [
+        "ftc-safeguards-guide",
+        "ecfr-314",
+        "ecfr-681",
+        "ftc-canspam-guide"
+      ]
+    },
+    {
+      "name": "Internal Revenue Service (IRS)",
+      "level": "federal",
+      "role": "Tells paid tax preparers how to meet the Safeguards Rule, asks about the written security plan on every PTIN application and renewal (Form W-12, line 11), and takes data theft reports from preparers through its Stakeholder Liaisons.",
+      "url": "https://www.irs.gov/pub/irs-pdf/p4557.pdf",
+      "source_ids": [
+        "irs-p4557",
+        "irs-p5708",
+        "irs-fw12"
+      ]
+    },
+    {
+      "name": "Ohio Attorney General",
+      "level": "state",
+      "role": "Enforces Ohio's breach notice law (R.C. 1349.19) and can seek civil penalties of up to $1,000 a day, rising to $10,000 a day after 90 days of noncompliance.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.192",
+      "source_ids": [
+        "orc-1349-19",
+        "orc-1349-192"
+      ]
+    },
+    {
+      "name": "Card brands and your acquiring bank (PCI DSS)",
+      "level": "industry",
+      "role": "The card brands (Visa, Mastercard, American Express, Discover, JCB) set merchant compliance programs through your merchant bank or processor; the PCI Security Standards Council writes the PCI DSS standard but does not enforce it.",
+      "url": "https://www.pcisecuritystandards.org/merchants/",
+      "source_ids": [
+        "pci-merchants",
+        "mastercard-levels"
+      ]
+    }
+  ],
+  "state_directory": {
+    "title": "Security breach notification laws in all 50 states, DC, Guam, Puerto Rico and the Virgin Islands (NCSL)",
+    "url": "https://www.ncsl.org/technology-and-communication/security-breach-notification-laws",
+    "source_ids": [
+      "ncsl-breach"
+    ]
+  },
+  "first_steps": [
+    {
+      "step": "Check whether you are a \"financial institution\" under the Safeguards Rule",
+      "detail": "The FTC looks at what you do, not what you call yourself. Tax preparers, mortgage brokers, check cashers, money wirers, finders, appraisers, settlement agents, payday lenders, collection agencies and auto dealers that lease for more than 90 days are named examples. A store that only accepts other people's credit cards is not.",
+      "citation": "16 CFR 314.2(h)",
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide"
+      ]
+    },
+    {
+      "step": "Name one Qualified Individual to run your security program",
+      "detail": "It can be you, an employee, or an outside IT provider. No degree or title is required. If you use an outside provider, a senior person at your business still oversees them and you stay responsible.",
+      "citation": "16 CFR 314.4(a)",
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide"
+      ]
+    },
+    {
+      "step": "List the customer data you hold and where it lives",
+      "detail": "Write down every computer, phone, cloud account, file cabinet and vendor that touches customer information. This inventory drives your risk assessment, your encryption and your disposal schedule.",
+      "citation": "16 CFR 314.4(b), 314.4(c)(2)",
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708"
+      ]
+    },
+    {
+      "step": "Turn on multi-factor login and encryption everywhere customer data lives",
+      "detail": "Anyone who logs into a system with customer information needs two of: something they know, have or are. Customer data must be encrypted on your systems and when it travels over outside networks. Your Qualified Individual must approve any exception in writing.",
+      "citation": "16 CFR 314.4(c)(3), 314.4(c)(5)",
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide"
+      ]
+    },
+    {
+      "step": "Put your security program in writing",
+      "detail": "Financial institutions of every size need a written information security program; tax preparers call it a WISP. IRS Publication 5708 gives a sample outline a one-person office can shorten.",
+      "citation": "16 CFR 314.3, 314.4; IRS Pub. 5708",
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708"
+      ]
+    },
+    {
+      "step": "Write down what you will do after a breach, and know your clocks",
+      "detail": "Tell the FTC within 30 days if unencrypted data on 500 or more consumers is taken. Tell affected Ohio residents within 45 days. Other states set their own rules for their residents.",
+      "citation": "16 CFR 314.4(j); R.C. 1349.19",
+      "source_ids": [
+        "ecfr-314",
+        "orc-1349-19",
+        "ncsl-breach"
+      ]
+    },
+    {
+      "step": "Check how you take cards",
+      "detail": "Ask your processor which PCI self-assessment questionnaire (SAQ) fits your setup and whether they require you to file it. Make sure printed receipts show no more than the last five digits and no expiration date.",
+      "citation": "PCI DSS v4.0.1; 15 U.S.C. 1681c(g)",
+      "source_ids": [
+        "pci-merchants",
+        "mastercard-levels",
+        "usc-1681c"
+      ]
+    },
+    {
+      "step": "Train your staff and check your vendors",
+      "detail": "Give security awareness training that matches your real risks, and require every vendor that touches customer data to protect it by contract. Check on them from time to time.",
+      "citation": "16 CFR 314.4(e), 314.4(f)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "step": "Line your written program up with a recognized framework (Ohio)",
+      "detail": "Ohio gives businesses a defense in data breach lawsuits if they keep a written program that reasonably conforms to a framework such as the NIST Cybersecurity Framework or the CIS Controls. NIST's free Small Business Quick-Start Guide is a good place to start.",
+      "citation": "R.C. 1354.02, 1354.03",
+      "source_ids": [
+        "orc-1354",
+        "nist-sp1300"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ds-covered",
+      "title": "Are you a \"financial institution\"? Probably more than you think",
+      "plain": "The FTC's Safeguards Rule covers non-bank businesses that are \"significantly engaged\" in financial activities. That reaches far past banks: tax preparers, mortgage brokers and lenders, payday lenders, finance companies, check cashers, money wirers, collection agencies, credit counselors, real estate settlement companies, appraisers, smaller investment advisers and \"finders\" who bring buyers and sellers together. Auto dealers are named when they lease vehicles for more than 90 days, and because the FTC looks at activities rather than labels, a dealer that finances customers should check its coverage too. A shop that only accepts other people's credit cards or offers a simple deferred payment plan is not covered. If you have customer information on fewer than 5,000 consumers, a few parts of the rule do not apply to you, but the core written program still does.",
+      "how": [
+        "Write down every money-related service you offer: tax returns, loans, leases, financing, check cashing, wires, debt collection, credit counseling.",
+        "Compare that list to the examples in 16 CFR 314.2(h) and the FTC's business guide.",
+        "Count the consumers whose information you keep (current and past customers you still hold records on). Under 5,000 gets four exemptions; it does not get you out of the rule.",
+        "Recheck once a year and whenever you add a service, because your coverage can change with what you do.",
+        "If you are a tax preparer, treat yourself as covered: the IRS says every paid preparer needs a written plan."
+      ],
+      "qa": [
+        {
+          "q": "I'm a one-person tax preparer. Does the Safeguards Rule apply to me?",
+          "a": "yes",
+          "detail": "Tax preparers are a named example of a financial institution, and the IRS says preparers of every size must keep a written information security plan.",
+          "citation": "16 CFR 314.2(h)(2); IRS Pub. 5708",
+          "source_ids": [
+            "ecfr-314",
+            "irs-p5708"
+          ]
+        },
+        {
+          "q": "My store takes Visa and Mastercard. Does that make me a financial institution?",
+          "a": "no",
+          "detail": "A retailer that only accepts payment by other companies' credit cards, or only offers deferred payment plans, is listed as not significantly engaged in financial activities. You still have breach notice, receipt and PCI duties.",
+          "citation": "16 CFR 314.2(h)(4)",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        },
+        {
+          "q": "We're a used car dealer that arranges financing and leases. Are we covered?",
+          "a": "yes",
+          "detail": "An auto dealer that leases vehicles on a non-operating basis for more than 90 days is a named example. The FTC says to look at your activities, not your label, so financing customers is the activity to check.",
+          "citation": "16 CFR 314.2(h)(2)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-safeguards-guide"
+          ]
+        },
+        {
+          "q": "We keep data on fewer than 5,000 people. Are we exempt from the whole rule?",
+          "a": "no",
+          "detail": "You are exempt only from the written risk assessment, the pen test and vulnerability scan schedule, the written incident response plan and the annual written report. You still need a Qualified Individual, safeguards, MFA, encryption, training, vendor oversight and a written program.",
+          "citation": "16 CFR 314.6",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "irs-p5708"
+      ]
+    },
+    {
+      "id": "ds-program",
+      "title": "Your written information security program (WISP)",
+      "plain": "The Safeguards Rule asks for a written program with nine parts: a Qualified Individual, a written risk assessment, safeguards for the risks you find, testing and monitoring, staff training, vendor oversight, keeping the program current, a written incident response plan, and a yearly written report to your board or owner. The program should fit your size, how complex you are and how sensitive the data is. The IRS's Publication 5708 turns this into a fill-in outline for tax offices: purpose and scope, who is responsible, risk assessment, hardware inventory, safety measures, and attachments like a record retention schedule and a staff acknowledgment. On the Form W-12 used for 2027 PTIN renewals, line 11 asks every preparer to check yes or no that they know they must keep one. Checking the box does not mean the IRS has reviewed your plan.",
+      "how": [
+        "Name your Qualified Individual in the first page of the plan.",
+        "Attach your data inventory and risk assessment (template below).",
+        "Describe each safeguard you use: access limits, MFA, encryption, disposal, change control and logging.",
+        "Set a testing schedule: continuous monitoring, or a yearly penetration test plus vulnerability scans every six months.",
+        "Add your incident response plan, vendor list and training plan.",
+        "Have the Qualified Individual give a written report to the owner or board at least once a year, and review the whole plan at least yearly."
+      ],
+      "qa": [
+        {
+          "q": "Does the Qualified Individual have to be an employee with a security degree?",
+          "a": "no",
+          "detail": "It can be an employee, someone at an affiliate or an outside service provider, and the FTC says no particular degree or title is required. If it's an outside provider, you must name a senior person to oversee them.",
+          "citation": "16 CFR 314.4(a)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-safeguards-guide"
+          ]
+        },
+        {
+          "q": "Do I have to send my WISP to the IRS when I renew my PTIN?",
+          "a": "no",
+          "detail": "Form W-12 line 11 asks you to confirm you know preparers must keep a written plan. You don't attach it, and the box is not an IRS review of your plan.",
+          "citation": "Form W-12 (Rev. Oct. 2026), line 11",
+          "source_ids": [
+            "irs-fw12",
+            "cpa-line11"
+          ]
+        },
+        {
+          "q": "Do I need to give an annual report to a board if I'm a sole owner?",
+          "a": "depends",
+          "detail": "If you hold data on 5,000 or more consumers, the Qualified Individual reports in writing at least yearly to the board or, if there is none, a senior officer. Under 5,000, the annual report is not required.",
+          "citation": "16 CFR 314.4(i), 314.6",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        },
+        {
+          "q": "Can a small office use a shorter plan?",
+          "a": "yes",
+          "detail": "The IRS says there is no one-size-fits-all WISP and a sole practitioner can use a more abbreviated plan than a larger firm, as long as it covers the required parts.",
+          "citation": "IRS Pub. 5708",
+          "source_ids": [
+            "irs-p5708"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "irs-p5708",
+        "irs-fw12",
+        "irs-ir-2026-92"
+      ]
+    },
+    {
+      "id": "ds-controls",
+      "title": "Logins, encryption, testing and throwing data away",
+      "plain": "The rule spells out the controls a covered business must have. Only people who need customer data get access, and everyone who logs into a system holding it uses multi-factor authentication. Customer data is encrypted on your devices and in transit over outside networks. You keep an inventory, use change management, and log what users do. You test your controls: continuous monitoring, or a penetration test every year and vulnerability scans at least every six months. You securely dispose of customer data no later than two years after you last used it to serve that customer, unless you need it for a business or legal reason. CISA's four basics for any business line up with this: phishing training, strong unique passwords, MFA, and automatic software updates.",
+      "how": [
+        "Turn on MFA for email, tax or loan software, cloud storage, remote access and your bank portal; prefer an app or security key over text codes.",
+        "Give each person their own login; remove access the day someone leaves.",
+        "Turn on full-disk encryption on every laptop and phone; send customer files through an encrypted portal, not plain email.",
+        "Set software to update automatically and keep a simple change log for system changes.",
+        "Book an annual pen test and twice-yearly vulnerability scans, or use a monitoring service.",
+        "Run a purge each year: shred or securely wipe customer records more than two years past last use unless you need them."
+      ],
+      "qa": [
+        {
+          "q": "Does every person who logs in need multi-factor authentication?",
+          "a": "yes",
+          "detail": "MFA is required for anyone accessing any information system, unless your Qualified Individual approves an equally secure or stronger control in writing.",
+          "citation": "16 CFR 314.4(c)(5)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-safeguards-guide"
+          ]
+        },
+        {
+          "q": "Can I email a tax return to a client as a plain attachment?",
+          "a": "no",
+          "detail": "Customer information must be encrypted in transit over external networks. If encryption is not feasible, your Qualified Individual must review and approve other effective controls.",
+          "citation": "16 CFR 314.4(c)(3)",
+          "source_ids": [
+            "ecfr-314",
+            "irs-p4557"
+          ]
+        },
+        {
+          "q": "Can I keep old customer files forever just in case?",
+          "a": "no",
+          "detail": "Dispose of customer information no later than two years after its last use for that customer, unless it's needed for business operations, the law requires keeping it, or targeted disposal isn't reasonably feasible. Review your retention policy periodically.",
+          "citation": "16 CFR 314.4(c)(6)",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        },
+        {
+          "q": "Do I have to hire a penetration tester every year?",
+          "a": "depends",
+          "detail": "With data on 5,000 or more consumers, you need continuous monitoring or a yearly pen test plus vulnerability assessments at least every six months. Under 5,000, that schedule doesn't apply, but you still must regularly test or monitor your controls.",
+          "citation": "16 CFR 314.4(d), 314.6",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "irs-p4557",
+        "cisa-four-essentials"
+      ]
+    },
+    {
+      "id": "ds-vendors-training",
+      "title": "Vendors and staff: you stay responsible",
+      "plain": "Most small businesses run on vendors: tax software, cloud storage, an IT company, a dealer management system, a document scanning service. The Safeguards Rule says you must pick vendors that can protect the data, require it in the contract, and check on them based on how risky they are. The FTC's case against mortgage analytics firm Ascension Data & Analytics shows why: its vendor left tens of thousands of people's mortgage documents, Social Security numbers and account numbers on an unprotected cloud server, and the FTC said Ascension broke the rule by failing to vet and contract with the vendor. Staff need security awareness training updated for the risks you actually face, like phishing emails that pretend to be the IRS or your software company.",
+      "how": [
+        "Make a vendor list: who they are, what customer data they touch, and how risky that is.",
+        "Before signing, ask each vendor for their security practices and whether they use MFA and encryption.",
+        "Add a data security clause to every vendor contract.",
+        "Check high-risk vendors yearly and low-risk ones every two years.",
+        "Train every new hire before they get access, and everyone at least yearly; have them sign an acknowledgment."
+      ],
+      "qa": [
+        {
+          "q": "If my IT company runs our security, am I off the hook?",
+          "a": "no",
+          "detail": "You can use a service provider as your Qualified Individual, but you keep responsibility, must name a senior person to oversee them, and must require them to keep a program that protects your data.",
+          "citation": "16 CFR 314.4(a)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-safeguards-guide"
+          ]
+        },
+        {
+          "q": "Do vendor contracts have to include security terms?",
+          "a": "yes",
+          "detail": "You must require service providers by contract to implement and maintain appropriate safeguards, and periodically assess them.",
+          "citation": "16 CFR 314.4(f)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-ascension"
+          ]
+        },
+        {
+          "q": "Is a yearly phishing video enough training?",
+          "a": "depends",
+          "detail": "The rule asks for security awareness training updated to reflect the risks your risk assessment finds. A short annual course can meet it if it covers your real risks; staff who run security need more.",
+          "citation": "16 CFR 314.4(e)",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "ftc-ascension"
+      ]
+    },
+    {
+      "id": "ds-breach",
+      "title": "When something goes wrong: incident response and breach notice",
+      "plain": "Two sets of rules kick in after a breach. Under the Safeguards Rule, if unencrypted customer information about 500 or more consumers is acquired without permission, you must report it to the FTC on its online form as soon as possible and no later than 30 days after you discover it. Encrypted data counts as unencrypted if the key was taken too. Separately, every state has its own law for telling affected residents. In Ohio, any business that owns or licenses computerized personal information (a name plus a Social Security number, driver's license or state ID number, or an account or card number with its access code) must notify affected Ohio residents within 45 days of discovering a breach that creates a material risk of identity theft or fraud. If more than 1,000 Ohio residents get notices, you must also tell the nationwide credit bureaus.",
+      "how": [
+        "Stop the damage: disconnect affected devices, change passwords, call your IT provider and your cyber insurer.",
+        "Write down what happened, when you found it and what data was involved.",
+        "Count affected people by state; check each state's law on the NCSL list.",
+        "If 500 or more consumers' unencrypted information was taken and you're covered by the Safeguards Rule, file the FTC form within 30 days.",
+        "Notify affected Ohio residents within 45 days, by letter, phone or email if email is how you normally reach them.",
+        "Tax preparers: report data theft right away to your IRS Stakeholder Liaison and to the states where you file returns.",
+        "Afterward, fix the weakness and update your plan."
+      ],
+      "qa": [
+        {
+          "q": "Do I have to tell the FTC about a breach?",
+          "a": "depends",
+          "detail": "Yes if you're a covered financial institution and unencrypted information on at least 500 consumers was acquired without authorization. File within 30 days of discovery. Reports may be made public.",
+          "citation": "16 CFR 314.4(j)",
+          "source_ids": [
+            "ecfr-314",
+            "ftc-safeguards-guide"
+          ]
+        },
+        {
+          "q": "A laptop with client files was stolen, but the drive was encrypted. Do I have to notify people?",
+          "a": "depends",
+          "detail": "Encrypted data generally falls outside both the FTC's notice rule and Ohio's definition of personal information, unless the encryption key was also taken.",
+          "citation": "16 CFR 314.4(j); R.C. 1349.19",
+          "source_ids": [
+            "ftc-safeguards-guide",
+            "orc-1349-19"
+          ]
+        },
+        {
+          "q": "Do I get more than 45 days to notify Ohio residents?",
+          "a": "depends",
+          "detail": "Ohio allows a delay when law enforcement says notice would hurt an investigation, and time to determine the scope and restore your systems. Otherwise it's the most expedient time possible, no later than 45 days.",
+          "citation": "R.C. 1349.19",
+          "source_ids": [
+            "orc-1349-19"
+          ]
+        },
+        {
+          "q": "My shop has 6 employees and mailing every notice would cost over $10,000. Is there another way?",
+          "a": "yes",
+          "detail": "Ohio businesses with 10 or fewer employees can use substitute notice when notice would cost more than $10,000: a quarter-page newspaper ad weekly for three weeks, a website posting and notice to local media.",
+          "citation": "R.C. 1349.19",
+          "source_ids": [
+            "orc-1349-19"
+          ]
+        },
+        {
+          "q": "Can I skip the incident response plan if I'm small?",
+          "a": "depends",
+          "detail": "With data on fewer than 5,000 consumers, a written incident response plan isn't required by the Safeguards Rule. You still have to give breach notices, so a one-page plan saves time when the clock starts.",
+          "citation": "16 CFR 314.4(h), 314.6",
+          "source_ids": [
+            "ecfr-314",
+            "orc-1349-19"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "orc-1349-19",
+        "orc-1349-192",
+        "irs-p4557",
+        "ncsl-breach"
+      ]
+    },
+    {
+      "id": "ds-cards",
+      "title": "Taking cards: PCI DSS and receipts",
+      "plain": "PCI DSS is the card industry's security standard for any business that stores, processes or sends cardholder data. It is not a law; the card brands enforce it through your merchant bank or processor, and the PCI Security Standards Council only writes it. The current version is 4.0.1, and the last of its new \"future-dated\" requirements took effect March 31, 2025. Card brands sort merchants into levels by yearly transaction count. Mastercard's Level 4 (most small shops) must still comply but Mastercard doesn't require them to validate unless the law does; your processor may still ask for a yearly self-assessment questionnaire (SAQ). Which SAQ you use depends on how you take cards: for example, SAQ A is for businesses that fully outsource card handling, like an online store using a hosted payment page. Separately, federal law says an electronically printed receipt can show no more than the last five digits of the card and no expiration date.",
+      "how": [
+        "Ask your processor: what merchant level am I, do you require a yearly SAQ, and which one?",
+        "Use payment tools that keep card data off your own systems where you can (hosted payment pages, validated terminals).",
+        "Never write down full card numbers or security codes from phone orders; enter them straight into the terminal.",
+        "If you sell online on an SAQ A setup, schedule the outside vulnerability scans your processor requires.",
+        "Check a printed receipt from each terminal: last five digits at most, no expiration date.",
+        "Inspect card terminals for tampering and keep a list of them."
+      ],
+      "qa": [
+        {
+          "q": "Is PCI DSS a law?",
+          "a": "no",
+          "detail": "It is an industry standard. Card brands run their own compliance programs, and your merchant agreement with your bank or processor is what makes it binding on you.",
+          "citation": "PCI SSC merchant guidance",
+          "source_ids": [
+            "pci-merchants"
+          ]
+        },
+        {
+          "q": "Do small merchants have to file something every year?",
+          "a": "depends",
+          "detail": "Mastercard requires an annual SAQ from Level 2 and 3 merchants; Level 4 merchants must comply but don't have to validate to Mastercard unless law requires it. Your acquirer can still require it, so ask.",
+          "citation": "Mastercard Site Data Protection program",
+          "source_ids": [
+            "mastercard-levels",
+            "pci-merchants"
+          ]
+        },
+        {
+          "q": "Can my receipt show the last four digits of the card?",
+          "a": "yes",
+          "detail": "Up to the last five digits is allowed on an electronically printed receipt; the expiration date is not. Handwritten or imprint receipts are not covered.",
+          "citation": "15 U.S.C. 1681c(g)",
+          "source_ids": [
+            "usc-1681c"
+          ]
+        },
+        {
+          "q": "What if my old terminal prints the whole card number?",
+          "a": "no",
+          "detail": "That breaks the receipt rule. Willful violations let each customer sue for actual damages or $100 to $1,000, plus punitive damages and attorney's fees, which is why these cases often come as class actions.",
+          "citation": "15 U.S.C. 1681c(g), 1681n(a)",
+          "source_ids": [
+            "usc-1681c",
+            "usc-1681n"
+          ]
+        }
+      ],
+      "source_ids": [
+        "pci-merchants",
+        "pci-blog-future-dated",
+        "pci-blog-saq-a",
+        "pci-blog-saqs",
+        "mastercard-levels",
+        "usc-1681c",
+        "usc-1681n"
+      ]
+    },
+    {
+      "id": "ds-red-flags-marketing",
+      "title": "Identity theft red flags, marketing email and texts",
+      "plain": "The FTC's Red Flags Rule applies to \"creditors\" with consumer accounts that allow multiple payments: businesses that regularly pull credit reports for credit deals, report to credit bureaus, or lend money that must be repaid. Payday lenders, title lenders, finance companies and many dealers that arrange credit fit. Just accepting credit cards or billing customers after the work is done does not. Covered businesses keep a written identity theft prevention program that spots warning signs, responds to them and stays current; the board or a senior employee approves it. For marketing, CAN-SPAM applies to every commercial email, including business to business: honest headers and subject lines, a postal address, and an opt-out you honor within 10 business days. Marketing calls and texts fall under the FCC's telephone rules: autodialed or prerecorded marketing calls and texts to cell phones need the person's prior express written consent, opt-outs like replying \"stop\" must be honored within 10 business days, telemarketing calls are limited to 8 a.m. to 9 p.m. local time, and numbers on the national Do Not Call registry are off limits for sales calls.",
+      "how": [
+        "Ask: do we pull credit reports, report to bureaus, or lend money? If yes and we have consumer accounts, write a Red Flags program.",
+        "List your red flags in the FTC's five groups: credit bureau alerts, suspicious documents, suspicious personal information, odd account activity, and notices from others.",
+        "Write what staff do when one shows up: stop, verify identity, escalate, document.",
+        "In every marketing email: a real From line, honest subject, your postal address and a working unsubscribe link.",
+        "Remove unsubscribes within 10 business days, including from any outside email service you use.",
+        "Keep signed or recorded written consent for any automated marketing texts or calls, scrub call lists against the Do Not Call registry, and process \"stop\" replies within 10 business days."
+      ],
+      "qa": [
+        {
+          "q": "Does accepting credit cards make me a \"creditor\" under the Red Flags Rule?",
+          "a": "no",
+          "detail": "Accepting cards, billing after you finish the work, or checking credit for job applicants doesn't count. Regularly pulling credit reports for credit deals, reporting to bureaus or advancing repayable funds does.",
+          "citation": "16 CFR 681.1; 15 U.S.C. 1681m(e)(4)",
+          "source_ids": [
+            "ftc-red-flags-guide",
+            "ecfr-681"
+          ]
+        },
+        {
+          "q": "Does a low-risk creditor still need a written program?",
+          "a": "yes",
+          "detail": "It can be short and focus on how to respond when someone reports identity theft, but it must be written and approved by the board or a senior employee.",
+          "citation": "16 CFR 681.1(e)",
+          "source_ids": [
+            "ftc-red-flags-guide",
+            "ecfr-681"
+          ]
+        },
+        {
+          "q": "Is business-to-business marketing email exempt from CAN-SPAM?",
+          "a": "no",
+          "detail": "The FTC says the law makes no exception for business-to-business email. Each violating email can draw a penalty of up to $53,088 (2024 inflation figure).",
+          "citation": "16 CFR part 316",
+          "source_ids": [
+            "ftc-canspam-guide"
+          ]
+        },
+        {
+          "q": "If an outside company sends my email campaigns, are they responsible instead of me?",
+          "a": "no",
+          "detail": "Both you and the company you hire can be held responsible.",
+          "citation": "16 CFR part 316",
+          "source_ids": [
+            "ftc-canspam-guide"
+          ]
+        },
+        {
+          "q": "Can I send automated marketing texts to customers who gave me their cell number at checkout?",
+          "a": "no",
+          "detail": "Giving a number is not enough. Autodialed or prerecorded marketing calls and texts to cell phones need prior express written consent, and opt-outs must be honored within 10 business days.",
+          "citation": "47 CFR 64.1200(a)(2), (a)(10)",
+          "source_ids": [
+            "ecfr-64-1200"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-681",
+        "ftc-red-flags-guide",
+        "ftc-canspam-guide",
+        "ecfr-64-1200"
+      ]
+    },
+    {
+      "id": "ds-safe-harbor",
+      "title": "Ohio's safe harbor and free help",
+      "plain": "Ohio's Data Protection Act (R.C. chapter 1354) rewards businesses that write down a real security program. If your written program reasonably conforms to a recognized framework and you keep it up, you get an affirmative defense against Ohio tort lawsuits claiming your weak security caused a data breach. Qualifying frameworks include the NIST Cybersecurity Framework, NIST SP 800-171, NIST SP 800-53, FedRAMP, the CIS Critical Security Controls and ISO/IEC 27000. A business already covered by GLBA (the Safeguards Rule) or HIPAA can qualify by meeting those rules in full. PCI DSS counts only when paired with one of the other frameworks. The program is judged by your size, complexity, the sensitivity of the data, and the cost and availability of tools. When a framework is revised, you have one year to catch up. The law does not create a new right to sue, and it does not change your breach notice duties. Utah (2021) and Connecticut (2021) passed similar laws. Free help: NIST's Small Business Quick-Start Guide for CSF 2.0, CISA's four essentials, and CISA's no-cost vulnerability scanning for critical infrastructure organizations.",
+      "how": [
+        "Pick a framework: for most small businesses the NIST CSF 2.0 Small Business Quick-Start Guide or the CIS Controls.",
+        "Map each part of your WISP to that framework and note it in the plan.",
+        "Covered by the Safeguards Rule? Show you meet all of it; that path qualifies on its own.",
+        "Taking cards? PCI DSS alone won't qualify; pair it with NIST CSF or CIS.",
+        "Keep records that you follow the program: training logs, access reviews, scan results.",
+        "Calendar a check each year for framework revisions; update within one year."
+      ],
+      "qa": [
+        {
+          "q": "Does following NIST's framework protect my business if we get sued after a breach in Ohio?",
+          "a": "depends",
+          "detail": "It gives an affirmative defense to Ohio tort claims that weak security caused the breach, if your written program reasonably conformed to the framework and you kept it up. It's a defense you raise in court, not immunity from everything.",
+          "citation": "R.C. 1354.02",
+          "source_ids": [
+            "orc-1354"
+          ]
+        },
+        {
+          "q": "Is PCI compliance enough for the Ohio safe harbor?",
+          "a": "no",
+          "detail": "PCI DSS counts only combined with another listed framework, such as the NIST CSF or the CIS Controls.",
+          "citation": "R.C. 1354.03",
+          "source_ids": [
+            "orc-1354"
+          ]
+        },
+        {
+          "q": "Does the safe harbor change my 45-day breach notice duty?",
+          "a": "no",
+          "detail": "Chapter 1354 is a defense in lawsuits; R.C. 1349.19's notice rules still apply.",
+          "citation": "R.C. 1354.02, 1349.19",
+          "source_ids": [
+            "orc-1354",
+            "orc-1349-19"
+          ]
+        },
+        {
+          "q": "Can a small business get free vulnerability scanning from the government?",
+          "a": "depends",
+          "detail": "CISA's Cyber Hygiene scanning is free for governments and for public and private critical infrastructure organizations; ask by email to see if you qualify.",
+          "citation": "CISA Cyber Hygiene Services",
+          "source_ids": [
+            "cisa-cyber-hygiene"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-1354",
+        "nist-sp1300",
+        "cisa-four-essentials",
+        "cisa-cyber-hygiene",
+        "utah-78b-4-7",
+        "ct-pa-21-119"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "template": "wisp",
+      "required": "required",
+      "who": "Every financial institution under the FTC Safeguards Rule, including every paid tax preparer",
+      "citation": "16 CFR 314.3, 314.4",
+      "must_include": [
+        "A named Qualified Individual who runs the program",
+        "Safeguards based on a risk assessment: access controls, data inventory, encryption, secure development, MFA, disposal, change management, logging",
+        "Regular testing or monitoring of key controls",
+        "Security awareness training and qualified security staff",
+        "Service provider oversight",
+        "Keeping the program current after testing, changes or incidents",
+        "A written incident response plan (5,000 or more consumers)",
+        "A yearly written report to the board or senior officer (5,000 or more consumers)"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708"
+      ]
+    },
+    {
+      "template": "data-risk-assessment",
+      "required": "required",
+      "who": "Safeguards Rule financial institutions with customer information on 5,000 or more consumers (good practice for everyone else)",
+      "citation": "16 CFR 314.4(b), 314.6",
+      "must_include": [
+        "Criteria for rating risks and threats",
+        "Criteria for judging the confidentiality, integrity and availability of your systems and customer information",
+        "For each risk, how existing safeguards handle it",
+        "How each risk will be reduced or accepted"
+      ],
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "template": "access-mfa-policy",
+      "required": "required",
+      "who": "Every Safeguards Rule financial institution",
+      "citation": "16 CFR 314.4(c)(1), (c)(3), (c)(5), (c)(8)",
+      "must_include": [
+        "Access limited to authorized users who need it",
+        "MFA for anyone accessing an information system, or a written approval of an equal or stronger control",
+        "Encryption in transit and at rest, or written approval of compensating controls",
+        "Logging of authorized users' activity"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide"
+      ]
+    },
+    {
+      "template": "incident-breach-procedure",
+      "required": "required",
+      "who": "Safeguards Rule institutions with 5,000 or more consumers must keep a written plan; every business holding Ohio residents' personal information must give breach notice",
+      "citation": "16 CFR 314.4(h), 314.4(j); R.C. 1349.19",
+      "must_include": [
+        "The plan's goals",
+        "Internal response steps",
+        "Clear roles, responsibilities and who decides",
+        "Internal and external communications and information sharing",
+        "Fixing the weaknesses found",
+        "Documenting and reporting events and the response",
+        "Reviewing and revising the plan after an event",
+        "FTC notice within 30 days for 500 or more consumers; Ohio resident notice within 45 days"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "orc-1349-19"
+      ]
+    },
+    {
+      "template": "service-provider-oversight",
+      "required": "required",
+      "who": "Every Safeguards Rule financial institution that uses service providers",
+      "citation": "16 CFR 314.4(f)",
+      "must_include": [
+        "Steps to select providers able to keep appropriate safeguards",
+        "Contract terms requiring those safeguards",
+        "Periodic assessment of providers based on risk"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-ascension"
+      ]
+    },
+    {
+      "template": "pci-card-handling",
+      "required": "expected",
+      "who": "Every business that accepts payment cards (required by your merchant agreement, not by statute)",
+      "citation": "PCI DSS v4.0.1; 15 U.S.C. 1681c(g)",
+      "must_include": [
+        "Which SAQ applies and who completes it",
+        "How card data is accepted without being stored on your systems",
+        "Receipt truncation: no more than the last five digits, no expiration date",
+        "Terminal inventory and tamper checks"
+      ],
+      "source_ids": [
+        "pci-merchants",
+        "mastercard-levels",
+        "usc-1681c"
+      ]
+    },
+    {
+      "template": "security-training-aup",
+      "required": "required",
+      "who": "Every Safeguards Rule financial institution",
+      "citation": "16 CFR 314.4(e)",
+      "must_include": [
+        "Security awareness training updated for the risks you've identified",
+        "Rules of behavior for staff handling customer information",
+        "A signed staff acknowledgment"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708"
+      ]
+    },
+    {
+      "template": "wisp",
+      "required": "required",
+      "who": "\"Creditors\" with covered accounts under the Red Flags Rule (use the Red Flags section of the security program template)",
+      "citation": "16 CFR 681.1",
+      "must_include": [
+        "Identify the red flags that fit your accounts",
+        "Detect them when accounts are opened and used",
+        "Respond to prevent and reduce identity theft",
+        "Update the program as risks change",
+        "Initial approval by the board, a committee or a senior employee; staff training; service provider oversight"
+      ],
+      "source_ids": [
+        "ecfr-681",
+        "ftc-red-flags-guide"
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Report a notification event to the FTC (500 or more consumers)",
+      "when": "As soon as possible and no later than 30 days after discovery",
+      "citation": "16 CFR 314.4(j)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "what": "Notify affected Ohio residents of a breach",
+      "when": "Most expedient time possible, no later than 45 days after discovery",
+      "citation": "R.C. 1349.19",
+      "source_ids": [
+        "orc-1349-19"
+      ]
+    },
+    {
+      "what": "Qualified Individual's written report to the board or senior officer",
+      "when": "At least once a year (5,000 or more consumers)",
+      "citation": "16 CFR 314.4(i)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "what": "Penetration test",
+      "when": "Every year, unless you use continuous monitoring (5,000 or more consumers)",
+      "citation": "16 CFR 314.4(d)(2)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "what": "Vulnerability assessment",
+      "when": "At least every six months, and after material changes, unless you use continuous monitoring (5,000 or more consumers)",
+      "citation": "16 CFR 314.4(d)(2)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "what": "Dispose of customer information",
+      "when": "No later than two years after last use for that customer, unless needed for business or law",
+      "citation": "16 CFR 314.4(c)(6)",
+      "source_ids": [
+        "ecfr-314"
+      ]
+    },
+    {
+      "what": "Review and update the WISP",
+      "when": "At least once a year (IRS guidance for tax practices)",
+      "citation": "IRS Pub. 5708",
+      "source_ids": [
+        "irs-p5708"
+      ]
+    },
+    {
+      "what": "Confirm WISP awareness on your PTIN renewal (tax preparers)",
+      "when": "Each year when you renew your PTIN (Form W-12, line 11)",
+      "citation": "Form W-12",
+      "source_ids": [
+        "irs-fw12"
+      ]
+    },
+    {
+      "what": "PCI self-assessment questionnaire, if your processor requires it",
+      "when": "Yearly",
+      "citation": "Card brand programs",
+      "source_ids": [
+        "mastercard-levels"
+      ]
+    },
+    {
+      "what": "External vulnerability scan for e-commerce merchants on SAQ A",
+      "when": "At least every three months (PCI DSS Requirement 11.3.2)",
+      "citation": "PCI DSS v4.0.1 Req. 11.3.2",
+      "source_ids": [
+        "pci-blog-future-dated"
+      ]
+    },
+    {
+      "what": "Honor marketing email opt-outs",
+      "when": "Within 10 business days of the request",
+      "citation": "16 CFR part 316",
+      "source_ids": [
+        "ftc-canspam-guide"
+      ]
+    },
+    {
+      "what": "Honor \"stop\" requests for marketing calls and texts",
+      "when": "Within a reasonable time, no more than 10 business days",
+      "citation": "47 CFR 64.1200(a)(10)",
+      "source_ids": [
+        "ecfr-64-1200"
+      ]
+    },
+    {
+      "what": "Update your Ohio safe harbor program after a framework revision",
+      "when": "Within one year of the framework's final revision",
+      "citation": "R.C. 1354.03",
+      "source_ids": [
+        "orc-1354"
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "\"We're not a bank, so this isn't for us\"",
+      "detail": "The FTC says coverage turns on what you do, not what you call yourself. Tax preparers, brokers and dealers that lease or finance are named in the rule. Check 16 CFR 314.2(h) once a year.",
+      "source_ids": [
+        "ftc-safeguards-guide",
+        "ecfr-314"
+      ]
+    },
+    {
+      "title": "Weak logins and no written program",
+      "detail": "In the TaxSlayer case, hackers used stolen passwords to get into nearly 9,000 accounts and file fake returns. The FTC said the company had no written program, no risk assessment and no strong authentication. MFA and a written plan are now required by rule.",
+      "source_ids": [
+        "ftc-taxslayer",
+        "ecfr-314"
+      ]
+    },
+    {
+      "title": "Trusting a vendor without checking",
+      "detail": "Ascension Data & Analytics' vendor left tens of thousands of people's mortgage documents on an open cloud server. The FTC said Ascension failed to vet its vendors, put security in their contracts, or assess their risk. Ask, contract, and check.",
+      "source_ids": [
+        "ftc-ascension"
+      ]
+    },
+    {
+      "title": "Keeping old files forever",
+      "detail": "Old client files are breach risk with no business value. The rule says dispose of customer data within two years of last use unless you need it. The IRS also tells preparers to wipe or destroy old drives and printers.",
+      "source_ids": [
+        "ecfr-314",
+        "irs-p4557"
+      ]
+    },
+    {
+      "title": "Receipts that print too much",
+      "detail": "Older or misconfigured terminals that print full card numbers or expiration dates break federal law, and willful violations carry $100 to $1,000 per customer plus fees. Congress had to step in in 2008 after many lawsuits over expiration dates alone. Print a test receipt from every terminal.",
+      "source_ids": [
+        "usc-1681c",
+        "usc-1681n"
+      ]
+    },
+    {
+      "title": "Falling for phishing and fake direct deposit changes",
+      "detail": "The IRS warns preparers about emails that impersonate the IRS, e-Services or their software provider, and tells them to check direct deposit details before e-filing. Train staff and verify changes by a known phone number.",
+      "source_ids": [
+        "irs-p4557"
+      ]
+    }
+  ],
+  "pain_points": [
+    {
+      "title": "A breach means 50-plus different notice laws",
+      "who": "Any business with customers in more than one state: online sellers, tax preparers with out-of-state clients, dealer groups",
+      "problem": "All 50 states, DC, Guam, Puerto Rico and the Virgin Islands have their own breach notice laws, each with its own definitions, deadlines and regulator notices, on top of the FTC's 30-day rule. Ohio alone sets 45 days, special substitute notice rules and credit bureau notice over 1,000 residents. A small business with one breach may need a lawyer to sort out who gets told what and when.",
+      "reform_ideas": [
+        {
+          "idea": "One national breach notice standard that replaces the state patchwork",
+          "example": "In May 2024 a House Energy and Commerce subcommittee advanced the American Privacy Rights Act discussion draft, which its chair described as a national preemptive standard to end the state patchwork.",
+          "source_ids": [
+            "apra-2024"
+          ]
+        },
+        {
+          "idea": "Publish one plain-language, state-by-state notice table from a public agency",
+          "example": "NCSL keeps a list of every state's statute citations, but its summary page was last updated January 17, 2022.",
+          "source_ids": [
+            "ncsl-breach"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ncsl-breach",
+        "orc-1349-19",
+        "ecfr-314"
+      ]
+    },
+    {
+      "title": "Bank-level security rules for a three-person office",
+      "who": "Sole tax preparers, small brokers, small finance companies and dealers",
+      "problem": "When the FTC proposed the expanded Safeguards Rule in 2019, the SBA Office of Advocacy said trade groups called it overly prescriptive, said it would apply national-bank data security standards to companies with only a few offices, and that the FTC lacked data on the cost to small entities. The final rule exempts businesses with fewer than 5,000 consumers from only four parts; MFA, encryption, logging, vendor contracts and a written program still apply.",
+      "reform_ideas": [
+        {
+          "idea": "A safe harbor for small entities that follow a simple, published checklist",
+          "example": "The SBA Office of Advocacy asked the FTC to consider a small-entity safe harbor as an alternative in its 2019 comments.",
+          "source_ids": [
+            "sba-advocacy-2019-fact"
+          ]
+        },
+        {
+          "idea": "Keep small entities under the old, simpler rule until the agency measures the cost",
+          "example": "Advocacy urged the FTC to maintain the status quo for small entities, defined by SBA size standards, until it could assess the impact.",
+          "source_ids": [
+            "sba-advocacy-2019-letter",
+            "sba-advocacy-2019-fact"
+          ]
+        },
+        {
+          "idea": "Raise or index the 5,000-consumer exemption threshold and widen what it exempts",
+          "example": "The current exemption in 16 CFR 314.6 covers four provisions; any change would go through an FTC rulemaking with public comment.",
+          "source_ids": [
+            "ecfr-314"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sba-advocacy-2019-letter",
+        "sba-advocacy-2019-fact",
+        "ecfr-314"
+      ]
+    },
+    {
+      "title": "Doing the work doesn't protect you in court in most states",
+      "who": "Small businesses that invest in security and still get breached",
+      "problem": "A business can follow good practices and still be sued after a breach. Ohio's 2018 law lets a business that keeps a written program conforming to a recognized framework raise an affirmative defense, but most states have no such defense, so the same effort earns no legal credit elsewhere.",
+      "reform_ideas": [
+        {
+          "idea": "Adopt Ohio-style safe harbor laws in more states",
+          "example": "Utah passed its Cybersecurity Affirmative Defense Act in 2021 (Utah Code 78B-4-701 to 706), which also covers claims about breach response and notice.",
+          "source_ids": [
+            "utah-78b-4-7"
+          ]
+        },
+        {
+          "idea": "Limit punitive damages for businesses with a written, framework-based program",
+          "example": "Connecticut Public Act 21-119 (effective Oct. 1, 2021) bars punitive damages in breach suits against businesses that kept such a program, unless there was gross negligence or willful conduct.",
+          "source_ids": [
+            "ct-pa-21-119"
+          ]
+        },
+        {
+          "idea": "Give the same credit at the federal level",
+          "example": "A national privacy and data security law, such as the American Privacy Rights Act draft a House subcommittee advanced in May 2024, is where a federal version would be debated.",
+          "source_ids": [
+            "apra-2024"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-1354",
+        "utah-78b-4-7",
+        "ct-pa-21-119"
+      ]
+    },
+    {
+      "title": "Card rules written by private companies with no public comment",
+      "who": "Every small merchant that takes cards",
+      "problem": "PCI DSS is written by an industry council and enforced by card brands and processors through merchant contracts, not through a public rulemaking. Version 4.0.1 added 51 new requirements that took effect March 31, 2025, and small online sellers on SAQ A must now run outside scans every three months. Questions about which questionnaire applies go back to your processor or the card brand.",
+      "reform_ideas": [
+        {
+          "idea": "Ask your processor and the card brands for simpler paths for small merchants",
+          "example": "In January 2025 the PCI Council removed two script-security requirements from SAQ A after industry feedback, replacing them with an eligibility statement.",
+          "source_ids": [
+            "pci-blog-saq-a"
+          ]
+        }
+      ],
+      "source_ids": [
+        "pci-merchants",
+        "pci-blog-future-dated",
+        "pci-blog-saq-a"
+      ]
+    }
+  ],
+  "push_back": {
+    "rule_writer": "The FTC writes the Safeguards Rule under the Gramm-Leach-Bliley Act and the Red Flags Rule under the Fair Credit Reporting Act. The IRS sets preparer requirements through PTIN and e-file rules. Ohio's breach notice and safe harbor laws are statutes, so changes go through the Ohio General Assembly.",
+    "comment_url": "https://www.ftc.gov/policy/public-comments",
+    "feedback_url": "https://www.sba.gov/ombudsman",
+    "lawmakers": "In Congress, the FTC's consumer protection work is overseen by the House Energy and Commerce Committee and the Senate Commerce, Science, and Transportation Committee; Gramm-Leach-Bliley falls under the House Financial Services and Senate Banking Committees. In Ohio, write your own state representative and senator about R.C. 1349.19 and chapter 1354.",
+    "source_ids": [
+      "ecfr-314",
+      "ecfr-681",
+      "orc-1349-19",
+      "orc-1354",
+      "ftc-public-comments",
+      "sba-ombudsman"
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-16.xml?part=314",
+      "on": "2026-12-19",
+      "result": "Refused by this session's network proxy (HTTP 403); the eCFR web page was read instead"
+    },
+    {
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1681c&num=0&edition=prelim",
+      "on": "2026-12-19",
+      "result": "Failed at the site (client error); read on Cornell LII instead"
+    },
+    {
+      "url": "https://docs-prv.pcisecuritystandards.org/SAQ%20(Assessment)/SAQ/PCI-DSS-v4-0-1-SAQ-P2PE.pdf",
+      "on": "2026-12-19",
+      "result": "Failed at the site (client error)"
+    },
+    {
+      "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/smb-resources",
+      "on": "2026-12-19",
+      "result": "Failed at the site (client error)"
+    },
+    {
+      "url": "https://www.fcc.gov/robocalls-rules-callers",
+      "on": "2026-12-19",
+      "result": "Failed at the site (client error)"
+    }
+  ],
+  "gaps": [
+    "eCFR showed Title 16 current as of Aug. 13, 2026 (last amended Aug. 1, 2026); the Safeguards Rule text itself was last amended in Nov. 2023 (breach notice, effective May 13, 2024). No later amendment, delay or court action was found, but the eCFR API was blocked so the newest daily version could not be checked.",
+    "The FTC's Safeguards Rule business guide shows conflicting dates (page metadata Oct. 28, 2026; body marked December 2024).",
+    "Form W-12 line 11 (WISP awareness) was read on the Oct. 2026 form; the year the line was first added was not established from an IRS source.",
+    "The rule's text names auto dealers that lease for more than 90 days; whether a dealer that only arranges third-party financing is covered was not established from an FTC page read for this file, so the course tells dealers to check their activities.",
+    "PCI SAQ eligibility details were read only for SAQ A, B-IP, C-VT, D and SPoC (PCI SSC blog); the SAQ P2PE document failed to load, and SAQ B and C eligibility were not read. Merchant levels come from Mastercard's page; Visa's page was not read.",
+    "PCI DSS Requirement 11.3.2 quarterly scans for SAQ A merchants are taken from the PCI SSC blog, not from the standard itself (the standard was not read).",
+    "NCSL's state breach summary was last updated Jan. 17, 2022; individual state laws may have changed since. Ohio's law was checked directly on codes.ohio.gov.",
+    "Status of the American Privacy Rights Act after the May 2024 subcommittee markup was not confirmed (CRS page blocked by robots rules).",
+    "The SBA Office of Advocacy's 2022 letter asking the FTC to extend the Safeguards Rule effective date was not read (fetch budget ran out); only its 2019 letter and fact sheet are cited. No dollar cost figures from SBA were found.",
+    "CAN-SPAM's $53,088 per-email penalty is the FTC's January 2024 inflation figure; later yearly adjustments were not checked.",
+    "FCC consumer and caller pages failed to load; TCPA points come from the regulation text (47 CFR 64.1200) only. The FCC Small Biz Cyber Planner and CISA's small business resource page were not reachable or not checked.",
+    "Congressional and Ohio committee names in push_back are general and were not checked against a committee roster page.",
+    "Ohio R.C. 1349.19 exempts covered financial institutions examined by their regulator and HIPAA covered entities; how this applies to an FTC-regulated non-bank (not 'examined') was not established."
+  ],
+  "templates": [
+    {
+      "id": "wisp",
+      "name": "Written information security program (WISP)",
+      "icon": "lock",
+      "summary": "The master document that shows how {business} protects customer information, written to meet the FTC Safeguards Rule and IRS Publication 5708.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This written information security program (WISP) explains how {business}, {address}, protects the nonpublic personal information of its customers and clients, in paper and electronic form, wherever it is kept: our office, staff devices, cloud services and vendors. It is adopted under the FTC Safeguards Rule (16 CFR part 314) and, for tax work, IRS Publications 4557 and 5708. Effective {effective}. Next review: {review_date}."
+            },
+            {
+              "p": "Customer information covered by this program includes names with Social Security numbers, tax returns and their supporting documents, bank and card account numbers, credit reports, loan and lease files, driver's license and ID numbers, and income and employment details."
+            }
+          ]
+        },
+        {
+          "h": "Who is responsible",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Role",
+                  "Person",
+                  "Duties"
+                ],
+                [
+                  "Qualified Individual",
+                  "{compliance_lead}",
+                  "Runs this program, approves any exception (in writing), keeps the risk assessment and vendor list current, reports to the owner at least yearly"
+                ],
+                [
+                  "Owner / senior officer",
+                  "{owner} ({owner_title})",
+                  "Adopts this program, oversees the Qualified Individual (required if the Qualified Individual is an outside provider), receives the yearly report, approves budget"
+                ],
+                [
+                  "Public contact for incidents",
+                  "{owner}",
+                  "Speaks for {business} with customers, media, the FTC and state regulators after an incident; reachable at {phone} and {email}"
+                ],
+                [
+                  "All staff and contractors",
+                  "Everyone with access",
+                  "Follow the acceptable use policy, complete training, report anything suspicious the same day"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Risk assessment and data inventory",
+          "blocks": [
+            {
+              "ol": [
+                "The Qualified Individual keeps the data inventory and risk assessment (see the Risk assessment template) as Attachment A.",
+                "The inventory lists every device, account, system, paper file location and vendor that holds customer information.",
+                "The risk assessment is redone at least once a year and whenever we add a new system, service, office or vendor.",
+                "Each risk is rated, given an owner and either reduced with a safeguard or accepted in writing by the owner."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Safeguards we use",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Area",
+                  "What {business} does"
+                ],
+                [
+                  "Access",
+                  "Each person has their own login. Access is limited to what their job needs. Access is reviewed every quarter and removed the day someone leaves (see Access control and MFA policy)."
+                ],
+                [
+                  "Multi-factor authentication",
+                  "MFA is on for every system holding customer information, including email, tax or loan software, cloud storage, remote access and banking portals."
+                ],
+                [
+                  "Encryption",
+                  "Laptops, desktops and phones use full-disk encryption. Customer files leave the office only through an encrypted portal or encrypted email. Backups are encrypted."
+                ],
+                [
+                  "Software updates",
+                  "Operating systems, browsers and business software update automatically. Unsupported systems are replaced."
+                ],
+                [
+                  "Malware protection",
+                  "Anti-malware runs on every computer and updates automatically."
+                ],
+                [
+                  "Backups",
+                  "Customer data is backed up daily to an encrypted copy that is not always connected to our network. A restore is tested every quarter."
+                ],
+                [
+                  "Change management",
+                  "Changes to systems (new software, new devices, firewall or setting changes) are approved by the Qualified Individual and written in the change log."
+                ],
+                [
+                  "Logging and monitoring",
+                  "Logins and access to customer data are logged in our software and cloud accounts. The Qualified Individual reviews alerts weekly and logs monthly."
+                ],
+                [
+                  "Physical security",
+                  "Paper files are kept in locked cabinets. Desks are cleared at the end of the day. Visitors are escorted."
+                ],
+                [
+                  "Disposal",
+                  "Customer information is shredded or securely wiped no later than two years after we last used it to serve that customer, unless we need it for business or the law requires it. Old drives, copiers and printers are wiped or destroyed before they leave."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Testing and monitoring",
+          "blocks": [
+            {
+              "ol": [
+                "The Qualified Individual checks key controls at least quarterly: MFA is on, encryption is on, updates are current, backups restore.",
+                "If we hold customer information on 5,000 or more consumers, we use continuous monitoring, or we get a penetration test every year and vulnerability scans at least every six months and after major changes.",
+                "Results and fixes are recorded and reported in the yearly report."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Training, vendors and incidents",
+          "blocks": [
+            {
+              "ul": [
+                "Training and acceptable use: see the Employee security training and acceptable use policy. Every person signs the acknowledgment before getting access.",
+                "Service providers: see the Vendor oversight procedure. Every vendor that touches customer information is on the vendor list with a signed security clause.",
+                "Incidents and breaches: see the Incident response and breach notification procedure.",
+                "Card payments: see the Card payment handling procedure."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Identity theft red flags (lenders, finance companies and dealers that extend credit)",
+          "blocks": [
+            {
+              "p": "Use this section if {business} regularly pulls credit reports for credit deals, reports to credit bureaus or lends money that must be repaid, and offers consumer accounts with multiple payments (16 CFR 681.1)."
+            },
+            {
+              "ol": [
+                "Red flags we watch for: fraud or active-duty alerts on a credit report; documents that look altered or don't match the person; an address, SSN or phone that doesn't match other records; unusual account activity soon after an address change; a customer, victim or law enforcement telling us an account is fraudulent.",
+                "When staff see a red flag: stop the transaction, verify identity with a second document or a call to a number already on file, and tell {compliance_lead} the same day.",
+                "{compliance_lead} decides: continue, close or don't open the account, contact the customer, or notify law enforcement, and records the decision.",
+                "This section is reviewed yearly and after any identity theft incident. The owner approved the first version in writing."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Keeping this program current and reporting",
+          "blocks": [
+            {
+              "ol": [
+                "The Qualified Individual updates this program after testing results, a security event, a new service or system, or a change in the business.",
+                "At least once a year, the Qualified Individual gives the owner (or board) a written report on the program's status, the risk assessment, vendors, test results, any security events and recommended changes. (Required when we hold information on 5,000 or more consumers; we do it anyway.)",
+                "The owner signs and dates the reviewed program each year."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Adoption",
+          "blocks": [
+            {
+              "p": "Adopted by {owner}, {owner_title}, on {effective}. Qualified Individual: {compliance_lead}. Questions: {phone}, {email}."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "The owner is the Qualified Individual and the only user. Keep it to a few pages: the inventory, the safeguards table, the incident steps and the yearly self-review. The IRS says a sole practitioner can use an abbreviated plan. You still need MFA, encryption and a written plan.",
+        "small": "Name one person as Qualified Individual (often the owner or office manager) and use an outside IT provider for the technical pieces. Everyone signs the acknowledgment; review access each quarter.",
+        "mid": "Name a dedicated compliance or IT lead as Qualified Individual, keep a change log and a ticket record of access requests, and schedule the yearly pen test and twice-yearly scans if you pass 5,000 consumers. The yearly report goes to the owners in writing.",
+        "large": "Assign a policy owner at each site or dealership, separate who approves access from who grants it, use continuous monitoring with a managed detection service, get independent testing, and have the Qualified Individual report to the board or its risk committee."
+      },
+      "records": [
+        "The signed WISP and each yearly version (keep superseded versions at least as long as the records they governed)",
+        "Qualified Individual's yearly written report and owner sign-off",
+        "Data inventory and risk assessment (Attachment A)",
+        "Change log, access reviews, test and scan results",
+        "Written approvals of any MFA or encryption exception (16 CFR 314.4(c)(3), (c)(5))",
+        "Red flags incident log, if that section applies"
+      ],
+      "citations": [
+        "16 CFR 314.3",
+        "16 CFR 314.4",
+        "16 CFR 314.6",
+        "16 CFR 681.1",
+        "IRS Pub. 5708",
+        "IRS Pub. 4557"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "irs-p5708",
+        "irs-p4557",
+        "ecfr-681",
+        "ftc-red-flags-guide"
+      ]
+    },
+    {
+      "id": "data-risk-assessment",
+      "name": "Risk assessment and data inventory",
+      "icon": "doc",
+      "summary": "A fill-in table that lists what customer data {business} holds, where it lives, what could go wrong and what we do about it.",
+      "sections": [
+        {
+          "h": "Purpose",
+          "blocks": [
+            {
+              "p": "This risk assessment identifies reasonably foreseeable risks to the security, confidentiality and integrity of customer information held by {business}, rates them, and records how each is reduced or accepted. It is Attachment A to our written information security program. Prepared by {compliance_lead}. Date: {effective}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Step 1: Data inventory",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Where the data lives",
+                  "What customer data",
+                  "Who can get to it",
+                  "Encrypted?",
+                  "MFA?",
+                  "Kept how long"
+                ],
+                [
+                  "Tax / loan / dealer software (cloud)",
+                  "Names, SSNs, income, bank accounts",
+                  "All preparers or sales staff",
+                  "Yes / No",
+                  "Yes / No",
+                  "Per retention schedule"
+                ],
+                [
+                  "Email",
+                  "Documents clients send us",
+                  "Everyone",
+                  "Yes / No",
+                  "Yes / No",
+                  ""
+                ],
+                [
+                  "Office computers and laptops",
+                  "Downloaded files, scans",
+                  "",
+                  "Yes / No",
+                  "Yes / No",
+                  ""
+                ],
+                [
+                  "Phones",
+                  "Email, photos of documents",
+                  "",
+                  "Yes / No",
+                  "Yes / No",
+                  ""
+                ],
+                [
+                  "Cloud storage / client portal",
+                  "",
+                  "",
+                  "Yes / No",
+                  "Yes / No",
+                  ""
+                ],
+                [
+                  "Paper files and cabinets",
+                  "Signed forms, IDs, copies",
+                  "",
+                  "Locked?",
+                  "n/a",
+                  ""
+                ],
+                [
+                  "Copier / scanner hard drive",
+                  "Scanned images",
+                  "",
+                  "",
+                  "n/a",
+                  ""
+                ],
+                [
+                  "Card terminals and payment pages",
+                  "Card data",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Vendors (list each)",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Step 2: How we rate risks",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Rating",
+                  "Likelihood",
+                  "Impact on customers and the business"
+                ],
+                [
+                  "High",
+                  "Has happened to us or businesses like ours in the last year",
+                  "Exposes SSNs, account numbers or many records; stops us working more than a day"
+                ],
+                [
+                  "Medium",
+                  "Could happen in the next year",
+                  "Exposes a few records or stops us for hours"
+                ],
+                [
+                  "Low",
+                  "Unlikely",
+                  "Little or no customer harm"
+                ]
+              ]
+            },
+            {
+              "p": "For each system we also ask: Could someone see data they shouldn't (confidentiality)? Could data be changed or faked, like a direct deposit change (integrity)? Could we lose access, like ransomware (availability)?"
+            }
+          ]
+        },
+        {
+          "h": "Step 3: Risk register",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Risk",
+                  "Rating",
+                  "Safeguards we have",
+                  "What we will add",
+                  "Owner",
+                  "Due date",
+                  "Accepted? (owner signs)"
+                ],
+                [
+                  "Phishing email steals a password",
+                  "",
+                  "MFA, training",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Stolen or lost laptop or phone",
+                  "",
+                  "Full-disk encryption, screen lock",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Ransomware",
+                  "",
+                  "Offline encrypted backup, updates",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Fake direct deposit or wire change request",
+                  "",
+                  "Call-back to known number",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Former employee still has access",
+                  "",
+                  "Same-day removal checklist",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Vendor exposes our data",
+                  "",
+                  "Contract clause, yearly check",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Paper files left out or thrown away whole",
+                  "",
+                  "Locked cabinet, shredding",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Card skimmer on terminal",
+                  "",
+                  "Terminal inspections",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Step 4: Review and sign-off",
+          "blocks": [
+            {
+              "ol": [
+                "{compliance_lead} completes Steps 1 to 3 and dates them.",
+                "{owner} reviews, signs each accepted risk, and approves the add list and due dates.",
+                "Redo this assessment at least every year and whenever we add a system, service, vendor or location, or after any security event."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "One page is fine: your software, email, laptop, phone, paper files and two or three vendors. Under 5,000 consumers the written risk assessment isn't required by the Safeguards Rule, but it is the fastest way to know where your MFA and encryption gaps are.",
+        "small": "Walk the office with the list: every computer, the copier, the file room. Ask each person what apps they use for client data.",
+        "mid": "Have each department head fill in their rows; the Qualified Individual consolidates and rates them. Tie each 'what we will add' item to a budget line.",
+        "large": "Run the assessment by site or dealership and roll it up. Use a recognized framework (NIST CSF or CIS Controls) for the criteria so it also supports Ohio's safe harbor, and have internal audit or an outside firm check it."
+      },
+      "records": [
+        "Each dated, signed risk assessment (keep prior years with the WISP)",
+        "Written acceptance of any risk the owner chooses not to fix"
+      ],
+      "citations": [
+        "16 CFR 314.4(b)",
+        "16 CFR 314.4(c)(2)",
+        "16 CFR 314.6",
+        "R.C. 1354.03"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708",
+        "irs-p4557",
+        "orc-1354"
+      ]
+    },
+    {
+      "id": "access-mfa-policy",
+      "name": "Access control, password and MFA policy",
+      "icon": "lock",
+      "summary": "Rules for who gets into which systems at {business}, how logins are protected, and how access is removed.",
+      "sections": [
+        {
+          "h": "Purpose",
+          "blocks": [
+            {
+              "p": "This policy makes sure only authorized people can reach customer information at {business}, and only what their job needs. It applies to every employee, contractor and vendor login. Owner of this policy: {compliance_lead}. Effective {effective}."
+            }
+          ]
+        },
+        {
+          "h": "Rules",
+          "blocks": [
+            {
+              "ol": [
+                "Every person gets their own account. Shared logins are not allowed.",
+                "Multi-factor authentication (MFA) is required on every system that holds or reaches customer information: email, tax, loan or dealer software, cloud storage, client portals, remote access, payroll and banking. Use an authenticator app or security key where offered; text codes only where nothing else is available.",
+                "Any system that cannot do MFA is listed with the compensating control used, and {compliance_lead} approves it in writing.",
+                "Passwords are long and unique to each account, and stored in the company password manager. Administrator accounts use longer passwords and are used only for admin work.",
+                "Access is granted by role. A request for more access is made to {compliance_lead} and recorded.",
+                "Devices lock after a few minutes idle. Laptops and phones that hold customer data use full-disk encryption.",
+                "Remote access goes only through the approved, MFA-protected method. Public Wi-Fi is used only with the company VPN or a phone hotspot.",
+                "Logins and access to customer data are logged by our systems and the logs are kept."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: new hire, change and departure",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "When",
+                  "Who",
+                  "What they do",
+                  "Record"
+                ],
+                [
+                  "Before day one",
+                  "{compliance_lead}",
+                  "Creates accounts for the role only; turns on MFA; issues encrypted device",
+                  "Access request log"
+                ],
+                [
+                  "Role change",
+                  "Manager and {compliance_lead}",
+                  "Adds what's needed and removes what's no longer needed",
+                  "Access request log"
+                ],
+                [
+                  "Last day (same day)",
+                  "{compliance_lead}",
+                  "Disables all accounts, revokes MFA devices, collects devices and keys, changes shared codes like alarm or Wi-Fi",
+                  "Offboarding checklist"
+                ],
+                [
+                  "Every quarter",
+                  "{compliance_lead}",
+                  "Compares each system's user list to current staff and roles; removes extras",
+                  "Access review sign-off"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Exceptions",
+          "blocks": [
+            {
+              "p": "Exceptions to MFA or encryption must be in writing, name the compensating control, be approved by {compliance_lead}, and be reviewed at least yearly."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Turn on MFA on every account, use a password manager, encrypt your laptop and phone, and keep a one-line note of any system that can't do MFA. The quarterly review is just checking for old vendor or former-helper logins.",
+        "small": "Use your email provider's admin console to force MFA for everyone. Keep the access log as a simple spreadsheet.",
+        "mid": "Use single sign-on with MFA for your main apps and role-based groups. Separate the person who approves access from the person who sets it up.",
+        "large": "Centralize identity management, require phishing-resistant MFA for admins, automate offboarding from HR, and have managers certify their team's access each quarter with exceptions tracked to closure."
+      },
+      "records": [
+        "Access request and change log",
+        "Offboarding checklists",
+        "Quarterly access review sign-offs",
+        "Written MFA and encryption exception approvals",
+        "System access logs (keep as long as your risk assessment sets; long enough to investigate an incident)"
+      ],
+      "citations": [
+        "16 CFR 314.4(c)(1)",
+        "16 CFR 314.4(c)(3)",
+        "16 CFR 314.4(c)(5)",
+        "16 CFR 314.4(c)(8)"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "irs-p4557",
+        "cisa-four-essentials"
+      ]
+    },
+    {
+      "id": "incident-breach-procedure",
+      "name": "Incident response and breach notification procedure",
+      "icon": "shield",
+      "summary": "Step-by-step actions {business} takes when customer information may be exposed, including the FTC 30-day report and state breach notices.",
+      "sections": [
+        {
+          "h": "Goals",
+          "blocks": [
+            {
+              "p": "When a security event may affect customer information, {business} will stop the harm, find out what happened, meet every notice deadline, help affected customers, and fix the cause. This plan is owned by {compliance_lead}. Effective {effective}."
+            }
+          ]
+        },
+        {
+          "h": "Roles and who decides",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Role",
+                  "Person",
+                  "Decides or does"
+                ],
+                [
+                  "Incident lead",
+                  "{compliance_lead}",
+                  "Runs the response, keeps the incident log, decides on containment steps"
+                ],
+                [
+                  "Decision maker",
+                  "{owner} ({owner_title})",
+                  "Approves notices, spending, outside help and statements"
+                ],
+                [
+                  "Outside help (fill in)",
+                  "IT provider, cyber insurer, lawyer, forensic firm",
+                  "Contact details kept on the incident contact sheet"
+                ],
+                [
+                  "Everyone",
+                  "All staff",
+                  "Report anything suspicious to the incident lead right away, at {phone} or {email}; do not delete evidence"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: first 24 hours",
+          "blocks": [
+            {
+              "ol": [
+                "Report: any staff member who sees a lost device, odd login, ransom note, misdirected email or tampered terminal tells the incident lead immediately.",
+                "Log: the incident lead opens an incident record with the date and time the business first knew (this starts the deadlines).",
+                "Contain: disconnect affected devices from the network (don't turn them off unless told to), disable compromised accounts, reset passwords, revoke MFA sessions.",
+                "Call: IT provider and cyber insurer (many policies require early notice and approved vendors).",
+                "Preserve: keep logs, emails and devices for investigation.",
+                "Tax preparers: report data theft immediately to the IRS Stakeholder Liaison for your area, and to the states where you file returns."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: days 2 to 30",
+          "blocks": [
+            {
+              "ol": [
+                "Scope: find out what data, whose, how many people, which states they live in, and whether the data was encrypted and the key was safe.",
+                "Decide on notices using the table below. The decision maker approves each notice.",
+                "FTC: if we are a Safeguards Rule financial institution and unencrypted information about 500 or more consumers was acquired without authorization, file the FTC's online Safeguards Rule report as soon as possible and no later than 30 days after discovery. Report high-level facts first; add updates later.",
+                "Customers: send notices in the time each state requires. In Ohio, no later than 45 days after discovery, by letter, phone, or email if email is how we normally communicate with that customer.",
+                "Credit bureaus: if one breach requires notices to more than 1,000 Ohio residents, tell the nationwide credit bureaus the timing, distribution and content of the notices.",
+                "If law enforcement asks us in writing to delay notice, record the request and follow it.",
+                "Vendor breaches: if a vendor stores our data and has a breach, they must tell us; we then make the notice decisions."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Notice decision table",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who to tell",
+                  "When it applies",
+                  "Deadline"
+                ],
+                [
+                  "FTC (online form)",
+                  "Safeguards Rule institution; unencrypted information of 500 or more consumers acquired without authorization",
+                  "As soon as possible, no later than 30 days after discovery"
+                ],
+                [
+                  "Affected Ohio residents",
+                  "Name plus SSN, driver's license or state ID, or account or card number with access code, not encrypted or redacted, with material risk of identity theft or fraud",
+                  "No later than 45 days after discovery"
+                ],
+                [
+                  "Nationwide credit bureaus",
+                  "More than 1,000 Ohio residents notified for one breach",
+                  "Promptly"
+                ],
+                [
+                  "Residents of other states and those states' regulators",
+                  "Check each state's law on the NCSL list",
+                  "Varies by state"
+                ],
+                [
+                  "IRS Stakeholder Liaison and state tax agencies (tax preparers)",
+                  "Any theft of client tax data",
+                  "Immediately"
+                ],
+                [
+                  "Card processor",
+                  "Any card data exposure",
+                  "Per your merchant agreement"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "After the incident",
+          "blocks": [
+            {
+              "ol": [
+                "Fix the cause before going back to normal operations.",
+                "Write a short after-action report: what happened, what worked, what didn't, what we changed.",
+                "Update the risk assessment, this plan and training.",
+                "Practice this plan once a year with a short tabletop exercise."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Keep a one-page version taped inside a cabinet: who to call (IT help, insurer, IRS Stakeholder Liaison, a lawyer), the 30-day and 45-day clocks, and where your backups are. Under 5,000 consumers the written plan isn't required by the Safeguards Rule, but breach notice laws still apply. Ohio's substitute notice option exists for businesses with 10 or fewer employees when notice would cost more than $10,000.",
+        "small": "Pre-fill the contact sheet and a template customer letter. Run one 30-minute tabletop a year.",
+        "mid": "Name a backup incident lead, keep a retainer or insurer panel firm for forensics, and pre-approve communication templates with counsel.",
+        "large": "Stand up an incident response team with legal, IT, communications and operations; keep a breach notice matrix by state; test yearly with a full exercise; report each incident and lessons learned to the board."
+      },
+      "records": [
+        "Incident log with discovery date and time",
+        "Copies of every notice sent, who got it and when",
+        "FTC submission confirmation",
+        "Law enforcement delay requests",
+        "After-action report and plan updates"
+      ],
+      "citations": [
+        "16 CFR 314.4(h)",
+        "16 CFR 314.4(j)",
+        "R.C. 1349.19",
+        "IRS Pub. 4557"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "orc-1349-19",
+        "irs-p4557",
+        "irs-p5708",
+        "ncsl-breach"
+      ]
+    },
+    {
+      "id": "service-provider-oversight",
+      "name": "Vendor and service provider oversight procedure",
+      "icon": "check",
+      "summary": "How {business} picks, contracts with and checks on every vendor that can see customer information.",
+      "sections": [
+        {
+          "h": "Purpose",
+          "blocks": [
+            {
+              "p": "{business} stays responsible for customer information even when a vendor holds or processes it. This procedure makes sure every service provider can protect that data, is required to by contract, and is checked on. Owner: {compliance_lead}. Effective {effective}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: before signing",
+          "blocks": [
+            {
+              "ol": [
+                "List what customer data the vendor will see or store, and rate the vendor High (stores or processes SSNs, account numbers, tax or loan files), Medium (can view some customer data) or Low (no customer data).",
+                "Ask the vendor in writing: Do you use MFA and encryption? Where is our data stored? Who at your company can see it? Do you use subcontractors? How and how fast will you tell us about a breach? Do you have an independent security report (such as a SOC 2) or PCI compliance proof if you handle cards?",
+                "{compliance_lead} reviews the answers and approves or rejects the vendor in writing.",
+                "The contract includes the security clause below before any data is shared."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Contract security clause (minimum terms)",
+          "blocks": [
+            {
+              "ul": [
+                "The vendor will implement and maintain appropriate safeguards for {business}'s customer information.",
+                "The vendor will use the data only to provide the contracted service.",
+                "The vendor will tell {business} promptly, in writing, of any security event affecting our data, and cooperate with our response and notices.",
+                "The vendor will flow these terms down to any subcontractor.",
+                "At the end of the contract, the vendor will return or securely destroy our data and confirm it in writing.",
+                "{business} may ask for evidence of the vendor's safeguards at least yearly."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: ongoing checks",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Vendor rating",
+                  "How often",
+                  "What we check",
+                  "Who"
+                ],
+                [
+                  "High",
+                  "Every year",
+                  "Updated questionnaire or security report; any incidents; MFA and encryption still in place",
+                  "{compliance_lead}"
+                ],
+                [
+                  "Medium",
+                  "Every two years",
+                  "Short questionnaire",
+                  "{compliance_lead}"
+                ],
+                [
+                  "Low",
+                  "When the contract renews",
+                  "Confirm they still have no customer data",
+                  "Contract owner"
+                ]
+              ]
+            },
+            {
+              "p": "If a vendor can't show adequate safeguards, {compliance_lead} sets a fix date or we replace the vendor. Vendor reviews go into the yearly report to the owner."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Your vendor list is probably your tax or loan software, email, cloud storage, IT helper and card processor. Save each one's security page or terms in a folder and check the list once a year.",
+        "small": "Use the same short questionnaire for everyone; most large software vendors publish answers you can save.",
+        "mid": "Keep the vendor list in a spreadsheet with ratings, contract dates and review dates; legal or the owner signs off on contract terms.",
+        "large": "Run a third-party risk program: tiered due diligence, standard contract addendum, annual reviews of critical vendors, and reporting to the board's risk committee."
+      },
+      "records": [
+        "Vendor list with ratings and review dates",
+        "Completed questionnaires and security reports",
+        "Signed contracts with the security clause",
+        "Written vendor approvals and any fix plans",
+        "Certificates of data return or destruction"
+      ],
+      "citations": [
+        "16 CFR 314.4(f)",
+        "16 CFR 314.4(a)"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "ftc-safeguards-guide",
+        "ftc-ascension"
+      ]
+    },
+    {
+      "id": "pci-card-handling",
+      "name": "Card payment (PCI) handling procedure",
+      "icon": "store",
+      "summary": "How {business} takes card payments without storing card data it doesn't need, keeps terminals safe, and meets its processor's PCI requirements.",
+      "sections": [
+        {
+          "h": "Purpose and setup",
+          "blocks": [
+            {
+              "p": "{business} accepts payment cards under its merchant agreement and follows the PCI Data Security Standard (current version 4.0.1). Our processor tells us our merchant level and which self-assessment questionnaire (SAQ) applies. Owner: {compliance_lead}. Effective {effective}."
+            },
+            {
+              "table": [
+                [
+                  "Item",
+                  "Our answer (fill in)"
+                ],
+                [
+                  "Processor / merchant bank",
+                  ""
+                ],
+                [
+                  "Merchant level (from processor)",
+                  ""
+                ],
+                [
+                  "SAQ type (for example A, B-IP, C-VT, P2PE or D)",
+                  ""
+                ],
+                [
+                  "Annual SAQ due date",
+                  ""
+                ],
+                [
+                  "Quarterly outside scans required? Vendor?",
+                  ""
+                ],
+                [
+                  "Ways we take cards (terminal, online, phone)",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Rules for staff",
+          "blocks": [
+            {
+              "ol": [
+                "Never write down, email, text or photograph a full card number or the security code.",
+                "Phone orders are keyed directly into the terminal or virtual terminal while on the call.",
+                "Use only the terminals and payment pages listed below. No personal card readers.",
+                "Printed receipts show no more than the last five digits of the card and no expiration date. Check one receipt from each terminal after any change or update.",
+                "If a customer emails a card number, don't use it; delete it, empty the deleted folder, and ask them to pay by a secure method.",
+                "Report anything odd about a terminal (loose parts, extra devices, broken seals) to {compliance_lead} at once and stop using it."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: terminals and online payments",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "When",
+                  "Who",
+                  "What",
+                  "Record"
+                ],
+                [
+                  "Daily, at opening",
+                  "Staff on duty",
+                  "Look over each terminal for tampering; compare serial numbers to the list",
+                  "Terminal check sheet"
+                ],
+                [
+                  "When adding a terminal or payment page",
+                  "{compliance_lead}",
+                  "Get it from the processor or a validated provider; add it to the list",
+                  "Terminal list"
+                ],
+                [
+                  "Every quarter (if required)",
+                  "{compliance_lead}",
+                  "Run or confirm the outside vulnerability scan and fix failures",
+                  "Scan reports"
+                ],
+                [
+                  "Every year",
+                  "{compliance_lead}",
+                  "Complete the SAQ the processor requires; review this procedure",
+                  "Signed SAQ and attestation"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "If card data may be exposed",
+          "blocks": [
+            {
+              "p": "Stop using the affected terminal or page, call the processor right away, and follow the Incident response and breach notification procedure."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Use a processor-provided terminal or hosted payment page so card data never touches your computer. Ask your processor whether you must file anything; Mastercard doesn't require Level 4 merchants to validate unless law requires it, but processors often do.",
+        "small": "Keep the terminal list and daily check sheet by the register. Train every cashier on the no-writing-down rule.",
+        "mid": "Assign one person to own PCI, keep card systems on a separate network, and track quarterly scans and the yearly SAQ on the compliance calendar.",
+        "large": "Map the cardholder data environment for each location, segment it, consider point-to-point encryption to shrink scope, and use a qualified assessor where your level requires a report on compliance."
+      },
+      "records": [
+        "Terminal list and daily tamper check sheets",
+        "Quarterly scan reports, if required",
+        "Signed SAQ and attestation each year",
+        "Staff training acknowledgments for card handling"
+      ],
+      "citations": [
+        "PCI DSS v4.0.1",
+        "15 U.S.C. 1681c(g)"
+      ],
+      "source_ids": [
+        "pci-merchants",
+        "pci-blog-future-dated",
+        "pci-blog-saq-a",
+        "pci-blog-saqs",
+        "mastercard-levels",
+        "usc-1681c"
+      ]
+    },
+    {
+      "id": "security-training-aup",
+      "name": "Employee security training and acceptable use policy",
+      "icon": "people",
+      "summary": "The rules every person at {business} follows with customer information, the training they get, and the acknowledgment they sign.",
+      "sections": [
+        {
+          "h": "Purpose",
+          "blocks": [
+            {
+              "p": "Most breaches start with a person: a clicked link, a reused password, a document left out. This policy sets the rules for everyone who works for {business} and the training that backs them up. Owner: {compliance_lead}. Effective {effective}."
+            }
+          ]
+        },
+        {
+          "h": "Rules of behavior",
+          "blocks": [
+            {
+              "ol": [
+                "Use customer information only for the job you're doing for that customer.",
+                "Use only company-approved devices, apps and cloud accounts for customer data. No personal email or personal cloud storage.",
+                "Keep MFA on. Never share your password or approve an MFA prompt you didn't start.",
+                "Lock your screen when you step away. Clear your desk at the end of the day.",
+                "Before opening a link or attachment, check the sender. Messages that claim to be from the IRS, your software company, a bank or the owner and ask for passwords, payments or urgent action get checked by phone first.",
+                "Any request to change direct deposit, wire or payment details is verified by calling a phone number we already have on file, never one in the request.",
+                "Send customer files only through the encrypted portal or encrypted email.",
+                "Put paper with customer information in the locked shred bin, never the trash.",
+                "Report lost devices, mistakes and anything suspicious to {compliance_lead} the same day. Reporting early is never punished."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Training schedule",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "When",
+                  "Who",
+                  "Training",
+                  "Record"
+                ],
+                [
+                  "Before getting access",
+                  "New staff and contractors",
+                  "This policy, phishing basics, MFA and password manager setup, how to report",
+                  "Signed acknowledgment"
+                ],
+                [
+                  "At least yearly",
+                  "Everyone",
+                  "Refresher updated for risks in our latest risk assessment and recent incidents",
+                  "Training log"
+                ],
+                [
+                  "Every quarter (suggested)",
+                  "Everyone",
+                  "Short phishing test or tip",
+                  "Results log"
+                ],
+                [
+                  "Ongoing",
+                  "{compliance_lead} and IT staff",
+                  "Security updates suited to their role",
+                  "Certificates or notes"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Acknowledgment",
+          "blocks": [
+            {
+              "p": "I have read the {business} acceptable use policy and agree to follow it. I understand that customer information must be protected and that I must report security problems right away. Name: ________ Signature: ________ Date: ________"
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Train yourself: take a free course once a year, note the date, and sign the acknowledgment for any seasonal helper before they touch client files.",
+        "small": "Hold a 30-minute session before busy season and keep the sign-in sheet as your training record.",
+        "mid": "Use a training platform that tracks completion and runs phishing tests; managers follow up on anyone overdue.",
+        "large": "Assign role-based training (front desk, finance and insurance staff, IT admins), track completion by site, report rates to leadership, and tie access to completion."
+      },
+      "records": [
+        "Signed acknowledgments for every staff member and contractor",
+        "Training log with dates, topics and attendees",
+        "Phishing test results, if used"
+      ],
+      "citations": [
+        "16 CFR 314.4(e)",
+        "IRS Pub. 5708 (Attachments B and D)"
+      ],
+      "source_ids": [
+        "ecfr-314",
+        "irs-p5708",
+        "irs-p4557",
+        "cisa-four-essentials"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecfr-314",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "16 CFR part 314, Standards for Safeguarding Customer Information (FTC Safeguards Rule)",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-safeguards-guide",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "FTC Safeguards Rule: What Your Business Needs to Know",
+      "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "irs-p5708",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service and Security Summit",
+      "title": "Publication 5708, Creating a Written Information Security Plan for your Tax and Accounting Practice (Rev. 8-2024)",
+      "url": "https://www.irs.gov/pub/irs-pdf/p5708.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "irs-p4557",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Publication 4557, Safeguarding Taxpayer Data (Rev. 6-2024)",
+      "url": "https://www.irs.gov/pub/irs-pdf/p4557.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "irs-fw12",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Form W-12, IRS Paid Preparer Tax Identification Number (PTIN) Application and Renewal (Rev. October 2026), line 11",
+      "url": "https://www.irs.gov/pub/irs-pdf/fw12.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "irs-ir-2026-92",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "IR-2026-92: IRS, Security Summit remind tax pros they need a written information security plan to protect client data (Aug. 18, 2026)",
+      "url": "https://www.irs.gov/newsroom/irs-security-summit-remind-tax-pros-they-need-a-written-information-security-plan-to-protect-client-data",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "cpa-line11",
+      "kind": "news",
+      "publisher": "CPA Practice Advisor",
+      "title": "Line 11 Says You're Aware. Does Your WISP Prove It? (Dec. 13, 2026)",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/13/line-11-says-youre-aware-does-your-wisp-prove-it/195994/",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "orc-1349-19",
+      "kind": "statute",
+      "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+      "title": "Ohio Revised Code 1349.19, Private disclosure of security breach of computerized personal information data",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.19",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "orc-1349-192",
+      "kind": "statute",
+      "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+      "title": "Ohio Revised Code 1349.192, Civil penalties for breach notice violations",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.192",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "orc-1354",
+      "kind": "statute",
+      "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+      "title": "Ohio Revised Code chapter 1354, Ohio Data Protection Act (cybersecurity program safe harbor), 1354.01 to 1354.05",
+      "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1354",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "pci-merchants",
+      "kind": "organization",
+      "publisher": "PCI Security Standards Council",
+      "title": "Merchants: PCI DSS resources for merchants",
+      "url": "https://www.pcisecuritystandards.org/merchants/",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "pci-blog-future-dated",
+      "kind": "organization",
+      "publisher": "PCI Security Standards Council",
+      "title": "Now is the Time for Organizations to Adopt the Future-Dated Requirements of PCI DSS v4.x (Aug. 20, 2024)",
+      "url": "https://blog.pcisecuritystandards.org/now-is-the-time-for-organizations-to-adopt-the-future-dated-requirements-of-pci-dss-v4-x",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "pci-blog-saq-a",
+      "kind": "organization",
+      "publisher": "PCI Security Standards Council",
+      "title": "Important Updates Announced for Merchants Validating to Self-Assessment Questionnaire A (Jan. 30, 2025)",
+      "url": "https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "pci-blog-saqs",
+      "kind": "organization",
+      "publisher": "PCI Security Standards Council",
+      "title": "PCI DSS v4: What's New with Self-Assessment Questionnaires (Mar. 27, 2024)",
+      "url": "https://blog.pcisecuritystandards.org/pci-dss-v4-whats-new-with-self-assessment-questionnaires",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "mastercard-levels",
+      "kind": "organization",
+      "publisher": "Mastercard",
+      "title": "Site Data Protection (PCI): What merchants need to know (merchant levels and validation)",
+      "url": "https://www.mastercard.com/global/en/business/overview/safety-and-security/security-recommendations/site-data-protection-PCI/merchants-need-to-know.html",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ecfr-681",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "16 CFR part 681, Identity Theft Rules (Red Flags Rule and card issuer address changes)",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-F/part-681",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-red-flags-guide",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "Fighting Identity Theft with the Red Flags Rule: A How-To Guide for Business",
+      "url": "https://www.ftc.gov/business-guidance/resources/fighting-identity-theft-red-flags-rule-how-guide-business",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "usc-1681c",
+      "kind": "statute",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "title": "15 U.S.C. 1681c(g), Truncation of credit card and debit card numbers (FACTA receipt rule)",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681c",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "usc-1681n",
+      "kind": "statute",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "title": "15 U.S.C. 1681n, Civil liability for willful noncompliance (including the 2008 receipt clarification)",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681n",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-canspam-guide",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "CAN-SPAM Act: A Compliance Guide for Business",
+      "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ncsl-breach",
+      "kind": "compilation",
+      "publisher": "National Conference of State Legislatures",
+      "title": "Security Breach Notification Laws (state-by-state list, summary updated Jan. 17, 2022)",
+      "url": "https://www.ncsl.org/technology-and-communication/security-breach-notification-laws",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "nist-sp1300",
+      "kind": "government",
+      "publisher": "National Institute of Standards and Technology",
+      "title": "NIST SP 1300, NIST Cybersecurity Framework 2.0: Small Business Quick-Start Guide (Feb. 2024)",
+      "url": "https://csrc.nist.gov/pubs/sp/1300/final",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "cisa-four-essentials",
+      "kind": "government",
+      "publisher": "Cybersecurity and Infrastructure Security Agency",
+      "title": "Four Cybersecurity Essentials for Businesses",
+      "url": "https://www.cisa.gov/resources-tools/resources/four-cybersecurity-essentials-businesses",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "cisa-cyber-hygiene",
+      "kind": "government",
+      "publisher": "Cybersecurity and Infrastructure Security Agency",
+      "title": "Cyber Hygiene Services (no-cost vulnerability scanning)",
+      "url": "https://www.cisa.gov/cyber-hygiene-services",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "sba-advocacy-2019-letter",
+      "kind": "government",
+      "publisher": "U.S. Small Business Administration, Office of Advocacy",
+      "title": "Letter to FTC: Advocacy comments on Standards for Safeguarding Customer Information (2019)",
+      "url": "https://advocacy.sba.gov/2019/08/15/letter-to-ftc-advocacy-comments-on-standards-for-safeguarding-customer-information/",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "sba-advocacy-2019-fact",
+      "kind": "government",
+      "publisher": "U.S. Small Business Administration, Office of Advocacy",
+      "title": "Fact sheet: FTC Safeguards Rule (2019)",
+      "url": "https://advocacy.sba.gov/wp-content/uploads/2019/08/ftc-safeguards-rule-FACT-sheet-final.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-ascension",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "Mortgage Analytics Company Settles FTC Allegations It Failed to Ensure Vendor Was Adequately Protecting Consumer Data (Dec. 15, 2020)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2020/12/mortgage-analytics-company-settles-ftc-allegations-it-failed-ensure-vendor-was-adequately-protecting",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-taxslayer",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "Operator of Online Tax Preparation Service Agrees to Settle FTC Charges That it Violated Financial Privacy and Security Rules (Aug. 29, 2017)",
+      "url": "https://www.ftc.gov/news-events/press-releases/2017/08/operator-online-tax-preparation-service-agrees-settle-ftc-charges",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "utah-78b-4-7",
+      "kind": "statute",
+      "publisher": "Utah State Legislature",
+      "title": "Utah Code 78B-4-701 to 78B-4-706, Cybersecurity Affirmative Defense Act (effective May 5, 2021)",
+      "url": "https://le.utah.gov/xcode/Title78B/Chapter4/C78B-4-P7_2021050520210505.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ct-pa-21-119",
+      "kind": "government",
+      "publisher": "Connecticut General Assembly, Office of Legislative Research",
+      "title": "Public Act 21-119 summary: An Act Incentivizing the Adoption of Cybersecurity Standards for Businesses (effective Oct. 1, 2021)",
+      "url": "https://www.cga.ct.gov/2021/sum/pdf/2021SUM00119-R02HB-06607-SUM.pdf",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "apra-2024",
+      "kind": "government",
+      "publisher": "U.S. House Committee on Energy and Commerce",
+      "title": "Innovation, Data, and Commerce Subcommittee Markup Recap (May 23, 2024): American Privacy Rights Act advanced to full committee",
+      "url": "https://energycommerce.house.gov/posts/innovation-data-and-commerce-subcommittee-markup-recap-monumental-step-forward-for-data-privacy-and-kids-online-safety",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "sba-ombudsman",
+      "kind": "government",
+      "publisher": "U.S. Small Business Administration",
+      "title": "Office of the National Ombudsman (federal agency comments from small businesses)",
+      "url": "https://www.sba.gov/ombudsman",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ftc-public-comments",
+      "kind": "regulator",
+      "publisher": "Federal Trade Commission",
+      "title": "Public Comments: FTC proceedings open for comment",
+      "url": "https://www.ftc.gov/policy/public-comments",
+      "retrieved_on": "2026-12-19"
+    },
+    {
+      "id": "ecfr-64-1200",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "47 CFR 64.1200, Delivery restrictions (FCC telephone and text marketing rules under the TCPA)",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200",
+      "retrieved_on": "2026-12-19"
+    }
+  ]
+}

@@ -49,3 +49,8 @@ To add one, make a folder with the short name and copy any existing `index.html`
 ## Visit counts
 
 Every page and short link reports to the shared GoatCounter dashboard at https://vhg-guide.goatcounter.com/ under paths that start `/travisvought.com/` (for example `/travisvought.com/weed` for the short link printed on cannabis flyers). Short links count the visit, then forward within 1.2 seconds; without JavaScript the page still forwards after 2 seconds. The counter snippet lives in `tools/build_assets.py` (`COUNTER`) and is pasted once into `index.html`.
+
+## Free Compliance School (/compliance/)
+Course data: `tools/compliance/industries/*.json` (rules in `tools/compliance/SCHEMA.md`). After editing:
+`python3 tools/compliance_check.py && python3 tools/build_compliance.py`. Never hand-edit `compliance/*/index.html`
+or `compliance/data/`. CI: `.github/workflows/compliance.yml`. Cannabis lives on the-reefer.com, linked both ways.

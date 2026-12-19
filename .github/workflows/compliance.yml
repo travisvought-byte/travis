@@ -1,0 +1,33 @@
+name: Compliance School checks
+
+# Checks the Free Compliance School data and that compliance/ matches it.
+on:
+  push:
+    paths: ["tools/compliance/**", "tools/compliance_check.py", "tools/build_compliance.py", "compliance/**", "tests/compliance-builder.cjs"]
+  pull_request:
+    paths: ["tools/compliance/**", "tools/compliance_check.py", "tools/build_compliance.py", "compliance/**", "tests/compliance-builder.cjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Data follows the evidence rules
+        run: python3 tools/compliance_check.py
+      - name: Built pages match the data
+        run: python3 tools/build_compliance.py --check
+      - name: Builder works
+        run: |
+          mkdir -p /tmp/jt && cd /tmp/jt && npm init -y >/dev/null && npm i jsdom@24 --silent
+          cd "$GITHUB_WORKSPACE" && NODE_PATH=/tmp/jt/node_modules node tests/compliance-builder.cjs

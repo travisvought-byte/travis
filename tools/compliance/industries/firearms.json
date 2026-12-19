@@ -1,0 +1,1682 @@
+{
+ "id": "firearms",
+ "name": "Firearms dealers and gunsmiths (FFLs)",
+ "short": "Firearms dealers (FFL)",
+ "icon": "shield",
+ "audience": "Federal firearms licensees and people deciding whether they need one: retail gun stores, home-based dealers, gunsmiths, and pawnshops that deal in guns.",
+ "as_of": "2026-12-19",
+ "summary": "ATF licenses gun dealers, gunsmiths and pawnbrokers under the federal Gun Control Act and inspects their records. The daily duties are the Form 4473 and background check on every sale, an up-to-date acquisition and disposition record, and fast reports of multiple handgun sales and thefts. Small shops most often get in trouble over late or incomplete paperwork, and 2025-2026 brought big changes: the zero-tolerance policy ended, a court vacated the 2024 'engaged in the business' rule, and ATF proposed a batch of rule changes that were not final yet.",
+ "regulators": [
+  {
+   "name": "Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)",
+   "level": "federal",
+   "role": "Licenses dealers, gunsmiths and pawnbrokers under the Gun Control Act; writes 27 CFR part 478; inspects licensees and can deny or revoke a license",
+   "url": "https://www.atf.gov/",
+   "source_ids": [
+    "lii-usc-923",
+    "atf-facts-fy2025"
+   ]
+  },
+  {
+   "name": "U.S. Department of Justice, Office of the Inspector General",
+   "level": "federal",
+   "role": "Audits how ATF selects dealers for inspection and decides on warnings and revocations",
+   "url": "https://oig.justice.gov/",
+   "source_ids": [
+    "oig-23-062"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "ATF: State Laws and Published Ordinances - Firearms (state-by-state tables with citations, Ohio included)",
+  "url": "https://www.atf.gov/firearms/state-laws-and-published-ordinances-firearms-35th-edition",
+  "source_ids": [
+   "atf-state-laws"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Decide whether you need a license at all",
+   "detail": "A license is required if you are 'engaged in the business' of dealing: buying and reselling guns regularly to make a profit. Selling now and then from a personal collection is outside it. The 2024 ATF rule that added presumptions and examples was vacated by a federal court on June 12, 2026, and ATF has proposed removing it, so the definition Congress wrote in 2022 is the test.",
+   "citation": "27 CFR 478.13; Texas v. ATF, No. 2:24-CV-089-Z (N.D. Tex. June 12, 2026)",
+   "source_ids": [
+    "ecfr-478-13",
+    "txnd-eib-judgment",
+    "atf-eib-nprm"
+   ]
+  },
+  {
+   "step": "Apply for the right license for each place of business",
+   "detail": "A dealer license (non-destructive devices) costs $200 for 3 years and $90 to renew for 3 years; dealing in destructive devices costs $1,000 a year. Each place of business needs its own license and fee.",
+   "citation": "18 U.S.C. 923(a); 27 CFR 478.42",
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-42"
+   ]
+  },
+  {
+   "step": "Set up your acquisition and disposition (A&D) record before the first gun comes in",
+   "detail": "Every gun you receive goes in by close of the next business day; every gun that leaves goes out within 7 days. Paper bound book or an ATF-approved electronic system both work.",
+   "citation": "27 CFR 478.125(e)",
+   "source_ids": [
+    "lii-478-125",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "step": "Set up your Form 4473 and NICS routine",
+   "detail": "Every transfer to a non-licensee needs a completed Form 4473, an ID check and a NICS check (or a qualifying state permit) before the gun leaves.",
+   "citation": "27 CFR 478.124; 27 CFR 478.102",
+   "source_ids": [
+    "lii-478-124",
+    "lii-478-102"
+   ]
+  },
+  {
+   "step": "Have secure gun storage or safety devices available for handgun buyers",
+   "detail": "ATF can revoke a license for failing to have secure gun storage or safety devices available, unless the shortage was briefly beyond your control.",
+   "citation": "18 U.S.C. 923(e); 18 U.S.C. 922(z)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  },
+  {
+   "step": "Know your two fast reports",
+   "detail": "A multiple handgun sale (2 or more pistols or revolvers to one non-licensee within 5 business days) is reported by close of business the same day. A theft or loss from inventory is reported within 48 hours of finding it.",
+   "citation": "18 U.S.C. 923(g)(3)(A); 18 U.S.C. 923(g)(6)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  },
+  {
+   "step": "Plan where your records will live for the life of the business",
+   "detail": "Right now Forms 4473 and dealer A&D records must be kept until the business is discontinued. ATF has proposed a 20- or 30-year limit, but it was not final when this page was written.",
+   "citation": "27 CFR 478.129(b), (e)",
+   "source_ids": [
+    "ecfr-478-129",
+    "fr-retention-nprm"
+   ]
+  },
+  {
+   "step": "Get ready for an ATF compliance inspection",
+   "detail": "ATF may inspect your records without a warrant no more than once in any 12-month period for a compliance check (trace requests are not limited). Keep the A&D record, Forms 4473 and reports in order and in one place.",
+   "citation": "18 U.S.C. 923(g)(1)(B)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ffl-engaged",
+   "title": "Do you need a license? The 'engaged in the business' test",
+   "plain": "You need a federal firearms license if you are in the business of dealing in guns: you spend time and effort buying and reselling guns as a regular trade, mainly to make a profit. Occasional sales, trades to improve a personal collection, and selling off all or part of a personal collection are not dealing. There is no set number of sales that makes you a dealer. In April 2024 ATF added a list of presumptions (for example, reselling within 30 days of buying). A federal court in Texas vacated that rule for everyone on June 12, 2026, and ATF proposed on May 6, 2026 to take those additions out. The definition Congress wrote in the Bipartisan Safer Communities Act still applies, and dealing without a license is still a federal crime.",
+   "how": [
+    "Write down why you buy and sell: collecting, upgrading, liquidating, or making money.",
+    "If you are buying guns to resell for profit as a regular thing, get a license first.",
+    "Keep receipts that show where personal-collection guns came from and when you got them.",
+    "If you are closing out an inherited collection, keep the estate papers with the sale records.",
+    "Watch ATF's rulemaking page for the final version of RIN 1140-AB01; the 2024 text may still appear in the eCFR until ATF removes it."
+   ],
+   "qa": [
+    {
+     "q": "Is there a number of gun sales per year that makes me a dealer?",
+     "a": "no",
+     "detail": "No minimum number of sales triggers the license requirement. It depends on all the facts; even one sale plus other evidence can be enough.",
+     "citation": "27 CFR 478.13(b)",
+     "source_ids": [
+      "ecfr-478-13"
+     ]
+    },
+    {
+     "q": "Do the 2024 'presumptions' (like reselling within 30 days) still apply?",
+     "a": "no",
+     "detail": "The Northern District of Texas vacated the 2024 rule on June 12, 2026 and said ATF may not apply it to anyone. ATF's request to keep parts of it was denied on August 13, 2026. ATF has also proposed rescinding those additions.",
+     "citation": "Texas v. ATF, No. 2:24-CV-089-Z (N.D. Tex.); RIN 1140-AB01",
+     "source_ids": [
+      "txnd-eib-judgment",
+      "nraila-eib-2026",
+      "atf-eib-nprm"
+     ]
+    },
+    {
+     "q": "Can I sell my personal collection without a license?",
+     "a": "yes",
+     "detail": "Selling all or part of a personal collection is outside 'engaged in the business', as long as you are not repeatedly buying guns to resell them for profit.",
+     "citation": "27 CFR 478.13(a)",
+     "source_ids": [
+      "ecfr-478-13"
+     ]
+    },
+    {
+     "q": "Did the court ruling make unlicensed dealing legal?",
+     "a": "no",
+     "detail": "ATF notes the ban on dealing without a license is in the statute itself (the Gun Control Act as amended in 2022), not only in the vacated rule.",
+     "citation": "18 U.S.C. 922(a)(1)(A)",
+     "source_ids": [
+      "atf-reform-qa"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-478-13",
+    "txnd-eib-judgment",
+    "atf-eib-nprm",
+    "atf-reform-qa",
+    "atf-eib-page"
+   ]
+  },
+  {
+   "id": "ffl-license",
+   "title": "Licenses, fees and what can cost you the license",
+   "plain": "Each place of business needs its own license and fee. A regular dealer license costs $200 for three years and $90 for each three-year renewal; a dealer in destructive devices pays $1,000 a year. ATF can deny or revoke a license only after written notice that states the reasons, and you can ask for a hearing. Revocation is for willful violations, or for not having secure storage or safety devices available. If the hearing goes against you, you have 60 days to ask a federal district court to review it fresh.",
+   "how": [
+    "Apply for one license per address you sell from.",
+    "Put the renewal date on your calendar well ahead of expiration.",
+    "If you get a notice of revocation, request a hearing in writing and ask to stay the effective date.",
+    "Keep proof of every correction you make after an inspection; ATF's 2025 policy weighs corrective action and history.",
+    "If the hearing goes against you, calendar the 60-day deadline for district court review."
+   ],
+   "qa": [
+    {
+     "q": "Does one license cover my shop and a second store across town?",
+     "a": "no",
+     "detail": "A fee is due for each place of business, so each location needs its own license.",
+     "citation": "18 U.S.C. 923(a)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Can ATF revoke a license without a hearing?",
+     "a": "no",
+     "detail": "Revocation requires written notice with specific grounds and the chance for a hearing; you may ask that the revocation not take effect while the hearing is pending.",
+     "citation": "18 U.S.C. 923(e), (f)(1)-(2)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Can I go to court if I lose the hearing?",
+     "a": "yes",
+     "detail": "File in U.S. district court within 60 days after notice of the decision. The court reviews the case de novo (fresh).",
+     "citation": "18 U.S.C. 923(f)(3)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Is the dealer license fee charged every year?",
+     "a": "depends",
+     "detail": "Regular dealers pay $200 for 3 years and $90 per 3-year renewal. Dealers in destructive devices pay $1,000 per year.",
+     "citation": "27 CFR 478.42",
+     "source_ids": [
+      "ecfr-478-42"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-42"
+   ]
+  },
+  {
+   "id": "ffl-4473-nics",
+   "title": "Form 4473 and the background check",
+   "plain": "Before a gun goes to anyone who is not a licensee, the buyer fills out Form 4473, you check an ID, and you contact NICS. Record the NICS date, response and transaction number on the form. If NICS says 'delayed' and gives no denial within three business days, federal law lets you transfer, unless the buyer is under 21. For buyers under 21, NICS can extend the wait to ten business days. A NICS check covers one transaction and is good for 30 calendar days. Some state permits can take the place of a NICS check.",
+   "how": [
+    "Hand the buyer a blank Form 4473; never fill in the buyer's answers for them.",
+    "Examine the ID and write its type on the form.",
+    "Contact NICS (or your state point of contact) and record the date, the response and the transaction number.",
+    "On 'delayed', count three business days (days state offices are open) from the contact date; for under-21 buyers follow the ten-day rule.",
+    "If the transfer has not happened within 30 calendar days of the first NICS contact, run a new check.",
+    "Sign the licensee certification only if you have no reason to think the buyer is prohibited.",
+    "File the completed form alphabetically, by date, or by transaction number."
+   ],
+   "qa": [
+    {
+     "q": "If NICS says 'delayed' and never calls back, can I transfer the gun after three business days?",
+     "a": "yes",
+     "detail": "Federal rules allow it after three business days with no denial, unless the buyer is under 21 and NICS told you more research is needed (then up to ten business days). Your state or your own store policy may be stricter.",
+     "citation": "27 CFR 478.102(a)(3)(ii)-(iii)",
+     "source_ids": [
+      "lii-478-102"
+     ]
+    },
+    {
+     "q": "Can I sell a handgun to a 19-year-old?",
+     "a": "no",
+     "detail": "A licensee may not sell a firearm other than a rifle or shotgun to someone it knows or has reason to believe is under 21; the floor for rifles and shotguns is 18.",
+     "citation": "18 U.S.C. 922(b)(1)",
+     "source_ids": [
+      "lii-usc-922"
+     ]
+    },
+    {
+     "q": "Can I use a NICS 'proceed' from five weeks ago?",
+     "a": "no",
+     "detail": "A NICS check is good for one transaction and no more than 30 calendar days from when NICS was first contacted.",
+     "citation": "27 CFR 478.102(c)",
+     "source_ids": [
+      "lii-478-102"
+     ]
+    },
+    {
+     "q": "Do I need a 4473 when I return a repaired gun to its owner?",
+     "a": "no",
+     "detail": "Returning a repaired or customized firearm to the person who brought it in is excepted from the 4473 requirement.",
+     "citation": "27 CFR 478.124(a)",
+     "source_ids": [
+      "lii-478-124"
+     ]
+    },
+    {
+     "q": "Can a state carry permit replace the NICS check?",
+     "a": "depends",
+     "detail": "Only a permit issued by the state where the transfer happens, within the last 5 years, after an eligibility check that meets federal standards. ATF publishes which permits qualify.",
+     "citation": "27 CFR 478.102(d)(1)",
+     "source_ids": [
+      "lii-478-102"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-478-124",
+    "lii-478-102",
+    "lii-usc-922"
+   ]
+  },
+  {
+   "id": "ffl-ad-record",
+   "title": "The A&D record (bound book)",
+   "plain": "The acquisition and disposition record is the inventory list ATF checks first. Each gun you receive must be entered by the close of the next business day with date, source, maker, importer, model, serial number, type and caliber. Each gun that leaves must be logged out within seven days with the date and the buyer's name and address, or the licensee's name and license number. If an invoice already has all the details, you may wait up to seven days to make the entry, but keep that invoice separate and ready for inspection. A gun repaired and handed back the same day does not need an entry.",
+   "how": [
+    "Use one bound book or one ATF-approved electronic system per license.",
+    "Log every incoming gun the same day it arrives; the legal deadline is close of the next business day.",
+    "Log every disposition the same day the 4473 is signed off; the legal deadline is 7 days.",
+    "Keep invoices used under the 7-day commercial-records allowance in a separate 'not yet entered' folder.",
+    "Gunsmiths: log any gun kept overnight; same-day repair and return needs no entry.",
+    "Reconcile the book against the safe and the floor on a set schedule."
+   ],
+   "qa": [
+    {
+     "q": "Does a gun I fix and hand back the same day go in the bound book?",
+     "a": "no",
+     "detail": "A firearm adjusted or repaired and returned to the same person the same day does not need an entry.",
+     "citation": "27 CFR 478.125(e)",
+     "source_ids": [
+      "lii-478-125"
+     ]
+    },
+    {
+     "q": "Can I wait until the end of the week to log new inventory?",
+     "a": "depends",
+     "detail": "Only if a commercial record (like an invoice) already shows every required detail; then you have up to 7 days. Otherwise the entry is due by close of the next business day.",
+     "citation": "27 CFR 478.125(e), (g)",
+     "source_ids": [
+      "lii-478-125"
+     ]
+    },
+    {
+     "q": "Can I keep my A&D record on a computer?",
+     "a": "yes",
+     "detail": "Records may be kept on paper or in an approved electronic method. ATF proposed in May 2026 to make electronic recordkeeping standard instead of case-by-case approvals; check whether that rule is final.",
+     "citation": "27 CFR 478.129(e)",
+     "source_ids": [
+      "ecfr-478-129",
+      "wiley-reform-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-478-125",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "id": "ffl-reports",
+   "title": "Reports you must send: multiple handgun sales and theft or loss",
+   "plain": "Two reports have short deadlines. If one non-licensee buys two or more pistols or revolvers from you at once or within any five consecutive business days, report it to ATF and to state or local police by close of business the day the second sale happens. If any gun is stolen or missing from your inventory, report it to ATF and local police within 48 hours of finding out. Keep copies of both kinds of report for at least five years.",
+   "how": [
+    "Have your point-of-sale or A&D system flag any non-licensee who bought a handgun in the last 5 business days.",
+    "Fill out ATF Form 3310.4 for a multiple sale and send copies the same day.",
+    "Run a quick inventory check when anything is missing; report within 48 hours of discovery even if you are still looking.",
+    "Call local police and file ATF Form 3310.11 for a theft or loss; write down both report numbers.",
+    "File copies of every report for at least 5 years."
+   ],
+   "qa": [
+    {
+     "q": "A customer bought one pistol Monday and another Thursday of the same week. Is that a multiple sale?",
+     "a": "yes",
+     "detail": "Two or more pistols or revolvers to one non-licensee within five consecutive business days must be reported by close of business on the day of the second sale.",
+     "citation": "18 U.S.C. 923(g)(3)(A)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Do I have a week to report a missing gun?",
+     "a": "no",
+     "detail": "Theft or loss must be reported to ATF and local authorities within 48 hours after you discover it.",
+     "citation": "18 U.S.C. 923(g)(6)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "How long do I keep multiple sales and theft or loss reports?",
+     "a": "depends",
+     "detail": "At least 5 years: multiple sale reports from the date of sale, theft or loss reports from the date reported to ATF.",
+     "citation": "27 CFR 478.129(c)",
+     "source_ids": [
+      "ecfr-478-129"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "id": "ffl-retention",
+   "title": "Keeping records and closing the business",
+   "plain": "Since August 2022, Forms 4473 and dealer A&D records must be kept until the business or licensed activity ends. Before that, the limit was 20 years. Paper records over 20 years old may be stored at a separate warehouse that counts as part of your premises. When you close for good, the records go to ATF within 30 days, or to the new licensee who takes over the business. ATF proposed in May 2026 to cap retention at 20 or 30 years and to keep incomplete and denied 4473s for 5 years; that proposal was not final when this page was written. A separate August 2026 court ruling on the 2022 frame-or-receiver rule did not touch the retention section.",
+   "how": [
+    "Keep current Forms 4473 and A&D records on site.",
+    "Box paper records older than 20 years by year and move them to a warehouse listed as business premises if space is tight.",
+    "Keep 4473s for guns that were never transferred separately, by name or by date.",
+    "Write a closing plan: who gets the records and the 30-day delivery deadline.",
+    "Check ATF's rulemaking page for the final records-retention rule (RIN 1140-AA95) before you destroy anything."
+   ],
+   "qa": [
+    {
+     "q": "Can I shred Forms 4473 that are more than 20 years old?",
+     "a": "no",
+     "detail": "Under the rule in force, Forms 4473 are kept until the business or licensed activity is discontinued. A proposed 20- or 30-year limit was not final as of this writing.",
+     "citation": "27 CFR 478.129(b)",
+     "source_ids": [
+      "ecfr-478-129",
+      "fr-retention-nprm"
+     ]
+    },
+    {
+     "q": "Do my records go to ATF when I close?",
+     "a": "depends",
+     "detail": "If a new licensee takes over the business, they go to the successor. If you close for good, they go to ATF within 30 days.",
+     "citation": "18 U.S.C. 923(g)(4)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Did the 2026 frame-or-receiver court ruling end the 'keep forever' rule?",
+     "a": "no",
+     "detail": "The August 18, 2026 judgment in VanDerStok v. Blanche covered 27 CFR 478.11 and 478.12(c) for the plaintiffs only; it did not address the retention section, 478.129.",
+     "citation": "VanDerStok v. Blanche, No. 4:22-cv-00691-O (N.D. Tex.)",
+     "source_ids": [
+      "txnd-vanderstok-2026",
+      "ecfr-478-129"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-478-129",
+    "fr-retention-nprm",
+    "lii-usc-923"
+   ]
+  },
+  {
+   "id": "ffl-inspections",
+   "title": "ATF inspections and how enforcement works now",
+   "plain": "ATF can inspect a dealer's records once in any 12-month period without a warrant; records tied to a criminal trace are not limited. In 2021 ATF adopted a 'zero tolerance' policy that presumed revocation for any of five serious violations. DOJ repealed it on April 7, 2025, and ATF issued a new policy in May 2025 that drops the presumption of revocation and weighs intent, history, self-reporting and corrective action. In fiscal year 2025 ATF ran 8,472 compliance inspections: 4,604 found no violations and 83 ended in revocation, down from 195 revocations in FY2024.",
+   "how": [
+    "Keep a binder or folder with your license, A&D record, 4473s, open reports and last inspection report.",
+    "Self-audit before ATF arrives (see the inspection preparation template).",
+    "Fix and document every error you find; ATF's 2025 policy credits self-reporting and correction.",
+    "At a closing conference, ask which items are clerical and which ATF considers willful.",
+    "If you get a warning letter or conference, answer in writing with what you changed."
+   ],
+   "qa": [
+    {
+     "q": "Can ATF inspect my records three times in one year for compliance?",
+     "a": "no",
+     "detail": "Warrantless compliance inspections of a dealer are limited to once in any 12-month period. Trace requests in a criminal investigation are not limited.",
+     "citation": "18 U.S.C. 923(g)(1)(B)",
+     "source_ids": [
+      "lii-usc-923"
+     ]
+    },
+    {
+     "q": "Is ATF's 'zero tolerance' revocation policy still in effect?",
+     "a": "no",
+     "detail": "It was repealed April 7, 2025 and replaced by a policy that removes the presumption of revocation and looks at intent and history.",
+     "citation": "ATF press releases, April 7 and May 23, 2025",
+     "source_ids": [
+      "atf-zero-tolerance-repeal",
+      "atf-inspection-policy-2025"
+     ]
+    },
+    {
+     "q": "Do most inspections end in revocation?",
+     "a": "no",
+     "detail": "In FY2025, 83 of 8,472 compliance inspections led to revocation and 4,604 found no violations; 677 led to warning letters and 547 to warning conferences.",
+     "citation": "ATF Facts and Figures FY2025",
+     "source_ids": [
+      "atf-facts-fy2025"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "atf-zero-tolerance-repeal",
+    "atf-inspection-policy-2025",
+    "atf-facts-fy2025",
+    "atf-inspection-results",
+    "oig-23-062"
+   ]
+  },
+  {
+   "id": "ffl-ohio",
+   "title": "Ohio: state rules on gun transactions",
+   "plain": "Ohio's main state law on gun sales is R.C. 2923.20, 'unlawful transaction in weapons'. It makes it a felony to recklessly sell or give a gun to someone Ohio law bars from having one, to talk a licensed dealer into an illegal transfer, or to give a dealer materially false information about a transfer. It is a misdemeanor to knowingly fail to report promptly the loss or theft of a gun in your possession or control. Ohio's law sets no dealer-specific duties of its own; the federal rules above do most of the work.",
+   "how": [
+    "Add 'report to local police promptly' to your theft and loss procedure; the federal 48-hour deadline meets it in practice.",
+    "Refuse any sale where the buyer or a companion tries to steer you into an illegal transfer, and write down what happened.",
+    "If a buyer gives answers you know are false, stop the sale; giving a dealer materially false information is an Ohio felony as well as a federal crime."
+   ],
+   "qa": [
+    {
+     "q": "Is it an Ohio crime for a buyer to lie to a gun dealer about a transfer?",
+     "a": "yes",
+     "detail": "Knowingly giving a federally licensed dealer materially false information with intent to deceive is a third-degree felony.",
+     "citation": "R.C. 2923.20(A)(4), (C)",
+     "source_ids": [
+      "orc-2923-20"
+     ]
+    },
+    {
+     "q": "Does Ohio require a gun owner or dealer to report a lost or stolen gun?",
+     "a": "yes",
+     "detail": "Knowingly failing to report promptly to law enforcement the loss or theft of a firearm in your possession or control is a fourth-degree misdemeanor.",
+     "citation": "R.C. 2923.20(A)(7), (C)",
+     "source_ids": [
+      "orc-2923-20"
+     ]
+    },
+    {
+     "q": "Does R.C. 2923.20 set its own age limits for dealer sales?",
+     "a": "no",
+     "detail": "Age limits for licensee sales come from federal law: 18 for rifles and shotguns, 21 for other firearms.",
+     "citation": "18 U.S.C. 922(b)(1)",
+     "source_ids": [
+      "orc-2923-20",
+      "lii-usc-922"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2923-20"
+   ]
+  },
+  {
+   "id": "ffl-2026-reforms",
+   "title": "What ATF proposed in 2026 (not final yet)",
+   "plain": "On April 29, 2026 ATF released a large package of proposed changes, most published in the Federal Register in early May with comments due August 4, 2026. For dealers the big ones are: a 20- or 30-year cap on keeping 4473s and A&D records; a standard rule for electronic records; a redesigned Form 4473 with a longer NICS validity period and electronic notices; defining 'willfully' for revocation cases; a clearer definition of business premises; removing the youth handgun sign and handout requirement; and removing the 2024 'engaged in the business' additions. Proposed rules do not change what you must do until ATF publishes them as final.",
+   "how": [
+    "Keep following the current rules until a final rule says otherwise.",
+    "Read each proposal's RIN on ATF's rulemaking notices page.",
+    "When a final rule is published, update your templates and train staff before its effective date."
+   ],
+   "qa": [
+    {
+     "q": "Can I stop posting the youth handgun sign because ATF proposed removing it?",
+     "a": "no",
+     "detail": "The proposal to rescind 27 CFR 478.103 (RIN 1140-AA87) was a proposed rule; the requirement stays until a final rule takes effect.",
+     "citation": "27 CFR 478.103; RIN 1140-AA87",
+     "source_ids": [
+      "atf-reform-repeal"
+     ]
+    },
+    {
+     "q": "Has ATF said how long the new retention period will be?",
+     "a": "no",
+     "detail": "The May 6, 2026 proposal asked for comment on 20 years versus 30 years and did not pick one.",
+     "citation": "91 FR 24413 (May 6, 2026)",
+     "source_ids": [
+      "fr-retention-nprm"
+     ]
+    }
+   ],
+   "source_ids": [
+    "wiley-reform-2026",
+    "atf-reform-repeal",
+    "atf-reform-qa",
+    "fr-retention-nprm"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "ffl-4473-nics",
+   "required": "expected",
+   "who": "Every licensee that transfers firearms to non-licensees",
+   "citation": "27 CFR 478.124; 27 CFR 478.102",
+   "must_include": [
+    "Buyer completes Form 4473 personally",
+    "ID examined and type recorded",
+    "NICS contact date, response and transaction number recorded",
+    "Three-business-day rule for delays, ten for under-21 buyers",
+    "NICS check used for one transaction within 30 calendar days",
+    "Licensee signs only with no reasonable cause to believe the buyer is prohibited",
+    "Completed and non-transferred forms filed in the allowed order"
+   ],
+   "source_ids": [
+    "lii-478-124",
+    "lii-478-102"
+   ]
+  },
+  {
+   "template": "ffl-ad-record",
+   "required": "expected",
+   "who": "Every licensed dealer, pawnbroker and gunsmith that keeps guns overnight",
+   "citation": "27 CFR 478.125(e), (g)",
+   "must_include": [
+    "Acquisition entries by close of the next business day",
+    "Disposition entries within 7 days",
+    "Every required field (date, source, maker, importer, model, serial, type, caliber)",
+    "Rules for the 7-day commercial-records allowance",
+    "Record kept until the business is discontinued"
+   ],
+   "source_ids": [
+    "lii-478-125",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "template": "ffl-theft-loss",
+   "required": "expected",
+   "who": "Every licensee",
+   "citation": "18 U.S.C. 923(g)(6)",
+   "must_include": [
+    "Report to ATF and local police within 48 hours of discovery",
+    "Inventory check routine to find losses",
+    "Report copies kept at least 5 years"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "template": "ffl-multiple-sales",
+   "required": "expected",
+   "who": "Every licensee that sells handguns to non-licensees",
+   "citation": "18 U.S.C. 923(g)(3)(A)",
+   "must_include": [
+    "Two or more pistols or revolvers to one non-licensee within 5 consecutive business days",
+    "Report to ATF and state or local police by close of business that day",
+    "Copies kept at least 5 years"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "template": "ffl-inspection-prep",
+   "required": "good-practice",
+   "who": "Every licensee",
+   "citation": "18 U.S.C. 923(g)(1)(B)",
+   "must_include": [
+    "Records ready and organized for an inspection up to once per 12 months",
+    "Self-audit of A&D record against inventory and 4473s",
+    "Written corrective actions"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "atf-inspection-policy-2025"
+   ]
+  },
+  {
+   "template": "ffl-security-storage",
+   "required": "expected",
+   "who": "Every licensee that sells handguns",
+   "citation": "18 U.S.C. 923(e); 18 U.S.C. 922(z)",
+   "must_include": [
+    "Secure gun storage or safety devices kept available for handgun buyers",
+    "How inventory is locked up during and after hours",
+    "Key and alarm control"
+   ],
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Enter each firearm received in the A&D record",
+   "when": "By close of the next business day (up to 7 days if a complete commercial record is kept separate)",
+   "citation": "27 CFR 478.125(e), (g)",
+   "source_ids": [
+    "lii-478-125"
+   ]
+  },
+  {
+   "what": "Enter each firearm sold or transferred in the A&D record",
+   "when": "Within 7 days of the transaction",
+   "citation": "27 CFR 478.125(e)",
+   "source_ids": [
+    "lii-478-125"
+   ]
+  },
+  {
+   "what": "Report a multiple sale of handguns (Form 3310.4)",
+   "when": "By close of business on the day of the sale that makes it a multiple sale",
+   "citation": "18 U.S.C. 923(g)(3)(A)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  },
+  {
+   "what": "Report a theft or loss (Form 3310.11) to ATF and local police",
+   "when": "Within 48 hours of discovery",
+   "citation": "18 U.S.C. 923(g)(6)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  },
+  {
+   "what": "Delayed NICS response",
+   "when": "Transfer may proceed after 3 business days with no denial (up to 10 business days for buyers under 21 when NICS says more research is needed)",
+   "citation": "27 CFR 478.102(a)(3)",
+   "source_ids": [
+    "lii-478-102"
+   ]
+  },
+  {
+   "what": "NICS check expires",
+   "when": "30 calendar days after NICS was first contacted, one transaction only",
+   "citation": "27 CFR 478.102(c)",
+   "source_ids": [
+    "lii-478-102"
+   ]
+  },
+  {
+   "what": "Renew the dealer license",
+   "when": "Every 3 years ($90 renewal fee for non-destructive-device dealers)",
+   "citation": "27 CFR 478.42",
+   "source_ids": [
+    "ecfr-478-42"
+   ]
+  },
+  {
+   "what": "Deliver records after closing the business for good",
+   "when": "Within 30 days of discontinuing",
+   "citation": "18 U.S.C. 923(g)(4)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  },
+  {
+   "what": "Ask a federal court to review a denial or revocation after the hearing",
+   "when": "Within 60 days after notice of ATF's decision",
+   "citation": "18 U.S.C. 923(f)(3)",
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Transferring without a background check",
+   "detail": "Failing to run a required NICS check was the most-cited of the serious violations in the Inspector General's review: 5,968 licensees were cited for it from October 2010 to February 2022. Make the NICS transaction number a required field before any gun leaves the counter.",
+   "source_ids": [
+    "oig-23-062"
+   ]
+  },
+  {
+   "title": "Releasing a gun on a stale or wrong NICS check",
+   "detail": "A check is good for one transaction for 30 calendar days. Layaways and repeat buyers are where this goes wrong; run a new check when in doubt.",
+   "source_ids": [
+    "lii-478-102"
+   ]
+  },
+  {
+   "title": "Transfers to prohibited persons",
+   "detail": "The Inspector General counted 2,460 licensees cited for transferring a firearm to a prohibited person. Train staff to stop a sale when answers, ID or behavior don't add up.",
+   "source_ids": [
+    "oig-23-062"
+   ]
+  },
+  {
+   "title": "Late or missing A&D entries",
+   "detail": "Guns sitting in back rooms unlogged, or sold but not logged out within 7 days, are the most common way inventory and the book stop matching. Log the same day and reconcile on a schedule.",
+   "source_ids": [
+    "lii-478-125"
+   ]
+  },
+  {
+   "title": "Small clerical errors on forms",
+   "detail": "ATF's own 2025 announcement pointed to licensees being penalized for simple errors such as leaving a license number off a form. Under the 2025 policy these usually draw education or warnings, but they still show up on inspection reports; a second-person review of each 4473 catches most of them.",
+   "source_ids": [
+    "atf-inspection-policy-2025"
+   ]
+  },
+  {
+   "title": "Falsified records",
+   "detail": "The Inspector General counted 987 licensees cited for falsifying records. Never back-date or 'clean up' a 4473 or bound-book entry; correct errors the way ATF instructs and keep the original.",
+   "source_ids": [
+    "oig-23-062"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Keeping every 4473 and A&D record for the life of the business",
+   "who": "Long-running dealers and pawnshops, especially small and home-based licensees with little storage",
+   "problem": "Since August 2022, Forms 4473 and dealer A&D records must be kept until the business ends, instead of the 20-year limit that applied from 1985. ATF counted 128,960 active licensees facing the permanent-retention costs as of FY2024, and only 13,729 licenses (about 17%) were issued before the end of 2005. ATF said the savings from a cap are hard to put a dollar figure on.",
+   "reform_ideas": [
+    {
+     "idea": "Set a fixed retention period of 20 or 30 years for 4473s and A&D records",
+     "example": "ATF proposed rule RIN 1140-AA95, 91 FR 24413 (May 6, 2026), Docket ATF-2026-0003",
+     "source_ids": [
+      "fr-retention-nprm"
+     ]
+    },
+    {
+     "idea": "Keep denied and never-completed 4473s for 5 years instead of indefinitely",
+     "example": "Same ATF proposal, matching the 5-year federal limitations period",
+     "source_ids": [
+      "fr-retention-nprm"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fr-retention-nprm",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "title": "Losing a license over paperwork",
+   "who": "Every licensee, most of all one-person shops with no back-office staff",
+   "problem": "Under the 2021 zero-tolerance policy, any of five serious violations carried a presumption of revocation. The Inspector General found no clear pattern between the number or type of violations and which licensees ATF recommended for revocation. Revocations from compliance inspections fell from 195 in FY2024 to 83 in FY2025 after the policy was repealed.",
+   "reform_ideas": [
+    {
+     "idea": "Define 'willfully' in the regulations so revocation turns on knowing disregard of the law, not honest mistakes",
+     "example": "ATF proposed rule defining 'willfully' based on Bryan v. United States, part of the April 29, 2026 reform package",
+     "source_ids": [
+      "wiley-reform-2026"
+     ]
+    },
+    {
+     "idea": "Weigh intent, compliance history, self-reporting and corrective action before any revocation",
+     "example": "ATF's May 2025 inspection policy replacing the 2021 zero-tolerance policy",
+     "source_ids": [
+      "atf-inspection-policy-2025"
+     ]
+    },
+    {
+     "idea": "Track settlement agreements and set clear controls for repeat serious violations so outcomes are consistent",
+     "example": "DOJ Inspector General Report 23-062 recommendations (April 2023)",
+     "source_ids": [
+      "oig-23-062"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oig-23-062",
+    "atf-inspection-results",
+    "atf-facts-fy2025"
+   ]
+  },
+  {
+   "title": "Not knowing where hobby selling ends and dealing begins",
+   "who": "Collectors, people selling inherited guns, gun-show and online sellers",
+   "problem": "There is no number of sales that makes someone a dealer. The 2024 rule tried to set presumptions; a court vacated it in June 2026, and ATF proposed removing it, so sellers are back to a fact-by-fact test while the rulemaking stays open. People on different sides filed comments: some wanted the 2024 rule kept, others (for example the NRA) wanted both the rule and the proposal scrapped.",
+   "reform_ideas": [
+    {
+     "idea": "Remove the 2024 presumptions and keep only the statutory definition",
+     "example": "ATF proposed rule RIN 1140-AB01 (May 6, 2026)",
+     "source_ids": [
+      "atf-eib-nprm"
+     ]
+    },
+    {
+     "idea": "Ask ATF to publish plain examples or a safe-harbor guide for liquidating a collection in its final rule",
+     "example": "The 2024 rule listed conduct that does not support a presumption, such as liquidating an inherited collection; commenters can ask that similar plain examples survive as guidance",
+     "source_ids": [
+      "ecfr-478-13"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-478-13",
+    "txnd-eib-judgment",
+    "nraila-eib-2026"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "ATF writes the firearms licensing rules (27 CFR part 478) for the Attorney General under the Gun Control Act, 18 U.S.C. 921-931. Revocation and hearing rights come from 18 U.S.C. 923(e)-(f).",
+  "comment_url": "https://www.regulations.gov/ (ATF says to comment electronically there, using the rule's RIN that begins 1140-; ATF lists its open rules on its rulemaking notices pages)",
+  "feedback_url": null,
+  "lawmakers": "In Congress, the House and Senate Judiciary Committees oversee ATF and federal gun laws, and the Appropriations subcommittees on Commerce, Justice and Science fund ATF. In Ohio, the General Assembly writes the state's weapons-transaction crimes (for example R.C. 2923.20); write your own state representative and senator.",
+  "source_ids": [
+   "atf-reform-qa",
+   "lii-usc-923",
+   "orc-2923-20"
+  ]
+ },
+ "templates": [
+  {
+   "id": "ffl-4473-nics",
+   "name": "Form 4473 and NICS transfer procedure",
+   "icon": "check",
+   "summary": "Step-by-step rules {business} staff follow for every firearm transfer to a non-licensee, from the first question to the final signature.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every transfer of a firearm by {business} (license {license}) to a person who is not a federal firearms licensee. It applies at the counter, at gun shows, and for layaways, consignments and transfers from other dealers. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: start the transaction",
+     "blocks": [
+      {
+       "ol": [
+        "Greet the buyer and confirm which firearm they want. Write the firearm details (maker, importer, model, serial number, type, caliber or gauge) from the A&D record, not from memory.",
+        "Give the buyer a blank Form 4473 (paper or approved electronic). The buyer answers every question and signs personally. Staff may explain what a question asks but never suggest an answer.",
+        "If the buyer says they are buying for someone else, or an answer on the form would disqualify them, stop the sale. Tell {compliance_lead}.",
+        "Examine the buyer's identification document. Check that the photo matches, the document is current, and the name, address and date of birth match the form. Record the ID type, number and expiration date.",
+        "Check age: at least 18 for a rifle or shotgun, at least 21 for any other firearm (handguns, frames and receivers sold alone).",
+        "For a non-immigrant alien claiming an exception, get the supporting document, note its type and attach a copy."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the background check",
+     "blocks": [
+      {
+       "ol": [
+        "Before contacting NICS, check whether the buyer presented a state permit that ATF lists as a NICS alternative for {state_name}. If it qualifies, record the permit and keep a copy; skip to the final review.",
+        "Contact NICS (or the state point of contact) only after the buyer has signed the form.",
+        "Write the contact date, the response (Proceed, Denied, Delayed) and the NICS transaction number on the form right away.",
+        "Proceed: continue to the final review.",
+        "Denied: do not transfer. Give the buyer the NICS transaction number so they can follow up with NICS, and file the form with the non-transferred 4473s.",
+        "Delayed: put the gun on hold with a tag showing the buyer's name, the contact date and the earliest release date. Count three business days (days {state_name} offices are open), not counting the contact day. For a buyer under 21 whom NICS says needs more research, the hold runs up to ten business days.",
+        "{business} policy on delays: {owner} decides in writing whether the store releases on a 'default proceed' or waits for a final answer. Record that decision in this document: ____.",
+        "Check the 30-day clock. A NICS check is good for one transaction and no more than 30 calendar days from first contact. If the buyer returns after that, start a new 4473 and a new check."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: final review and hand-over",
+     "blocks": [
+      {
+       "ol": [
+        "A second staff member (or the owner, if working alone, after a five-minute break) reviews the whole form: every question answered, ID recorded, firearm details match the A&D record, NICS information complete, dates in order.",
+        "Fix errors only the way the instructions printed on Form 4473 allow. Never re-write a fresh form to hide an error, and keep the original.",
+        "If anything gives reasonable cause to believe the buyer is prohibited, do not sign. Otherwise the licensee or authorized employee signs and dates the form.",
+        "Hand over the firearm with a secure gun storage or safety device for every handgun (see the security policy).",
+        "Log the disposition in the A&D record the same day (legal deadline: 7 days).",
+        "If the buyer bought another pistol or revolver in the last 5 business days, run the multiple sales procedure before close of business."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Filing",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Form",
+         "Where it goes",
+         "How long"
+        ],
+        [
+         "Completed 4473",
+         "Filed in one order used consistently (by name, by date, or by transaction number): ____",
+         "Until {business} closes (current rule; check for the final ATF retention rule)"
+        ],
+        [
+         "4473 for a sale that did not happen (denied, cancelled, delayed past 30 days)",
+         "Separate file, by name or by certification date",
+         "Same as above under the current rule"
+        ],
+        [
+         "State permit copies used in place of NICS",
+         "Attached to the 4473",
+         "Same as the 4473"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Sales staff",
+         "Run steps in order, never skip the second review"
+        ],
+        [
+         "{compliance_lead}",
+         "Decides hard cases, trains staff, checks 10 forms a week at random"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Sets the delayed-transfer policy, signs off this procedure each year"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Working alone, the second review is your own check after a short break, using a printed checklist. Keep the delayed-hold tags in the safe with the guns.",
+    "small": "Name one person per shift as the second reviewer. Hold a five-minute huddle on any denied or delayed sale.",
+    "mid": "A named compliance lead audits a sample of forms weekly and logs error types; retrain anyone with repeat errors.",
+    "large": "Use a point-of-sale system that blocks hand-over until the NICS fields are filled. Each store has a policy owner; a central team audits forms quarterly and reports error rates to leadership."
+   },
+   "records": [
+    "Forms 4473, completed and not completed: until the business is discontinued under 27 CFR 478.129(b) (proposed 20 or 30 years, not final)",
+    "Delayed-transfer hold log: keep with the 4473s",
+    "Weekly random form audit log: good practice, 5 years"
+   ],
+   "citations": [
+    "27 CFR 478.124",
+    "27 CFR 478.102",
+    "27 CFR 478.129(b)"
+   ],
+   "source_ids": [
+    "lii-478-124",
+    "lii-478-102",
+    "ecfr-478-129",
+    "fr-retention-nprm"
+   ]
+  },
+  {
+   "id": "ffl-ad-record",
+   "name": "A&D record procedure with daily reconciliation",
+   "icon": "doc",
+   "summary": "How {business} logs every firearm in and out, and proves each day that the book matches the guns on hand.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure keeps {business}'s acquisition and disposition (A&D) record complete and on time, so every firearm can be found in the book and every book entry can be found on the shelf or on a Form 4473. Format (bound paper book or ATF-approved electronic system): ____. Record keeper: {compliance_lead}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: firearms coming in",
+     "blocks": [
+      {
+       "ol": [
+        "Unpack incoming firearms in one place (the receiving bench). Nothing goes to the floor or the safe until it is logged.",
+        "Log each firearm the same day. Legal deadline: close of the next business day. If an invoice already shows every required detail, the deadline is 7 days, but the invoice goes in the red 'not yet entered' folder until logged.",
+        "Record: date received; source name and address, or name and license number; manufacturer; importer if any; model; serial number exactly as marked; type; caliber or gauge.",
+        "Gunsmith work: a firearm left overnight for repair is logged in. A firearm repaired and handed back the same day needs no entry.",
+        "Pawn and consignment: log at intake like any other acquisition."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: firearms going out",
+     "blocks": [
+      {
+       "ol": [
+        "Log each disposition the same day the transfer is complete. Legal deadline: 7 days.",
+        "Record: date; buyer's name and address (or the licensee's name and license number); the 4473 transaction number if forms are filed by number.",
+        "Transfers to another licensee: verify their license before shipping and record their name and license number.",
+        "Returned repairs kept overnight: log out to the owner."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: daily reconciliation",
+     "blocks": [
+      {
+       "ol": [
+        "At close each day, list every A&D entry made that day.",
+        "Match each new acquisition to a gun physically on hand or tagged.",
+        "Match each new disposition to a signed 4473 or a licensee transfer record.",
+        "Check the red 'not yet entered' folder: anything older than 5 days gets logged now.",
+        "Check delayed-transfer holds against their release dates.",
+        "Initial and date the daily log. Report any mismatch to {compliance_lead} the same day; if a gun cannot be found, start the theft and loss procedure (48-hour clock)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: full inventory",
+     "blocks": [
+      {
+       "p": "{compliance_lead} counts every firearm against all open A&D entries at least every ____ (monthly or quarterly), and before every expected ATF inspection. Count by serial number, not by quantity."
+      },
+      {
+       "table": [
+        [
+         "Check",
+         "How often",
+         "Who"
+        ],
+        [
+         "Daily reconciliation",
+         "Every business day",
+         "Closing staff"
+        ],
+        [
+         "Full serialized inventory",
+         "Monthly or quarterly",
+         "{compliance_lead} plus one other person"
+        ],
+        [
+         "Open-entry review (guns in book over 1 year)",
+         "Quarterly",
+         "{compliance_lead}"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Corrections",
+     "blocks": [
+      {
+       "p": "Never erase, white out or tear out a bound-book page. Line through the error so it can still be read, write the correct entry, and initial and date it. In an electronic system, use the system's correction function so the original stays in the audit trail."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Log as you unbox and as you sell. Your daily reconciliation can be a 10-minute end-of-day check; do the full count monthly.",
+    "small": "Assign one closer per day to reconcile; the owner spot-checks weekly.",
+    "mid": "Use an approved electronic A&D system with user log-ins. The compliance lead runs a monthly full count and keeps an exceptions log.",
+    "large": "Separate duties: receiving logs in, sales logs out, a third person reconciles. Each store reports its daily reconciliation status to a central compliance team; internal audit tests a sample each quarter."
+   },
+   "records": [
+    "A&D record: until the business is discontinued (27 CFR 478.129(e)); paper with no open entries and no dispositions in 20 years may go to a warehouse that is part of the premises",
+    "Daily reconciliation log: good practice, 5 years",
+    "Full inventory counts: good practice, 5 years"
+   ],
+   "citations": [
+    "27 CFR 478.125(e), (g)",
+    "27 CFR 478.129(e)"
+   ],
+   "source_ids": [
+    "lii-478-125",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "id": "ffl-theft-loss",
+   "name": "Inventory, theft and loss reporting procedure",
+   "icon": "lock",
+   "summary": "What {business} does when a firearm can't be found, so reports go to ATF and police inside 48 hours.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Federal law requires {business} to report any firearm stolen or lost from inventory to ATF and local police within 48 hours of discovering it. This procedure sets out who searches, who reports and what is kept."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Whoever notices a gun missing (at reconciliation, inventory, or a sale) tells {compliance_lead} or {owner} right away and writes down the time of discovery. The 48-hour clock starts then.",
+        "Search for up to ____ hours: back room, repair bench, layaway, display cases, shipping area, and the 4473 and A&D files for a logging error.",
+        "If it is a paperwork error (for example a sale that was not logged out), correct the record as the A&D procedure says and document what happened.",
+        "If the gun is not found, report it as lost or stolen even if the search is still going. Call local police for a report number (Ohio law also requires prompt reporting of a lost or stolen gun, R.C. 2923.20(A)(7)). Complete ATF Form 3310.11 and send it to ATF as the form instructs. Note ATF's incident number.",
+        "If there was a burglary or robbery, call 911 first, protect the scene, and report all missing guns after police have done their walk-through.",
+        "If the gun turns up later, tell ATF and police in writing and keep that notice with the report.",
+        "Within one week, {compliance_lead} writes a short cause review and one fix (lock, camera, procedure)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Report log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date and time discovered",
+         "Serial number",
+         "Police report number",
+         "ATF incident number",
+         "Found later?",
+         "Fix made"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You are both searcher and reporter. Set a phone alarm for 24 hours after discovery so you never cross the 48-hour line.",
+    "small": "The owner files the report; any staff member can start the clock.",
+    "mid": "The compliance lead files every report and keeps the log; trend the causes quarterly.",
+    "large": "Each site has a named reporter and backup. Central compliance reviews every report within one business day and reports totals to leadership and the security committee."
+   },
+   "records": [
+    "Theft/loss reports (Form 3310.11): at least 5 years after reporting to ATF (27 CFR 478.129(c))",
+    "Search notes and cause review: good practice, 5 years"
+   ],
+   "citations": [
+    "18 U.S.C. 923(g)(6)",
+    "27 CFR 478.129(c)",
+    "R.C. 2923.20(A)(7)"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-129",
+    "orc-2923-20"
+   ]
+  },
+  {
+   "id": "ffl-multiple-sales",
+   "name": "Multiple handgun sales reporting procedure",
+   "icon": "doc",
+   "summary": "How {business} spots and reports two or more handgun sales to one buyer within five business days, the same day it happens.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "When {business} sells or transfers two or more pistols or revolvers, or any combination of them, to one non-licensee at one time or within any five consecutive business days, the sale must be reported to ATF and to state or local police by close of business that day."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Before final hand-over of any pistol or revolver, search sales records for the buyer's name and date of birth over the last 5 business days.",
+        "If there is a match (or the buyer is taking two or more handguns today), tell {compliance_lead}.",
+        "Complete ATF Form 3310.4 for the transaction.",
+        "Send the form to ATF and to the state or local police agency the form directs, before close of business that day.",
+        "Note on each 4473 involved that a multiple sale report was filed and the date.",
+        "File a copy of the report."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Check",
+     "blocks": [
+      {
+       "p": "Each week {compliance_lead} reviews handgun sales for the week for any missed combination and files a late report at once if one is found, noting why it was late."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a simple handgun buyer list (name, date) next to the register and check it before every handgun hand-over.",
+    "small": "Use the point-of-sale search; the closer confirms any reports were sent before locking up.",
+    "mid": "Have the system flag repeat handgun buyers automatically; the compliance lead does the weekly sweep.",
+    "large": "Central compliance runs a daily report of repeat handgun buyers across all stores and checks each one against the five-business-day rule."
+   },
+   "records": [
+    "Form 3310.4 copies: at least 5 years after the sale (27 CFR 478.129(c))",
+    "Weekly review notes: good practice"
+   ],
+   "citations": [
+    "18 U.S.C. 923(g)(3)(A)",
+    "27 CFR 478.129(c)"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "ecfr-478-129"
+   ]
+  },
+  {
+   "id": "ffl-inspection-prep",
+   "name": "ATF compliance inspection preparation procedure",
+   "icon": "check",
+   "summary": "A self-audit and inspection-day plan so {business} can show ATF clean, organized records.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "ATF may inspect {business}'s records once in any 12-month period for compliance. This procedure keeps {business} ready at all times and sets how staff handle inspection day."
+      }
+     ]
+    },
+    {
+     "h": "Self-audit (every quarter, and when an inspection is scheduled)",
+     "blocks": [
+      {
+       "ol": [
+        "Full serialized inventory against open A&D entries. List every mismatch.",
+        "Pull every 4473 since the last audit (or a sample of at least ____). Check: all buyer answers, ID recorded, NICS date, response and number, licensee signature, dates in order, firearm details match the book.",
+        "Check that every disposition in the A&D record has a 4473 or a licensee record behind it.",
+        "Check that multiple sales and theft/loss reports were filed on time and copies are on file.",
+        "Check delayed transfers: none released early, none older than 30 days without a new check.",
+        "Check that the license is posted, current, and matches the address, and that safety devices are in stock.",
+        "Write up each problem, its fix, and the date fixed. Keep this report."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Inspection day",
+     "blocks": [
+      {
+       "ol": [
+        "Ask to see the investigators' credentials and record their names.",
+        "Call {owner} and {compliance_lead}.",
+        "Give the investigators a workspace and the records they ask for. Keep a list of what was provided.",
+        "Answer questions factually. If you don't know, say so and follow up in writing.",
+        "At the closing conference, ask for each finding in writing and ask whether ATF sees it as clerical or willful.",
+        "Fix what you can right away and send ATF a written list of corrections within ____ business days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "After the inspection",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Outcome",
+         "What {business} does"
+        ],
+        [
+         "No violations",
+         "File the report; keep the self-audit schedule"
+        ],
+        [
+         "Report of violations",
+         "Fix each item, train staff, document it"
+        ],
+        [
+         "Warning letter",
+         "Written response with corrective actions"
+        ],
+        [
+         "Warning conference",
+         "Attend with records of fixes; {owner} decides whether to bring counsel"
+        ],
+        [
+         "Notice of revocation",
+         "Request a hearing in writing and ask to stay the effective date; calendar the 60-day court deadline after any adverse decision"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do the self-audit yourself twice a year; ask a fellow licensee to swap audits once a year for fresh eyes.",
+    "small": "Owner and one employee audit together each quarter.",
+    "mid": "A named compliance lead runs quarterly audits with written sign-off by the owner.",
+    "large": "Independent internal audit or an outside reviewer tests each store at least yearly; results go to the board or leadership committee; each site has a policy owner who signs corrective actions."
+   },
+   "records": [
+    "Self-audit reports and corrective actions: good practice, keep at least 5 years",
+    "ATF inspection reports and correspondence: keep for the life of the business"
+   ],
+   "citations": [
+    "18 U.S.C. 923(g)(1)(B)",
+    "18 U.S.C. 923(e)-(f)"
+   ],
+   "source_ids": [
+    "lii-usc-923",
+    "atf-inspection-policy-2025",
+    "atf-facts-fy2025"
+   ]
+  },
+  {
+   "id": "ffl-security-storage",
+   "name": "Security and storage policy",
+   "icon": "shield",
+   "summary": "How {business} keeps inventory locked up, and makes sure every handgun buyer can get a safety device.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This policy protects {business}'s firearm inventory at {address} from theft and loss, and keeps secure gun storage or safety devices available for every handgun sale, which federal law requires of licensees."
+      }
+     ]
+    },
+    {
+     "h": "Safety devices for handgun sales",
+     "blocks": [
+      {
+       "ol": [
+        "Keep at least ____ cable locks or lock boxes in stock. Reorder when stock falls to ____.",
+        "Offer or provide a secure storage or safety device with every handgun transfer; note it on the sales slip.",
+        "If stock runs out for reasons outside {business}'s control, write down the date and the reorder and restock as fast as possible."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "During business hours",
+     "blocks": [
+      {
+       "ol": [
+        "Display cases stay locked; only one gun out per customer at a time unless a staff member is beside them.",
+        "Long-gun racks use cable or bar locks.",
+        "Count guns out and back for every customer handling.",
+        "Receiving and repair areas are closed to customers."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "After hours",
+     "blocks": [
+      {
+       "ol": [
+        "Handguns and high-value long guns go into the safe or vault at close.",
+        "The alarm is set by the closer; alarm codes are personal and removed the day someone leaves.",
+        "Cameras cover entrances, cases, safe and receiving. Keep footage at least ____ days.",
+        "Keys and safe combinations are held by {owner} and {compliance_lead} only; change combinations when a key holder leaves."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Home-based premises",
+     "blocks": [
+      {
+       "p": "If {business} operates from a home, inventory stays in a locked safe in a room used for the business, separate from personal firearms, which are labeled and kept out of the A&D record unless they become business inventory."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A rated safe bolted down, an alarm with monitoring, and personal guns kept clearly separate from inventory cover most risks for a home-based license.",
+    "small": "Add cameras and personal alarm codes; the owner checks the closing checklist weekly.",
+    "mid": "Written key control log, quarterly test of alarm and cameras, and a security lead.",
+    "large": "Security committee, after-hours monitoring for every site, and an annual outside security review."
+   },
+   "records": [
+    "Safety device stock and reorder log: good practice",
+    "Key and code control log: good practice",
+    "Camera footage: the period set in this policy, longer if an incident occurs"
+   ],
+   "citations": [
+    "18 U.S.C. 923(e)",
+    "18 U.S.C. 922(z)"
+   ],
+   "source_ids": [
+    "lii-usc-923"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-478-13",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "27 CFR 478.13, Definition of engaged in the business as a dealer in firearms other than a gunsmith or a pawnbroker (2024 text, still printed in the eCFR)",
+   "url": "https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-B/section-478.13",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-478-42",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "27 CFR 478.42, License fees",
+   "url": "https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-D/section-478.42",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-478-129",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "27 CFR 478.129, Record retention",
+   "url": "https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-H/section-478.129",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-478-102",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "27 CFR 478.102, Sales or deliveries of firearms on and after November 30, 1998 (NICS checks)",
+   "url": "https://www.law.cornell.edu/cfr/text/27/478.102",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-478-124",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "27 CFR 478.124, Firearms transaction record (Form 4473)",
+   "url": "https://www.law.cornell.edu/cfr/text/27/478.124",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-478-125",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "27 CFR 478.125, Record of receipt and disposition (A&D record)",
+   "url": "https://www.law.cornell.edu/cfr/text/27/478.125",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-usc-922",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "18 U.S.C. 922, Unlawful acts (age limits for licensee sales, 922(b)(1))",
+   "url": "https://www.law.cornell.edu/uscode/text/18/922",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-2923-20",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2923.20, Unlawful transaction in weapons (effective April 12, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.20",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-usc-923",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "18 U.S.C. 923, Licensing (fees, records, inspections, multiple sales, theft and loss, revocation, hearings)",
+   "url": "https://www.law.cornell.edu/uscode/text/18/923",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-eib-page",
+   "kind": "regulator",
+   "publisher": "Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)",
+   "title": "Final Rule: Definition of Engaged in the Business as a Dealer in Firearms (status page, last updated October 19, 2026)",
+   "url": "https://www.atf.gov/rules-and-regulations/final-rule-definition-engaged-business-a-dealer-firearms",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-eib-nprm",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "Revising Regulations Defining Engaged in the Business as a Dealer in Firearms (RIN 1140-AB01), proposed May 6, 2026",
+   "url": "https://www.atf.gov/rules-and-regulations/rulemaking-notices/revising-regulations-defining-engaged-business-a-dealer-firearms-rin-1140-ab01",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-reform-qa",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "New Era of Reform: Questions and Answers (last updated May 7, 2026)",
+   "url": "https://www.atf.gov/rules-and-regulations/new-era-reform-questions-and-answers",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-reform-repeal",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "ATF Launches New Era of Reform: Repeal (last updated November 16, 2026)",
+   "url": "https://www.atf.gov/rules-and-regulations/atf-launches-new-era-reform/repeal",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "wiley-reform-2026",
+   "kind": "organization",
+   "publisher": "Wiley Rein LLP (law firm client alert, secondary)",
+   "title": "ATF Announces Historic Firearms Regulatory Reform Package Emphasizing Modernization and Burden Reduction (May 1, 2026)",
+   "url": "https://www.wiley.law/alert-ATF-Announces-Historic-Firearms-Regulatory-Reform-Package-Emphasizing-Modernization-and-Burden-Reduction",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "txnd-eib-judgment",
+   "kind": "government",
+   "publisher": "U.S. District Court, Northern District of Texas (copy posted by Gun Owners Foundation)",
+   "title": "Texas v. ATF, No. 2:24-CV-089-Z, Final Judgment (June 12, 2026) vacating the 2024 engaged-in-the-business rule",
+   "url": "https://foundation.gunowners.org/wp-content/uploads/176-EIB-Final-Judgement-1.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "nraila-eib-2026",
+   "kind": "organization",
+   "publisher": "NRA Institute for Legislative Action (advocacy group, secondary)",
+   "title": "Biden-era Engaged in the Business Rule Again Ruled Illegal (August 31, 2026)",
+   "url": "https://www.nraila.org/articles/20260831/biden-era-engaged-in-the-business-rule-again-ruled-illegal",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-retention-nprm",
+   "kind": "statute",
+   "publisher": "Federal Register (govinfo.gov)",
+   "title": "Firearm Records Retention Periods, proposed rule, 91 FR 24413 (May 6, 2026), RIN 1140-AA95, Docket ATF-2026-0003",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-06/html/2026-08929.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "txnd-vanderstok-2026",
+   "kind": "government",
+   "publisher": "U.S. District Court, Northern District of Texas (via CourtListener)",
+   "title": "VanDerStok v. Blanche, No. 4:22-cv-00691-O, Judgment (August 18, 2026)",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.366145/gov.uscourts.txnd.366145.331.0.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-zero-tolerance-repeal",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "DOJ, ATF Repeal FFL Inspection Policy and Begin Review of Two Final Rules (press release, April 7, 2025)",
+   "url": "https://www.atf.gov/news/press-releases/doj-atf-repeal-ffl-inspection-policy-and-begin-review-two-final-rules",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-inspection-policy-2025",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "ATF Updates National Policy on Federal Firearm Licensee Inspections to Promote Fairness, Consistency and Public Safety (press release, May 23, 2025)",
+   "url": "https://www.atf.gov/news/press-releases/atf-updates-national-policy-federal-firearm-licensee-inspections-to-promote-fairness-consistency-and-public-safety",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-facts-fy2025",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "Facts and Figures for Fiscal Year 2025",
+   "url": "https://www.atf.gov/resource-center/fact-sheet/facts-and-figures-fiscal-year-2025",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-inspection-results",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "Compliance Inspection Results (FY2024 totals and monthly data)",
+   "url": "https://www.atf.gov/firearms/tools-and-services-firearms-industry/current-licensees/compliance-inspection-results",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-state-laws",
+   "kind": "regulator",
+   "publisher": "ATF",
+   "title": "State Laws and Published Ordinances - Firearms (ATF P 5300.5), 36th Edition (page last updated January 15, 2026)",
+   "url": "https://www.atf.gov/firearms/state-laws-and-published-ordinances-firearms-35th-edition",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oig-23-062",
+   "kind": "government",
+   "publisher": "U.S. Department of Justice, Office of the Inspector General",
+   "title": "Audit of ATF's Risk-Based Inspection Selection Processes and Administrative Actions Issued to Federal Firearms Licensees, Report 23-062 (April 2023)",
+   "url": "https://oig.justice.gov/sites/default/files/reports/23-062_0.pdf",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.regulations.gov/document/ATF-2026-0074-0001",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-F/section-478.102",
+   "on": "2026-12-19",
+   "result": "client error; read the same section on Cornell LII instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section923&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "client error; read 18 U.S.C. 923 on Cornell LII instead"
+  },
+  {
+   "url": "https://www.atf.gov/resource-center/fact-sheet/facts-and-figures-fiscal-year-2024",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://www.atf.gov/firearms/atf-form-4473-firearms-transaction-record-revisions",
+   "on": "2026-12-19",
+   "result": "not retrieved: shared fetch budget exhausted"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-08/html/2026-09182.htm",
+   "on": "2026-12-19",
+   "result": "not retrieved: shared fetch budget exhausted"
+  },
+  {
+   "url": "https://www.law.cornell.edu/uscode/text/18/922",
+   "on": "2026-12-19",
+   "result": "read 922(b)(1); the tool could not return 922(t), (x) or (z) from the long page"
+  }
+ ],
+ "gaps": [
+  "The 2024 'engaged in the business' text (27 CFR 478.13 and related 478.11 terms) still appeared in the eCFR (up to date as of October 2026) even though a court vacated it on June 12, 2026; no final ATF rescission rule was found as of December 19, 2026.",
+  "None of ATF's April-May 2026 proposals (records retention RIN 1140-AA95, electronic recordkeeping, Form 4473 revision, 'willfully' definition, business premises, youth handgun notice RIN 1140-AA87) were confirmed as final by December 19, 2026; eCFR showed Title 27 last amended September 25, 2026 (an explosives rule).",
+  "18 U.S.C. 922(t), (x) and (z) text could not be read (page too long for the fetch tool, budget limits): the safety-device duty is sourced to 18 U.S.C. 923(e) (revocation for not having devices available); the youth handgun rule (922(x)) is not covered beyond the 478.103 notice; age limits (922(b)(1)) were confirmed.",
+  "Ohio: R.C. 2923.20 was read and has no dealer-specific duties; could not confirm from an official source that Ohio has no separate state dealer license or permit, and R.C. 9.68 (local preemption) was not read.",
+  "Could not read ATF Ruling 2016-1 (electronic A&D records) or the current Form 4473 instructions (recertification when the transfer happens on a different day). The 4473 template's correction steps should be checked against the form's own instructions.",
+  "FY2021-FY2023 revocation counts by year were not found on ATF's pages read; only FY2024 (195) and FY2025 (83), plus the OIG's October 2010-February 2022 totals.",
+  "The NRA-ILA article is the source for the August 13, 2026 denial of ATF's motion to amend the vacatur judgment; the court order itself was not read."
+ ]
+}

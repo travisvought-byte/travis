@@ -1,0 +1,2310 @@
+{
+ "id": "employers",
+ "name": "Hiring and employing people",
+ "short": "Employers and workplace safety",
+ "icon": "people",
+ "audience": "Any business with even one employee, and anyone about to hire their first: owners, office managers and the person who runs payroll.",
+ "as_of": "2026-12-19",
+ "summary": "Once you hire one person you answer to several agencies: the Labor Department for wages, overtime and teen hours, OSHA for safety, DHS for Form I-9, the EEOC and Ohio for fair treatment, and the IRS, BWC and ODJFS for payroll taxes, workers' comp and new hire reports. The core duties are verify, report, pay correctly, keep records, keep people safe, and treat people fairly. Small businesses most often trip on late I-9s, misclassified salaried or contract workers, and not knowing which size thresholds they have crossed.",
+ "regulators": [
+  {
+   "name": "U.S. Department of Labor, Wage and Hour Division (WHD)",
+   "level": "federal",
+   "role": "Enforces minimum wage, overtime, recordkeeping, child labor (Fair Labor Standards Act) and family and medical leave (FMLA); writes the independent contractor and overtime exemption rules",
+   "url": "https://www.dol.gov/agencies/whd",
+   "source_ids": [
+    "dol-eap-2026",
+    "dol-ic-2026",
+    "ecfr-516",
+    "ecfr-825-104"
+   ]
+  },
+  {
+   "name": "Occupational Safety and Health Administration (OSHA)",
+   "level": "federal",
+   "role": "Sets and enforces workplace safety standards, injury and illness recordkeeping and severe-injury reporting",
+   "url": "https://www.osha.gov/",
+   "source_ids": [
+    "usc-654",
+    "ecfr-1904-39",
+    "ecfr-1910-38"
+   ]
+  },
+  {
+   "name": "U.S. Citizenship and Immigration Services (USCIS) and E-Verify",
+   "level": "federal",
+   "role": "Publishes Form I-9 and runs E-Verify; ICE inspects I-9s and the Justice Department sets penalty amounts",
+   "url": "https://www.e-verify.gov/",
+   "source_ids": [
+    "everify-i9-edition",
+    "uscis-remote-exam",
+    "fr-2023-15533",
+    "ecfr-28-85-5"
+   ]
+  },
+  {
+   "name": "U.S. Equal Employment Opportunity Commission (EEOC)",
+   "level": "federal",
+   "role": "Enforces federal job discrimination, harassment, disability accommodation and pregnancy accommodation laws",
+   "url": "https://www.eeoc.gov/",
+   "source_ids": [
+    "eeoc-harassment-rescind",
+    "eeoc-pwfa"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service (IRS)",
+   "level": "federal",
+   "role": "Collects payroll taxes: withholding, Social Security and Medicare, and federal unemployment (FUTA) tax",
+   "url": "https://www.irs.gov/",
+   "source_ids": [
+    "irs-p15",
+    "irs-due-dates",
+    "irs-tc759"
+   ]
+  },
+  {
+   "name": "Ohio Department of Commerce, Division of Industrial Compliance",
+   "level": "state",
+   "role": "Enforces Ohio minimum wage and minor labor laws and publishes the yearly Ohio minimum wage poster",
+   "url": "https://com.ohio.gov/",
+   "source_ids": [
+    "ohio-mw-2027",
+    "dol-state-offices"
+   ]
+  },
+  {
+   "name": "Ohio Bureau of Workers' Compensation (BWC)",
+   "level": "state",
+   "role": "Runs the state insurance fund that most Ohio private employers pay into for workers' compensation",
+   "url": "https://info.bwc.ohio.gov/",
+   "source_ids": [
+    "orc-4123-35"
+   ]
+  },
+  {
+   "name": "Ohio Department of Job and Family Services (ODJFS)",
+   "level": "state",
+   "role": "Takes new hire reports (and runs Ohio unemployment insurance)",
+   "url": "https://jfs.ohio.gov/",
+   "source_ids": [
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "name": "Ohio Attorney General",
+   "level": "state",
+   "role": "Investigates and fines violations of Ohio's E-Verify law for nonresidential construction",
+   "url": "https://www.ohioattorneygeneral.gov/",
+   "source_ids": [
+    "orc-4151"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "State Labor Offices, every state and territory (U.S. Department of Labor)",
+  "url": "https://www.dol.gov/agencies/whd/state/contacts",
+  "source_ids": [
+   "dol-state-offices"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Get your workers' compensation coverage in place before the first day",
+   "detail": "In Ohio, private employers pay premiums into the state insurance fund run by BWC (a few large employers self-insure). Premiums are paid each year in June for the policy year starting July 1, then adjusted to actual payroll.",
+   "citation": "Ohio R.C. 4123.35",
+   "source_ids": [
+    "orc-4123-35"
+   ]
+  },
+  {
+   "step": "Set up payroll tax accounts and a deposit routine",
+   "detail": "You need an employer identification number (EIN), a Form W-4 from each employee, and an electronic way to deposit withheld taxes. Federal tax deposits must be made electronically.",
+   "citation": "IRS Publication 15",
+   "source_ids": [
+    "irs-p15",
+    "irs-depositing"
+   ]
+  },
+  {
+   "step": "Complete Form I-9 for every new hire",
+   "detail": "The employee fills out Section 1 by the first day of work. You look at their documents and complete Section 2 within 3 business days. Use the current edition (01/20/25, good until 05/31/2027).",
+   "citation": "8 CFR 274a.2(b)(1)",
+   "source_ids": [
+    "ecfr-274a-2",
+    "everify-i9-edition"
+   ]
+  },
+  {
+   "step": "Report each new hire to the state within 20 days",
+   "detail": "Ohio wants name, address, date of birth, Social Security number, hire date and first day of paid work. Ohio also asks for reports on contractors you expect to pay.",
+   "citation": "42 U.S.C. 653a; Ohio Adm.Code 5101:12-10-90.1",
+   "source_ids": [
+    "usc-653a",
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "step": "Decide each job's pay type and set up timekeeping",
+   "detail": "Hourly and most salaried workers under $684 a week get overtime at time and a half after 40 hours. Track hours worked every day and every week.",
+   "citation": "29 U.S.C. 207; 29 CFR 516.2",
+   "source_ids": [
+    "usc-207",
+    "ecfr-516",
+    "dol-eap-2026"
+   ]
+  },
+  {
+   "step": "Pay at least the Ohio minimum wage if you are covered",
+   "detail": "$11.00 an hour in 2026 and $11.40 an hour starting January 1, 2027 for employers grossing at least the state threshold ($419,000 for 2027). Smaller employers and workers under 16 must get at least the federal $7.25.",
+   "citation": "Ohio Department of Commerce 2027 minimum wage poster",
+   "source_ids": [
+    "ohio-mw-2027",
+    "oto-mw-2026"
+   ]
+  },
+  {
+   "step": "Put up the required workplace posters",
+   "detail": "The Department of Labor's free FirstStep Poster Advisor tells you which federal posters apply; check Ohio's list through the Department of Commerce. The Ohio minimum wage poster is one of them.",
+   "citation": "DOL elaws Poster Advisor",
+   "source_ids": [
+    "dol-posters",
+    "ohio-mw-2027"
+   ]
+  },
+  {
+   "step": "Write down your basic safety plan and injury reporting steps",
+   "detail": "Know how you will report a death within 8 hours and a hospitalization, amputation or eye loss within 24 hours, even if you are too small to keep OSHA logs.",
+   "citation": "29 CFR 1904.39",
+   "source_ids": [
+    "ecfr-1904-39",
+    "ecfr-1904-1"
+   ]
+  },
+  {
+   "step": "Adopt a short anti-harassment and fair treatment policy",
+   "detail": "Ohio's civil rights law covers employers with 4 or more people in the state, far earlier than the federal 15-employee line.",
+   "citation": "Ohio R.C. 4112.01(A)(2)",
+   "source_ids": [
+    "orc-4112-01",
+    "usc-2000e"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "emp-hiring-paperwork",
+   "title": "Hiring paperwork: Form I-9, E-Verify and new hire reports",
+   "plain": "Every employer in the U.S. must check that each new hire is who they say they are and is allowed to work here, using Form I-9. The employee fills in Section 1 by day one. You look at their original documents and fill in Section 2 within 3 business days. You keep the form, and you must also report each new hire to the state within 20 days so child support orders can follow the worker. E-Verify, the online check, is voluntary under federal law for most private employers, but some must use it, including Ohio nonresidential construction contractors since March 20, 2026.",
+   "how": [
+    "Give the employee Form I-9 (edition 01/20/25 or a still-valid 08/01/23 version) on or before day one and have them finish Section 1.",
+    "Within 3 business days, look at the documents they choose from the Lists of Acceptable Documents, make sure they look real and match the person, and sign Section 2. ",
+    "If you use E-Verify at the hiring site, you may examine documents over live video instead of in person, as long as you offer it the same way to everyone at that site and keep copies.",
+    "Report the hire to the Ohio New Hire Reporting Center within 20 days (a copy of the W-4 or an ODJFS form works). Include contractors you expect to pay.",
+    "Keep each I-9 for 3 years after the hire date or 1 year after the job ends, whichever is later. Put a reminder on the calendar for any work permit that expires so you can reverify on time."
+   ],
+   "qa": [
+    {
+     "q": "Do I need an I-9 if my only employee is a family friend who has worked for me before?",
+     "a": "yes",
+     "detail": "Every hire needs an I-9. For a rehire within 3 years of the original form, you may update the old form instead of starting a new one.",
+     "citation": "8 CFR 274a.2(b)(1), (c)(1)",
+     "source_ids": [
+      "ecfr-274a-2"
+     ]
+    },
+    {
+     "q": "Can I check I-9 documents over a video call?",
+     "a": "depends",
+     "detail": "Only if you are enrolled in E-Verify in good standing at that hiring site, use it for all new hires there, examine copies first, then do a live video check and keep the copies.",
+     "citation": "8 CFR 274a.2(b)(1)(ix); 88 FR (July 25, 2023)",
+     "source_ids": [
+      "ecfr-274a-2",
+      "fr-2023-15533",
+      "uscis-remote-exam"
+     ]
+    },
+    {
+     "q": "Do I have to use E-Verify in Ohio?",
+     "a": "depends",
+     "detail": "Not for most employers. Since March 20, 2026 Ohio requires it for contractors, subcontractors and labor brokers hiring for nonresidential construction projects, with fines of $250 to $25,000 per violation.",
+     "citation": "Ohio R.C. 4151.02, 4151.04",
+     "source_ids": [
+      "orc-4151"
+     ]
+    },
+    {
+     "q": "Do I have to report 1099 contractors as new hires in Ohio?",
+     "a": "yes",
+     "detail": "Ohio's rule covers contractors who live or work in Ohio and whom you expect to pay: name, address, SSN or tax ID, the date payments start and how long the work will last, within 20 days.",
+     "citation": "Ohio Adm.Code 5101:12-10-90.1",
+     "source_ids": [
+      "oac-5101-12-10-90-1"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-274a-2",
+    "everify-i9-edition",
+    "uscis-remote-exam",
+    "fr-2023-15533",
+    "orc-4151",
+    "usc-653a",
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "id": "emp-wages-overtime",
+   "title": "Minimum wage, overtime and time records",
+   "plain": "The federal floor is $7.25 an hour, but Ohio's is higher for most businesses: $11.00 in 2026 and $11.40 from January 1, 2027 ($5.50 and $5.70 plus tips for tipped staff). Overtime is time and a half for hours over 40 in a workweek. Calling someone salaried does not by itself make them exempt from overtime: under federal rules they must be paid at least $684 a week and do exempt-level duties. You must keep a record of hours worked each day and week and what you paid.",
+   "how": [
+    "Set a fixed workweek (for example, Sunday 12:00 a.m. to Saturday 11:59 p.m.) and count overtime week by week, never averaged over two weeks.",
+    "Track every hour worked, including time before and after shifts that you allow, with a time clock, app or signed timesheet.",
+    "Check each salaried role: pay at least $684 a week and the right duties, or pay overtime.",
+    "Check the Ohio rate every January 1. The Department of Commerce posts it each fall.",
+    "Keep payroll records 3 years and time cards 2 years, at the workplace or a central office where you can produce them within 72 hours."
+   ],
+   "qa": [
+    {
+     "q": "If I pay a manager $40,000 a year salary, do they get overtime?",
+     "a": "no",
+     "detail": "$40,000 a year is about $769 a week, above the $684 federal salary level, so the manager can be exempt if their duties also qualify. Pay alone is not enough.",
+     "citation": "DOL WHD news release, May 14, 2026 (29 CFR Part 541 restored)",
+     "source_ids": [
+      "dol-eap-2026"
+     ]
+    },
+    {
+     "q": "Is the 2024 overtime rule with the higher salary level in effect?",
+     "a": "no",
+     "detail": "A federal court vacated it in November 2024 and the Labor Department formally restored the 2019 rule ($684 a week; $107,432 for highly compensated employees) on May 14, 2026.",
+     "citation": "DOL WHD news release, May 14, 2026",
+     "source_ids": [
+      "dol-eap-2026"
+     ]
+    },
+    {
+     "q": "Do small Ohio businesses have to pay the Ohio minimum wage?",
+     "a": "depends",
+     "detail": "Employers with annual gross receipts under the state threshold ($419,000 for 2027) must pay at least the federal $7.25. Ohio's own overtime rule does not apply to employers grossing under $150,000, but federal overtime still applies if the FLSA covers you.",
+     "citation": "Ohio minimum wage poster, 2027",
+     "source_ids": [
+      "ohio-mw-2027"
+     ]
+    },
+    {
+     "q": "Can I give comp time instead of overtime pay?",
+     "a": "no",
+     "detail": "Comp time in place of overtime pay is allowed only for public agencies. Private employers must pay overtime in the same workweek.",
+     "citation": "29 U.S.C. 207(o)",
+     "source_ids": [
+      "usc-207"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-207",
+    "ecfr-516",
+    "dol-eap-2026",
+    "ohio-mw-2027",
+    "oto-mw-2026"
+   ]
+  },
+  {
+   "id": "emp-contractors",
+   "title": "Employee or independent contractor?",
+   "plain": "A worker is a contractor only if, in real life, they are in business for themselves. Under the Labor Department's rule, the two most important questions are who controls the work and whether the worker can make or lose money through their own decisions and investment. What you actually do matters more than what the contract says. The rule changed in 2021, again in 2024, and the Labor Department announced a new final rule on November 19, 2026 that takes effect January 22, 2027 and rescinds the 2024 version. Tax law (IRS) and state law use their own tests.",
+   "how": [
+    "For each contractor, write down who sets hours, methods and prices, and whether they have other clients, their own tools and their own business.",
+    "If you set their schedule, train them, supervise them and they work only for you, treat them as an employee.",
+    "Get a W-9 before paying a contractor and file Form 1099-NEC for payments of $2,000 or more made in 2026 ($2,100 in 2027).",
+    "Report Ohio contractors you expect to pay to the new hire center within 20 days.",
+    "Review classifications again when the new federal rule takes effect on January 22, 2027."
+   ],
+   "qa": [
+    {
+     "q": "If the worker signs a contract saying they are independent, are they?",
+     "a": "no",
+     "detail": "The test looks at the actual working relationship. Actual practice counts more than what a contract says is possible.",
+     "citation": "DOL 2026 independent contractor final rule",
+     "source_ids": [
+      "dol-ic-2026"
+     ]
+    },
+    {
+     "q": "Does the Labor Department's rule decide tax and unemployment status too?",
+     "a": "no",
+     "detail": "The rule applies to the FLSA, FMLA and the migrant farmworker law. It does not change classification under the Internal Revenue Code and does not preempt state law.",
+     "citation": "DOL 2026 independent contractor final rule",
+     "source_ids": [
+      "dol-ic-2026"
+     ]
+    },
+    {
+     "q": "Did the 1099-NEC reporting threshold change?",
+     "a": "yes",
+     "detail": "Payments of $2,000 or more made in 2026 need a 1099-NEC; the threshold is $2,100 for 2027.",
+     "citation": "IRS Publication 15 (2027), What's New",
+     "source_ids": [
+      "irs-p15"
+     ]
+    }
+   ],
+   "source_ids": [
+    "dol-ic-2026",
+    "sba-advocacy-ic-2026",
+    "irs-p15",
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "id": "emp-young-workers",
+   "title": "Hiring teens",
+   "plain": "Workers under 18 have extra rules, and 14- and 15-year-olds have limits on hours. Under federal law, during the school year they may work up to 3 hours on a school day and 18 hours in a school week, between 7 a.m. and 7 p.m. (9 p.m. from June 1 to Labor Day). Ohio's law, as amended by House Bill 455 effective October 9, 2026, also lets them work until 9 p.m. on a night before a non-school day with a parent's approval. When federal and Ohio rules differ, a business covered by both must follow the stricter one. Ohio also requires work permits for most minors and a 30-minute break after more than 5 hours in a row.",
+   "how": [
+    "Check the minor's age and get an Ohio work permit (issued by their school district) before they start, unless an exception applies.",
+    "Schedule 14- and 15-year-olds only inside both the federal and Ohio hour windows.",
+    "Give a 30-minute break after more than 5 straight hours.",
+    "Keep a record of each minor's name, address, job, daily hours and pay for 2 years.",
+    "Do not assign hazardous jobs barred for minors (check the DOL child labor rules for your industry)."
+   ],
+   "qa": [
+    {
+     "q": "Can my 15-year-old cashier work until 9 p.m. on a Friday in October?",
+     "a": "depends",
+     "detail": "Ohio now allows it before a non-school day with parent approval, but the federal rule still ends school-year shifts at 7 p.m. If your business is covered by the FLSA, the 7 p.m. federal limit controls.",
+     "citation": "29 CFR 570.35; Ohio R.C. 4109.07(A)",
+     "source_ids": [
+      "ecfr-570-35",
+      "orc-4109-07"
+     ]
+    },
+    {
+     "q": "Do 16- and 17-year-olds need breaks in Ohio?",
+     "a": "yes",
+     "detail": "Ohio requires at least a 30-minute rest period after more than 5 consecutive hours for minors.",
+     "citation": "Ohio R.C. 4109.07(C)",
+     "source_ids": [
+      "orc-4109-07"
+     ]
+    },
+    {
+     "q": "Must I pay a 15-year-old the Ohio minimum wage?",
+     "a": "no",
+     "detail": "Ohio lets employers pay workers under 16 the federal minimum of $7.25.",
+     "citation": "Ohio minimum wage poster, 2027",
+     "source_ids": [
+      "ohio-mw-2027"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-570-35",
+    "orc-4109-07",
+    "lsc-minor-labor",
+    "ohio-mw-2027"
+   ]
+  },
+  {
+   "id": "emp-safety-basics",
+   "title": "Workplace safety: the OSHA basics",
+   "plain": "Every employer must keep the workplace free of recognized hazards likely to cause death or serious harm, and follow OSHA standards that fit the work. If you use hazardous chemicals beyond normal consumer use, you need a written hazard communication program, safety data sheets on hand, and training. OSHA's 2024 update required employers to update labels, the written program and training for newly identified hazards by November 20, 2026 for single chemicals, and by May 19, 2028 for mixtures. Many standards also require an emergency action plan, which can be oral if you have 10 or fewer employees.",
+   "how": [
+    "Walk the workplace and list hazards: chemicals, machines, ladders, heat, driving, lifting, violence.",
+    "Keep a safety data sheet for every hazardous chemical and make them reachable during every shift.",
+    "Train each worker on the hazards of their job when they start and whenever a new hazard comes in.",
+    "Write (or, if 10 or fewer employees, explain out loud) how to report an emergency, how to get out and how you will count everyone.",
+    "Review the plan with each employee when they start and whenever it changes."
+   ],
+   "qa": [
+    {
+     "q": "Do I need a hazard communication program for the window cleaner we use in the break room?",
+     "a": "no",
+     "detail": "Consumer products used the way a consumer would, at no greater exposure, are exempt.",
+     "citation": "29 CFR 1910.1200(b)(6)(ix)",
+     "source_ids": [
+      "lii-1910-1200"
+     ]
+    },
+    {
+     "q": "Can my emergency plan be verbal?",
+     "a": "depends",
+     "detail": "Yes if you have 10 or fewer employees; otherwise it must be written, kept at the workplace and available to employees.",
+     "citation": "29 CFR 1910.38(b)",
+     "source_ids": [
+      "ecfr-1910-38"
+     ]
+    },
+    {
+     "q": "Is there a safety duty even if no OSHA standard covers the hazard?",
+     "a": "yes",
+     "detail": "The general duty clause requires a workplace free of recognized hazards causing or likely to cause death or serious physical harm.",
+     "citation": "29 U.S.C. 654(a)(1)",
+     "source_ids": [
+      "usc-654"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-654",
+    "lii-1910-1200",
+    "ecfr-1910-38"
+   ]
+  },
+  {
+   "id": "emp-injury-records",
+   "title": "Injury logs and reporting serious injuries to OSHA",
+   "plain": "If your company had more than 10 employees at any time last year and you are not in a listed low-hazard industry, you must keep the OSHA 300 log and 301 incident reports, record each case within 7 calendar days, and post the 300A summary from February 1 to April 30. Keep these for 5 years. Every employer, even the smallest, must report a work-related death to OSHA within 8 hours and an in-patient hospitalization, amputation or loss of an eye within 24 hours. Some larger establishments must also file their data online by March 2.",
+   "how": [
+    "Check last year's peak headcount for the whole company and whether your industry is on OSHA's partially exempt list (Appendix A to Subpart B of Part 1904).",
+    "If you must keep logs, enter each recordable case on the 300 log and a 301 (or an insurance form with the same facts) within 7 calendar days.",
+    "At year end, review the log, total it on the 300A, have a company executive certify it and post it February 1 through April 30.",
+    "If you have 20-249 employees in a listed industry, or 250 or more, file the 300A online by March 2 (some 100+ employers in high-hazard industries also file the 300 and 301).",
+    "Post OSHA's phone number (1-800-321-6742) where supervisors can see it for 8- and 24-hour reports."
+   ],
+   "qa": [
+    {
+     "q": "We have 8 employees. Do we keep an OSHA 300 log?",
+     "a": "no",
+     "detail": "Companies with 10 or fewer employees at all times last year are partially exempt, unless OSHA or BLS asks in writing.",
+     "citation": "29 CFR 1904.1",
+     "source_ids": [
+      "ecfr-1904-1"
+     ]
+    },
+    {
+     "q": "Do small or low-hazard employers still report a worker's hospitalization?",
+     "a": "yes",
+     "detail": "All employers must report in-patient hospitalizations, amputations and eye losses within 24 hours and deaths within 8 hours.",
+     "citation": "29 CFR 1904.1, 1904.39",
+     "source_ids": [
+      "ecfr-1904-1",
+      "ecfr-1904-39"
+     ]
+    },
+    {
+     "q": "Is a full-service restaurant exempt from keeping OSHA logs?",
+     "a": "yes",
+     "detail": "Full-service restaurants (NAICS 7221) are on the partially exempt list, along with law, accounting, insurance agency and physician offices. They still must report severe injuries.",
+     "citation": "29 CFR Part 1904, Subpart B, Appendix A",
+     "source_ids": [
+      "lii-1904-appa"
+     ]
+    },
+    {
+     "q": "Can I report a hospitalization to OSHA by email?",
+     "a": "no",
+     "detail": "Report by phone or in person to the area office, the toll-free line, or OSHA's online form. Voicemail, fax and email do not count.",
+     "citation": "29 CFR 1904.39",
+     "source_ids": [
+      "ecfr-1904-39"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1904-1",
+    "lii-1904-appa",
+    "ecfr-1904-29",
+    "lii-1904-32",
+    "ecfr-1904-33",
+    "ecfr-1904-39",
+    "ecfr-1904-41"
+   ]
+  },
+  {
+   "id": "emp-fair-treatment",
+   "title": "Discrimination, harassment and accommodations",
+   "plain": "Federal law bars job discrimination and harassment based on race, color, religion, sex and national origin (Title VII) and disability (ADA) once you have 15 or more employees, and age (ADEA) at 20 or more. The Pregnant Workers Fairness Act, in effect since June 27, 2023, requires employers with 15 or more employees to make reasonable accommodations for pregnancy, childbirth and related limits. Ohio's civil rights law reaches much smaller businesses: 4 or more people in Ohio. In January 2026 the EEOC rescinded its 2024 harassment guidance, but the laws themselves and court decisions still apply.",
+   "how": [
+    "Count employees: 4 (Ohio), 15 (Title VII, ADA, PWFA) and 20 (ADEA) are the lines.",
+    "Adopt a written policy with at least two ways to report a problem, including someone other than the person's direct boss.",
+    "Look into every complaint promptly, take notes, act to stop the behavior and do not retaliate.",
+    "When someone asks for a change at work because of disability or pregnancy, talk it through with them and document what you offered.",
+    "Train managers once a year on the policy and how to handle a report."
+   ],
+   "qa": [
+    {
+     "q": "We have 6 employees in Ohio. Do discrimination laws apply to us?",
+     "a": "yes",
+     "detail": "Ohio's law covers employers with four or more persons in the state, even though the main federal laws start at 15.",
+     "citation": "Ohio R.C. 4112.01(A)(2)",
+     "source_ids": [
+      "orc-4112-01"
+     ]
+    },
+    {
+     "q": "Does the PWFA apply to a 12-person business?",
+     "a": "no",
+     "detail": "The federal PWFA covers employers with 15 or more employees. Ohio's civil rights law may still apply.",
+     "citation": "PWFA, EEOC summary",
+     "source_ids": [
+      "eeoc-pwfa",
+      "orc-4112-01"
+     ]
+    },
+    {
+     "q": "Since the EEOC rescinded its harassment guidance, is harassment now allowed?",
+     "a": "no",
+     "detail": "The EEOC said federal anti-discrimination, harassment and retaliation laws and Supreme Court precedent remain in place.",
+     "citation": "EEOC press release, January 23, 2026",
+     "source_ids": [
+      "eeoc-harassment-rescind"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-2000e",
+    "usc-12111",
+    "usc-630",
+    "orc-4112-01",
+    "eeoc-pwfa",
+    "eeoc-harassment-rescind"
+   ]
+  },
+  {
+   "id": "emp-leave",
+   "title": "Family and medical leave",
+   "plain": "The federal Family and Medical Leave Act applies to private employers with 50 or more employees for 20 or more workweeks in this or last year. An employee qualifies after 12 months with you and 1,250 hours in the past year, at a site with 50 or more employees within 75 miles. Smaller employers are not covered by FMLA, but a written leave policy still helps you treat everyone the same.",
+   "how": [
+    "Check your headcount for each workweek this year and last year.",
+    "If covered, track each employee's months of service and hours worked in the last 12 months.",
+    "Write down how employees ask for leave and what paperwork you need.",
+    "Treat related companies with common ownership, management and labor control as one employer when counting.",
+    "Apply your own paid time off policy the same way to everyone."
+   ],
+   "qa": [
+    {
+     "q": "We have 35 employees. Do we owe FMLA leave?",
+     "a": "no",
+     "detail": "FMLA covers private employers with 50 or more employees in 20 or more workweeks.",
+     "citation": "29 CFR 825.104",
+     "source_ids": [
+      "ecfr-825-104"
+     ]
+    },
+    {
+     "q": "Can a part-time worker qualify for FMLA?",
+     "a": "depends",
+     "detail": "Yes if they have 12 months of service, 1,250 hours in the last 12 months, and work at a site with 50 or more employees within 75 miles.",
+     "citation": "29 CFR 825.110",
+     "source_ids": [
+      "ecfr-825-110"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-825-104",
+    "ecfr-825-110"
+   ]
+  },
+  {
+   "id": "emp-payroll-taxes",
+   "title": "Payroll taxes, unemployment and workers' compensation",
+   "plain": "You withhold federal income tax and the employee's Social Security and Medicare, add your share, and deposit it electronically on a monthly or semiweekly schedule. You file Form 941 every quarter and Form 940 (federal unemployment) and W-2s every January 31. Ohio private employers buy workers' compensation from the state fund run by BWC, paying the year's premium each June. Ohio unemployment tax is handled by ODJFS. Keep employment tax records at least 4 years.",
+   "how": [
+    "Before January 1 each year, check whether you are a monthly or semiweekly depositor (Publication 15 explains the lookback test).",
+    "Deposit monthly taxes by the 15th of the next month; any day you owe $100,000 or more, deposit by the next business day.",
+    "File Form 941 by April 30, July 31, October 31 and January 31.",
+    "Give W-2s to employees and file them with the SSA by January 31; file Form 940 by January 31.",
+    "Pay your BWC premium in June and report payroll so BWC can true it up."
+   ],
+   "qa": [
+    {
+     "q": "Can I pay payroll taxes by check with my quarterly return?",
+     "a": "no",
+     "detail": "Federal tax deposits must be made electronically (free options include EFTPS, Direct Pay and your IRS business tax account). Publication 15 explains the small exceptions.",
+     "citation": "IRS, Depositing and reporting employment taxes",
+     "source_ids": [
+      "irs-depositing"
+     ]
+    },
+    {
+     "q": "Can I buy workers' comp from a private insurer in Ohio?",
+     "a": "no",
+     "detail": "Ohio private employers pay into the state insurance fund unless BWC grants self-insuring status, which requires financial strength and at least two years operating in Ohio, among other factors.",
+     "citation": "Ohio R.C. 4123.35(A), (B)",
+     "source_ids": [
+      "orc-4123-35"
+     ]
+    },
+    {
+     "q": "Can a very small employer file payroll taxes once a year?",
+     "a": "depends",
+     "detail": "Only if the IRS notifies you in writing to file Form 944. Keep filing Form 941 until you get that notice.",
+     "citation": "IRS, Employment tax due dates",
+     "source_ids": [
+      "irs-due-dates",
+      "irs-p15"
+     ]
+    }
+   ],
+   "source_ids": [
+    "irs-p15",
+    "irs-due-dates",
+    "irs-depositing",
+    "irs-tc759",
+    "orc-4123-35"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "emp-onboarding-i9",
+   "required": "required",
+   "who": "Every employer, for every new hire (Form I-9); Ohio employers for new hire reports",
+   "citation": "8 CFR 274a.2; 42 U.S.C. 653a; Ohio Adm.Code 5101:12-10-90.1",
+   "must_include": [
+    "Section 1 completed by the employee by the first day of work",
+    "Section 2 completed by the employer within 3 business days after examining original documents (or the E-Verify video alternative)",
+    "Reverification no later than the date work authorization expires",
+    "Retention for 3 years after hire or 1 year after the job ends, whichever is later, and production on 3 business days' notice",
+    "New hire report to the state within 20 days, including Ohio contractors you expect to pay"
+   ],
+   "source_ids": [
+    "ecfr-274a-2",
+    "usc-653a",
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "template": "emp-time-pay",
+   "required": "required",
+   "who": "Employers covered by the FLSA (the records); a written pay policy is good practice for all",
+   "citation": "29 U.S.C. 207; 29 CFR 516.2, 516.5, 516.6, 516.7",
+   "must_include": [
+    "Each employee's full name, home address, occupation, and date of birth if under 19",
+    "The start day and time of the workweek",
+    "Hours worked each workday and each workweek",
+    "Regular rate, straight-time earnings and overtime premium pay",
+    "Additions to and deductions from wages, total paid each pay period, pay date and period covered",
+    "Payroll kept 3 years; time cards and wage rate tables kept 2 years; records produced within 72 hours if kept centrally"
+   ],
+   "source_ids": [
+    "usc-207",
+    "ecfr-516"
+   ]
+  },
+  {
+   "template": "emp-harassment",
+   "required": "good-practice",
+   "who": "Every employer; Ohio's civil rights law starts at 4 employees, federal laws at 15 (age at 20)",
+   "citation": "42 U.S.C. 2000e(b); 42 U.S.C. 12111(5); Ohio R.C. 4112.01(A)(2)",
+   "must_include": [
+    "Who is covered and what conduct is not allowed",
+    "At least two ways to report, including someone outside the reporting line",
+    "How complaints are investigated and documented",
+    "A clear promise of no retaliation",
+    "How to ask for disability and pregnancy accommodations (15+ employees under the ADA and PWFA)"
+   ],
+   "source_ids": [
+    "usc-2000e",
+    "usc-12111",
+    "orc-4112-01",
+    "eeoc-pwfa",
+    "eeoc-harassment-rescind"
+   ]
+  },
+  {
+   "template": "emp-safety-program",
+   "required": "required",
+   "who": "Hazard communication: any workplace where employees are exposed to hazardous chemicals beyond consumer-type use. Injury logs: companies with more than 10 employees outside partially exempt industries. Severe-injury reporting: every employer",
+   "citation": "29 CFR 1910.1200(e); 29 CFR Part 1904",
+   "must_include": [
+    "A list of hazardous chemicals matching the safety data sheets",
+    "How labels, safety data sheets and training are handled, including non-routine tasks",
+    "How injuries are reported internally and recorded within 7 calendar days",
+    "The annual 300A summary: total, certify by a company executive, post February 1 to April 30",
+    "Who calls OSHA within 8 hours (death) or 24 hours (hospitalization, amputation, eye loss)",
+    "Keeping 300, 300A and 301 records 5 years after the year they cover"
+   ],
+   "source_ids": [
+    "lii-1910-1200",
+    "ecfr-1904-1",
+    "ecfr-1904-29",
+    "lii-1904-32",
+    "ecfr-1904-33",
+    "ecfr-1904-39"
+   ]
+  },
+  {
+   "template": "emp-emergency-plan",
+   "required": "required",
+   "who": "Employers covered by an OSHA standard that calls for an emergency action plan; written unless you have 10 or fewer employees",
+   "citation": "29 CFR 1910.38",
+   "must_include": [
+    "How to report a fire or other emergency",
+    "Evacuation procedures and exit routes",
+    "Procedures for anyone who stays to run critical operations before leaving",
+    "How to account for everyone after evacuating",
+    "Procedures for staff who do rescue or medical duties",
+    "The name or job title of who to contact for more information",
+    "An alarm system with a distinct signal, trained evacuation helpers, and review with each employee"
+   ],
+   "source_ids": [
+    "ecfr-1910-38"
+   ]
+  },
+  {
+   "template": "emp-handbook",
+   "required": "good-practice",
+   "who": "Every employer with staff; leave rules under FMLA apply at 50 or more employees",
+   "citation": "29 CFR 825.104, 825.110",
+   "must_include": [
+    "Work schedule, attendance and call-off rules",
+    "Pay periods, timekeeping and overtime approval",
+    "Conduct and fair-treatment rules (linked to the harassment policy)",
+    "Leave: your own time-off rules, and FMLA if you have 50 or more employees",
+    "Discipline steps and how an employee can raise a concern"
+   ],
+   "source_ids": [
+    "ecfr-825-104",
+    "ecfr-825-110"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Employee completes Form I-9 Section 1",
+   "when": "By the first day of work",
+   "citation": "8 CFR 274a.2(b)(1)(i)",
+   "source_ids": [
+    "ecfr-274a-2"
+   ]
+  },
+  {
+   "what": "Employer completes Form I-9 Section 2",
+   "when": "Within 3 business days of the first day of work (at hire if the job lasts less than 3 business days)",
+   "citation": "8 CFR 274a.2(b)(1)(ii)-(iii)",
+   "source_ids": [
+    "ecfr-274a-2"
+   ]
+  },
+  {
+   "what": "Report new hire (and Ohio contractors) to the state",
+   "when": "Within 20 days of the hire or engagement date",
+   "citation": "42 U.S.C. 653a(b)(2); Ohio Adm.Code 5101:12-10-90.1",
+   "source_ids": [
+    "usc-653a",
+    "oac-5101-12-10-90-1"
+   ]
+  },
+  {
+   "what": "Reverify an employee's work authorization",
+   "when": "No later than the date it expires",
+   "citation": "8 CFR 274a.2(b)(1)(vii)",
+   "source_ids": [
+    "ecfr-274a-2"
+   ]
+  },
+  {
+   "what": "Switch to a current Form I-9 edition",
+   "when": "The 01/20/25 edition and one 08/01/23 version are valid until 05/31/2027",
+   "citation": "E-Verify notice on Form I-9 editions",
+   "source_ids": [
+    "everify-i9-edition"
+   ]
+  },
+  {
+   "what": "Deposit payroll taxes (monthly depositors)",
+   "when": "By the 15th of the following month; next business day if you owe $100,000 or more on any day",
+   "citation": "IRS employment tax due dates",
+   "source_ids": [
+    "irs-due-dates"
+   ]
+  },
+  {
+   "what": "File Form 941",
+   "when": "April 30, July 31, October 31 and January 31 (10 extra days if all deposits were on time)",
+   "citation": "IRS employment tax due dates",
+   "source_ids": [
+    "irs-due-dates"
+   ]
+  },
+  {
+   "what": "Give W-2s to employees and file W-2/W-3 with the SSA; file Form 940",
+   "when": "January 31",
+   "citation": "IRS employment tax due dates",
+   "source_ids": [
+    "irs-due-dates",
+    "irs-tc759"
+   ]
+  },
+  {
+   "what": "Deposit FUTA tax",
+   "when": "By the last day of the month after a quarter in which the undeposited amount is over $500",
+   "citation": "IRS employment tax due dates",
+   "source_ids": [
+    "irs-due-dates",
+    "irs-depositing"
+   ]
+  },
+  {
+   "what": "Record a work injury or illness on the OSHA 300 and 301",
+   "when": "Within 7 calendar days of learning of it",
+   "citation": "29 CFR 1904.29",
+   "source_ids": [
+    "ecfr-1904-29"
+   ]
+  },
+  {
+   "what": "Report a work-related death / hospitalization, amputation or eye loss to OSHA",
+   "when": "Within 8 hours / within 24 hours of learning of it",
+   "citation": "29 CFR 1904.39",
+   "source_ids": [
+    "ecfr-1904-39"
+   ]
+  },
+  {
+   "what": "Post the OSHA 300A annual summary",
+   "when": "February 1 through April 30",
+   "citation": "29 CFR 1904.32",
+   "source_ids": [
+    "lii-1904-32"
+   ]
+  },
+  {
+   "what": "Submit OSHA injury data electronically (covered establishments)",
+   "when": "By March 2 for the prior calendar year",
+   "citation": "29 CFR 1904.41",
+   "source_ids": [
+    "ecfr-1904-41"
+   ]
+  },
+  {
+   "what": "Pay the Ohio BWC premium",
+   "when": "Each June, before the policy year starting July 1",
+   "citation": "Ohio R.C. 4123.35(A)",
+   "source_ids": [
+    "orc-4123-35"
+   ]
+  },
+  {
+   "what": "Update pay for the new Ohio minimum wage",
+   "when": "January 1 each year ($11.40 and $5.70 tipped from January 1, 2027)",
+   "citation": "Ohio minimum wage poster, 2027",
+   "source_ids": [
+    "ohio-mw-2027"
+   ]
+  },
+  {
+   "what": "Update hazard communication program, labels and training for chemical mixtures",
+   "when": "By May 19, 2028 (single substances were due November 20, 2026)",
+   "citation": "29 CFR 1910.1200(j)",
+   "source_ids": [
+    "lii-1910-1200"
+   ]
+  },
+  {
+   "what": "Review contractor classifications under the new federal rule",
+   "when": "Before January 22, 2027 (effective date)",
+   "citation": "DOL 2026 independent contractor final rule",
+   "source_ids": [
+    "dol-ic-2026"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Late or incomplete I-9s",
+   "detail": "Section 2 must be done within 3 business days, and each paperwork violation can cost $288 to $2,861 per form for penalties assessed after July 3, 2025. Put I-9 completion on the day-one checklist and audit a sample of forms each year.",
+   "source_ids": [
+    "ecfr-274a-2",
+    "ecfr-28-85-5"
+   ]
+  },
+  {
+   "title": "Treating 'salaried' as 'no overtime'",
+   "detail": "A salaried employee paid under $684 a week, or without exempt duties, is owed overtime. Check each salaried job against both tests.",
+   "source_ids": [
+    "dol-eap-2026",
+    "usc-207"
+   ]
+  },
+  {
+   "title": "Thinking 'we're too small for OSHA'",
+   "detail": "Small and low-hazard employers may skip the logs, but every employer must report deaths within 8 hours and hospitalizations, amputations and eye losses within 24 hours.",
+   "source_ids": [
+    "ecfr-1904-1",
+    "ecfr-1904-39"
+   ]
+  },
+  {
+   "title": "Following the looser teen-hours rule",
+   "detail": "Ohio now allows 14- and 15-year-olds to work until 9 p.m. before a non-school day with parent approval, but the federal school-year limit is still 7 p.m. Schedule to the stricter rule.",
+   "source_ids": [
+    "orc-4109-07",
+    "ecfr-570-35"
+   ]
+  },
+  {
+   "title": "Missing Ohio's 4-employee civil rights line",
+   "detail": "Owners often think discrimination law starts at 15 employees. In Ohio it starts at 4 employees in the state.",
+   "source_ids": [
+    "orc-4112-01",
+    "usc-2000e"
+   ]
+  },
+  {
+   "title": "Forgetting to report contractors as new hires",
+   "detail": "Ohio's new hire rule covers contractors you expect to pay, not only W-2 employees. Report them within 20 days.",
+   "source_ids": [
+    "oac-5101-12-10-90-1"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "I-9 paperwork fines and the in-person document check",
+   "who": "Small employers, remote employers and seasonal businesses that hire many people a year",
+   "problem": "A paperwork mistake on a single Form I-9 can carry a civil penalty of $288 to $2,861 per form for penalties assessed after July 3, 2025, so a business with 50 imperfect forms faces six-figure exposure even when every worker was authorized. The video alternative to in-person document checks is open only to employers enrolled in E-Verify in good standing, so a small business that is not in E-Verify must examine original documents in person.",
+   "reform_ideas": [
+    {
+     "idea": "Extend the remote (video) document check to employers who are not enrolled in E-Verify",
+     "example": "The rule at 8 CFR 274a.2(b)(1)(ix) already lets DHS authorize an alternative procedure for some or all employers by Federal Register notice; the July 25, 2023 notice limited it to E-Verify employers in good standing.",
+     "source_ids": [
+      "ecfr-274a-2",
+      "fr-2023-15533"
+     ]
+    },
+    {
+     "idea": "Ask for warnings and a chance to fix technical paperwork errors before fines",
+     "example": "Ohio's own E-Verify law bars a notice of violation when the problem was an isolated technical error or a system malfunction (R.C. 4151.04(I)), a model people can point to for federal I-9 paperwork.",
+     "source_ids": [
+      "orc-4151"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-28-85-5",
+    "fr-2023-15533",
+    "uscis-remote-exam"
+   ]
+  },
+  {
+   "title": "Federal worker classification rules that keep changing",
+   "who": "Businesses that use freelancers, drivers, trades and gig workers, and the workers themselves",
+   "problem": "The Labor Department's independent contractor test changed in 2021, again in 2024, and a new final rule takes effect January 22, 2027. The overtime salary level also moved: a 2024 increase was vacated in court and the 2019 level of $684 a week was formally restored on May 14, 2026. Each change means reviewing contracts and pay plans again. SBA's Office of Advocacy said DOL estimated the 2026 contractor proposal would save small businesses $2.31 billion over 10 years.",
+   "reform_ideas": [
+    {
+     "idea": "Tell the agency, during comment periods, what each change costs a small business to re-check and re-paper",
+     "example": "DOL's 2026 proposal drew more than 16,000 comments, and SBA's Office of Advocacy asked small entities to send it input directly.",
+     "source_ids": [
+      "dol-ic-2026",
+      "sba-advocacy-ic-2026"
+     ]
+    },
+    {
+     "idea": "Ask Congress to write the employee-or-contractor test into the FLSA itself so it stops changing with each administration",
+     "example": "The DOL rule interprets the FLSA and does not bind the IRS or state law, which is why the tests differ; only a statute would set one federal test.",
+     "source_ids": [
+      "dol-ic-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "dol-ic-2026",
+    "dol-eap-2026",
+    "sba-advocacy-ic-2026"
+   ]
+  },
+  {
+   "title": "A maze of size thresholds",
+   "who": "Growing businesses between 1 and 100 employees",
+   "problem": "Each law counts size differently: Ohio civil rights at 4 people in the state; OSHA logs at more than 10 at peak; Title VII, ADA and PWFA at 15 for 20 weeks; ADEA at 20; FMLA at 50 for 20 workweeks; OSHA electronic filing at 20, 100 or 250 per establishment; the Ohio minimum wage by gross receipts ($419,000 for 2027). An owner who adds a few people can cross several lines in one year without noticing.",
+   "reform_ideas": [
+    {
+     "idea": "Index dollar thresholds for inflation so small businesses are not pulled in by price increases alone",
+     "example": "Ohio raises its small-employer gross receipts threshold for the minimum wage every year ($405,000 in 2026, $419,000 in 2027).",
+     "source_ids": [
+      "ohio-mw-2027",
+      "oto-mw-2026"
+     ]
+    },
+    {
+     "idea": "Raise a size-threshold problem with the SBA National Ombudsman, who reports agency responses to Congress each year",
+     "example": "The Ombudsman takes comments on problems with existing federal regulations through federalcomments.sba.gov.",
+     "source_ids": [
+      "sba-ombudsman"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4112-01",
+    "ecfr-1904-1",
+    "usc-2000e",
+    "usc-630",
+    "ecfr-825-104",
+    "ecfr-1904-41",
+    "ohio-mw-2027"
+   ]
+  },
+  {
+   "title": "Ohio's new E-Verify mandate for construction",
+   "who": "Ohio nonresidential construction contractors, subcontractors and labor brokers",
+   "problem": "Since March 20, 2026 these employers must run every new hire on a nonresidential project through E-Verify and keep records. Fines run $250 per record violation and $5,000 per violation for keeping a worker after a final nonconfirmation, rising to $1,500 and $25,000 for repeat violations, with possible loss of state contracts for up to two years.",
+   "reform_ideas": [
+    {
+     "idea": "Ask the Attorney General and lawmakers to keep and clearly define the safe harbor for technical errors and E-Verify outages",
+     "example": "R.C. 4151.04(I) already says no notice of violation issues for an isolated technical error or an E-Verify malfunction.",
+     "source_ids": [
+      "orc-4151"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4151"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "Federal: the Department of Labor (Wage and Hour Division under the FLSA and FMLA; OSHA under the OSH Act), DHS/USCIS for Form I-9 and E-Verify, the EEOC for discrimination laws, and the IRS for payroll taxes. Ohio: the Department of Commerce for minimum wage and minor labor rules, BWC for workers' compensation, ODJFS for new hire reporting and unemployment, and the General Assembly for state statutes such as R.C. 4151 and 4109.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": "https://www.sba.gov/about-sba/oversight-advocacy/office-national-ombudsman",
+  "lawmakers": "In Congress, workplace laws go through the House Committee on Education and the Workforce and the Senate Committee on Health, Education, Labor and Pensions; payroll taxes go through the tax-writing committees. In Ohio, write your own state representative and state senator (legislature.ohio.gov) and the committees that handle commerce, labor and workforce bills. The SBA Office of Advocacy collects small business input on proposed federal rules.",
+  "source_ids": [
+   "sba-ombudsman",
+   "sba-advocacy-ic-2026",
+   "dol-ic-2026"
+  ]
+ },
+ "templates": [
+  {
+   "id": "emp-onboarding-i9",
+   "name": "New hire onboarding checklist and Form I-9 procedure",
+   "icon": "check",
+   "summary": "A step-by-step checklist so every new hire at {business} is verified, reported and set up for pay the same way, on time.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} brings on every new employee, so that each person's identity and work authorization are checked on Form I-9, each hire is reported to {state_name} on time, and payroll is set up correctly. It applies to every employee, full-time, part-time, seasonal or temporary, including family members and rehires. Owner: {compliance_lead}. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Before day one",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} sends the offer letter with start date, pay rate, pay type (hourly or salaried exempt) and workweek.",
+        "{compliance_lead} sends links to the current Form I-9 (edition 01/20/25 or a still-valid 08/01/23 version, good until 05/31/2027) and Form W-4, and the state withholding form.",
+        "Tell the new hire they will need to show original documents of their choice from the Lists of Acceptable Documents on the form. Let the employee choose which documents to show.",
+        "Add the hire to workers' compensation payroll reporting and the payroll system."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Day one",
+     "blocks": [
+      {
+       "ol": [
+        "The employee completes and signs Section 1 of Form I-9 no later than the end of the first day. A preparer or translator may help and must complete the preparer section.",
+        "The employee completes Form W-4 and the state withholding form.",
+        "Give the employee the handbook, the anti-harassment policy, the timekeeping and pay policy and the emergency action plan; get a signed acknowledgment.",
+        "Walk through job safety hazards and where safety data sheets and first aid are kept."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Within 3 business days: Form I-9 Section 2",
+     "blocks": [
+      {
+       "ol": [
+        "The person who examines documents (the owner or a trained manager) looks at the original, unexpired documents the employee chose, in the employee's presence.",
+        "Check that each document reasonably appears genuine and relates to the person.",
+        "Fill in and sign Section 2 on or before the third business day after the first day of work. If the job lasts less than 3 business days, finish Section 2 on day one.",
+        "If {business} uses E-Verify at this site, create the E-Verify case by the third business day.",
+        "Optional remote check, only for E-Verify sites in good standing: receive copies (front and back) first, then hold a live video call where the employee shows the same documents, check the alternative procedure box, keep clear copies. Offer it the same way to everyone at the site."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves this procedure and makes sure examiners are trained"
+        ],
+        [
+         "{compliance_lead}",
+         "Runs the checklist, keeps the I-9 file, sets reverification reminders"
+        ],
+        [
+         "Hiring manager",
+         "Examines documents and signs Section 2 if trained; never keeps I-9s in the personnel file"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Within 20 days: report the new hire",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} reports the hire to the {state_name} new hire reporting center: name, address, Social Security number, date of birth, hire date and first day of paid work, plus the employer's name, address and EIN.",
+        "In Ohio, also report contractors who live or work in Ohio and whom {business} expects to pay: name, address, SSN or tax ID, the date payments begin and how long the work will last.",
+        "Save the confirmation or a dated copy in the new hire log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Reverification and rehires",
+     "blocks": [
+      {
+       "ol": [
+        "Enter the expiration date of any time-limited work authorization in the reminder calendar 90 days ahead.",
+        "Reverify no later than the expiration date of the work authorization.",
+        "For a rehire within 3 years of the original form, update the existing form instead of starting a new one, if it is still valid."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Storage, retention and audits",
+     "blocks": [
+      {
+       "ul": [
+        "Keep all I-9s together in a separate locked binder or secure electronic folder, not in personnel files.",
+        "Keep each form until the later of 3 years after the hire date or 1 year after employment ends. Each January, {compliance_lead} lists forms past that date and securely destroys them.",
+        "If a federal inspector gives notice, {business} has 3 business days to produce the forms. Call {owner} at {phone} right away.",
+        "Once a year, audit a sample of forms for missing fields and correct mistakes by lining out, writing the correct information, initialing and dating. Never backdate."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner does every step. Block 30 minutes on the first day for the I-9 and W-4, and set a phone reminder for the 3-business-day and 20-day deadlines.",
+    "small": "Train one backup person to examine documents so Section 2 is never late when the owner is away. Keep a one-page new hire log.",
+    "mid": "Name {compliance_lead} as the I-9 owner, use an electronic I-9 system with audit trail, and audit 10% of forms each quarter.",
+    "large": "Centralize I-9s and new hire reporting, decide site by site whether to enroll in E-Verify and remote checks (it must be consistent within a site), and have internal audit review a sample each year."
+   },
+   "records": [
+    "Form I-9 (and copies of documents if kept, or if using the remote procedure): later of 3 years after hire or 1 year after termination (8 CFR 274a.2(b)(2))",
+    "New hire report confirmations: 4 years with payroll tax records (good practice)",
+    "E-Verify case results where used: same as the I-9; Ohio construction employers 3 years after hire or 1 year after termination (R.C. 4151.02(B))",
+    "Signed policy acknowledgments: length of employment plus 3 years (good practice)"
+   ],
+   "citations": [
+    "8 CFR 274a.2",
+    "42 U.S.C. 653a",
+    "Ohio Adm.Code 5101:12-10-90.1",
+    "Ohio R.C. 4151.02"
+   ],
+   "source_ids": [
+    "ecfr-274a-2",
+    "everify-i9-edition",
+    "uscis-remote-exam",
+    "fr-2023-15533",
+    "usc-653a",
+    "oac-5101-12-10-90-1",
+    "orc-4151"
+   ]
+  },
+  {
+   "id": "emp-time-pay",
+   "name": "Timekeeping, overtime and pay policy",
+   "icon": "doc",
+   "summary": "Sets how {business} records hours, approves and pays overtime, and keeps payroll records, so every hour worked is paid correctly.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} pays every employee for every hour worked, at least the applicable minimum wage, and overtime when required. This policy explains how time is recorded and approved and how pay is figured. It applies to all employees. Questions go to {compliance_lead} at {email}."
+      }
+     ]
+    },
+    {
+     "h": "Workweek and pay periods",
+     "blocks": [
+      {
+       "ul": [
+        "The workweek starts at 12:00 a.m. Sunday and ends at 11:59 p.m. Saturday, unless {business} sets a different fixed workweek in writing.",
+        "Employees are paid on the regular payday for each pay period. Pay stubs show hours, rate, overtime, deductions and net pay.",
+        "Minimum wage: at least the higher of the federal rate and the {state_name} rate that applies to {business}. {compliance_lead} checks the state rate every December for the January 1 change."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Job classification",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Classification",
+         "Overtime?",
+         "Who decides"
+        ],
+        [
+         "Hourly (nonexempt)",
+         "Yes, time and a half after 40 hours in the workweek",
+         "{owner}"
+        ],
+        [
+         "Salaried nonexempt",
+         "Yes, same rule",
+         "{owner}"
+        ],
+        [
+         "Salaried exempt",
+         "No, only if paid at least $684 a week (federal) and the job's duties qualify",
+         "{owner}, reviewed each year by {compliance_lead}"
+        ]
+       ]
+      },
+      {
+       "p": "Calling a job 'salaried' does not by itself make it exempt. {compliance_lead} reviews every exempt job each year and whenever duties or pay change."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: recording time",
+     "blocks": [
+      {
+       "ol": [
+        "Nonexempt employees record start time, meal break out and in, and end time each day using {business}'s time system.",
+        "No work 'off the clock': answering messages, setting up, cleanup and required training count as work time.",
+        "Each employee reviews and confirms their time at the end of each workweek.",
+        "Supervisors review time records each week, correct errors with the employee, and both initial the correction. Supervisors never change time without telling the employee.",
+        "Missed punches are reported to the supervisor the same day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: overtime",
+     "blocks": [
+      {
+       "ol": [
+        "Overtime should be approved in advance by a supervisor.",
+        "All overtime worked is paid, even if not approved. Unapproved overtime is handled as a conduct issue, never by withholding pay.",
+        "Overtime is paid at one and one-half times the regular rate for hours over 40 in the workweek; regular rate includes nondiscretionary bonuses.",
+        "Hours are never averaged across two weeks. Comp time instead of overtime pay is not used."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Young workers",
+     "blocks": [
+      {
+       "p": "Employees under 16 are scheduled only within both federal and {state_name} hour limits (in Ohio and federally: no more than 3 hours on a school day and 18 in a school week; federal school-year end time is 7 p.m.). Minors get a 30-minute break after more than 5 straight hours in Ohio."
+      }
+     ]
+    },
+    {
+     "h": "Payroll records",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Record",
+         "Kept for"
+        ],
+        [
+         "Payroll records (name, address, birth date if under 19, occupation, workweek, hours each day and week, regular rate, straight-time and overtime pay, deductions, total wages, pay date)",
+         "3 years from last entry"
+        ],
+        [
+         "Time cards, timesheets and wage rate tables",
+         "2 years from last entry"
+        ],
+        [
+         "Employment tax records",
+         "At least 4 years"
+        ],
+        [
+         "Minor work hour records (Ohio)",
+         "2 years"
+        ]
+       ]
+      },
+      {
+       "p": "Records are kept at the workplace or at {address}, and can be produced within 72 hours if requested."
+      }
+     ]
+    },
+    {
+     "h": "Questions and complaints",
+     "blocks": [
+      {
+       "p": "Any employee who thinks their pay is wrong should tell their supervisor or {compliance_lead}. {business} will look into it within 5 business days and pay any amount owed on the next payday. No one is punished for raising a pay question."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "With one employee, a paper timesheet signed weekly by both of you is enough. Use a payroll service to handle tax deposits and pay stubs.",
+    "small": "Use a simple time-clock app with GPS or PIN. The owner approves time every week before payroll runs.",
+    "mid": "Supervisors approve time each week; {compliance_lead} runs a monthly report of missed punches, edits and overtime, and reviews exempt classifications each year.",
+    "large": "Separate duties: supervisors approve, payroll processes, finance reconciles. Run quarterly audits of time edits and an annual pay-practices review per site, with results reported to leadership."
+   },
+   "records": [
+    "Payroll records: 3 years (29 CFR 516.5)",
+    "Time cards and wage rate tables: 2 years (29 CFR 516.6)",
+    "Employment tax records: 4 years (IRS Publication 15)",
+    "Ohio minors' hours and wages: 2 years"
+   ],
+   "citations": [
+    "29 U.S.C. 207",
+    "29 CFR 516.2, 516.5, 516.6, 516.7",
+    "29 CFR 570.35",
+    "Ohio R.C. 4109.07"
+   ],
+   "source_ids": [
+    "usc-207",
+    "ecfr-516",
+    "dol-eap-2026",
+    "ohio-mw-2027",
+    "ecfr-570-35",
+    "orc-4109-07",
+    "lsc-minor-labor",
+    "irs-p15"
+   ]
+  },
+  {
+   "id": "emp-harassment",
+   "name": "Anti-harassment, discrimination and reporting policy",
+   "icon": "shield",
+   "summary": "A plain policy that tells everyone at {business} what is not allowed, how to report it, and what happens next, with a firm no-retaliation promise.",
+   "sections": [
+    {
+     "h": "Our commitment",
+     "blocks": [
+      {
+       "p": "{business} does not allow discrimination, harassment or retaliation. Employment decisions are based on the job and the person's work, not on race, color, religion, sex (including pregnancy), national origin, age, disability or any other trait protected by federal, {state_name} or local law. This policy covers employees, applicants, managers, owners, customers and vendors at work and at work events, online or in person."
+      }
+     ]
+    },
+    {
+     "h": "What harassment means",
+     "blocks": [
+      {
+       "ul": [
+        "Unwelcome conduct tied to a protected trait that is severe or frequent enough to make work hostile, or that a job decision depends on.",
+        "Examples: slurs, jokes or pictures about a protected trait; unwanted touching; requests for dates or sex tied to work; threats.",
+        "{business} wants to hear about behavior early, even before it is serious enough to break the law."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "How to report",
+     "blocks": [
+      {
+       "ol": [
+        "Tell any of these people, in person, by phone or in writing: your supervisor; {compliance_lead} at {phone} or {email}; or {owner} ({owner_title}).",
+        "If the problem involves one of those people, go to another person on the list.",
+        "You do not have to report to the person you are complaining about.",
+        "Supervisors who see or hear of possible harassment must tell {compliance_lead} the same day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What happens after a report",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} acknowledges the report within 2 business days.",
+        "{compliance_lead} (or an outside investigator if {compliance_lead} is involved) interviews the people involved and witnesses and reviews messages or records.",
+        "Steps are taken during the investigation to stop contact if needed, without punishing the person who reported.",
+        "{business} decides within about 15 business days and tells the reporting person and the accused that it is finished and whether action was taken.",
+        "Action can range from coaching to firing. Notes, findings and actions are kept in a confidential investigation file."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Accommodations",
+     "blocks": [
+      {
+       "p": "Employees may ask for a change at work because of a disability, pregnancy, childbirth or a related condition, or religious practice. Tell your supervisor or {compliance_lead}. {business} will talk with you, consider options, and write down what was requested and what was offered. At 15 or more employees, federal law requires reasonable accommodations unless they cause undue hardship."
+      }
+     ]
+    },
+    {
+     "h": "No retaliation",
+     "blocks": [
+      {
+       "p": "No one will be fired, demoted, cut in hours or treated worse for reporting in good faith, helping in an investigation or asking for an accommodation. Retaliation is its own violation of this policy."
+      }
+     ]
+    },
+    {
+     "h": "Training and review",
+     "blocks": [
+      {
+       "table": [
+        [
+         "When",
+         "Who",
+         "What"
+        ],
+        [
+         "At hire",
+         "All staff",
+         "Read and sign this policy"
+        ],
+        [
+         "Each year",
+         "Managers and supervisors",
+         "One-hour refresher on this policy and handling reports"
+        ],
+        [
+         "Each year by {review_date}",
+         "{compliance_lead}",
+         "Review this policy and update contact names"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you are the only manager, name an outside person employees can go to instead of you (an HR consultant, lawyer or trusted advisor) and put their contact in the policy. Ohio's law covers you at 4 employees.",
+    "small": "Post the policy where staff can see it and keep signed copies. Two reporting routes are the minimum.",
+    "mid": "Name a trained investigator, keep a complaint log, and train managers yearly. At 15 employees federal laws (Title VII, ADA, PWFA) apply; at 20, the ADEA.",
+    "large": "Add an anonymous hotline, track complaint trends by site, use outside investigators for senior leaders, and report numbers (not names) to the board or leadership each quarter."
+   },
+   "records": [
+    "Complaint log and investigation files: at least 3 years after closing (good practice; longer if a charge or lawsuit is pending)",
+    "Signed policy acknowledgments: length of employment plus 3 years (good practice)",
+    "Accommodation requests and responses: kept separately and confidentially (good practice)"
+   ],
+   "citations": [
+    "42 U.S.C. 2000e(b)",
+    "42 U.S.C. 12111(5)",
+    "29 U.S.C. 630(b)",
+    "Ohio R.C. 4112.01(A)(2)",
+    "Pregnant Workers Fairness Act"
+   ],
+   "source_ids": [
+    "usc-2000e",
+    "usc-12111",
+    "usc-630",
+    "orc-4112-01",
+    "eeoc-pwfa",
+    "eeoc-harassment-rescind"
+   ]
+  },
+  {
+   "id": "emp-safety-program",
+   "name": "Workplace safety program with injury reporting and OSHA log procedure",
+   "icon": "shield",
+   "summary": "How {business} finds and fixes hazards, trains staff on chemicals, handles injuries, keeps OSHA records and calls OSHA when it must.",
+   "sections": [
+    {
+     "h": "Purpose and responsibility",
+     "blocks": [
+      {
+       "p": "{business} keeps the workplace free of recognized hazards and follows the safety standards that apply to its work. {compliance_lead} runs this program; {owner} ({owner_title}) provides time and money to fix hazards. Every employee must follow safety rules and report hazards and injuries right away. No one is punished for reporting an injury or a hazard."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: finding and fixing hazards",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} walks every work area once a month with a checklist (walkways, ladders, electrical cords, machine guards, chemicals, lifting, heat, driving, exits, first aid) and logs what was found.",
+        "Each hazard gets an owner and a fix-by date; serious hazards are fixed or blocked off the same day.",
+        "Employees report hazards to a supervisor or {compliance_lead}; reports are logged and answered within 5 business days.",
+        "Any new equipment, chemical or task is reviewed before use."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: hazard communication (chemicals)",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps a list of every hazardous chemical on site, using the product name on its safety data sheet (SDS).",
+        "An SDS for each one is kept in the SDS binder or app at a spot every employee can reach during every shift.",
+        "Every container is labeled; when product is moved to a secondary container, it is labeled with the product name and hazards.",
+        "Employees are trained on the chemicals in their area when first assigned and whenever a new hazard comes in, including the 2024 label and SDS changes.",
+        "Before any non-routine task with chemicals, the supervisor explains the hazards and protections.",
+        "Consumer products used the way a household would use them are not part of this program."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: when someone is hurt",
+     "blocks": [
+      {
+       "ol": [
+        "Get first aid or call 911. The injured employee tells their supervisor the same shift.",
+        "The supervisor fills out an incident report that day: who, what, when, where, how, witnesses, and what will prevent it next time.",
+        "If a worker dies: {owner} or {compliance_lead} reports to OSHA within 8 hours of learning of it. If a worker is admitted to a hospital, loses any part of a body by amputation, or loses an eye: report within 24 hours. Call the nearest OSHA area office, 1-800-321-6742, or use OSHA's online form. Voicemail, fax and email do not count.",
+        "{compliance_lead} files the workers' compensation claim with {regulator} or the insurer as required.",
+        "{compliance_lead} reviews the cause and logs a fix within 10 business days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: OSHA 300 log (if required)",
+     "blocks": [
+      {
+       "ol": [
+        "Each January, {compliance_lead} checks whether {business} must keep logs: more than 10 employees at any time last year (whole company) and not in a partially exempt industry.",
+        "If required, enter each recordable injury or illness on the OSHA 300 log and complete a 301 (or an equivalent insurance form) within 7 calendar days of learning of it.",
+        "By February 1, review the log, total it on the 300A, have {owner} or another company executive certify it, and post it where notices are posted until April 30.",
+        "If the establishment has 20-249 employees in a listed industry or 250 or more, submit the 300A online by March 2 (and the 300 and 301 if 100+ in a listed high-hazard industry).",
+        "Keep the 300, 300A and 301 for 5 years after the year they cover and update the 300 log if new facts come in."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Who",
+         "Duty"
+        ],
+        [
+         "Every employee",
+         "Report injuries and hazards right away"
+        ],
+        [
+         "Supervisor",
+         "Incident report same day; fix immediate hazards"
+        ],
+        [
+         "{compliance_lead}",
+         "Logs, 300A, OSHA calls, training records"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Certifies the 300A; approves fixes"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "With 10 or fewer employees you are usually exempt from the OSHA log, but you still must call OSHA for a death (8 hours) or hospitalization, amputation or eye loss (24 hours). Keep the SDS binder and a one-page hazard list.",
+    "small": "Do the monthly walk-through together with one employee. Keep incident reports in one folder even if you do not keep the 300 log.",
+    "mid": "Name a safety lead, set up a small safety committee with workers, track hazard fixes, and keep OSHA logs per establishment.",
+    "large": "Keep a log for each establishment, check electronic filing duties per site by March 2, run quarterly audits, report injury rates to leadership, and have a safety manager per site."
+   },
+   "records": [
+    "OSHA 300, 300A, 301 and privacy case list: 5 years after the year covered (29 CFR 1904.33)",
+    "Hazardous chemical list and SDSs: kept current while the chemical is in use (29 CFR 1910.1200)",
+    "Inspection checklists, hazard log and training sign-in sheets: 3 years (good practice)",
+    "Incident reports and OSHA call notes: 5 years (good practice, matching the log)"
+   ],
+   "citations": [
+    "29 U.S.C. 654",
+    "29 CFR 1910.1200",
+    "29 CFR 1904.1",
+    "29 CFR 1904.29",
+    "29 CFR 1904.32",
+    "29 CFR 1904.33",
+    "29 CFR 1904.39",
+    "29 CFR 1904.41"
+   ],
+   "source_ids": [
+    "usc-654",
+    "lii-1910-1200",
+    "ecfr-1904-1",
+    "lii-1904-appa",
+    "ecfr-1904-29",
+    "lii-1904-32",
+    "ecfr-1904-33",
+    "ecfr-1904-39",
+    "ecfr-1904-41"
+   ]
+  },
+  {
+   "id": "emp-emergency-plan",
+   "name": "Emergency action plan",
+   "icon": "target",
+   "summary": "Tells everyone at {business} how to report an emergency, get out, and be counted, and who is in charge.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This plan tells employees of {business} at {address} what to do in a fire, severe weather, gas leak, medical emergency or threat. {compliance_lead} keeps it current. It is kept at the workplace where every employee can read it. Effective {effective}."
+      }
+     ]
+    },
+    {
+     "h": "Reporting an emergency",
+     "blocks": [
+      {
+       "ol": [
+        "Call 911 from any phone, give the address {address}, and say what is happening.",
+        "Pull the nearest fire alarm or use the alarm signal (see Alarms below).",
+        "Tell a supervisor or {compliance_lead} at {phone}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Evacuation",
+     "blocks": [
+      {
+       "ol": [
+        "When the alarm sounds, stop work, shut off equipment only if it is safe and quick, and leave by the nearest marked exit shown on the posted floor map.",
+        "Do not use elevators. Help visitors and anyone who needs assistance; evacuation helpers are named below.",
+        "Go to the meeting spot: write it here ____________.",
+        "Do not go back in until the fire department or {compliance_lead} says it is safe."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Emergency",
+         "What to do"
+        ],
+        [
+         "Fire or smoke",
+         "Evacuate to the meeting spot"
+        ],
+        [
+         "Tornado warning",
+         "Go to the shelter area: interior room, lowest floor, away from windows"
+        ],
+        [
+         "Medical emergency",
+         "Call 911, send someone to meet responders, use the first aid kit or AED"
+        ],
+        [
+         "Threat or violence",
+         "Get out if you can; if not, lock or barricade and silence phones; call 911 when safe"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Critical operations",
+     "blocks": [
+      {
+       "p": "If any equipment must be shut down before leaving (gas, machinery), the trained person listed here does it only if it is safe, then leaves: name or job title ____________."
+      }
+     ]
+    },
+    {
+     "h": "Accounting for everyone",
+     "blocks": [
+      {
+       "ol": [
+        "Each supervisor brings the day's schedule or sign-in sheet to the meeting spot.",
+        "Supervisors count their staff and report to {compliance_lead} or the senior person present.",
+        "Report anyone missing to the fire department right away, with their last known location."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Rescue and medical duties",
+     "blocks": [
+      {
+       "p": "Employees do not perform rescues. Only staff trained in first aid or CPR give first aid until help arrives. Names of trained staff: ____________."
+      }
+     ]
+    },
+    {
+     "h": "Alarms, helpers and training",
+     "blocks": [
+      {
+       "ul": [
+        "Alarm: {business} uses a distinct signal for each type of emergency (for example, continuous horn = evacuate; repeating announcement = shelter).",
+        "Evacuation helpers (one for about every 20 employees, good practice): names listed on the posted plan and trained in their duties.",
+        "{compliance_lead} reviews this plan with each employee when they start, when their duties under the plan change, and whenever the plan changes.",
+        "Drills: at least once a year (good practice); record the date, time to evacuate and problems found."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Contact for questions",
+     "blocks": [
+      {
+       "p": "For more information about this plan, contact {compliance_lead} ({owner_title} backup: {owner}) at {phone} or {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "With 10 or fewer employees, the plan may be explained out loud instead of written, but a one-page posted version makes it easier.",
+    "small": "Post the plan and a floor map by each exit. Name one evacuation helper and one backup.",
+    "mid": "Keep a written plan per building, name helpers per shift, run a drill every year and record results.",
+    "large": "Coordinate plans across sites, test alarms on a schedule, coordinate with local fire departments, and review drill results with leadership."
+   },
+   "records": [
+    "Current emergency action plan kept at the workplace (29 CFR 1910.38(b))",
+    "Record of plan review with each employee (good practice)",
+    "Drill log: date, time to evacuate, problems and fixes (good practice, keep 3 years)"
+   ],
+   "citations": [
+    "29 CFR 1910.38"
+   ],
+   "source_ids": [
+    "ecfr-1910-38"
+   ]
+  },
+  {
+   "id": "emp-handbook",
+   "name": "Employee handbook core: attendance, conduct, leave and discipline",
+   "icon": "people",
+   "summary": "The core rules everyone at {business} works by, written plainly and applied the same way to everyone.",
+   "sections": [
+    {
+     "h": "Welcome and how to use this handbook",
+     "blocks": [
+      {
+       "p": "This handbook explains how work goes at {business}. It is not a contract and does not change at-will employment where state law allows it. {business} may update it and will tell you in writing. Questions go to {compliance_lead} at {email}. Effective {effective}."
+      }
+     ]
+    },
+    {
+     "h": "Attendance and call-off",
+     "blocks": [
+      {
+       "ol": [
+        "Your schedule is posted at least one week ahead when possible.",
+        "If you will be late or absent, call or text your supervisor at least 2 hours before your shift (or as soon as you can in an emergency).",
+        "Two no-call, no-show shifts in a row may be treated as quitting, unless you could not call because of an emergency.",
+        "Absences for legally protected leave (for example jury duty, military service, or FMLA if {business} has 50 or more employees) are never counted against you."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Pay and hours",
+     "blocks": [
+      {
+       "p": "See the Timekeeping, Overtime and Pay Policy. Record all time worked, never work off the clock, and get overtime approved ahead when you can. All hours worked are paid."
+      }
+     ]
+    },
+    {
+     "h": "Conduct",
+     "blocks": [
+      {
+       "ul": [
+        "Treat co-workers, customers and vendors with respect; see the Anti-Harassment Policy.",
+        "Follow safety rules and report injuries and hazards right away.",
+        "No drugs or alcohol at work, except as allowed by law and this handbook; no working while impaired.",
+        "Protect customer and company information.",
+        "Use company property and vehicles only for work unless approved."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Time off and leave",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Type",
+         "Rule at {business}"
+        ],
+        [
+         "Paid time off or vacation",
+         "Amount and how it builds: write here. Request at least 2 weeks ahead."
+        ],
+        [
+         "Sick time",
+         "Amount: write here. Tell your supervisor before your shift."
+        ],
+        [
+         "Family and medical leave (FMLA)",
+         "Applies once {business} has 50 or more employees, for eligible employees (12 months of service, 1,250 hours, 50 employees within 75 miles)."
+        ],
+        [
+         "Military, jury and voting leave",
+         "As required by federal and {state_name} law."
+        ]
+       ]
+      },
+      {
+       "p": "Leave is applied the same way to every employee in the same situation."
+      }
+     ]
+    },
+    {
+     "h": "Discipline: fair and step by step",
+     "blocks": [
+      {
+       "ol": [
+        "Coaching: the supervisor talks with the employee and notes the date.",
+        "Written warning: what went wrong, what must change, by when; the employee signs to show they received it and may add comments.",
+        "Final warning or unpaid suspension, as allowed by law (exempt employees' salary rules apply).",
+        "Termination.",
+        "Serious misconduct (violence, theft, harassment, safety violations that put people at risk) may skip steps. {owner} approves any termination."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Raising a concern",
+     "blocks": [
+      {
+       "p": "If you have a problem, tell your supervisor, {compliance_lead} or {owner}. {business} will answer within 5 business days. No one is punished for raising a concern in good faith."
+      }
+     ]
+    },
+    {
+     "h": "Acknowledgment",
+     "blocks": [
+      {
+       "p": "I received the {business} handbook and understand I can ask questions. Employee name: ________ Signature: ________ Date: ________"
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep it to two pages: schedule and call-off, pay, conduct, time off and who to talk to. Sign and date it with your employee.",
+    "small": "Add the discipline steps and leave table. Have every employee sign the acknowledgment and keep it on file.",
+    "mid": "Have a lawyer or HR professional review it once for {state_name} rules, add FMLA language when you reach 50 employees, and train supervisors on consistent discipline.",
+    "large": "Keep a master handbook with state supplements, version control and electronic acknowledgment, and review it every year against federal, state and local changes."
+   },
+   "records": [
+    "Signed handbook acknowledgments: length of employment plus 3 years (good practice)",
+    "Discipline records: length of employment plus 3 years (good practice)",
+    "Leave requests and approvals (FMLA records once covered): 3 years (good practice; FMLA recordkeeping rule not reviewed here)"
+   ],
+   "citations": [
+    "29 CFR 825.104",
+    "29 CFR 825.110"
+   ],
+   "source_ids": [
+    "ecfr-825-104",
+    "ecfr-825-110"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-274a-2",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "8 CFR 274a.2, Verification of identity and employment authorization (Form I-9)",
+   "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-274a/subpart-A/section-274a.2",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-28-85-5",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "28 CFR 85.5, Adjustments to civil monetary penalty amounts (Department of Justice)",
+   "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-85/section-85.5",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "everify-i9-edition",
+   "kind": "regulator",
+   "publisher": "E-Verify (USCIS, Department of Homeland Security)",
+   "title": "Minor changes to Form I-9 and E-Verify updates",
+   "url": "https://www.e-verify.gov/about-e-verify/whats-new/minor-changes-to-form-i-9-and-e-verify-updates",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "uscis-remote-exam",
+   "kind": "regulator",
+   "publisher": "U.S. Citizenship and Immigration Services",
+   "title": "Remote Examination of Documents (Optional Alternative Procedure to Physical Document Examination)",
+   "url": "https://uscis.gov/i-9-central/remote-examination-of-documents",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2023-15533",
+   "kind": "statute",
+   "publisher": "Federal Register (govinfo.gov)",
+   "title": "88 FR, July 25, 2023: Notice of authorization of an optional alternative to physical document examination for Form I-9 (doc. 2023-15533)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2023-07-25/html/2023-15533.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4151",
+   "kind": "statute",
+   "publisher": "Ohio Revised Code (codes.ohio.gov)",
+   "title": "Ohio Revised Code Chapter 4151, E-Verify for nonresidential construction contractors, subcontractors and labor brokers",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4151",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-653a",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "42 U.S.C. 653a, State Directory of New Hires (employer reporting)",
+   "url": "https://www.law.cornell.edu/uscode/text/42/653a",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-5101-12-10-90-1",
+   "kind": "statute",
+   "publisher": "Ohio Administrative Code (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 5101:12-10-90.1, New hire reporting requirements for employers",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5101:12-10-90.1",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-207",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "29 U.S.C. 207, Maximum hours (overtime)",
+   "url": "https://www.law.cornell.edu/uscode/text/29/207",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-516",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR Part 516, Records to be kept by employers (FLSA)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-516",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "dol-eap-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor, Wage and Hour Division",
+   "title": "News release, May 14, 2026: technical amendment restoring the 2019 overtime exemption regulations ($684 per week)",
+   "url": "https://www.dol.gov/newsroom/releases/whd/whd20260514",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "dol-ic-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor, Wage and Hour Division",
+   "title": "2026 independent contractor rulemaking (final rule announced November 19, 2026; effective January 22, 2027)",
+   "url": "https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "sba-advocacy-ic-2026",
+   "kind": "government",
+   "publisher": "U.S. Small Business Administration, Office of Advocacy",
+   "title": "DOL Proposes New Independent Contractor Rule (March 3, 2026)",
+   "url": "https://advocacy.sba.gov/2026/03/03/dol-proposes-new-independent-contractor-rule/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-mw-2027",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Commerce, Division of Industrial Compliance",
+   "title": "Ohio Minimum Wage poster, effective January 1, 2027",
+   "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/DICO/WageAndHour/2027_Minumum_Wage_Poster.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oto-mw-2026",
+   "kind": "organization",
+   "publisher": "Ohio Township Association",
+   "title": "Ohio Minimum Wage Increasing January 1 (2026 rates)",
+   "url": "https://www.ohiotownships.org/news/ohio-minimum-wage-increasing-january-1",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-570-35",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 570.35, Hours of work and conditions of employment for 14- and 15-year-olds",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-570/subpart-C/section-570.35",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4109-07",
+   "kind": "statute",
+   "publisher": "Ohio Revised Code (codes.ohio.gov)",
+   "title": "Ohio R.C. 4109.07, Hours of work for minors (version effective October 9, 2026, House Bill 455)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4109.07/10-9-2026",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lsc-minor-labor",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "Members Brief: Ohio Minor Labor Laws (September 10, 2020)",
+   "url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/minor-labor-laws.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-654",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "29 U.S.C. 654, Duties of employers and employees (OSH Act general duty clause)",
+   "url": "https://www.law.cornell.edu/uscode/text/29/654",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1904-1",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1904.1, Partial exemption for employers with 10 or fewer employees",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-B/section-1904.1",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1904-appa",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (CFR text)",
+   "title": "29 CFR Part 1904, Appendix A to Subpart B: partially exempt industries",
+   "url": "https://www.law.cornell.edu/cfr/text/29/appendix-A_to_subpart_B_of_part_1904",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1904-29",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1904.29, Forms (OSHA 300, 300A, 301; seven calendar days to record)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-C/section-1904.29",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1904-32",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (CFR text)",
+   "title": "29 CFR 1904.32, Annual summary (OSHA 300A)",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1904.32",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1904-33",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1904.33, Retention and updating",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-D/section-1904.33",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1904-39",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1904.39, Reporting fatalities, hospitalizations, amputations and losses of an eye",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-E/section-1904.39",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1904-41",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1904.41, Electronic submission of injury and illness records",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-E/section-1904.41",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1910-38",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 1910.38, Emergency action plans",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-E/section-1910.38",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1910-1200",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (CFR text)",
+   "title": "29 CFR 1910.1200, Hazard communication",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.1200",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-2000e",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "42 U.S.C. 2000e, Definitions (Title VII employer: 15 or more employees)",
+   "url": "https://www.law.cornell.edu/uscode/text/42/2000e",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-12111",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "42 U.S.C. 12111, Definitions (ADA employer: 15 or more employees)",
+   "url": "https://www.law.cornell.edu/uscode/text/42/12111",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "usc-630",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute (U.S. Code text)",
+   "title": "29 U.S.C. 630, Definitions (ADEA employer: 20 or more employees)",
+   "url": "https://www.law.cornell.edu/uscode/text/29/630",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4112-01",
+   "kind": "statute",
+   "publisher": "Ohio Revised Code (codes.ohio.gov)",
+   "title": "Ohio R.C. 4112.01, Civil rights definitions (employer: four or more persons in Ohio)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4112.01",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "eeoc-harassment-rescind",
+   "kind": "regulator",
+   "publisher": "U.S. Equal Employment Opportunity Commission",
+   "title": "EEOC Commission Votes to Rescind 2024 Harassment Guidance (January 23, 2026)",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-commission-votes-rescind-2024-harassment-guidance",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "eeoc-pwfa",
+   "kind": "regulator",
+   "publisher": "U.S. Equal Employment Opportunity Commission",
+   "title": "What You Should Know About the Pregnant Workers Fairness Act",
+   "url": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-825-104",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 825.104, Covered employer (FMLA)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-C/part-825/subpart-A/section-825.104",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-825-110",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 825.110, Eligible employee (FMLA)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-C/part-825/subpart-A/section-825.110",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4123-35",
+   "kind": "statute",
+   "publisher": "Ohio Revised Code (codes.ohio.gov)",
+   "title": "Ohio R.C. 4123.35, Payment of premiums into the state insurance fund; self-insuring employers",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4123.35",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-p15",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Publication 15 (2027), (Circular E), Employer's Tax Guide",
+   "url": "https://www.irs.gov/publications/p15",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-due-dates",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Employment tax due dates",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-depositing",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Depositing and reporting employment taxes",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-tc759",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Topic no. 759, Form 940, Employer's Annual Federal Unemployment (FUTA) Tax Return",
+   "url": "https://www.irs.gov/taxtopics/tc759",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "dol-posters",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor",
+   "title": "elaws FirstStep Poster Advisor",
+   "url": "https://webapps.dol.gov/elaws/posters.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "dol-state-offices",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor, Wage and Hour Division",
+   "title": "State Labor Offices",
+   "url": "https://www.dol.gov/agencies/whd/state/contacts",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "sba-ombudsman",
+   "kind": "government",
+   "publisher": "U.S. Small Business Administration",
+   "title": "Office of the National Ombudsman",
+   "url": "https://www.sba.gov/about-sba/oversight-advocacy/office-national-ombudsman",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.uscis.gov/i-9",
+   "on": "2026-12-19",
+   "result": "Fetch failed at the site (client error); used the E-Verify notice on Form I-9 editions instead"
+  },
+  {
+   "url": "https://www.uscis.gov/i-9-central/form-i-9-related-news/dhs-announces-flexibility-in-requirements-related-to-form-i-9-compliance",
+   "on": "2026-12-19",
+   "result": "Fetch failed at the site (client error)"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1200",
+   "on": "2026-12-19",
+   "result": "Server error; read 29 CFR 1910.1200 on Cornell LII instead"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-D/section-1904.32",
+   "on": "2026-12-19",
+   "result": "Fetch failed at the site (client error); read 29 CFR 1904.32 on Cornell LII instead"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-B/appendix-Appendix%20A%20to%20Subpart%20B%20of%20Part%201904",
+   "on": "2026-12-19",
+   "result": "Fetch failed at the site (client error); read Appendix A on Cornell LII instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section654&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "Fetch failed at the site (client error); read 29 U.S.C. 654 on Cornell LII instead"
+  },
+  {
+   "url": "https://info.bwc.ohio.gov/for-workers/workers-compensation-and-support/what-is-workers-compensation",
+   "on": "2026-12-19",
+   "result": "Not read: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2022-08-18/pdf/2022-17737.pdf",
+   "on": "2026-12-19",
+   "result": "Not read: shared web-fetch budget exhausted (DHS 2022 proposed rule on I-9 document examination alternatives)"
+  },
+  {
+   "url": "https://www.regulations.gov/",
+   "on": "2026-12-19",
+   "result": "Not read: shared web-fetch budget exhausted; linked only as the federal docket site"
+  }
+ ],
+ "gaps": [
+  "Ohio 2026 minimum wage ($11.00, $5.50 tipped, $405,000 threshold) comes from a secondary source (Ohio Township Association); the 2026 Department of Commerce poster itself was not read. The 2027 rates come from the Department of Commerce poster.",
+  "Ohio Constitution Article II, Section 34a (the minimum wage amendment) was not read directly; the 2027 poster cites no constitutional section.",
+  "The federal minimum wage of $7.25 is taken from the Ohio poster's statement; 29 U.S.C. 206 itself was not read.",
+  "The IRS monthly/semiweekly lookback threshold, the $2,500 quarterly rule, the FUTA rate and the 2026 Social Security wage base were not confirmed (the 2027 Publication 15 page read did not show them in full); 2027 wage base is $192,300 per Pub. 15.",
+  "Ohio unemployment insurance registration and tax rules (R.C. Chapter 4141, ODJFS employer pages) were not read; Ohio BWC's own web pages were not read (R.C. 4123.35 was).",
+  "The full list of required Ohio workplace posters was not confirmed from a Department of Commerce page; only the DOL federal Poster Advisor and the Ohio minimum wage poster were read. The DOL Poster Advisor says it was last updated 10/1/2025.",
+  "OSHA's state plan status for Ohio and the public-employer program (PERRP) were not verified, so PERRP is not described.",
+  "Which OSHA standards trigger the emergency action plan requirement (for example the fire extinguisher and fire prevention plan rules) was not individually verified.",
+  "How DOL will enforce the 2024 independent contractor rule before the January 22, 2027 effective date of the new rule is not stated on DOL's page.",
+  "Whether any PWFA regulation provisions were changed by courts or the EEOC in 2025-2026 was not confirmed.",
+  "FMLA leave length, notice and recordkeeping rules (29 CFR 825.200, 825.500) were not read; the handbook template leaves those details to be filled in.",
+  "The WebFetch tool returned stored copies of several eCFR and Cornell pages dated between October and December 2026; retrieval dates show the day the copy was used here.",
+  "Hazardous jobs barred for minors (29 CFR 570 Subpart E and Ohio rules) are not listed; check them for your industry.",
+  "Record retention periods marked 'good practice' in templates are suggestions, not rule-set periods."
+ ]
+}

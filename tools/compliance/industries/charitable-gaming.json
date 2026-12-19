@@ -1,0 +1,1769 @@
+{
+ "id": "charitable-gaming",
+ "name": "Charitable gaming: bingo, raffles and instant tickets",
+ "short": "Bingo and charitable gaming",
+ "icon": "target",
+ "audience": "Veterans posts, fraternal lodges, churches, schools, fire departments and other charities that run bingo, raffles, instant bingo (pull tabs) or electronic instant bingo.",
+ "as_of": "2026-12-19",
+ "summary": "In Ohio the Attorney General's Charitable Law Section licenses bingo and instant bingo under Revised Code Chapter 2915; raffles by qualifying nonprofits and schools need no license but still follow the law. The core duties are an unpaid volunteer crew, a separate bank account for each kind of bingo, itemized records kept three years, and prize and session limits. The IRS adds W-2G reporting on big wins, and instant bingo income can be taxable to the charity even when regular bingo is not.",
+ "regulators": [
+  {
+   "name": "Ohio Attorney General, Charitable Law Section",
+   "level": "state",
+   "role": "Licenses bingo, instant bingo and electronic instant bingo; licenses bingo supply distributors and manufacturers; writes the bingo rules in Ohio Administrative Code 109:1; audits and enforces. Phone 800-282-0515, CharitableBingo@OhioAGO.gov.",
+   "url": "https://charitable.ohioago.gov/Charitable-Bingo",
+   "source_ids": [
+    "ohioago-bingo",
+    "orc-2915-08"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service, Tax Exempt and Government Entities",
+   "level": "federal",
+   "role": "Taxes unrelated business income, sets W-2G reporting and gambling withholding, and runs the wagering excise tax (Forms 730 and 11-C).",
+   "url": "https://www.irs.gov/pub/irs-pdf/p3079.pdf",
+   "source_ids": [
+    "irs-p3079"
+   ]
+  },
+  {
+   "name": "Local law enforcement and county prosecutors",
+   "level": "local",
+   "role": "May inspect bingo records and premises and bring charges; must tell the Attorney General in writing before going to court.",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.10",
+   "source_ids": [
+    "orc-2915-10"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "Who licenses bingo in each state, with sources (Find Bingo)",
+  "url": "https://www.findbingo.org/",
+  "source_ids": [
+   "findbingo-states"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Check that your group can hold a license",
+   "detail": "You need IRS exemption under 501(c)(3), (4), (7), (8), (10) or (19), two years of existence as a charity in Ohio, and current filings with the IRS, Attorney General and Secretary of State. Veterans posts must be in good standing with their parent body.",
+   "citation": "R.C. 2915.08(C)",
+   "source_ids": [
+    "orc-2915-08",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "step": "Pick the license type you need",
+   "detail": "Type I is traditional bingo. Type II is instant or electronic instant bingo sold at a bingo session. Type III is instant bingo sold other than at a session. Only veterans and fraternal groups may run electronic instant bingo.",
+   "citation": "R.C. 2915.08(A)",
+   "source_ids": [
+    "orc-2915-08",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "step": "Get a written lease for the hall, even if it is free",
+   "detail": "Rent from a non-charity landlord is capped at $450 a session; from another charity, the lesser of $600 or 45% of session gross receipts. The Attorney General treats donated space as leased and wants the lease uploaded.",
+   "citation": "R.C. 2915.09(B)(1)",
+   "source_ids": [
+    "orc-2915-09",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "step": "Open a separate checking account for each kind of bingo",
+   "detail": "Each bingo type needs its own account used for nothing else, even if you only play a few days a year. Pay expenses and charity distributions only by check or electronic transfer from it.",
+   "citation": "R.C. 2915.10(C)",
+   "source_ids": [
+    "orc-2915-10",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "step": "Build an unpaid crew of adults with clean records",
+   "detail": "Workers must be 18 or older, have no felony or gambling conviction anywhere, and get no pay of any kind for bingo work.",
+   "citation": "R.C. 2915.09(C)(1), (C)(7), (C)(8)",
+   "source_ids": [
+    "orc-2915-09"
+   ]
+  },
+  {
+   "step": "Buy paper, tickets and equipment only from a licensed distributor",
+   "detail": "Keep every invoice; it must show the deal serial numbers. Never sell a ticket above or below the printed price.",
+   "citation": "R.C. 2915.09(C)(10); 2915.091(A)(5), (A)(6), (A)(14)",
+   "source_ids": [
+    "orc-2915-09",
+    "orc-2915-091"
+   ]
+  },
+  {
+   "step": "Apply in the Attorney General's online portal before January 1",
+   "detail": "Licenses are applied for each year. A Type I license for 26 weeks or more costs $200; a new Type II or III costs $500. Only an officer, director, trustee or named bingo operator may submit.",
+   "citation": "R.C. 2915.08(A)(1), (B)",
+   "source_ids": [
+    "orc-2915-08",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "step": "Post the license and start your records on day one",
+   "detail": "Display the license (and deal serial numbers for instant bingo) where you play. Start itemized session sheets, prize lists and deposit logs right away.",
+   "citation": "R.C. 2915.09(B)(2); 2915.091(A)(13); 2915.10(A)",
+   "source_ids": [
+    "orc-2915-09",
+    "orc-2915-091",
+    "orc-2915-10"
+   ]
+  },
+  {
+   "step": "Set up your federal tax steps",
+   "detail": "Plan for W-2G forms on big wins, check whether instant bingo makes you file Form 990-T, and expect Form 990 because gaming gross receipts count every dollar wagered.",
+   "citation": "IRS Publication 3079",
+   "source_ids": [
+    "irs-p3079",
+    "irs-iw2g"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "cg-license",
+   "title": "Who can run bingo, and which license you need",
+   "plain": "In Ohio, bingo is a crime unless a licensed charity runs it the way Chapter 2915 says. Only tax-exempt groups of certain kinds can get a license, and they must have existed as a charity in Ohio for two years first. There are three license types: traditional bingo, instant bingo at a session, and instant bingo away from a session. You apply every year, before January 1, through the Attorney General's online portal, and you need an amended license (30 days ahead, $250) to change days, times or places.",
+   "how": [
+    "Pull your IRS determination letter and check your Secretary of State and Attorney General filings are current.",
+    "Gather a year of board minutes and proof of two years of continuous existence in Ohio.",
+    "List every place, day and time you will play; you cannot play anywhere or anytime not on the license.",
+    "Have an officer, director, trustee or named bingo operator submit the application; nobody else may.",
+    "Calendar the renewal well before January 1 so you get a temporary permit while it is reviewed."
+   ],
+   "qa": [
+    {
+     "q": "Can a brand-new nonprofit get a bingo license?",
+     "a": "no",
+     "detail": "The group must have existed as a charitable organization in Ohio for the two years before it applies.",
+     "citation": "R.C. 2915.08(C)(2)",
+     "source_ids": [
+      "orc-2915-08"
+     ]
+    },
+    {
+     "q": "Can our veterans post (a 501(c)(19)) run bingo?",
+     "a": "yes",
+     "detail": "501(c)(19) is one of the listed exemptions, along with (c)(3), (4), (7), (8) and (10).",
+     "citation": "R.C. 2915.08(C)(4)",
+     "source_ids": [
+      "orc-2915-08"
+     ]
+    },
+    {
+     "q": "Can we add a bingo night without telling the Attorney General?",
+     "a": "no",
+     "detail": "Sessions may be held only on the days, times and premises on the license. Changes need an amended license requested at least 30 days ahead, and you can apply for a schedule change twice a year.",
+     "citation": "R.C. 2915.09(C)(6); 2915.08(J)",
+     "source_ids": [
+      "orc-2915-09",
+      "orc-2915-08"
+     ]
+    },
+    {
+     "q": "Does a bar that hosts our bingo get to help run it?",
+     "a": "no",
+     "detail": "A bar may only provide the space for Type I bingo. It cannot advertise, staff or provide concessions for the session.",
+     "citation": "R.C. 2915.09(B)(1)",
+     "source_ids": [
+      "ohioago-bingo",
+      "orc-2915-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-08",
+    "orc-2915-09",
+    "ohioago-bingo",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "id": "cg-session",
+   "title": "Running a traditional bingo session",
+   "plain": "A licensed group may hold no more than three bingo sessions in any seven days, and no hall may host more than nine sessions a week. No session may run between 2 a.m. and 10 a.m., and the Attorney General says a Type I session cannot run more than five hours straight. Total prizes for regular bingo games are capped at $6,000 a session; instant bingo prizes do not count toward that. Rent, supplies, security and advertising paid from bingo money must be customary and reasonable, and all net profit goes to the charitable purpose on your license.",
+   "how": [
+    "Write your session plan: start time, game program, prize amounts that total $6,000 or less.",
+    "Check rent against the cap for your landlord type before you sign.",
+    "Card players at the door if there is any doubt; no one under 18 may play.",
+    "Offer paper alongside any electronic bingo aids and cap aids at 90 faces per player, priced the same as paper.",
+    "Close each session with a written count and reconciliation (see the session template)."
+   ],
+   "qa": [
+    {
+     "q": "Can we pay out $7,500 in regular bingo prizes at a big holiday session?",
+     "a": "no",
+     "detail": "Regular bingo prizes are capped at $6,000 per session. Instant bingo prizes are not counted in that cap.",
+     "citation": "R.C. 2915.09(C)(5)",
+     "source_ids": [
+      "orc-2915-09"
+     ]
+    },
+    {
+     "q": "Can we play four nights a week?",
+     "a": "no",
+     "detail": "The limit is three sessions in any seven-day period. A volunteer fire or rescue group holding five or fewer sessions a year may go over that after notifying the Attorney General.",
+     "citation": "R.C. 2915.09(C)(4)",
+     "source_ids": [
+      "orc-2915-09"
+     ]
+    },
+    {
+     "q": "Can we sell instant bingo before the session starts?",
+     "a": "yes",
+     "detail": "The Attorney General says Type II instant bingo may be sold up to two hours before and two hours after a traditional session.",
+     "citation": "R.C. 2915.09(C)(6)",
+     "source_ids": [
+      "ohioago-tips-2026",
+      "orc-2915-09"
+     ]
+    },
+    {
+     "q": "Can we pay the hall owner $500 a session if it is a private company?",
+     "a": "no",
+     "detail": "Rent from a non-charity landlord is capped at $450 per session, and that landlord may supply only the space.",
+     "citation": "R.C. 2915.09(B)(1)",
+     "source_ids": [
+      "orc-2915-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "id": "cg-volunteers",
+   "title": "Volunteers: who may work bingo",
+   "plain": "Everyone who works an Ohio bingo session must be unpaid. That covers callers, sellers, counters and the people serving food at the session; no one may get money, gifts or other compensation for it, directly or indirectly. Workers must be at least 18 and have no felony or gambling conviction anywhere. A narrow exception lets paid employees of a veterans, fraternal or sporting club sell instant bingo to members and guests, as long as none of their pay comes from bingo money. The IRS has its own volunteer rule: gaming is not taxed as an unrelated business when substantially all the work is done by volunteers, and it counts tips as pay.",
+   "how": [
+    "Keep a roster of every worker with date of birth confirmed and a signed statement on convictions.",
+    "Do not let workers keep tips, take free food in exchange for work, or play free; the IRS counts tips as compensation.",
+    "Do not pay a consultant or a bookkeeper for services related to the session; Ohio bars consulting fees.",
+    "Train every worker before their first session and log it."
+   ],
+   "qa": [
+    {
+     "q": "Can we give our callers $20 gas money a night?",
+     "a": "no",
+     "detail": "Ohio bars compensation of any kind, direct or indirect, to bingo game operators. Indiana (since July 1, 2026), Michigan and Pennsylvania allow small set payments; Ohio does not.",
+     "citation": "R.C. 2915.09(C)(1)",
+     "source_ids": [
+      "orc-2915-09",
+      "in-igc-basics",
+      "mi-bingo-rules",
+      "pa-bingo-law"
+     ]
+    },
+    {
+     "q": "Can our paid club bartender sell pull tabs to members?",
+     "a": "yes",
+     "detail": "Employees of a veterans, fraternal or sporting organization may sell instant bingo to members and guests if no part of their pay comes from bingo receipts.",
+     "citation": "R.C. 2915.09(D)(3)",
+     "source_ids": [
+      "orc-2915-09"
+     ]
+    },
+    {
+     "q": "Can someone with an old felony serve on our board?",
+     "a": "depends",
+     "detail": "A felony or gambling conviction bars someone from working as a bingo operator, but the Attorney General says it does not necessarily bar board service (R.C. 2915.11).",
+     "citation": "R.C. 2915.09(C)(8)",
+     "source_ids": [
+      "ohioago-bingo",
+      "orc-2915-09"
+     ]
+    },
+    {
+     "q": "Does the IRS care whether our workers are volunteers?",
+     "a": "yes",
+     "detail": "Gaming is not an unrelated business when substantially all the work is unpaid; the IRS uses 85% of hours as an unofficial guide. This matters most for instant bingo, which does not get the bingo exclusion.",
+     "citation": "IRS Publication 3079",
+     "source_ids": [
+      "irs-p3079"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "irs-p3079",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "id": "cg-instant",
+   "title": "Instant bingo (pull tabs) and deal control",
+   "plain": "Instant bingo tickets come in deals with a serial number. You must buy deals only from a licensed distributor, sell at the printed price, never sell to anyone under 18 or to bingo workers at the selling premises, and post your license and the serial numbers of deals in play. Once a deal is opened you must keep selling it until the top two prize tiers are sold, and you keep unsold tickets three years. Instant bingo money goes into its own account within seven days after the deal closes. Veterans, fraternal and sporting groups must give part of the net profit to an outside charity; other charities give all of it.",
+   "how": [
+    "Log every deal when it arrives: serial number, invoice, cost, ticket count, prize structure.",
+    "Open one deal at a time per dispenser and record the open date.",
+    "Pay winners from the drawer, keep winning tickets with the deal, and close the deal only after the top two tiers sell.",
+    "Count, deposit within 7 days of closing the deal, and record gross receipts, prizes and gross profit by serial number on the Attorney General's ledger form.",
+    "Bag and label unsold tickets with the serial number and keep them three years."
+   ],
+   "qa": [
+    {
+     "q": "Can we pull a slow deal before the big prizes are sold?",
+     "a": "no",
+     "detail": "Once a deal is opened, you must keep selling it until the top two prize tiers have been sold.",
+     "citation": "R.C. 2915.091(A)(15)",
+     "source_ids": [
+      "orc-2915-091"
+     ]
+    },
+    {
+     "q": "Can we discount tickets to move a deal?",
+     "a": "no",
+     "detail": "Tickets may not be sold above or below the manufacturer's printed price.",
+     "citation": "R.C. 2915.091(A)(6)",
+     "source_ids": [
+      "orc-2915-091"
+     ]
+    },
+    {
+     "q": "Does a veterans post have to give instant bingo profit away?",
+     "a": "yes",
+     "detail": "At least 25% of the first $330,000 of net profit each bingo year and at least 50% of the rest must go to an outside charity or a government unit, under a written contract. The statute says $250,000; the Attorney General raised it to $330,000 by rule for inflation in 2023.",
+     "citation": "R.C. 2915.101(A); Ohio Adm.Code 109:1-4-21; R.C. 2915.13(B)",
+     "source_ids": [
+      "orc-2915-101",
+      "oac-109-1-4-21",
+      "orc-2915-13"
+     ]
+    },
+    {
+     "q": "Do we have to keep the unsold tickets?",
+     "a": "yes",
+     "detail": "Keep unsold instant bingo tickets or cards for at least three years.",
+     "citation": "R.C. 2915.091(A)(8)",
+     "source_ids": [
+      "orc-2915-091"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-091",
+    "orc-2915-101",
+    "oac-109-1-4-21",
+    "orc-2915-13",
+    "oac-109-1-4"
+   ]
+  },
+  {
+   "id": "cg-electronic",
+   "title": "Electronic instant bingo at veterans and fraternal clubs",
+   "plain": "Since 2021, Ohio veterans and fraternal organizations may run electronic instant bingo machines at their own premises, for members and invited guests only. The limit is 10 devices per licensed location, sales between 10 a.m. and 2 a.m., and no more than 12 hours a day. The club must name at least one electronic instant bingo operator, keep a separate Ohio bank account that only the club can withdraw from, post required signs, file a quarterly report on the Attorney General's form, and keep a written internal control system that the Attorney General can ask to see.",
+   "how": [
+    "List every person with machine keys, cash or bank access as an operator in the portal; the application is refused without one.",
+    "Post signs: club name and license, the Ohio problem gambling helpline, 18 and older, one device at a time, illegal gambling is prohibited.",
+    "Write internal controls covering keys, cash, deposits, device access logs and voucher redemption (see the cash template).",
+    "Deposit monthly within 4 days after the last business day, and within 4 days any time cash on hand runs more than $2,000 over the starting bank.",
+    "Shut the system down and call the Attorney General and the distributor at once if you find a defect or security problem."
+   ],
+   "qa": [
+    {
+     "q": "Can a church run electronic instant bingo?",
+     "a": "no",
+     "detail": "Only veterans and fraternal organizations may conduct electronic instant bingo, and only one license at their principal place of business.",
+     "citation": "R.C. 2915.08(A)(2)",
+     "source_ids": [
+      "orc-2915-08",
+      "ohioago-bingo"
+     ]
+    },
+    {
+     "q": "Can we put in 12 machines?",
+     "a": "no",
+     "detail": "No more than 10 electronic instant bingo devices at one licensed location per organization.",
+     "citation": "Ohio Adm.Code 109:1-5-04(A)",
+     "source_ids": [
+      "oac-109-1-5"
+     ]
+    },
+    {
+     "q": "Can a player cash a voucher next week?",
+     "a": "no",
+     "detail": "Vouchers must be redeemed within 24 hours after the end of the session in which they were won.",
+     "citation": "Ohio Adm.Code 109:1-5-21(A)(7)",
+     "source_ids": [
+      "oac-109-1-5"
+     ]
+    },
+    {
+     "q": "Can the distributor pull money from our machine account?",
+     "a": "no",
+     "detail": "The club must have sole control of withdrawals; no distributor, manufacturer or contracted charity may start one.",
+     "citation": "Ohio Adm.Code 109:1-5-20(C)",
+     "source_ids": [
+      "oac-109-1-5"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-109-1-5",
+    "orc-2915-08",
+    "orc-2915-13",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "id": "cg-raffles",
+   "title": "Raffles",
+   "plain": "In Ohio, 501(c)(3) charities, public and chartered nonpublic schools, and 501(c)(4), (6), (7), (8), (10) and (19) groups may hold a not-for-profit raffle to raise money for themselves without a bingo license. Clubs in the second group must give at least half of the raffle's net profit to a charitable purpose or a government body. Nobody else may run a raffle. As of December 2026 the Attorney General says online raffles that pick winners by random number generator are not legal; winners must be drawn from a container holding a stub for every ticket sold. The Attorney General stopped several online raffles, and House Bill 476, which would allow online raffles to adults who live in Ohio, passed both chambers in December 2026 and had not yet gone to the governor. Federally, raffles by exempt groups are exempt from the wagering excise tax, but big raffle wins need a W-2G and sometimes withholding.",
+   "how": [
+    "Confirm your group is on the list of who may hold a raffle.",
+    "Write the rules: ticket price, drawing date, place and method, prizes, and who may buy.",
+    "Sell tickets in person and keep stubs or a numbered log; record gross receipts and prizes.",
+    "For a cash prize of $2,000 or more in 2026 (and at least 300 times the ticket price), get the winner's ID and taxpayer number and issue a W-2G; withhold 24% if the win minus the ticket cost is over $5,000.",
+    "If you are a 501(c)(4), (6), (7), (8), (10) or (19) group, document where at least 50% of net profit went."
+   ],
+   "qa": [
+    {
+     "q": "Do we need a license to hold a 50/50 at our school?",
+     "a": "no",
+     "detail": "Schools and the listed exempt groups may conduct a not-for-profit raffle without a bingo license.",
+     "citation": "R.C. 2915.092(A)(1)",
+     "source_ids": [
+      "orc-2915-092"
+     ]
+    },
+    {
+     "q": "Can our Legion post keep all the raffle profit for the building fund?",
+     "a": "no",
+     "detail": "A 501(c)(19) group must give at least 50% of raffle net profit to a charitable purpose or a government agency; it may keep the rest.",
+     "citation": "R.C. 2915.092(A)(2)",
+     "source_ids": [
+      "orc-2915-092"
+     ]
+    },
+    {
+     "q": "Can we sell raffle tickets online right now?",
+     "a": "no",
+     "detail": "Not under current law: the Attorney General says online raffles with random-number drawings are not legal and winners must be drawn from a container of ticket stubs. House Bill 476 would allow online raffles through an approved platform, to Ohio residents 18 and older; check whether the governor has signed it.",
+     "citation": "H.B. 476 (136th General Assembly)",
+     "source_ids": [
+      "ohioago-gaming",
+      "ohio-hb476",
+      "lsc-hb476-analysis",
+      "ohio-house-hb476-release"
+     ]
+    },
+    {
+     "q": "Do we owe the federal wagering excise tax on raffle tickets?",
+     "a": "no",
+     "detail": "Drawings by exempt organizations are exempt when no net proceeds go to any private person.",
+     "citation": "IRS Publication 3079, chapter 7",
+     "source_ids": [
+      "irs-p3079"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-092",
+    "ohioago-gaming",
+    "ohio-hb476",
+    "lsc-hb476-analysis",
+    "irs-p3079",
+    "irs-iw2g"
+   ]
+  },
+  {
+   "id": "cg-records",
+   "title": "Money, records and reports",
+   "plain": "Ohio wants a paper trail for every dollar. For every session and every instant bingo deal you keep itemized gross receipts, prizes, expenses with receipts and payees, the number of players, and where the net profit went. For any prize worth $600 or more you record the winner's name, address and Social Security number, even though the federal W-2G line is now higher. Records stay at your Ohio headquarters for at least three years and are open to the Attorney General and police. Bingo supplies must be counted every November 1, and the instant bingo distribution year runs November 1 to October 31.",
+   "how": [
+    "Use one bank account per bingo type and pay every expense by check or electronic transfer from it.",
+    "Fill out a daily sheet at each session and an instant ticket tracker for each deal (both are Attorney General forms).",
+    "Keep a prize log; capture name, address and SSN for any prize of $600 or more.",
+    "Take a physical inventory of all bingo supplies on November 1.",
+    "Store three years of records at your principal Ohio office and tell the Attorney General where that is.",
+    "For free help, Ohio Bingo's hall tools (ohiobingo.org/tools.html) include a profit calculator, bookkeeping sheets, a session schedule builder, a policy drafter and links to the official forms."
+   ],
+   "qa": [
+    {
+     "q": "Can we put bingo money in our general account and sort it out later?",
+     "a": "no",
+     "detail": "Gross profit must go into a checking account used only for that bingo type, and expenses and distributions must be paid from it by check or electronic transfer.",
+     "citation": "R.C. 2915.10(C)",
+     "source_ids": [
+      "orc-2915-10",
+      "ohioago-bingo"
+     ]
+    },
+    {
+     "q": "Do we need the winner's Social Security number for a $750 prize?",
+     "a": "yes",
+     "detail": "Ohio records rules require name, address and SSN for prizes worth $600 or more, whatever the federal W-2G threshold is.",
+     "citation": "R.C. 2915.10(A)(3)",
+     "source_ids": [
+      "orc-2915-10"
+     ]
+    },
+    {
+     "q": "Do we have to keep session sheets for three years?",
+     "a": "yes",
+     "detail": "Keep them at least three years from the date of the game, at your main office in Ohio.",
+     "citation": "R.C. 2915.10(A)",
+     "source_ids": [
+      "orc-2915-10"
+     ]
+    },
+    {
+     "q": "Do we need to list players' names?",
+     "a": "no",
+     "detail": "You record how many people played each session or game; no names are required.",
+     "citation": "R.C. 2915.10(A)(5)",
+     "source_ids": [
+      "orc-2915-10"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-10",
+    "oac-109-1-4",
+    "ohioago-bingo",
+    "ohiobingo-tools"
+   ]
+  },
+  {
+   "id": "cg-federal",
+   "title": "Federal taxes: bingo income, W-2G and excise tax",
+   "plain": "Regular bingo is not taxed as unrelated business income when it is legal where it is played and is not regularly run by for-profit businesses there. Instant bingo, pull tabs and similar games do not get that bingo exclusion because winners are set in advance, so they are taxable unless substantially all the work is done by volunteers. For 2026 the One Big Beautiful Bill Act raised the W-2G line for bingo from $1,200 to $2,000, indexed for inflation after 2026; raffles use the same $2,000 line plus a 300-times-the-ticket test. Bingo wins are not subject to regular withholding, but you must withhold 24% if a winner over the line will not give a taxpayer number.",
+   "how": [
+    "Treat each instant bingo dollar as possible unrelated business income unless your volunteer hours clearly qualify; file Form 990-T if gross unrelated income is $1,000 or more.",
+    "At each payout of $2,000 or more (2026), see two IDs (one with a photo), get a taxpayer number, and fill out a W-2G.",
+    "Use Form 5754 when a group shares a win or the person collecting is not the winner; keep it, do not send it to the IRS.",
+    "Give winners their W-2G copies by January 31 and file with the IRS (with Form 1096 on paper, or electronically).",
+    "Report any withheld tax on Form 945."
+   ],
+   "qa": [
+    {
+     "q": "Is our bingo night income taxable to our 501(c)(3)?",
+     "a": "no",
+     "detail": "Not if the bingo is legal under state law and not ordinarily run commercially where you are. That exclusion does not cover instant bingo or pull tabs.",
+     "citation": "IRS Publication 3079, chapter 2",
+     "source_ids": [
+      "irs-p3079"
+     ]
+    },
+    {
+     "q": "Do we issue a W-2G for a $1,500 bingo jackpot in 2026?",
+     "a": "no",
+     "detail": "For payments in 2026 the threshold is $2,000 (it was $1,200 before). Ohio still requires you to record the winner's name, address and SSN for any prize of $600 or more.",
+     "citation": "26 U.S.C. 6041(a) as amended by Pub. L. 119-21; R.C. 2915.10(A)(3)",
+     "source_ids": [
+      "irs-iw2g",
+      "fr-2026-07519",
+      "orc-2915-10"
+     ]
+    },
+    {
+     "q": "Do we withhold federal tax on a $3,000 bingo prize?",
+     "a": "depends",
+     "detail": "Bingo is not subject to regular withholding. You withhold 24% backup withholding only if the winner does not give a correct taxpayer number.",
+     "citation": "Instructions for Forms W-2G and 5754 (01/2026)",
+     "source_ids": [
+      "irs-iw2g"
+     ]
+    },
+    {
+     "q": "Do we owe the wagering excise tax (Form 730) on bingo?",
+     "a": "no",
+     "detail": "Games where all players are present, including bingo that meets the exclusion, are exempt, as are drawings by exempt organizations.",
+     "citation": "IRS Publication 3079, chapter 7",
+     "source_ids": [
+      "irs-p3079"
+     ]
+    }
+   ],
+   "source_ids": [
+    "irs-p3079",
+    "irs-iw2g",
+    "fr-2026-07519"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "bingo-session-procedure",
+   "required": "expected",
+   "who": "Every Type I licensee",
+   "citation": "R.C. 2915.09; 2915.10(A)",
+   "must_include": [
+    "Session days, times and place that match the license",
+    "Prize program totaling $6,000 or less of regular bingo prizes",
+    "Age check (18+) for players and workers",
+    "Itemized gross receipts, prizes, expenses and player count for each session",
+    "Deposit of gross profit to the session's own checking account"
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "orc-2915-10"
+   ]
+  },
+  {
+   "template": "instant-bingo-deal-control",
+   "required": "expected",
+   "who": "Every Type II or Type III licensee and every veterans, fraternal or sporting club selling instant bingo",
+   "citation": "R.C. 2915.091; Ohio Adm.Code 109:1-4-14",
+   "must_include": [
+    "Buying only from a licensed distributor with invoices showing serial numbers",
+    "Selling at the printed price, never to minors or to workers at the premises",
+    "Selling each opened deal until the top two prize tiers are sold",
+    "Recording each deal on the Attorney General's ledger form",
+    "Depositing within 7 days of the deal closing",
+    "Keeping unsold tickets three years"
+   ],
+   "source_ids": [
+    "orc-2915-091",
+    "oac-109-1-4"
+   ]
+  },
+  {
+   "template": "cash-handling-and-records",
+   "required": "required",
+   "who": "Veterans and fraternal organizations conducting electronic instant bingo (written internal controls); expected of every licensee",
+   "citation": "Ohio Adm.Code 109:1-5-21; R.C. 2915.10",
+   "must_include": [
+    "Safeguarding keys, cash and devices; separate register and safe for electronic instant bingo",
+    "Access limited to listed operators, with a device access log",
+    "Monthly deposits within 4 days, and within 4 days when cash runs $2,000 over the starting bank",
+    "Comparing recorded amounts to actual cash at set intervals and fixing differences",
+    "Voucher redemption within 24 hours; refusing defaced or foreign vouchers",
+    "Shutting down and notifying the Attorney General on any defect or security problem",
+    "Written procedures available to the Attorney General on request"
+   ],
+   "source_ids": [
+    "oac-109-1-5",
+    "orc-2915-10"
+   ]
+  },
+  {
+   "template": "volunteer-roster-and-training",
+   "required": "expected",
+   "who": "Every licensee",
+   "citation": "R.C. 2915.09(C)(1), (C)(7), (C)(8)",
+   "must_include": [
+    "Every worker is 18 or older",
+    "No worker has a felony or gambling conviction",
+    "No pay, tips or other compensation for bingo work",
+    "Electronic instant bingo operators listed with the Attorney General"
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "template": "prize-payout-w2g",
+   "required": "required",
+   "who": "Every licensee and raffle holder paying a prize",
+   "citation": "R.C. 2915.10(A)(3); 26 U.S.C. 6041; IRS Instructions for Forms W-2G and 5754",
+   "must_include": [
+    "Winner name, address and SSN for any prize worth $600 or more (Ohio)",
+    "W-2G for bingo wins of $2,000 or more in 2026, indexed after",
+    "Two IDs, one with a photo",
+    "Backup withholding when no taxpayer number is given; regular 24% withholding on raffle wins over $5,000 net",
+    "Form 5754 for shared wins"
+   ],
+   "source_ids": [
+    "orc-2915-10",
+    "irs-iw2g",
+    "fr-2026-07519"
+   ]
+  },
+  {
+   "template": "raffle-procedure",
+   "required": "good-practice",
+   "who": "Charities, schools and clubs holding raffles",
+   "citation": "R.C. 2915.092",
+   "must_include": [
+    "Confirmation the group is allowed to raffle",
+    "Written raffle rules and drawing method",
+    "Ticket and receipts log",
+    "50% net-profit distribution record for 501(c)(4), (6), (7), (8), (10) and (19) groups",
+    "Prize payout and W-2G steps"
+   ],
+   "source_ids": [
+    "orc-2915-092",
+    "irs-iw2g"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Apply for (renew) your bingo license",
+   "when": "Every year, before January 1",
+   "citation": "R.C. 2915.08(A)(1)",
+   "source_ids": [
+    "orc-2915-08"
+   ]
+  },
+  {
+   "what": "Request an amended license to change days, times or places",
+   "when": "At least 30 days before the change ($250 fee)",
+   "citation": "R.C. 2915.08(J)",
+   "source_ids": [
+    "orc-2915-08"
+   ]
+  },
+  {
+   "what": "Count and record all bingo supplies",
+   "when": "As of November 1 each year",
+   "citation": "R.C. 2915.10(D)",
+   "source_ids": [
+    "orc-2915-10"
+   ]
+  },
+  {
+   "what": "Instant bingo distribution year starts over",
+   "when": "November 1 to October 31 (the bingo fiscal year)",
+   "citation": "Ohio Adm.Code 109:1-4-13",
+   "source_ids": [
+    "oac-109-1-4"
+   ]
+  },
+  {
+   "what": "Deposit instant bingo proceeds",
+   "when": "Within 7 days after a deal closes",
+   "citation": "Ohio Adm.Code 109:1-4-14(B)",
+   "source_ids": [
+    "oac-109-1-4"
+   ]
+  },
+  {
+   "what": "Deposit electronic instant bingo cash",
+   "when": "Within 4 days after the last business day of each month, and within 4 days whenever cash runs more than $2,000 over the starting bank",
+   "citation": "Ohio Adm.Code 109:1-5-21(A)(3)",
+   "source_ids": [
+    "oac-109-1-5"
+   ]
+  },
+  {
+   "what": "Redeem electronic instant bingo vouchers",
+   "when": "Within 24 hours after the session in which they were won",
+   "citation": "Ohio Adm.Code 109:1-5-21(A)(7)",
+   "source_ids": [
+    "oac-109-1-5"
+   ]
+  },
+  {
+   "what": "File the electronic instant bingo quarterly report",
+   "when": "Every quarter, on the Attorney General's form (the rule does not state the due date; follow the notice in the portal)",
+   "citation": "Ohio Adm.Code 109:1-5-14",
+   "source_ids": [
+    "oac-109-1-5",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "what": "Give winners their Form W-2G copies",
+   "when": "By January 31 of the year after the payout",
+   "citation": "IRS Publication 3079, chapter 6",
+   "source_ids": [
+    "irs-p3079",
+    "irs-iw2g"
+   ]
+  },
+  {
+   "what": "File Forms W-2G with the IRS",
+   "when": "By February 28 on paper with Form 1096, or March 31 electronically (250 or more forms must be filed electronically)",
+   "citation": "IRS Publication 3079, chapter 6",
+   "source_ids": [
+    "irs-p3079"
+   ]
+  },
+  {
+   "what": "File Form 945 for any gambling tax withheld",
+   "when": "By January 31",
+   "citation": "IRS Publication 3079, chapter 6",
+   "source_ids": [
+    "irs-p3079"
+   ]
+  },
+  {
+   "what": "Keep bingo records, and unsold instant tickets",
+   "when": "At least 3 years",
+   "citation": "R.C. 2915.10(A); 2915.091(A)(8)",
+   "source_ids": [
+    "orc-2915-10",
+    "orc-2915-091"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "The wrong person signs, or the contract is incomplete",
+   "detail": "The Attorney General delays or denies applications submitted by someone who is not an officer, director, trustee or named bingo operator, and those with instant bingo contracts missing signatures, dates or pages, or on the wrong form. Upload every page signed and dated by both sides.",
+   "source_ids": [
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "title": "No lease because the hall is free, and donated prizes left off",
+   "detail": "Free space is still treated as leased; upload a written lease. Donated prizes such as gift baskets must be valued and reported as traditional bingo prizes.",
+   "source_ids": [
+    "ohioago-tips-2026"
+   ]
+  },
+  {
+   "title": "One account for everything",
+   "detail": "Each bingo type needs its own checking account, even for groups that play fewer than five days a year, and every expense must be paid by check or transfer from it. Cash expenses paid out of the drawer break the rule.",
+   "source_ids": [
+    "ohioago-bingo",
+    "orc-2915-10"
+   ]
+  },
+  {
+   "title": "Small thank-yous to workers",
+   "detail": "Free dinners, gas money, tips or free cards for workers are compensation in Ohio's eyes, and the IRS counts tips as pay too. Thank volunteers in ways that are not tied to bingo work.",
+   "source_ids": [
+    "orc-2915-09",
+    "irs-p3079"
+   ]
+  },
+  {
+   "title": "Pulling a deal early or selling to workers",
+   "detail": "Closing a deal before the top two prize tiers sell, selling off the printed price, or selling tickets to bingo workers at the selling premises are each illegal instant bingo conduct, a first-degree misdemeanor.",
+   "source_ids": [
+    "orc-2915-091"
+   ]
+  },
+  {
+   "title": "No electronic instant bingo operator on file",
+   "detail": "Applications without at least one named operator are not approved. Anyone with machine access, cash, keys or bank access is an operator; list several.",
+   "source_ids": [
+    "ohioago-tips-2026"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Volunteer-only staffing",
+   "who": "Veterans posts, lodges and churches with aging volunteer crews",
+   "problem": "Ohio bars any pay, direct or indirect, to anyone who works a bingo session or serves food at one, and bars consulting fees for session services. When volunteers age out, groups cut nights or stop. Neighboring states allow modest pay: since July 1, 2026, Indiana lets operators and member workers receive up to $50 for working a charity gaming activity; Pennsylvania lets a licensee pay a worker up to $50 a day; and Michigan sets per-occasion pay caps (up to $50 to $60 for most workers, $75 to $150 for the chairperson or recordkeeper). One federal wrinkle: if workers are paid, instant bingo income loses the IRS volunteer exclusion and may become taxable.",
+   "reform_ideas": [
+    {
+     "idea": "Let licensed charities pay session workers a capped amount per session, paid by check from the bingo account and reported in the bingo financials.",
+     "example": "Indiana IC 4-32.3-5-8(a), in effect July 1, 2026 (up to $50 per activity, with records of each payment); Pennsylvania Bingo Law section 5(e) ($50 per day cap, paid by check or cash with a signed receipt); Michigan rule R 432.21327 (pay per occasion with set caps).",
+     "source_ids": [
+      "in-igc-basics",
+      "pa-bingo-law",
+      "mi-bingo-rules"
+     ]
+    },
+    {
+     "idea": "Allow paid bookkeeping or compliance help for the game at customary and reasonable rates, the same standard Ohio already uses for rent, supplies and security.",
+     "example": "R.C. 2915.09(A)(2) already allows customary and reasonable spending on rent, supplies, security and advertising, while 2915.09(C)(2) bars consulting fees.",
+     "source_ids": [
+      "orc-2915-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "in-igc-basics",
+    "pa-bingo-law",
+    "mi-bingo-rules",
+    "irs-p3079"
+   ]
+  },
+  {
+   "title": "Fixed dollar limits that never move",
+   "who": "Halls competing for players, and clubs whose instant bingo grows",
+   "problem": "Ohio caps regular bingo prizes at $6,000 a session in the statute, with no inflation adjustment. That is the same as or higher than nearby states (Indiana allows $6,000 per event and $1,000 per game, with up to six special events a year at higher payouts; Kentucky allows $5,000 in prizes per 24 hours; Pennsylvania $250 a game, $2,000 for a jackpot game and $4,000 a day), but every fixed figure shrinks in real terms each year. Ohio did build an inflation adjustment into the instant bingo distribution line (the statute's $250,000 is now $330,000 by rule), and Congress indexed the new $2,000 W-2G line.",
+   "reform_ideas": [
+    {
+     "idea": "Index the session prize cap to inflation, the way Ohio already lets the Attorney General adjust the instant bingo distribution threshold.",
+     "example": "R.C. 2915.101(A)(1)(a) lets the Attorney General raise the $250,000 threshold for changes in the consumer price index, and Ohio Adm.Code 109:1-4-21 set it at $330,000 in 2023; federal law now indexes the W-2G threshold after 2026 (26 U.S.C. 6041(h)).",
+     "source_ids": [
+      "orc-2915-101",
+      "oac-109-1-4-21",
+      "fr-2026-07519"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "in-igc-basics",
+    "krs-238-545",
+    "pa-bingo-law",
+    "orc-2915-101",
+    "oac-109-1-4-21"
+   ]
+  },
+  {
+   "title": "Raffles stuck at paper tickets",
+   "who": "Volunteer fire departments, schools, booster clubs and small nonprofits",
+   "problem": "The Ohio House said the Attorney General's enforcement in the past year halted online raffles run by local nonprofits, including volunteer fire departments, because current law expects in-person sales. That cuts off the way most donors now pay.",
+   "reform_ideas": [
+    {
+     "idea": "Authorize online raffle sales through approved platforms, limited to adults who live in Ohio, with registration for smaller groups and a license above a sales threshold.",
+     "example": "Ohio House Bill 476 (136th General Assembly): passed the House 87-0 on November 19, 2025; heard four times in the Senate Select Committee on Gaming through December 16, 2026; shown as concurred by the House and not yet sent to the governor.",
+     "source_ids": [
+      "ohio-hb476",
+      "ohio-hb476-committee",
+      "lsc-hb476-analysis",
+      "ohio-house-hb476-release"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ohio-house-hb476-release",
+    "ohio-hb476",
+    "lsc-hb476-analysis"
+   ]
+  },
+  {
+   "title": "Full paperwork no matter how small the game",
+   "who": "Groups that hold bingo a few times a year",
+   "problem": "A church or club that plays a handful of nights a year still needs the two-year history, the yearly application, a separate checking account for each bingo type, itemized records for three years and a November 1 inventory. The Attorney General applies the separate-account rule even to groups playing fewer than five days a year.",
+   "reform_ideas": [
+    {
+     "idea": "Create a simple, low-fee track for occasional bingo.",
+     "example": "Pennsylvania charges $15 for an association that runs bingo only one period a year of three days or fewer (Bingo Law section 5(a)); Ohio already eases the weekly session limit for volunteer fire and rescue groups with five or fewer sessions a year (R.C. 2915.09(C)(4)).",
+     "source_ids": [
+      "pa-bingo-law",
+      "orc-2915-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ohioago-bingo",
+    "orc-2915-08",
+    "orc-2915-10"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "The Ohio Attorney General writes the bingo rules (Ohio Administrative Code 109:1-4 and 109:1-5) under R.C. 2915.08, 2915.091(C) and 2915.10(E), through the Chapter 119 rulemaking process. The core limits (volunteers only, $6,000 prize cap, three sessions a week, rent caps) are in the statute, which only the General Assembly can change. Federal W-2G and withholding rules come from the Treasury Department and IRS.",
+  "comment_url": "https://www.regulations.gov/ (federal: comments on IRS proposed rules such as REG-113229-25 on gambling reporting thresholds)",
+  "feedback_url": "https://charitable.ohioago.gov/Charitable-Bingo",
+  "lawmakers": "In Ohio, charitable gaming bills have gone through the House Finance Committee and the Senate Select Committee on Gaming (as with House Bill 476). Write your own state representative and senator, and the members of those committees. Federal tax reporting rules are set by Congress's tax-writing committees.",
+  "source_ids": [
+   "orc-2915-08",
+   "orc-2915-091",
+   "orc-2915-10",
+   "oac-109-1",
+   "ohio-hb476",
+   "ohio-hb476-committee",
+   "fr-2026-07519",
+   "ohioago-bingo"
+  ]
+ },
+ "templates": [
+  {
+   "id": "bingo-session-procedure",
+   "name": "Bingo session procedure",
+   "icon": "target",
+   "summary": "Step-by-step opening, sales, prize payout and closing reconciliation for each traditional bingo session.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} opens, runs and closes every traditional bingo session under license {license}, issued by the {regulator}. It applies to every session at {address}. The session manager on duty runs it; {compliance_lead} owns it and reviews it by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Before the session",
+     "blocks": [
+      {
+       "ol": [
+        "Session manager confirms today's day, start time and place match the license, and the license is posted where players can see it.",
+        "Session manager checks the worker sign-in sheet: every worker is on the approved roster, is 18 or older and is unpaid.",
+        "Session manager and a second worker count the starting bank together in the office, both sign the bank slip, and record the amount.",
+        "Session manager checks the prize program: the total of regular bingo prizes is $6,000 or less for the session (instant bingo prizes are separate).",
+        "Paper seller counts paper and packs by serial number and records the opening inventory on the daily sheet.",
+        "Door worker checks ID for anyone who may be under 18; no one under 18 plays."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "During the session",
+     "blocks": [
+      {
+       "ol": [
+        "Sell paper and electronic aids only at the posted prices; electronic aids are capped at 90 faces per player and paper is always offered.",
+        "Record each sale in the register or on the sales log as it happens.",
+        "Caller announces each game, prize and pattern before play and verifies every winning card aloud with a second worker as witness.",
+        "Pay each prize from the prize fund with a second worker watching; log game number, prize amount and payout method.",
+        "For any prize of $600 or more, stop and follow the prize payout and W-2G procedure before paying.",
+        "Count players and record the number on the daily sheet."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Closing and reconciliation",
+     "blocks": [
+      {
+       "ol": [
+        "Stop all sales at the scheduled end time; sessions may not run between 2 a.m. and 10 a.m.",
+        "Two workers count all cash and checks together, out of public view, and record totals by source.",
+        "Count remaining paper and figure paper sold; compare it to sales recorded. Write down and explain any difference.",
+        "Figure: gross receipts minus prizes paid equals gross profit. Return the starting bank to the safe.",
+        "Both counters sign the daily sheet. Seal the deposit in a numbered bag and log the bag number.",
+        "Deposit the gross profit into the Type I bingo checking account, which is used for nothing else, by the next banking day (or the day set by {business}).",
+        "Treasurer pays rent, supplies and other expenses only by check or electronic transfer from that account, with a receipt for each."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Session manager",
+         "Opens and closes, checks license and roster, signs the daily sheet"
+        ],
+        [
+         "Second counter",
+         "Counts bank and receipts with the manager, witnesses payouts, signs"
+        ],
+        [
+         "Treasurer",
+         "Makes deposits, pays expenses from the bingo account, files records"
+        ],
+        [
+         "{compliance_lead}",
+         "Reviews daily sheets each week and fixes problems"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A group that plays a few times a year still needs two people for every count. The leader can be session manager and treasurer, but someone else must count with them and sign.",
+    "small": "Rotate the session manager among two or three trained members so one person is never the only one who handles the money.",
+    "mid": "Name a bingo chair and a separate treasurer. The treasurer, not the session crew, makes deposits and writes checks. Review every daily sheet within a week and compare paper inventory monthly.",
+    "large": "For several sessions a week or several licenses, have the board's finance committee review monthly reconciliations, keep the person who counts away from the person who reconciles the bank account, and get an independent review of the bingo books each year."
+   },
+   "records": [
+    "Daily session sheet with receipts, prizes, player count and signatures: keep 3 years (R.C. 2915.10(A))",
+    "Expense receipts and payees: keep 3 years (R.C. 2915.10(A)(2))",
+    "Paper inventory by serial number, including the November 1 count (R.C. 2915.10(D))",
+    "Deposit slips and bank statements for the bingo account: keep 3 years"
+   ],
+   "citations": [
+    "R.C. 2915.09",
+    "R.C. 2915.10",
+    "Attorney General Daily Sheet form"
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "orc-2915-10",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "id": "instant-bingo-deal-control",
+   "name": "Instant bingo (pull tab) inventory and deal control",
+   "icon": "check",
+   "summary": "Tracks every deal from invoice to deposit so tickets, prizes and cash always match by serial number.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure controls every instant bingo deal {business} buys, sells and closes under license {license}. {compliance_lead} owns it. Everyone who sells instant bingo must follow it."
+      }
+     ]
+    },
+    {
+     "h": "Receiving deals",
+     "blocks": [
+      {
+       "ol": [
+        "Buy deals only from a distributor licensed by the {regulator}. Never accept a deal without an invoice that lists its serial number.",
+        "Two people check each delivery against the invoice: serial number, game name, ticket count, price per ticket and prize structure.",
+        "Enter each deal in the deal log (the Attorney General's instant ticket tracker) the day it arrives.",
+        "Store unopened deals in a locked cabinet. Only the bingo chair and treasurer have keys.",
+        "Pay the distributor only by check or electronic transfer from the instant bingo checking account."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Selling a deal",
+     "blocks": [
+      {
+       "ol": [
+        "Open one deal per dispenser or jar at a time. Record the open date and time and post the serial number with the license where tickets are sold.",
+        "Sell at the printed price only. Never sell to anyone under 18, or to bingo workers at the selling premises.",
+        "Pay winners from the drawer and keep every winning ticket with the deal. Write the date on large winners.",
+        "Keep selling until the top two prize tiers are sold. Do not pull the deal early.",
+        "Sell only on the days, times and premises on the license. Veterans and fraternal clubs selling outside a session sell only to members and invited guests, 10 a.m. to 2 a.m., up to 12 hours a day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Closing a deal",
+     "blocks": [
+      {
+       "ol": [
+        "Two people count the cash for the deal and the winning tickets.",
+        "Figure expected gross receipts (tickets sold times price) and expected prizes (from the flare). Compare with actual cash plus winners paid. Explain any difference in writing.",
+        "Record gross receipts, prizes and gross profit for the serial number on the ledger form.",
+        "Deposit the proceeds into the instant bingo checking account within 7 days after the deal closes.",
+        "Bag unsold tickets with the serial number and close date and keep them 3 years.",
+        "Veterans, fraternal and sporting clubs: track net profit for the November 1 to October 31 year and pay the required share to the contracted charity."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A club with one jar can keep the deal log on one sheet, but still needs a second person to count each closed deal.",
+    "small": "Keep the cabinet key and the drawer key with different people.",
+    "mid": "Reconcile all open and closed deals monthly against distributor invoices and bank deposits; investigate any deal that comes in under its expected gross profit.",
+    "large": "For several sites, give each site a named deal custodian, reconcile centrally each month, and spot-audit closed deals against invoices each quarter."
+   },
+   "records": [
+    "Distributor invoices with serial numbers: keep 3 years (R.C. 2915.10)",
+    "Deal log / instant ticket tracker by serial number: keep 3 years",
+    "Unsold tickets for each deal: keep 3 years (R.C. 2915.091(A)(8))",
+    "Deposit records showing deposit within 7 days of deal close (Ohio Adm.Code 109:1-4-14)",
+    "Net profit distribution records and the signed distribution contract (R.C. 2915.101; 2915.13(B))"
+   ],
+   "citations": [
+    "R.C. 2915.091",
+    "R.C. 2915.101",
+    "R.C. 2915.13",
+    "Ohio Adm.Code 109:1-4-14"
+   ],
+   "source_ids": [
+    "orc-2915-091",
+    "orc-2915-101",
+    "orc-2915-13",
+    "oac-109-1-4",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "id": "cash-handling-and-records",
+   "name": "Cash handling, two-person count, deposits and records",
+   "icon": "lock",
+   "summary": "The internal controls for keys, cash, deposits and the paper trail, written to also serve as the electronic instant bingo internal control system.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This is {business}'s written internal control system for bingo money, effective {effective}. It protects the cash, keeps the books accurate, and meets the {regulator}'s rules. {compliance_lead} keeps it current and gives it to the {regulator} on request."
+      }
+     ]
+    },
+    {
+     "h": "Rules for every dollar",
+     "blocks": [
+      {
+       "ol": [
+        "Two people are present whenever bingo cash is counted, moved or put in the safe. Both sign.",
+        "Each bingo type has its own checking account used for nothing else. Electronic instant bingo money goes to an Ohio bank with a branch in Ohio, and only {business} can withdraw from it.",
+        "All expenses and charity distributions are paid by check or electronic transfer from the right bingo account. No expenses are paid from the cash drawer.",
+        "Keys to safes, dispensers and machines are signed out and back in on a key log. Only listed operators get keys.",
+        "Compare recorded amounts to actual cash at every close and every month-end. Write down and fix any difference."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Deposits",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Money",
+         "When it goes to the bank"
+        ],
+        [
+         "Traditional bingo gross profit",
+         "After each session, into the Type I account (the law sets no day; {business} sets the next banking day)"
+        ],
+        [
+         "Instant bingo proceeds",
+         "Within 7 days after the deal closes"
+        ],
+        [
+         "Electronic instant bingo cash",
+         "Within 4 days after the last business day of each month, and within 4 days whenever cash on hand runs more than $2,000 over the starting bank"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Electronic instant bingo controls (veterans and fraternal clubs)",
+     "blocks": [
+      {
+       "ol": [
+        "Use a separate cash register and safe for electronic instant bingo.",
+        "Keep the Attorney General's access log for each device; sign every entry.",
+        "Hold a device for an active player no longer than 15 minutes.",
+        "Redeem vouchers within 24 hours after the session they were won in. Refuse defaced, altered or counterfeit vouchers and vouchers from another site.",
+        "Never alter a device. If a defect or security problem shows up, shut the system down and notify the Attorney General and the distributor at once.",
+        "File the quarterly report on the Attorney General's form, with electronic instant bingo records kept separate from other records.",
+        "If the Attorney General finds a weakness, amend these procedures and resubmit them within 15 days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Records and reporting calendar",
+     "blocks": [
+      {
+       "ol": [
+        "After each session or deal: daily sheet, ticket tracker, deposit slip, payout log.",
+        "Monthly: bank reconciliation of each bingo account by someone who did not count the cash.",
+        "Quarterly: electronic instant bingo quarterly report; review of the key and access logs.",
+        "November 1: physical inventory of all bingo supplies.",
+        "Before January 1: license application with the year's financials, prepared from these records.",
+        "Always: keep records 3 years at {business}'s main Ohio office, and let the {regulator} or police inspect them on request."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If only two or three people are active, rotate who counts and who reconciles the bank, and have a board member who never handles cash read the bank statement every month.",
+    "small": "Use numbered deposit bags and a deposit log so any missing deposit shows up within a week.",
+    "mid": "Separate duties: counters, the treasurer who deposits, and the person who reconciles the bank should be three different people. Report bingo results to the board monthly.",
+    "large": "Have the finance committee or board receive monthly reports, require dual signatures on bingo checks over a set amount, and hire an outside accountant to test the controls each year."
+   },
+   "records": [
+    "Key log and device access logs",
+    "Count sheets signed by two people",
+    "Deposit logs, slips and bank statements: keep 3 years (R.C. 2915.10(A))",
+    "Monthly bank reconciliations",
+    "Quarterly electronic instant bingo reports (Ohio Adm.Code 109:1-5-14)",
+    "November 1 inventory (R.C. 2915.10(D))",
+    "This written internal control system and every amendment (Ohio Adm.Code 109:1-5-21(B))"
+   ],
+   "citations": [
+    "R.C. 2915.10",
+    "Ohio Adm.Code 109:1-4-14",
+    "Ohio Adm.Code 109:1-5-20",
+    "Ohio Adm.Code 109:1-5-21"
+   ],
+   "source_ids": [
+    "orc-2915-10",
+    "oac-109-1-4",
+    "oac-109-1-5",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "id": "volunteer-roster-and-training",
+   "name": "Volunteer roster and training",
+   "icon": "people",
+   "summary": "Keeps a current list of eligible, unpaid, trained bingo workers and shows who may handle money.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Only eligible, unpaid adults work {business}'s bingo. This procedure explains how workers are approved, trained and tracked. {compliance_lead} keeps the roster."
+      }
+     ]
+    },
+    {
+     "h": "Approving a worker",
+     "blocks": [
+      {
+       "ol": [
+        "The worker fills out the roster form: full name, date of birth, phone, and a signed statement that they have no felony or gambling conviction in any place.",
+        "{compliance_lead} checks a photo ID to confirm the worker is 18 or older.",
+        "The worker signs that they will take no pay, tips, free play, meals or gifts for bingo work.",
+        "{compliance_lead} adds the worker to the roster with the jobs they may do (door, seller, caller, counter, session manager).",
+        "For electronic instant bingo, anyone with machine, key, cash or bank access is listed as an operator with the {regulator} before they start."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "ol": [
+        "Before a first shift, the worker reads this manual's session, deal control and cash procedures and shadows one full session.",
+        "Training covers: age checks, prize limits, verifying winners, two-person counts, the $600 prize record and W-2G steps, and what to do if something does not add up.",
+        "Log the date and trainer for each worker. Repeat training yearly and whenever rules change.",
+        "Board members and the bingo chair attend a Charitable Law Section bingo training when offered."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Each session",
+     "blocks": [
+      {
+       "ol": [
+        "Workers sign in and out on the session sheet.",
+        "The session manager turns away anyone not on the roster.",
+        "If a worker is later convicted of a felony or gambling offense, they stop working bingo at once and tell {compliance_lead}."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Even a crew of three needs the roster and signed statements; keep them in one folder.",
+    "small": "Cross-train every worker on at least two jobs so a session can run when someone is out.",
+    "mid": "Keep the roster in a spreadsheet with training dates and review it each quarter; remove anyone inactive for a year.",
+    "large": "Give each site its own roster keeper, report roster changes to the board, and run annual refresher training for all sites."
+   },
+   "records": [
+    "Worker roster with age check and signed conviction and no-pay statements (keep while active plus 3 years)",
+    "Training log with dates and trainer",
+    "Session sign-in sheets: keep 3 years with the daily sheet",
+    "List of electronic instant bingo operators filed with the Attorney General"
+   ],
+   "citations": [
+    "R.C. 2915.09(C)(1), (C)(7), (C)(8)",
+    "Ohio Adm.Code 109:1-5-18"
+   ],
+   "source_ids": [
+    "orc-2915-09",
+    "oac-109-1-5",
+    "ohioago-tips-2026",
+    "ohioago-bingo"
+   ]
+  },
+  {
+   "id": "prize-payout-w2g",
+   "name": "Prize payout and W-2G",
+   "icon": "doc",
+   "summary": "How to pay, record and report large prizes under Ohio's $600 record rule and the federal W-2G rules.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure tells {business}'s workers how to pay prizes and when to collect winner information and file tax forms. {compliance_lead} owns it and checks the thresholds each January."
+      }
+     ]
+    },
+    {
+     "h": "Thresholds to know",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Situation",
+         "What to do"
+        ],
+        [
+         "Any prize worth $600 or more (cash or merchandise)",
+         "Ohio: record winner's name, address and Social Security number"
+        ],
+        [
+         "Bingo or instant bingo win of $2,000 or more (2026; indexed after 2026)",
+         "Federal: Form W-2G; no regular withholding"
+        ],
+        [
+         "Raffle win of $2,000 or more (2026) and at least 300 times the ticket price",
+         "Federal: Form W-2G"
+        ],
+        [
+         "Raffle win where the prize minus the ticket price is over $5,000",
+         "Federal: withhold 24% (31.58% if {business} pays the tax on a noncash prize)"
+        ],
+        [
+         "Winner over the W-2G line will not give a taxpayer number",
+         "Federal: 24% backup withholding"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Paying a large prize",
+     "blocks": [
+      {
+       "ol": [
+        "Verify the win with a second worker before paying.",
+        "Ask for two forms of ID, one with a photo. A signed Form W-9 can serve as the second.",
+        "Fill in the prize log: date, game or deal serial number, prize, value, winner's name, address and SSN.",
+        "If several people share the win, or the person collecting is not the winner, have them complete Form 5754 and prepare a W-2G for each winner listed. Keep Form 5754; do not send it to the IRS.",
+        "Withhold if the table says to, and pay the prize by check from the bingo account when practical.",
+        "Give the winner a W-2G copy right away or by January 31 of next year."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Year-end",
+     "blocks": [
+      {
+       "ol": [
+        "By January 31: send winner copies, and file Form 945 for any tax withheld.",
+        "By February 28 (paper, with Form 1096) or March 31 (electronic): file W-2G copy A with the IRS. File electronically if {business} has 250 or more.",
+        "Keep the prize log, W-2Gs and Forms 5754 at least 3 years."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Few groups ever pay a $2,000 prize, but the $600 Ohio record still applies. Keep a blank prize log and Forms W-2G and W-9 in the bingo box.",
+    "small": "Have the treasurer check the prize log after every session for any entry missing an SSN.",
+    "mid": "Use payroll or accounting software to file W-2Gs electronically and reconcile them to the prize log at year-end.",
+    "large": "Assign one person to own information returns for all sites and have the outside accountant review withholding deposits and Form 945 each year."
+   },
+   "records": [
+    "Prize log with winner details for prizes of $600 or more: keep 3 years (R.C. 2915.10(A)(3))",
+    "Forms W-2G and 5754 and withholding records: keep at least 3 years (IRS Publication 3079)"
+   ],
+   "citations": [
+    "R.C. 2915.10(A)(3)",
+    "26 U.S.C. 6041",
+    "Instructions for Forms W-2G and 5754 (01/2026)"
+   ],
+   "source_ids": [
+    "orc-2915-10",
+    "irs-iw2g",
+    "irs-p3079",
+    "fr-2026-07519"
+   ]
+  },
+  {
+   "id": "raffle-procedure",
+   "name": "Raffle procedure",
+   "icon": "check",
+   "summary": "Runs a lawful raffle from rules and ticket sales to the drawing, payout and records.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure covers every raffle {business} holds in {state_name}. {compliance_lead} approves each raffle before tickets go on sale."
+      }
+     ]
+    },
+    {
+     "h": "Before tickets go on sale",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm {business} is allowed to raffle: a 501(c)(3), a school, or a 501(c)(4), (6), (7), (8), (10) or (19) group.",
+        "Write the raffle rules: purpose, ticket price, number of tickets, prizes and their value, drawing date, time, place and method, and how winners are notified.",
+        "Print numbered tickets with stubs, or keep a numbered ticket log.",
+        "Sell tickets the way current Ohio law allows. If House Bill 476 becomes law, follow its online platform and registration rules before selling online."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Selling and drawing",
+     "blocks": [
+      {
+       "ol": [
+        "Record each sale: ticket numbers, buyer, amount, seller.",
+        "Turn in cash and stubs to the treasurer after each selling shift; two people count.",
+        "At the drawing, put a stub for every ticket sold in the drum (Ohio does not allow random-number-generator drawings), have a person with no stake draw, and have two witnesses sign the drawing record.",
+        "Pay prizes using the prize payout and W-2G procedure."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "After the raffle",
+     "blocks": [
+      {
+       "ol": [
+        "Figure gross receipts, prizes and expenses, and net profit.",
+        "If {business} is a 501(c)(4), (6), (7), (8), (10) or (19) group, give at least 50% of net profit to a charitable purpose or a government body and keep proof.",
+        "Report raffle income on {business}'s Form 990 as the IRS requires.",
+        "Keep the rules, ticket log, drawing record and payout records 3 years."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A small 50/50 needs only a numbered ticket roll, a sign-out sheet for sellers and a two-person count at the drawing.",
+    "small": "Use one written rules sheet and reuse it for every raffle, changing only the dates and prizes.",
+    "mid": "Have the board approve the annual raffle plan and the treasurer reconcile each raffle within two weeks.",
+    "large": "Centralize raffle approvals, use one ticket numbering system across sites, and include raffles in the annual outside review."
+   },
+   "records": [
+    "Raffle rules and approval",
+    "Ticket log or stubs",
+    "Drawing record with witness signatures",
+    "Prize payout log, W-2Gs",
+    "Net profit distribution proof (for groups that must give 50%)"
+   ],
+   "citations": [
+    "R.C. 2915.092",
+    "Instructions for Forms W-2G and 5754 (01/2026)",
+    "IRS Publication 3079"
+   ],
+   "source_ids": [
+    "orc-2915-092",
+    "ohioago-gaming",
+    "irs-iw2g",
+    "irs-p3079",
+    "lsc-hb476-analysis"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "orc-2915-08",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.08, Charitable organization bingo license (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.08",
+   "retrieved_on": "2026-12-16"
+  },
+  {
+   "id": "orc-2915-09",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.09, Rules for conducting bingo (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.09",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-2915-091",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.091, Rules for conducting instant bingo (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.091",
+   "retrieved_on": "2026-12-15"
+  },
+  {
+   "id": "orc-2915-092",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.092, Raffles (version effective October 9, 2026, House Bill 455, 136th General Assembly)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.092",
+   "retrieved_on": "2026-12-18"
+  },
+  {
+   "id": "orc-2915-10",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.10, Records, deposits and inspections (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.10",
+   "retrieved_on": "2026-12-10"
+  },
+  {
+   "id": "orc-2915-101",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.101, Distributing net profit from instant bingo (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.101",
+   "retrieved_on": "2026-12-14"
+  },
+  {
+   "id": "orc-2915-13",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2915.13, Instant bingo and electronic instant bingo by veterans and fraternal organizations (effective September 30, 2021)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2915.13",
+   "retrieved_on": "2026-11-17"
+  },
+  {
+   "id": "oac-109-1",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code 109:1, Attorney General charitable rules: list of chapters",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/109:1",
+   "retrieved_on": "2026-10-28"
+  },
+  {
+   "id": "oac-109-1-4",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code Chapter 109:1-4, Charitable organization bingo (rules 109:1-4-01 to 109:1-4-14 read)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-109:1-4",
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "oac-109-1-4-21",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code 109:1-4-21, Instant bingo net profit distribution threshold of $330,000 (effective November 1, 2023)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-109:1-4-21",
+   "retrieved_on": "2026-11-21"
+  },
+  {
+   "id": "oac-109-1-5",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code Chapter 109:1-5, Electronic instant bingo (rules 109:1-5-01 to 109:1-5-21, effective December 23, 2021)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-109:1-5",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohioago-bingo",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General, Charitable Law Section",
+   "title": "Charitable Bingo (eligibility, portal, forms, trainings, contact)",
+   "url": "https://charitable.ohioago.gov/Charitable-Bingo",
+   "retrieved_on": "2026-10-19"
+  },
+  {
+   "id": "ohioago-tips-2026",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General, Charitable Law Section",
+   "title": "Bingo License Application Tips for 2026",
+   "url": "https://charitable.ohioago.gov/getattachment/e2bd321d-04b3-4c55-ba4a-1ac7de390013/Bingo-License-Application-Tips-for-2026",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohioago-gaming",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General, Charitable Law Section",
+   "title": "Charitable Gaming (raffles and games of chance)",
+   "url": "https://charitable.ohioago.gov/Charitable-Gaming",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-hb476",
+   "kind": "government",
+   "publisher": "Ohio General Assembly",
+   "title": "House Bill 476 (136th General Assembly), Authorize online raffles under the Charitable Gaming Law: status page",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb476",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-hb476-committee",
+   "kind": "government",
+   "publisher": "Ohio House of Representatives",
+   "title": "House Bill 476 committee activity (House Finance; Senate Select Committee on Gaming)",
+   "url": "https://ohiohouse.gov/legislation/136/hb476/committee",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lsc-hb476-analysis",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "H.B. 476 bill analysis, As Passed by the House (November 24, 2025)",
+   "url": "https://www.legislature.ohio.gov//download?key=26858",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-house-hb476-release",
+   "kind": "government",
+   "publisher": "Ohio House of Representatives (Republican caucus news)",
+   "title": "House passes bill to modernize nonprofit fundraising in Ohio, allow online raffle sales (November 19, 2025)",
+   "url": "https://ohiohouse.gov/news/republican/house-passes-bill-to-modernize-nonprofit-fundraising-in-ohio-allow-online-raffle-sales-139745",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-p3079",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Publication 3079, Tax-Exempt Organizations and Gaming (Rev. 10-2018)",
+   "url": "https://www.irs.gov/pub/irs-pdf/p3079.pdf",
+   "retrieved_on": "2026-12-17"
+  },
+  {
+   "id": "irs-iw2g",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Instructions for Forms W-2G and 5754 (Rev. 01/2026)",
+   "url": "https://www.irs.gov/instructions/iw2g",
+   "retrieved_on": "2026-12-18"
+  },
+  {
+   "id": "fr-2026-07519",
+   "kind": "government",
+   "publisher": "Office of the Federal Register (public inspection)",
+   "title": "Proposed regulations REG-113229-25: information reporting thresholds and gambling winnings after the One Big Beautiful Bill Act (FR Doc. 2026-07519, April 17, 2026)",
+   "url": "https://public-inspection.federalregister.gov/2026-07519.pdf",
+   "retrieved_on": "2026-12-15"
+  },
+  {
+   "id": "krs-238-545",
+   "kind": "statute",
+   "publisher": "Kentucky Legislative Research Commission",
+   "title": "Kentucky Revised Statutes 238.545, Restrictions on frequency, prizes and participants (effective July 15, 2026)",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58119",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "mi-bingo-rules",
+   "kind": "statute",
+   "publisher": "Michigan Lottery, Charitable Gaming Division",
+   "title": "Michigan bingo rules, Part 3 (R 432.21301 and following, revised October 27, 2021)",
+   "url": "https://www.michigan.gov/-/media/Project/Websites/cg/Act_Rules/Part-3-Bingo-Rules.pdf?rev=19eca441581c4312ae702f1d108edbb7",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "pa-bingo-law",
+   "kind": "statute",
+   "publisher": "Delaware County (Pennsylvania) Treasurer",
+   "title": "Pennsylvania Bingo Law (10 P.S. 301 and following), as posted by a county licensing office",
+   "url": "https://delcopa.gov/Treasurer/forms/Bingo_Law.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "in-igc-basics",
+   "kind": "regulator",
+   "publisher": "Indiana Gaming Commission, Charity Gaming Division",
+   "title": "Charity Gaming Basics 2026",
+   "url": "https://www.in.gov/igc/files/charitygaming/Charity_Gaming_Basics.pdf",
+   "retrieved_on": "2026-11-18"
+  },
+  {
+   "id": "findbingo-states",
+   "kind": "organization",
+   "publisher": "Find Bingo",
+   "title": "Find Bingo: Where these lists come from (who licenses bingo in each state, with sources)",
+   "url": "https://www.findbingo.org/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohiobingo-tools",
+   "kind": "organization",
+   "publisher": "Ohio Bingo",
+   "title": "Free Tools for Bingo Halls (profit calculator, policy drafter, schedule builder, bookkeeping, official forms)",
+   "url": "https://www.ohiobingo.org/tools.html",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://charitable.ohioago.gov/getattachment/24fea218-b846-4253-84b9-4694c531a8da/Bingo-Quarterly-Reports-Portal-Walkthrough",
+   "on": "2026-12-19",
+   "result": "File returned as binary data with no readable text"
+  },
+  {
+   "url": "https://charitable.ohioago.gov/Charitable-Bingo/Bingo-Financials",
+   "on": "2026-12-19",
+   "result": "Not read: shared web-fetch limit reached"
+  },
+  {
+   "url": "https://charitable.ohioago.gov/Charitable-Bingo/Electronic-Instant-Bingo",
+   "on": "2026-12-19",
+   "result": "Not read: shared web-fetch limit reached"
+  }
+ ],
+ "gaps": [
+  "Quarterly reports: Ohio Adm.Code 109:1-5-14 requires a quarterly report for electronic instant bingo but does not state the due date, and the Attorney General's quarterly-report walkthrough could not be read. Whether other bingo types now file quarterly in the portal was not confirmed.",
+  "House Bill 476 (online raffles): the legislature's page shows it concurred by the House and not yet sent to the governor as of December 19, 2026. Details come from the As Passed by the House analysis; Senate changes were not reviewed.",
+  "What House Bill 455 (136th General Assembly) changed in R.C. 2915.092 (effective October 9, 2026) was not determined.",
+  "Michigan's statutory dollar prize caps (in the Bingo Act, not the rules) were not read. Indiana's figures come from the Gaming Commission's 2026 guide, not the statute itself.",
+  "W-2G for 2026: the $2,000 statutory threshold is confirmed by the IRS instructions and the proposed rule; the final regulations (REG-113229-25) were not checked. IRS Publication 3079 is a 2018 revision, so its $1,200 bingo figure is out of date and its W-2G filing dates should be checked against the current General Instructions for Certain Information Returns.",
+  "Form 990 Schedule G gaming threshold and Form 990-T due dates were not taken from a current source and are left out.",
+  "Ohio Register comment page for the Attorney General's proposed bingo rules was not confirmed; the comment link given is for federal rules.",
+  "Some pages were served from the fetch tool's stored copy; retrieved_on records the date of that copy."
+ ]
+}

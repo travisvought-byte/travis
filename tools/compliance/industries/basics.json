@@ -1,0 +1,2805 @@
+{
+ "id": "basics",
+ "name": "Compliance basics for any business",
+ "short": "Compliance basics",
+ "icon": "check",
+ "audience": "Anyone who runs or works in a business, nonprofit or agency that has to follow rules: a one-person shop, a growing company, or an enterprise with many sites.",
+ "as_of": "2026-12-19",
+ "summary": "A compliance program is the plain system a business uses to know which rules apply, do what they say, catch problems early and fix them. Regulators publish their own yardsticks for a good program: the U.S. Sentencing Guidelines (§8B2.1), the Justice Department's Evaluation of Corporate Compliance Programs, and HHS OIG's General Compliance Program Guidance all describe the same core pieces. Small businesses usually get tripped up by not knowing which rules apply, by having no one clearly in charge, and by poor records, not by bad intent.",
+ "regulators": [
+  {
+   "name": "U.S. Sentencing Commission",
+   "level": "federal",
+   "role": "Writes the federal sentencing guidelines; §8B2.1 sets out what an effective compliance and ethics program looks like, and a good program can lower an organization's fine",
+   "url": "https://www.ussc.gov/guidelines/2025-guidelines-manual/annotated-2025-chapter-8",
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "name": "U.S. Department of Justice, Criminal Division",
+   "level": "federal",
+   "role": "Prosecutes corporate crime; its Evaluation of Corporate Compliance Programs lists the questions prosecutors ask about a company's program, and its Corporate Enforcement Policy rewards self-reporting",
+   "url": "https://www.justice.gov/criminal/criminal-fraud/policy-materials",
+   "source_ids": [
+    "doj-policy-materials",
+    "doj-eccp",
+    "doj-cep-2026"
+   ]
+  },
+  {
+   "name": "HHS Office of Inspector General",
+   "level": "federal",
+   "role": "Oversees fraud in federal health programs; its General Compliance Program Guidance lays out seven elements any organization can borrow",
+   "url": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+   "source_ids": [
+    "oig-gcpg-page",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "name": "FinCEN (U.S. Treasury)",
+   "level": "federal",
+   "role": "Writes the Bank Secrecy Act rules; its anti-money laundering program 'pillars' are a widely known example of a required written compliance program",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-proposes-rule-fundamentally-reform-financial-institution-programs",
+   "source_ids": [
+    "ecfr-1022-210",
+    "fincen-nprm-2026"
+   ]
+  },
+  {
+   "name": "SBA Office of the National Ombudsman",
+   "level": "federal",
+   "role": "Takes complaints from small businesses, nonprofits and small governments about unfair federal enforcement, audits and inspections, and reports agency responses to Congress",
+   "url": "https://www.sba.gov/about-sba/oversight-advocacy/office-national-ombudsman",
+   "source_ids": [
+    "sba-ombudsman"
+   ]
+  },
+  {
+   "name": "SBA Office of Advocacy",
+   "level": "federal",
+   "role": "Independent voice for small business inside the federal government; receives agencies' regulatory flexibility analyses and pushes for less costly alternatives",
+   "url": "https://advocacy.sba.gov/wp-content/uploads/2025/11/FINAL-Mulligan-Testimony_11192025.pdf",
+   "source_ids": [
+    "lii-5usc603",
+    "advocacy-testimony-2025"
+   ]
+  },
+  {
+   "name": "Ohio Common Sense Initiative (CSI)",
+   "level": "state",
+   "role": "Reviews Ohio agencies' draft rules for their effect on business and takes complaints about state rules that get in the way",
+   "url": "https://dam.assets.ohio.gov/image/upload/governor.ohio.gov/csi/Common_Sense_Initiative_2025_Annual_Report.pdf",
+   "source_ids": [
+    "csi-2025-report",
+    "orc-107-53"
+   ]
+  },
+  {
+   "name": "Ohio Joint Committee on Agency Rule Review (JCARR)",
+   "level": "state",
+   "role": "Legislative committee that reviews every proposed Ohio agency rule and can recommend that the General Assembly invalidate one",
+   "url": "https://www.jcarr.state.oh.us/",
+   "source_ids": [
+    "jcarr-home",
+    "orc-106-021"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "List every license, registration and permit you hold or need",
+   "detail": "Start with your state's business registration and tax accounts, then your industry license, then city and county permits. In Ohio, the Secretary of State's Starting a Business roadmap walks through registration, taxes, workers' comp, new-hire reporting and licenses.",
+   "citation": "Ohio Secretary of State, Ohio Business Roadmap",
+   "source_ids": [
+    "ohio-sos-start"
+   ]
+  },
+  {
+   "step": "Name one person who is in charge of compliance",
+   "detail": "In a one-person business that is you. In a larger one, give a named person the job, the time and the authority, and a direct line to the owner or board.",
+   "citation": "USSG §8B2.1(b)(2)",
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "step": "Do a simple risk assessment",
+   "detail": "Write down what could go wrong under each rule that applies, how likely it is, how bad it would be, and what you already do about it. Repeat at least once a year.",
+   "citation": "USSG §8B2.1(c); HHS OIG GCPG Element 6",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "step": "Write short policies for your biggest risks",
+   "detail": "One page each is fine for a small business. Each policy names its owner, the steps staff follow and the record that proves it was done.",
+   "citation": "USSG §8B2.1(b)(1); HHS OIG GCPG Element 1",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "step": "Train everyone and keep a sign-in log",
+   "detail": "A staff meeting with a sign-in sheet counts for a small business. Training should match each person's job.",
+   "citation": "USSG §8B2.1(b)(4) and Application Note 2(C)",
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "step": "Set up a way to report problems without fear",
+   "detail": "Give staff at least one way to raise a concern that does not go through their boss, and say in writing that no one will be punished for reporting in good faith.",
+   "citation": "USSG §8B2.1(b)(5)(C)",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "step": "Make a record retention schedule",
+   "detail": "List each kind of record, where it is kept and how long. Some periods are set by law, such as 5 years for OSHA injury logs and at least 4 years for employment tax records.",
+   "citation": "29 CFR 1904.33; IRS employment tax recordkeeping",
+   "source_ids": [
+    "lii-29cfr1904-33",
+    "irs-emp-records"
+   ]
+  },
+  {
+   "step": "Check your program works, then fix what you find",
+   "detail": "Spot-check a few records each quarter, have someone who did not do the work review it once a year, and change your policies after any problem.",
+   "citation": "USSG §8B2.1(b)(5)(A)-(B) and (b)(7)",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-eccp"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "basics-what",
+   "title": "What compliance means, in plain words",
+   "plain": "Compliance means knowing the rules that apply to your work, doing what they say, and being able to show you did. Regulators who judge programs all ask the same three things the Justice Department puts in writing: is the program well designed, is it given real resources and authority, and does it work in practice. The U.S. Sentencing Guidelines list seven minimum pieces: written standards, someone in charge, care about who gets authority, training, monitoring plus a safe way to report, consistent discipline and incentives, and fixing problems when they turn up. A yearly risk assessment ties them together. HHS OIG's seven elements and the Bank Secrecy Act's program pillars are versions of the same list. The size of the program should match the size and risk of the business: the guidelines say a small organization can meet the same standard with less formality and fewer resources.",
+   "how": [
+    "Read the seven elements once, then use them as the outline of your own program.",
+    "Write down who is in charge of compliance and give that person access to the owner or board.",
+    "Match effort to risk: spend most of your time on the rules that could hurt people or the business the most.",
+    "Keep proof: a policy nobody can show was followed is treated as no policy at all.",
+    "Review the whole program once a year and after any serious problem."
+   ],
+   "qa": [
+    {
+     "q": "Is there one federal law that says every business must have a compliance program?",
+     "a": "no",
+     "detail": "No single law requires one for every business. Some industries are required to have a written program (for example money services businesses under the Bank Secrecy Act). For everyone else, the Sentencing Guidelines and DOJ guidance explain how a program is judged if something goes wrong.",
+     "citation": "31 CFR 1022.210; USSG §8B2.1",
+     "source_ids": [
+      "ecfr-1022-210",
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Can a good compliance program lower a federal fine if something still goes wrong?",
+     "a": "yes",
+     "detail": "Under the Sentencing Guidelines an organization's culpability score drops by 3 points if it had an effective program, unless it unreasonably delayed reporting or certain senior people were involved.",
+     "citation": "USSG §8C2.5(f)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Does a small business need the same program as a large company?",
+     "a": "no",
+     "detail": "The guidelines expect the same commitment but allow less formality: the owner can run compliance directly, training can happen at staff meetings, and existing staff can do the work. For this purpose a small organization has fewer than 200 employees.",
+     "citation": "USSG §8B2.1, Application Note 2(C)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Does a program fail just because a violation happened?",
+     "a": "no",
+     "detail": "The guidelines say failing to prevent or detect one offense does not by itself mean the program was not effective. What matters is whether it was reasonably designed, carried out and enforced.",
+     "citation": "USSG §8B2.1(a)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Did the Justice Department's compliance program guidance change in 2025 or 2026?",
+     "a": "no",
+     "detail": "The Evaluation of Corporate Compliance Programs is still the September 2024 version. What changed is the self-reporting policy: a new Department-wide Corporate Enforcement and Voluntary Self-Disclosure Policy was issued March 6, 2026.",
+     "citation": "DOJ ECCP (Sept. 2024); DOJ CEP (Mar. 2026)",
+     "source_ids": [
+      "doj-policy-materials",
+      "doj-eccp",
+      "doj-priorities-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "doj-eccp",
+    "ussg-ch8-2025",
+    "ussg-2026-amend",
+    "oig-gcpg-pdf",
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "id": "basics-which-rules",
+   "title": "Finding which rules apply to you",
+   "plain": "Most businesses answer to several regulators at once: the state for registration and taxes, an industry licensing agency, federal agencies for employees and safety, and the city or county for zoning and local permits. Start from what you do, where you do it, and whether you have employees. Ohio is a good worked example. The Secretary of State's roadmap lists the core steps: register the business, get a federal EIN, register with the Department of Taxation, report new hires, carry workers' compensation once you have an employee, register for unemployment tax if required, get licenses and permits, and file a yearly unclaimed funds report. Then check local rules with your county and city.",
+   "how": [
+    "Write one sentence describing what your business does, where, and who works there.",
+    "Make a list of every agency that touches that work: state registration and tax, your industry's licensing board, federal labor and safety, local zoning and health.",
+    "For Ohio, work through the Secretary of State's Starting a Business roadmap and its link to the Ohio Business Gateway licensing page.",
+    "Look up the exact rule for each item and save the link and the date you read it.",
+    "Put every renewal and filing date on one calendar with a named owner.",
+    "Recheck the list once a year and whenever you add a product, a location or your first employee."
+   ],
+   "qa": [
+    {
+     "q": "In Ohio, do I need workers' compensation coverage once I hire my first employee?",
+     "a": "yes",
+     "detail": "The Secretary of State's roadmap says to get workers' compensation coverage if you have one or more employees.",
+     "citation": "Ohio Secretary of State, Starting a Business",
+     "source_ids": [
+      "ohio-sos-start"
+     ]
+    },
+    {
+     "q": "Do Ohio businesses have to report new hires?",
+     "a": "yes",
+     "detail": "New and rehired employees are reported to the Ohio New Hire Reporting Center.",
+     "citation": "Ohio Secretary of State, Starting a Business",
+     "source_ids": [
+      "ohio-sos-start"
+     ]
+    },
+    {
+     "q": "Does an Ohio business file an unclaimed funds report even when it has nothing to report?",
+     "a": "yes",
+     "detail": "The roadmap says to file the annual unclaimed funds report with the Ohio Department of Commerce even if you have no funds to report.",
+     "citation": "Ohio Secretary of State, Starting a Business",
+     "source_ids": [
+      "ohio-sos-start"
+     ]
+    },
+    {
+     "q": "Do most U.S. companies still file beneficial ownership reports with FinCEN?",
+     "a": "no",
+     "detail": "The Ohio Secretary of State's roadmap notes that U.S. companies and U.S. persons no longer report; only foreign reporting companies do.",
+     "citation": "Ohio Secretary of State, Starting a Business",
+     "source_ids": [
+      "ohio-sos-start"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ohio-sos-start"
+   ]
+  },
+  {
+   "id": "basics-risk",
+   "title": "Risk assessment: where could things go wrong?",
+   "plain": "A risk assessment is a list of what could go wrong under each rule, how likely it is, how bad it would be, and what you do to stop it. The Sentencing Guidelines require organizations to assess risk periodically and adjust the program to match. HHS OIG says to do a compliance risk assessment at least once a year and keep watching for new risks in between. The Justice Department asks whether a company's program is built around its real risks and updated as they change, and it expects less formality from smaller companies.",
+   "how": [
+    "List each rule or duty that applies (from the previous lesson).",
+    "For each one, write what failure would look like in your business.",
+    "Rate likelihood and impact (1 to 3 is enough), then multiply for a score.",
+    "Write the control you already have, and who owns it.",
+    "Pick the top three to five risks and fix the weakest controls first.",
+    "Redo it once a year, and after a new product, location, law change or incident."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to redo the risk assessment every year?",
+     "a": "depends",
+     "detail": "The Sentencing Guidelines say 'periodically'; HHS OIG recommends at least annually for health care entities. Once a year is a common, defensible rhythm for any business.",
+     "citation": "USSG §8B2.1(c); HHS OIG GCPG Element 6",
+     "source_ids": [
+      "ussg-ch8-2025",
+      "oig-gcpg-pdf"
+     ]
+    },
+    {
+     "q": "Can a one-person business do its own risk assessment?",
+     "a": "yes",
+     "detail": "The guidelines let small organizations use existing people and less formal methods. A one-page table you update yearly is enough to start.",
+     "citation": "USSG §8B2.1, Application Note 2(C)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Does a money services business have to scale its program to its risks?",
+     "a": "yes",
+     "detail": "The rule says the program must be commensurate with the risks posed by the business's location, size, and the nature and volume of its services.",
+     "citation": "31 CFR 1022.210(b)",
+     "source_ids": [
+      "ecfr-1022-210"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp",
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "id": "basics-policies-training",
+   "title": "Written policies, who owns them, and training",
+   "plain": "Written policies turn rules into steps staff can follow. Each one should have an owner who keeps it current, an approval date and a review date. The Sentencing Guidelines require standards and procedures to prevent and detect wrongdoing, and require that they be communicated through training suited to each person's role. HHS OIG adds that training should let people ask questions, completing required training should count in performance reviews, and reminders should continue through the year. The Justice Department asks whether policies are easy to find and whether training is tailored to the people with the highest risk.",
+   "how": [
+    "Keep one list of all policies with the owner, approval date and next review date.",
+    "Write each policy in plain words with numbered steps and the record it creates.",
+    "Store them where every staff member can find them on their first day.",
+    "Train new staff before they do risky work, and everyone at least once a year.",
+    "Log every training: date, topic, who attended, who taught it.",
+    "Make training part of performance reviews."
+   ],
+   "qa": [
+    {
+     "q": "Does training have to be a formal course?",
+     "a": "no",
+     "detail": "The guidelines say small organizations can train through informal staff meetings. What counts is that it happened, fit the job, and is recorded.",
+     "citation": "USSG §8B2.1(b)(4) and Application Note 2(C)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Should contractors and agents be trained too?",
+     "a": "depends",
+     "detail": "The guidelines say to communicate standards to employees and, as appropriate, to agents. Train contractors who do work your rules cover.",
+     "citation": "USSG §8B2.1(b)(4)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Should finishing required training count in performance reviews?",
+     "a": "yes",
+     "detail": "HHS OIG recommends making completion of mandatory training part of annual performance evaluations and contractor evaluations.",
+     "citation": "HHS OIG GCPG Element 3",
+     "source_ids": [
+      "oig-gcpg-pdf"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "basics-monitoring",
+   "title": "Monitoring, testing and audits",
+   "plain": "Monitoring is the everyday checking done by the people who run the work. Testing or auditing is a separate look by someone who did not do the work. The Sentencing Guidelines require monitoring and auditing to detect wrongdoing and a periodic check of whether the program works. Bank Secrecy Act rules for money services businesses spell out a common standard: an independent review whose scope and frequency match the risk, done by anyone except the compliance person. In April 2026 FinCEN proposed rewriting those program rules to focus on effectiveness and higher-risk activity; as of December 2026 it was still a proposal.",
+   "how": [
+    "Pick a few key checks for each top risk (for example: every license renewed on time, every new hire's paperwork complete).",
+    "Do quick monthly or quarterly spot checks and write down what you looked at and what you found.",
+    "Once a year, have someone independent test the program: an outside reviewer, or an employee who does not run compliance.",
+    "Track every finding to a fix, an owner and a due date.",
+    "Report results to the owner or board."
+   ],
+   "qa": [
+    {
+     "q": "Can the compliance person audit their own program?",
+     "a": "no",
+     "detail": "For money services businesses the rule says an employee or officer may do the independent review, but not the designated compliance person. That is a good rule of thumb for any business.",
+     "citation": "31 CFR 1022.210(d)(4)",
+     "source_ids": [
+      "ecfr-1022-210"
+     ]
+    },
+    {
+     "q": "Do I need to hire an outside auditor?",
+     "a": "depends",
+     "detail": "Not always. The guidelines let small organizations use existing staff. Use an outside reviewer when your industry rule calls for one, when the stakes are high, or when no one inside is independent.",
+     "citation": "USSG §8B2.1, Application Note 2(C)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Has FinCEN finished rewriting the AML program rules?",
+     "a": "no",
+     "detail": "FinCEN proposed new program rules on April 7, 2026 (comments closed June 9, 2026) and withdrew its 2024 proposal. The existing program rules still apply until a final rule takes effect.",
+     "citation": "FinCEN news release, April 7, 2026",
+     "source_ids": [
+      "fincen-nprm-2026",
+      "ecfr-1022-210"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "ecfr-1022-210",
+    "fincen-nprm-2026",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "basics-speak-up",
+   "title": "Reporting problems, non-retaliation and fixing what went wrong",
+   "plain": "People inside a business usually see problems first. The Sentencing Guidelines require a publicized way to report concerns or ask for guidance without fear of retaliation, and they allow anonymous or confidential reports. HHS OIG recommends several reporting paths, at least one anonymous, a log of every report, and written confidentiality and non-retaliation policies. When a problem is found, the guidelines require a real response and changes to prevent a repeat. For serious federal crimes, the Justice Department's March 2026 policy offers a declination to companies that voluntarily self-disclose, fully cooperate, remediate and have no aggravating factors; if a whistleblower reported both inside and to DOJ, the company can still qualify by self-reporting within 120 days of the internal report.",
+   "how": [
+    "Give at least two ways to report: the compliance lead and someone else (the owner, a board member, or an outside line).",
+    "Allow anonymous reports and log every report with a number and date.",
+    "Put the no-retaliation promise in writing and enforce it.",
+    "Look into every report promptly, write down what you found and what you did.",
+    "Fix the root cause, not just the one case, and update policies and training.",
+    "Talk to a lawyer quickly when a report may involve a crime or a duty to notify a regulator."
+   ],
+   "qa": [
+    {
+     "q": "Must I let employees report anonymously?",
+     "a": "depends",
+     "detail": "The guidelines say the reporting system 'may include' anonymity or confidentiality; HHS OIG recommends at least one anonymous path. Offering one is the safer choice.",
+     "citation": "USSG §8B2.1(b)(5)(C); HHS OIG GCPG Element 4",
+     "source_ids": [
+      "ussg-ch8-2025",
+      "oig-gcpg-pdf"
+     ]
+    },
+    {
+     "q": "Can waiting too long to report a crime cost a company sentencing credit?",
+     "a": "yes",
+     "detail": "The 3-point reduction for an effective program does not apply if the organization unreasonably delayed reporting the offense to authorities after learning of it.",
+     "citation": "USSG §8C2.5(f)(2)",
+     "source_ids": [
+      "ussg-ch8-2025"
+     ]
+    },
+    {
+     "q": "Does DOJ's self-disclosure policy give a deadline after an internal whistleblower report?",
+     "a": "yes",
+     "detail": "A company can still qualify if it self-reports within 120 days of the whistleblower's internal report, when the whistleblower also went to DOJ.",
+     "citation": "DOJ Corporate Enforcement and Voluntary Self-Disclosure Policy (Mar. 2026)",
+     "source_ids": [
+      "doj-cep-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-cep-2026"
+   ]
+  },
+  {
+   "id": "basics-records",
+   "title": "Recordkeeping: prove what you did",
+   "plain": "Records are how you show a regulator, a court or a buyer of your business that you followed the rules. Some retention periods are set by law. OSHA injury and illness logs must be kept 5 years after the end of the year they cover. The IRS says employment tax records must be kept at least 4 years after you file the fourth-quarter return for the year, and some credit records 6 years. Form I-9 has its own retention rule that keeps running after an employee leaves; USCIS explains how to work out the date. A written retention schedule lists each record, where it lives, who owns it, how long to keep it, and how to destroy it safely.",
+   "how": [
+    "List every kind of record you create: licenses, filings, payroll, training logs, complaints, incidents, inspections.",
+    "For each, find the legal retention period and write the source next to it; if none, pick a period and say why.",
+    "Name where each record is stored and who can change it.",
+    "Back up electronic records and test that you can restore them.",
+    "Stop destroying anything when a lawsuit, audit or investigation is expected (a legal hold).",
+    "Destroy expired records on a schedule and log what you destroyed."
+   ],
+   "qa": [
+    {
+     "q": "How long must I keep OSHA 300 logs?",
+     "a": "depends",
+     "detail": "Five years after the end of the calendar year the log covers, for employers required to keep them. You must keep updating the 300 Log during that time.",
+     "citation": "29 CFR 1904.33",
+     "source_ids": [
+      "lii-29cfr1904-33"
+     ]
+    },
+    {
+     "q": "Is 3 years enough for employment tax records?",
+     "a": "no",
+     "detail": "The IRS says at least 4 years after filing the fourth-quarter return, and at least 6 years for certain sick and family leave and Employee Retention Credit records.",
+     "citation": "IRS, Employment tax recordkeeping",
+     "source_ids": [
+      "irs-emp-records"
+     ]
+    },
+    {
+     "q": "Can I throw away a former employee's I-9 the day they leave?",
+     "a": "no",
+     "detail": "USCIS says retention continues after an employee leaves, until a date you calculate on the form.",
+     "citation": "USCIS I-9 Central, Retention and Storage",
+     "source_ids": [
+      "uscis-i9-retention"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-29cfr1904-33",
+    "irs-emp-records",
+    "uscis-i9-retention"
+   ]
+  },
+  {
+   "id": "basics-regulators",
+   "title": "Inspections, regulators and when to get a lawyer",
+   "plain": "Inspectors, auditors and examiners are part of running a regulated business. A calm, written process helps: know who greets them, who speaks for the business, what gets copied, and how every request is tracked. If a federal inspection or audit feels unfair or excessive, small businesses, nonprofits and small governments can comment to the SBA National Ombudsman, who passes concerns to the agency and reports to Congress; filing does not change your rights or duties with the agency. In Ohio, state agencies must waive fines for a small business's first-time paperwork violation, with exceptions for serious harm, taxes, health and safety and some others, as long as the business fixes it in a reasonable time. Get a lawyer early when there is a subpoena, a search warrant, a possible crime, a whistleblower claim, a large penalty, or a question about whether you must self-report.",
+   "how": [
+    "Name one person (and a backup) to meet inspectors and track their requests.",
+    "Ask for identification and the scope of the visit, and write both down.",
+    "Give accurate, complete answers; do not guess, and do not hide or destroy anything.",
+    "Copy everything you hand over and log it.",
+    "Correct problems quickly and send proof in writing.",
+    "Use the SBA Ombudsman or your state's small business channels if enforcement is unfair, and call a lawyer when legal exposure is real."
+   ],
+   "qa": [
+    {
+     "q": "Can an Ohio agency fine a small business for a first-time paperwork mistake?",
+     "a": "depends",
+     "detail": "Usually no: the agency must waive the fine and require a fix in a reasonable time. Exceptions include serious harm to the public, tax laws, direct danger to health or safety, willful felony conduct, and federal programs that require a fine. It does not apply if the business had any earlier paperwork violation.",
+     "citation": "Ohio Rev. Code 119.14",
+     "source_ids": [
+      "orc-119-14"
+     ]
+    },
+    {
+     "q": "Can I complain about a federal inspector or audit without giving up my rights?",
+     "a": "yes",
+     "detail": "The SBA National Ombudsman takes comments on excessive or uneven enforcement, audits and inspections. SBA says filing does not limit your rights or obligations with the agency.",
+     "citation": "SBA Office of the National Ombudsman",
+     "source_ids": [
+      "sba-ombudsman"
+     ]
+    },
+    {
+     "q": "Should I call a lawyer before self-reporting a possible federal crime?",
+     "a": "yes",
+     "detail": "Self-reporting decisions affect sentencing credit and declinations, which depend on timing, cooperation and remediation. That is lawyer territory.",
+     "citation": "USSG §8C2.5(f); DOJ CEP (Mar. 2026)",
+     "source_ids": [
+      "ussg-ch8-2025",
+      "doj-cep-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "sba-ombudsman",
+    "orc-119-14",
+    "ussg-ch8-2025",
+    "doj-cep-2026"
+   ]
+  },
+  {
+   "id": "basics-push-back",
+   "title": "How to push back on a rule that doesn't work",
+   "plain": "Rules are written by people and can be changed. Federal agencies must publish proposed rules in the Federal Register and let the public send written comments, and the agency has to consider them. Each proposed rule now carries a short plain-language summary posted on regulations.gov. Anyone can also petition an agency to issue, change or repeal a rule at any time. Under the Regulatory Flexibility Act, an agency proposing a rule must analyze its effect on small entities and describe cheaper alternatives such as longer timetables, simpler requirements, performance standards or exemptions, and it must review existing rules within ten years, taking public complaints into account. In Ohio, the Common Sense Initiative reviews draft rules for business impact and takes comments, and the legislature's JCARR can recommend invalidating a rule that exceeds the agency's authority, is not justified by its business impact, or is stricter than the federal rule it carries out. Your own state legislators can change the underlying law.",
+   "how": [
+    "Find the proposed rule on federalregister.gov or regulations.gov, copy its docket number, open the docket on regulations.gov, and note the comment deadline in the rule's preamble.",
+    "Write a short comment: who you are, what part of the rule you mean, what it makes you do, what it costs in time and money, and a specific change that would still meet the rule's goal. Answer the questions the agency asks in the proposal.",
+    "Use numbers and real examples from your own business; agencies weigh reasons and evidence more than simple support or opposition, and a stack of identical form letters counts about the same as one.",
+    "Send a copy to the SBA Office of Advocacy for federal rules, and to Ohio's CSI for Ohio rules.",
+    "For a rule already in force, file a petition with the agency asking to change or repeal it.",
+    "Ask your state legislators (find them with the Ohio Legislature's 'Who Represents Me' lookup) to change the law or raise the issue with JCARR."
+   ],
+   "qa": [
+    {
+     "q": "Can an ordinary person comment on a proposed federal rule?",
+     "a": "yes",
+     "detail": "After notice, the agency must give interested persons a chance to submit written data, views or arguments, and must consider them.",
+     "citation": "5 U.S.C. 553(c)",
+     "source_ids": [
+      "lii-5usc553"
+     ]
+    },
+    {
+     "q": "Can I ask an agency to change a rule even when no comment period is open?",
+     "a": "yes",
+     "detail": "Every agency must give interested persons the right to petition for issuing, amending or repealing a rule.",
+     "citation": "5 U.S.C. 553(e)",
+     "source_ids": [
+      "lii-5usc553"
+     ]
+    },
+    {
+     "q": "Must federal agencies consider cheaper options for small businesses?",
+     "a": "yes",
+     "detail": "When a proposed rule needs a notice, the agency's initial regulatory flexibility analysis must describe alternatives that reduce the burden on small entities, such as different timetables, simplified requirements, performance standards or exemptions.",
+     "citation": "5 U.S.C. 603(c)",
+     "source_ids": [
+      "lii-5usc603"
+     ]
+    },
+    {
+     "q": "Can Ohio's legislature block a state agency rule that is stricter than federal law requires?",
+     "a": "yes",
+     "detail": "JCARR can recommend that the General Assembly invalidate a proposed rule that carries out a federal law more strictly or burdensomely than the federal requirement, among other grounds.",
+     "citation": "Ohio Rev. Code 106.021(H)",
+     "source_ids": [
+      "orc-106-021"
+     ]
+    },
+    {
+     "q": "Do federal agencies have to look back at old rules?",
+     "a": "yes",
+     "detail": "Agencies must review rules with a significant small-business impact within ten years, considering continued need, public complaints, complexity, overlap and changed conditions.",
+     "citation": "5 U.S.C. 610",
+     "source_ids": [
+      "lii-5usc610"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-5usc553",
+    "regs-comment-guide",
+    "lii-5usc603",
+    "lii-5usc610",
+    "orc-107-53",
+    "orc-106-021",
+    "csi-2025-report",
+    "jcarr-home",
+    "ohio-legislature",
+    "advocacy-testimony-2025"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "compliance-charter",
+   "required": "expected",
+   "who": "Any organization that wants its program to count with prosecutors and sentencing courts",
+   "citation": "USSG §8B2.1(b)(2)",
+   "must_include": [
+    "Who has overall responsibility (high-level person or owner)",
+    "Who runs it day to day, with resources and authority",
+    "A direct line from the compliance lead to the owner or board",
+    "How often the compliance lead reports"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-eccp"
+   ]
+  },
+  {
+   "template": "risk-assessment",
+   "required": "expected",
+   "who": "Every organization; HHS OIG recommends at least yearly for health care entities",
+   "citation": "USSG §8B2.1(c); HHS OIG GCPG Element 6",
+   "must_include": [
+    "Each compliance risk",
+    "Likelihood and impact",
+    "Current controls and owners",
+    "Changes made to the program because of the results"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "template": "policy-management",
+   "required": "expected",
+   "who": "Every organization with written policies",
+   "citation": "USSG §8B2.1(b)(1); HHS OIG GCPG Element 1",
+   "must_include": [
+    "Standards and procedures to prevent and detect misconduct",
+    "Owner, approval and review dates for each policy",
+    "How staff find the current version"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  },
+  {
+   "template": "training-plan",
+   "required": "expected",
+   "who": "Every organization with staff, agents or contractors",
+   "citation": "USSG §8B2.1(b)(4)",
+   "must_include": [
+    "Who must be trained and on what",
+    "How often",
+    "How training is recorded"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "template": "speak-up",
+   "required": "expected",
+   "who": "Every organization with staff",
+   "citation": "USSG §8B2.1(b)(5)(C); HHS OIG GCPG Element 4",
+   "must_include": [
+    "A publicized way to report or ask for guidance",
+    "Option for anonymous or confidential reports",
+    "A promise of no retaliation",
+    "A log of all reports"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "template": "monitoring-testing",
+   "required": "expected",
+   "who": "Every organization; required independent review for money services businesses",
+   "citation": "USSG §8B2.1(b)(5)(A)-(B); 31 CFR 1022.210(d)(4)",
+   "must_include": [
+    "Ongoing monitoring of key controls",
+    "Periodic independent testing sized to risk",
+    "Testing not done by the compliance person (MSB rule)",
+    "Tracking findings to a fix"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "template": "incident-response",
+   "required": "expected",
+   "who": "Every organization",
+   "citation": "USSG §8B2.1(b)(7)",
+   "must_include": [
+    "Respond appropriately to detected misconduct",
+    "Prevent similar conduct",
+    "Change the program as needed"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "template": "record-retention",
+   "required": "required",
+   "who": "Employers and anyone a recordkeeping rule covers (OSHA, IRS, USCIS and industry rules)",
+   "citation": "29 CFR 1904.33; IRS employment tax recordkeeping",
+   "must_include": [
+    "Each record type and its legal retention period",
+    "Where it is stored and who owns it",
+    "How records are destroyed and how a legal hold stops destruction"
+   ],
+   "source_ids": [
+    "lii-29cfr1904-33",
+    "irs-emp-records",
+    "uscis-i9-retention"
+   ]
+  },
+  {
+   "template": "vendor-oversight",
+   "required": "expected",
+   "who": "Organizations that use agents, contractors or other third parties to do regulated work",
+   "citation": "DOJ ECCP, Third Party Management",
+   "must_include": [
+    "Risk-based due diligence before hiring",
+    "Contract terms on compliance",
+    "Ongoing monitoring of higher-risk third parties"
+   ],
+   "source_ids": [
+    "doj-eccp"
+   ]
+  },
+  {
+   "template": "conflict-of-interest",
+   "required": "good-practice",
+   "who": "Every organization; often required by industry or nonprofit rules",
+   "citation": "USSG §8B2.1(b)(3)",
+   "must_include": [
+    "Disclosure of outside interests",
+    "Review and decision by someone without the conflict",
+    "Screening of people placed in authority"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "template": "complaint-handling",
+   "required": "good-practice",
+   "who": "Any business that serves customers or the public",
+   "citation": "USSG §8B2.1(b)(5)",
+   "must_include": [
+    "How complaints are received and logged",
+    "Who reviews them and how fast",
+    "How patterns feed back into risk assessment"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "template": "regulator-inspection",
+   "required": "good-practice",
+   "who": "Any licensed or inspected business",
+   "citation": "SBA Office of the National Ombudsman; Ohio Rev. Code 119.14",
+   "must_include": [
+    "Who meets inspectors",
+    "How requests and documents are logged",
+    "How findings are corrected and answered"
+   ],
+   "source_ids": [
+    "sba-ombudsman",
+    "orc-119-14"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Repeat the compliance risk assessment",
+   "when": "At least once a year (HHS OIG's recommendation; the Sentencing Guidelines say periodically)",
+   "citation": "HHS OIG GCPG Element 6; USSG §8B2.1(c)",
+   "source_ids": [
+    "oig-gcpg-pdf",
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "what": "Board and compliance committee meetings (larger organizations)",
+   "when": "At least quarterly, per HHS OIG's guidance for health care entities",
+   "citation": "HHS OIG GCPG Element 2",
+   "source_ids": [
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "what": "Keep OSHA 300 Log, 300A summary and 301 reports",
+   "when": "5 years after the end of the calendar year they cover",
+   "citation": "29 CFR 1904.33",
+   "source_ids": [
+    "lii-29cfr1904-33"
+   ]
+  },
+  {
+   "what": "Keep employment tax records",
+   "when": "At least 4 years after filing the fourth-quarter return for the year (6 years for certain credit records)",
+   "citation": "IRS, Employment tax recordkeeping",
+   "source_ids": [
+    "irs-emp-records"
+   ]
+  },
+  {
+   "what": "Self-report to DOJ after an internal whistleblower report (to stay eligible under the Corporate Enforcement Policy)",
+   "when": "Within 120 days of the internal report, when the whistleblower also reported to DOJ",
+   "citation": "DOJ CEP (Mar. 2026)",
+   "source_ids": [
+    "doj-cep-2026"
+   ]
+  },
+  {
+   "what": "Comment on a proposed federal rule",
+   "when": "By the deadline printed in the rule's Federal Register notice and regulations.gov docket",
+   "citation": "5 U.S.C. 553(b)-(c)",
+   "source_ids": [
+    "lii-5usc553"
+   ]
+  },
+  {
+   "what": "Ohio annual unclaimed funds report",
+   "when": "Once a year, even if there is nothing to report",
+   "citation": "Ohio Secretary of State, Starting a Business",
+   "source_ids": [
+    "ohio-sos-start"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "A program that exists only on paper",
+   "detail": "Prosecutors ask whether a program works in practice, not just whether documents exist. Keep records showing policies were followed, training happened and checks were done.",
+   "source_ids": [
+    "doj-eccp"
+   ]
+  },
+  {
+   "title": "A compliance lead with no time, money or authority",
+   "detail": "The guidelines require the day-to-day compliance person to have adequate resources, authority and direct access to the owner or board. Naming someone without giving them the job does not count.",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-eccp"
+   ]
+  },
+  {
+   "title": "Grading your own homework",
+   "detail": "Testing done by the person who runs the program misses blind spots. Money services rules bar the compliance person from doing the independent review; use someone else.",
+   "source_ids": [
+    "ecfr-1022-210"
+   ]
+  },
+  {
+   "title": "Rewarding the wrong thing",
+   "detail": "HHS OIG warns that sales goals and other incentive plans can push people toward risky behavior. Check bonuses and quotas against your top risks, and discipline consistently at every level.",
+   "source_ids": [
+    "oig-gcpg-pdf",
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "title": "Fixing the one case and stopping there",
+   "detail": "The guidelines require changes to prevent similar conduct after a problem is found. Update the policy, the training and the risk assessment, not just the single file.",
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "title": "Sitting on a serious problem",
+   "detail": "Unreasonable delay in reporting an offense removes sentencing credit for an effective program, and DOJ's self-disclosure credit depends on reporting promptly.",
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-cep-2026"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Compliance costs more per worker for small firms",
+   "who": "Businesses with fewer than 20 to 50 employees",
+   "problem": "Much of compliance is a fixed cost: the same forms, filings and policies whether you have 5 workers or 500. Research published by the SBA Office of Advocacy (2008 data) put federal regulatory cost at $10,585 per employee for firms with fewer than 20 employees, 36 percent more than for large firms. A 2023 study for the National Association of Manufacturers, a trade group, estimated $14,700 per employee for firms with fewer than 50 employees versus $12,200 for firms with 100 or more, and about $3.079 trillion in total.",
+   "reform_ideas": [
+    {
+     "idea": "Ask agencies to use the small-business alternatives the law already lists: longer timetables, simpler or combined requirements, performance standards instead of design standards, and partial exemptions",
+     "example": "Required to be considered in every initial regulatory flexibility analysis under 5 U.S.C. 603(c); Ohio's CSI business impact analysis lists the same kinds of alternatives under Ohio Rev. Code 107.53",
+     "source_ids": [
+      "lii-5usc603",
+      "orc-107-53"
+     ]
+    },
+    {
+     "idea": "Strengthen the Regulatory Flexibility Act so agencies cannot certify a major rule as having no significant small-business impact without the Chief Counsel for Advocacy's agreement",
+     "example": "Option described by the SBA Chief Counsel for Advocacy in Senate testimony, November 19, 2025",
+     "source_ids": [
+      "advocacy-testimony-2025"
+     ]
+    }
+   ],
+   "source_ids": [
+    "advocacy-2010-cost",
+    "nam-crain-2023"
+   ]
+  },
+  {
+   "title": "Repeat paperwork and filings",
+   "who": "Every employer, especially owners who do their own books",
+   "problem": "Small businesses spend owner time on recurring forms and on fines for honest paperwork slips. The SBA Office of Advocacy has pointed to the quarterly payroll filing (Form 941) as one example, estimating that ending it would be worth over $300 billion in net present value.",
+   "reform_ideas": [
+    {
+     "idea": "Waive fines for a small business's first-time paperwork violation if it is fixed promptly",
+     "example": "Already law in Ohio under Ohio Rev. Code 119.14; other states and federal agencies could be asked to adopt the same approach",
+     "source_ids": [
+      "orc-119-14"
+     ]
+    },
+    {
+     "idea": "Replace quarterly payroll filing with a less frequent filing",
+     "example": "Raised by the SBA Chief Counsel for Advocacy in Senate testimony, November 19, 2025",
+     "source_ids": [
+      "advocacy-testimony-2025"
+     ]
+    }
+   ],
+   "source_ids": [
+    "advocacy-testimony-2025",
+    "orc-119-14"
+   ]
+  },
+  {
+   "title": "Overlapping audits and rules from different agencies",
+   "who": "Businesses answering to several state and federal agencies at once",
+   "problem": "Two agencies can ask for the same proof in different formats, or rules can overlap or conflict. Ohio's 2025 CSI annual report describes a Small Business Advisory Council member raising duplicate Ohio Department of Job and Family Services audits.",
+   "reform_ideas": [
+    {
+     "idea": "Have agencies accept recent audits done by other agencies on the same topic",
+     "example": "After the complaint, Ohio JFS agreed to accept other agencies' audits in the same area from the past five years (CSI 2025 Annual Report)",
+     "source_ids": [
+      "csi-2025-report"
+     ]
+    },
+    {
+     "idea": "Use required periodic reviews to remove overlap and outdated rules, including rules first certified as having no small-business impact",
+     "example": "5 U.S.C. 610 requires ten-year reviews that consider overlap and public complaints; the SBA Chief Counsel for Advocacy asked Congress in 2025 to clarify that certified rules are covered",
+     "source_ids": [
+      "lii-5usc610",
+      "advocacy-testimony-2025"
+     ]
+    },
+    {
+     "idea": "Block state rules that go further than the federal rule they carry out unless justified",
+     "example": "Ohio Rev. Code 106.021(H) lets JCARR recommend invalidating such rules",
+     "source_ids": [
+      "orc-106-021"
+     ]
+    }
+   ],
+   "source_ids": [
+    "csi-2025-report",
+    "lii-5usc610"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "Federal agencies write rules under the Administrative Procedure Act (5 U.S.C. 553) and must weigh small-business effects under the Regulatory Flexibility Act (5 U.S.C. 601 and following). Ohio agencies write rules under Ohio Rev. Code Chapter 119, with business impact review by the Common Sense Initiative and legislative review by JCARR.",
+  "comment_url": "https://www.regulations.gov/assets/files/Public-Comment-on-Federal-Regulations_Final.pdf",
+  "feedback_url": "https://www.sba.gov/about-sba/oversight-advocacy/office-national-ombudsman",
+  "lawmakers": "Federal: the Senate Committee on Small Business and Entrepreneurship (where the SBA Chief Counsel for Advocacy testifies) and the congressional committees over the agency that wrote the rule. Ohio: your own state representative and senator (find them with the Who Represents Me lookup on legislature.ohio.gov) and the Joint Committee on Agency Rule Review, which posts agendas and Rule Watch Ohio at jcarr.state.oh.us. Ohio's Common Sense Initiative takes comments on pending rules at CSIPublicComments@governor.ohio.gov.",
+  "source_ids": [
+   "lii-5usc553",
+   "regs-comment-guide",
+   "lii-5usc603",
+   "sba-ombudsman",
+   "jcarr-home",
+   "ohio-legislature",
+   "csi-2025-report",
+   "advocacy-testimony-2025",
+   "orc-106-021",
+   "orc-119-14"
+  ]
+ },
+ "templates": [
+  {
+   "id": "compliance-charter",
+   "name": "Compliance program charter",
+   "icon": "doc",
+   "summary": "Sets out who is in charge of compliance at {business}, what authority they have, who they report to, and how the program runs.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This charter creates the compliance program of {business} at {address}. The program helps {business} know the rules that apply to it, follow them, find problems early and fix them. It covers all owners, managers, staff and, where stated, contractors. It takes effect on {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Who is responsible",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Role",
+         "Name",
+         "Responsibilities"
+        ],
+        [
+         "Overall responsibility",
+         "{owner} ({owner_title})",
+         "Approves this charter and the yearly compliance plan, gives the program the time and money it needs, and receives compliance reports."
+        ],
+        [
+         "Compliance lead",
+         "{compliance_lead}",
+         "Runs the program day to day: keeps the rule list and calendar, writes and updates policies, arranges training, takes reports of concerns, runs monitoring, and reports to {owner}."
+        ],
+        [
+         "Managers",
+         "Each manager",
+         "Make sure their team follows the policies, finish their own training, and pass concerns to the compliance lead right away."
+        ],
+        [
+         "All staff",
+         "Everyone",
+         "Follow the policies, finish training, and report concerns."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Authority",
+     "blocks": [
+      {
+       "ol": [
+        "The compliance lead may look at any record, system or location of {business} needed to check compliance.",
+        "The compliance lead may talk to any staff member or contractor about compliance matters.",
+        "The compliance lead may stop an activity that appears to break the law until {owner} decides what to do.",
+        "The compliance lead may bring in outside help (an accountant, consultant or lawyer) up to the budget {owner} approves each year.",
+        "No one may punish the compliance lead or anyone else for raising a compliance concern in good faith."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Reporting line",
+     "blocks": [
+      {
+       "p": "The compliance lead reports directly to {owner}, and to the board or owners' meeting if {business} has one. The compliance lead may go straight to the board or owners at any time without asking a manager first."
+      },
+      {
+       "table": [
+        [
+         "Report",
+         "Who gets it",
+         "How often"
+        ],
+        [
+         "Compliance update (open issues, reports of concerns, training done, deadlines coming up)",
+         "{owner}",
+         "Monthly"
+        ],
+        [
+         "Program report (risk assessment results, testing results, changes made)",
+         "{owner} and board or owners",
+         "Every quarter, or at least once a year for very small businesses"
+        ],
+        [
+         "Serious issue (possible crime, regulator contact, injury, data breach)",
+         "{owner}",
+         "Within one business day"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What the program includes",
+     "blocks": [
+      {
+       "ol": [
+        "A list of every license, registration and rule that applies, with a calendar of deadlines.",
+        "A yearly compliance risk assessment.",
+        "Written policies with named owners, reviewed every year.",
+        "Training for new staff before they start risky work, and for everyone once a year.",
+        "A way to report concerns, including anonymously, with no retaliation.",
+        "Monitoring by managers and a yearly independent check of the program.",
+        "Fair, consistent discipline and recognition for doing things right.",
+        "A written response to every problem found, including changes to prevent repeats."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Approval",
+     "blocks": [
+      {
+       "p": "Approved by {owner}, {owner_title}, on {effective}. Contact for questions: {compliance_lead}, {phone}, {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner is both the person with overall responsibility and the compliance lead. Keep this charter to one page and use the reporting table as a monthly self-check reminder on your calendar.",
+    "small": "The owner usually keeps overall responsibility and names one trusted employee or office manager as compliance lead for a few hours a month. Quarterly reports can be a short agenda item at a staff meeting.",
+    "mid": "Name a compliance lead with written authority and a budget. The lead reports monthly to the owner or CEO and quarterly to the board, with signed minutes.",
+    "large": "Appoint a chief compliance officer who reports to the board or a board committee and can meet the board without management present. Add a compliance committee of senior managers that meets at least quarterly, and a compliance contact at each site."
+   },
+   "records": [
+    "Signed charter and every revision (keep while in effect plus at least 5 years)",
+    "Monthly and quarterly compliance reports and meeting minutes",
+    "Yearly compliance budget approval"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(2)",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Autonomy and Resources",
+    "HHS OIG GCPG Element 2"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-eccp",
+    "oig-gcpg-pdf"
+   ]
+  },
+  {
+   "id": "risk-assessment",
+   "name": "Compliance risk assessment",
+   "icon": "target",
+   "summary": "A yearly worksheet that lists what could go wrong under each rule, how likely and how serious it is, what {business} does about it, and who owns the fix.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} uses this assessment to focus its compliance work on the risks that matter most. It is done at least once a year and whenever {business} adds a product or service, opens a location, hires its first employees in a new role, sees a law change, or has a serious incident."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "The compliance lead ({compliance_lead}) lists every rule, license and duty that applies to {business}, using the license list and calendar.",
+        "For each one, the lead writes in one line what a failure would look like here (for example: 'license renewal filed late', 'cash not counted by two people').",
+        "The lead and the manager closest to the work rate Likelihood (1 = unlikely, 2 = possible, 3 = likely) and Impact (1 = minor, 2 = serious, 3 = severe: harm to people, large fines, loss of {license}).",
+        "Multiply Likelihood by Impact to get a score from 1 to 9.",
+        "Write the controls already in place (policy, checklist, second person review, software alert) and name the owner of each.",
+        "Rate each control as Strong, Partial or Missing.",
+        "For every score of 6 or more, or any Missing control, write an action, an owner and a due date.",
+        "{owner} reviews and signs the assessment.",
+        "The compliance lead tracks each action to completion and reports progress monthly."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Risk table (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Risk (what could go wrong)",
+         "Rule or source",
+         "Likelihood (1-3)",
+         "Impact (1-3)",
+         "Score",
+         "Current controls",
+         "Control strength",
+         "Owner",
+         "Action and due date"
+        ],
+        [
+         "Example: license lapses",
+         "{regulator} license {license}",
+         "1",
+         "3",
+         "3",
+         "Calendar reminder 90 days before expiry; owner checks monthly",
+         "Strong",
+         "{compliance_lead}",
+         "None needed"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Common risk areas to consider",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Area",
+         "Questions to ask"
+        ],
+        [
+         "Licenses and registrations",
+         "Are all current? Who renews them? What happens if one lapses?"
+        ],
+        [
+         "Employees",
+         "Are pay, hours, hiring paperwork, safety and anti-discrimination rules followed?"
+        ],
+        [
+         "Money",
+         "Are cash, refunds and payments controlled by more than one person? Are taxes filed and paid on time?"
+        ],
+        [
+         "Customers",
+         "Are disclosures, consumer protection and privacy rules followed?"
+        ],
+        [
+         "Data",
+         "Where is personal information kept, who can see it, and what happens in a breach?"
+        ],
+        [
+         "Vendors and contractors",
+         "Do any do regulated work for us? Are they qualified and checked?"
+        ],
+        [
+         "Industry rules",
+         "What does {regulator} inspect most often? What have others in the industry been cited for?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sign-off",
+     "blocks": [
+      {
+       "p": "Prepared by {compliance_lead} on ____. Reviewed and approved by {owner}, {owner_title}, on ____. Next assessment due by {review_date}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do it yourself in an hour once a year. Ten rows covering your license, taxes, customer rules and any one big industry risk is a solid start.",
+    "small": "Owner and compliance lead fill it in together, asking each staff member what could go wrong in their job.",
+    "mid": "Each department head fills in rows for their area; the compliance lead combines them, and leadership signs off. Report the top ten risks to the board.",
+    "large": "Run it by business line and site, using data (complaints, audit findings, incidents) to set likelihood. Have internal audit or an outside firm check the method. Board or audit committee approves the result."
+   },
+   "records": [
+    "Signed risk assessment for each year (keep at least 5 years so you can show how risks were tracked)",
+    "Action tracker showing each fix and its completion date"
+   ],
+   "citations": [
+    "USSG §8B2.1(c)",
+    "HHS OIG GCPG Element 6",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Risk Assessment"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "training-plan",
+   "name": "Compliance training plan and log",
+   "icon": "people",
+   "summary": "Says who at {business} gets which compliance training, when, and how attendance is recorded.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Everyone at {business} must know the rules that apply to their job. This plan sets the training each role receives and how it is recorded."
+      }
+     ]
+    },
+    {
+     "h": "Who gets what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "Training",
+         "When",
+         "Length (suggested)"
+        ],
+        [
+         "All new staff",
+         "Code of conduct, how to report concerns, no-retaliation, privacy basics, the policies for their job",
+         "Before starting work that carries risk, and within their first week",
+         "1 hour"
+        ],
+        [
+         "All staff",
+         "Yearly refresher on the same topics plus any changes and lessons from incidents",
+         "Once a year",
+         "30 to 60 minutes"
+        ],
+        [
+         "Managers",
+         "How to handle a report, discipline consistently, and spot risks in their area",
+         "When promoted and once a year",
+         "1 hour"
+        ],
+        [
+         "Staff in high-risk jobs",
+         "Detailed training on the rules for that job (for example cash handling, safety, licensing duties)",
+         "Before doing the work and once a year",
+         "As needed"
+        ],
+        [
+         "Contractors doing regulated work",
+         "Key policies that apply to their work",
+         "Before work starts",
+         "As needed"
+        ],
+        [
+         "Owner and board",
+         "Overview of the program, top risks, their oversight duties",
+         "Once a year",
+         "30 minutes"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "By January each year, the compliance lead ({compliance_lead}) updates this plan using the latest risk assessment.",
+        "The compliance lead schedules sessions and sends materials.",
+        "Each session ends with a short check (a few questions or a discussion) so people can ask questions.",
+        "Everyone signs the training log or completes an online record.",
+        "The compliance lead follows up with anyone who missed training within 30 days.",
+        "Completion of required training is part of each person's yearly review.",
+        "When a law, policy or incident changes something important, the compliance lead sends a short update and records who received it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training log (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Topic",
+         "Trainer",
+         "Attendee name",
+         "Role",
+         "Signature or completion record"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a simple list of the courses, webinars or regulator guidance you read each year, with dates. If you hire help, walk them through your rules on day one and have them sign.",
+    "small": "Use a 20-minute talk at a staff meeting with a sign-in sheet. Keep the sheets in one folder.",
+    "mid": "Use an online course or slide deck with a quiz, track completion in a spreadsheet or HR system, and report completion rates quarterly.",
+    "large": "Use a learning system with role-based assignments, completion reports by site, and escalation for overdue training. Test whether training works by checking audit and incident trends."
+   },
+   "records": [
+    "Training log or completion reports (keep at least 5 years unless an industry rule sets longer)",
+    "Copies of training materials for each year",
+    "Annual training plan"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(4)",
+    "HHS OIG GCPG Element 3",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Training and Communications"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "record-retention",
+   "name": "Record retention schedule",
+   "icon": "doc",
+   "summary": "Lists each kind of record {business} keeps, where it lives, who owns it, how long it is kept, and how it is destroyed.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} keeps records to prove it followed the law and to run the business. This schedule makes sure records are kept as long as the law requires, protected while kept, and destroyed safely after."
+      }
+     ]
+    },
+    {
+     "h": "Rules for all records",
+     "blocks": [
+      {
+       "ol": [
+        "Each record type has an owner (below) who makes sure it is filed and kept.",
+        "Paper records are kept in a locked place. Electronic records are kept in systems with passwords and backups.",
+        "Backups are tested at least once a year by restoring a sample.",
+        "When a lawsuit, audit, inspection or investigation is expected, the compliance lead ({compliance_lead}) issues a legal hold in writing. Nothing covered by the hold may be destroyed until the compliance lead lifts it in writing.",
+        "Once a year, each owner lists records past their retention period, the compliance lead checks for holds, and the records are shredded or securely deleted.",
+        "The compliance lead keeps a destruction log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Retention schedule (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Record",
+         "Retention period",
+         "Rule that sets it",
+         "Where stored",
+         "Owner"
+        ],
+        [
+         "OSHA 300 Log, 300A summary, privacy case list and 301 reports (employers required to keep them)",
+         "5 years after the end of the calendar year covered; keep the 300 Log updated during that time",
+         "29 CFR 1904.33",
+         "",
+         ""
+        ],
+        [
+         "Employment tax records",
+         "At least 4 years after filing the fourth-quarter return for the year; at least 6 years for certain sick and family leave and Employee Retention Credit records",
+         "IRS employment tax recordkeeping guidance",
+         "",
+         ""
+        ],
+        [
+         "Form I-9 for each employee",
+         "Until the date calculated on the form under USCIS instructions; keeps running after the person leaves",
+         "USCIS I-9 Central, Retention and Storage",
+         "",
+         ""
+        ],
+        [
+         "Payroll and time records",
+         "",
+         "Fill in from U.S. Department of Labor rules",
+         "",
+         ""
+        ],
+        [
+         "Business tax returns and supporting records",
+         "",
+         "Fill in from IRS guidance",
+         "",
+         ""
+        ],
+        [
+         "{state_name} tax and unemployment records",
+         "",
+         "Fill in from {state_name} rules",
+         "",
+         ""
+        ],
+        [
+         "License {license} and inspection records from {regulator}",
+         "",
+         "Fill in from {regulator} rules",
+         "",
+         ""
+        ],
+        [
+         "Compliance program records (charter, risk assessments, policies, training logs, reports of concerns, investigations, test results)",
+         "At least 5 years is suggested where no rule sets a period",
+         "Business decision",
+         "",
+         ""
+        ],
+        [
+         "Contracts and vendor files",
+         "Life of the contract plus a period you choose",
+         "Business decision",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Destruction log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date destroyed",
+         "Record type and dates covered",
+         "Method",
+         "Checked for legal hold by",
+         "Destroyed by"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep one folder per year (paper or cloud) with sub-folders for tax, payroll, license and customer records. Put a yearly reminder on your calendar to clear out what has expired.",
+    "small": "Owner or office manager owns the schedule. Use one shared drive with clear folder names and limit who can delete.",
+    "mid": "Each department owns its rows. IT sets automatic retention in email and file systems where possible. Legal holds go through the compliance lead.",
+    "large": "Use a records management system with retention rules built in, legal hold software, and a records officer per site. Internal audit tests retention and holds every year."
+   },
+   "records": [
+    "This schedule (keep each version while in effect plus 5 years)",
+    "Legal hold notices and releases",
+    "Destruction log"
+   ],
+   "citations": [
+    "29 CFR 1904.33",
+    "IRS Employment tax recordkeeping",
+    "USCIS I-9 Central, Retention and Storage"
+   ],
+   "source_ids": [
+    "lii-29cfr1904-33",
+    "irs-emp-records",
+    "uscis-i9-retention"
+   ]
+  },
+  {
+   "id": "complaint-handling",
+   "name": "Complaint handling procedure",
+   "icon": "people",
+   "summary": "How {business} receives, logs, answers and learns from complaints by customers and the public.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Complaints are an early warning that something may be wrong. {business} treats each complaint fairly, answers it on time, and uses patterns to improve. This procedure covers complaints from customers, clients, patients, neighbors and the public. Staff concerns follow the speak-up policy."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Anyone at {business} who receives a complaint (in person, by phone, email, letter, online review or through {regulator}) writes it down the same day and sends it to the compliance lead ({compliance_lead}).",
+        "The compliance lead gives it a number, enters it in the complaint log, and sends the person a short note within 2 business days saying it was received and who will handle it.",
+        "The compliance lead decides if it raises a legal or safety issue. If it does (possible injury, discrimination, fraud, privacy breach, or a complaint filed with {regulator}), the compliance lead tells {owner} the same day and follows the incident response procedure.",
+        "The handler looks into the facts, talks to the people involved, and decides what to do.",
+        "The handler answers the person in writing, aiming for 15 business days, and explains what was done.",
+        "The handler records the outcome and any fix in the log.",
+        "Every quarter, the compliance lead reviews the log for patterns and adds repeat issues to the risk assessment."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Complaint log (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "No.",
+         "Date received",
+         "From (name or 'anonymous')",
+         "How received",
+         "Summary",
+         "Legal or safety issue? (Y/N)",
+         "Handler",
+         "Date answered",
+         "Outcome and fix"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Contact",
+     "blocks": [
+      {
+       "p": "Complaints can be sent to {business}, {address}, {phone}, {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a single notebook or spreadsheet. Answer every complaint yourself and look back at the list twice a year.",
+    "small": "One shared log; the owner or office manager handles complaints and reviews the log monthly.",
+    "mid": "Use a ticketing or CRM system with deadlines and escalation. Report complaint counts and themes to leadership quarterly.",
+    "large": "Central complaints team, standard categories, service targets by site, root-cause analysis of trends, and board reporting. Check complaint handling in yearly testing."
+   },
+   "records": [
+    "Complaint log and file for each complaint (keep at least 5 years unless an industry rule sets longer)",
+    "Quarterly trend reviews"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(5)",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Confidential Reporting Structure and Investigation Process"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "speak-up",
+   "name": "Speak-up, whistleblower and non-retaliation policy",
+   "icon": "shield",
+   "summary": "Tells everyone at {business} how to raise a concern, promises they will not be punished for it, and sets out how reports are handled.",
+   "sections": [
+    {
+     "h": "Our promise",
+     "blocks": [
+      {
+       "p": "{business} wants to hear about anything that may break the law, our policies or our standards. No one will be fired, demoted, threatened, shut out or treated worse for raising a concern in good faith, for helping with an investigation, or for reporting to a government agency. Anyone who retaliates will be disciplined, up to and including firing."
+      }
+     ]
+    },
+    {
+     "h": "How to raise a concern",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Option",
+         "How"
+        ],
+        [
+         "Your manager",
+         "In person or in writing"
+        ],
+        [
+         "Compliance lead",
+         "{compliance_lead}, {phone}, {email}"
+        ],
+        [
+         "Owner",
+         "{owner}, {owner_title}"
+        ],
+        [
+         "Anonymous",
+         "A written note left in a sealed envelope addressed to the compliance lead, or an anonymous form or hotline if {business} has one"
+        ],
+        [
+         "Outside agencies",
+         "You may always report to {regulator} or any other government agency. You do not need permission from {business} and do not need to tell us first."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What happens next",
+     "blocks": [
+      {
+       "ol": [
+        "The compliance lead logs the report with a number and date within 1 business day.",
+        "If you gave contact details, the compliance lead confirms receipt within 3 business days.",
+        "The compliance lead decides who will look into it. No one named in the report may investigate it. If the report is about the compliance lead, it goes to {owner}; if it is about {owner}, it goes to a board member or an outside advisor.",
+        "The investigator gathers facts, interviews people, keeps notes, and protects the reporter's identity as far as possible.",
+        "The investigator writes a short report with findings and recommended actions.",
+        "{owner} decides on discipline and fixes. Discipline is applied the same way at every level.",
+        "Where possible, the reporter is told when the matter is closed.",
+        "The compliance lead checks in with the reporter after 90 days to make sure no retaliation has happened.",
+        "If the matter may involve a crime or a duty to notify a regulator, {owner} consults a lawyer right away."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Report log (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "No.",
+         "Date",
+         "Channel",
+         "Anonymous? (Y/N)",
+         "Topic",
+         "Investigator",
+         "Date closed",
+         "Outcome",
+         "90-day retaliation check done"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "With no employees, post the policy for contractors and customers and make sure they know how to reach you and the regulator.",
+    "small": "List at least two people to report to so staff never have to report to the person they are worried about. A locked box for written notes can serve as the anonymous option.",
+    "mid": "Add a third-party hotline or web form that allows anonymous reports, and train managers on what to do when someone comes to them.",
+    "large": "Use a 24-hour hotline and web portal in staff languages, a case system, an investigations protocol, board reporting of case numbers and themes, and yearly testing of whether reporters faced retaliation."
+   },
+   "records": [
+    "Report log and case files (keep at least 5 years after closing)",
+    "Investigation reports and discipline decisions",
+    "Proof the policy was given to staff (signed acknowledgment or training log)"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(5)(C) and (b)(6)",
+    "HHS OIG GCPG Element 4",
+    "DOJ Corporate Enforcement and Voluntary Self-Disclosure Policy (Mar. 2026)"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-cep-2026"
+   ]
+  },
+  {
+   "id": "conflict-of-interest",
+   "name": "Conflict of interest policy",
+   "icon": "scale",
+   "summary": "Requires people at {business} to disclose outside interests that could sway their decisions, and sets how conflicts are reviewed and managed.",
+   "sections": [
+    {
+     "h": "What a conflict is",
+     "blocks": [
+      {
+       "p": "A conflict of interest happens when a person's own interest, or a family member's, could affect a decision they make for {business}. Examples: owning part of a supplier, hiring a relative, taking a gift from a vendor, or working for a competitor on the side. Having a conflict is not wrong; hiding it is."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Every owner, manager and staff member who buys, hires, approves payments or makes regulated decisions fills in the disclosure form when they start and once a year.",
+        "Anyone who gets a new conflict tells the compliance lead ({compliance_lead}) in writing within 10 business days.",
+        "The compliance lead reviews each disclosure. If the compliance lead has the conflict, {owner} reviews it. If {owner} has the conflict, another owner, a board member or an outside advisor reviews it.",
+        "The reviewer decides: no action needed, manage it (for example the person steps out of related decisions and someone else approves), or end it (for example the person gives up the outside role).",
+        "The decision is written down and given to the person.",
+        "The person with the conflict does not vote on, approve or influence the matter.",
+        "Gifts: staff may not accept cash or gift cards from customers, vendors or regulators. Other gifts over a value set by {owner} must be reported.",
+        "Before anyone is given authority over money, hiring or compliance, {business} checks for past misconduct that would make them unsuitable."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Disclosure form (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Question",
+         "Answer"
+        ],
+        [
+         "Name and role",
+         ""
+        ],
+        [
+         "Do you or a family member own, work for or advise a customer, supplier, competitor or regulator of {business}?",
+         ""
+        ],
+        [
+         "Do you have a side business or second job?",
+         ""
+        ],
+        [
+         "Have you received gifts or favors from anyone doing business with {business} in the past year?",
+         ""
+        ],
+        [
+         "Any other situation that could look like a conflict?",
+         ""
+        ],
+        [
+         "Signature and date",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Write down any family or financial ties to suppliers or customers so you can show decisions were made on the merits.",
+    "small": "Annual one-page disclosure from everyone who buys or hires; owner reviews.",
+    "mid": "Annual disclosure campaign, a register of conflicts and how each is managed, and HR checks before promotions to positions of authority.",
+    "large": "Online disclosure system, board-level conflict rules, related-party transaction approval by an independent committee, and background screening for high-level roles."
+   },
+   "records": [
+    "Signed disclosure forms (keep while employed plus at least 5 years)",
+    "Conflict register with decisions",
+    "Gift log"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(3)"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "id": "incident-response",
+   "name": "Incident and breach response procedure",
+   "icon": "lock",
+   "summary": "Step-by-step response when {business} finds a compliance failure, injury, data breach or possible crime, from first report to lessons learned.",
+   "sections": [
+    {
+     "h": "What counts as an incident",
+     "blocks": [
+      {
+       "p": "An incident is any event that may break a law or rule, harm people, or expose personal information. Examples: a license lapse, a serious injury, a lost laptop with customer data, a hacked email account, theft, a false filing, or a violation found by {regulator}."
+      }
+     ]
+    },
+    {
+     "h": "First 24 hours",
+     "blocks": [
+      {
+       "ol": [
+        "The person who spots it tells their manager and the compliance lead ({compliance_lead}, {phone}) right away. If anyone is in danger, call 911 first.",
+        "Contain it: stop the activity, secure the area, lock accounts, change passwords, or pull affected products, as fits.",
+        "Preserve evidence: do not delete emails, files or logs; take photos; write down who, what, when and where.",
+        "The compliance lead tells {owner} the same day.",
+        "{owner} decides whether to bring in a lawyer, insurer, IT or security firm, or law enforcement. For a possible crime or data breach, call the lawyer and insurer before making outside statements."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Next steps",
+     "blocks": [
+      {
+       "ol": [
+        "Investigate: the compliance lead (or an outside investigator if the lead is involved) finds out what happened, why, and who or what was affected.",
+        "Decide on notices: with legal advice, check whether {regulator}, other agencies, customers, employees or others must be told, and by when. Breach-notice deadlines vary by state; check {state_name} law the same day you learn of a possible breach.",
+        "Send required notices on time and keep copies.",
+        "Fix the cause: change the process, control, training or system, not just the single case.",
+        "Apply discipline consistently if anyone broke policy.",
+        "Write a short incident report: what happened, how it was found, who was told and when, what was fixed.",
+        "At the next quarterly review, update the risk assessment and policies based on the lesson."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Incident log (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "No.",
+         "Date found",
+         "Found by",
+         "What happened",
+         "Contained (date and how)",
+         "Notices sent (to whom, date)",
+         "Root cause",
+         "Fix and owner",
+         "Date closed"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a phone list (lawyer, insurer, IT help, {regulator}) taped inside your desk, and write a dated note of every step you take.",
+    "small": "Owner and compliance lead handle incidents together. Have your insurer's and lawyer's numbers on the contact list and practice the steps once a year.",
+    "mid": "Set up an incident team (compliance, operations, IT, HR) with a backup for each role and a yearly tabletop exercise.",
+    "large": "Written incident response plan with severity levels, on-call roles, outside counsel and forensic firms on retainer, regulator notification matrix by state, and board reporting of significant incidents."
+   },
+   "records": [
+    "Incident log and file for each incident (keep at least 5 years after closing, longer if litigation is possible)",
+    "Copies of every notice sent",
+    "Investigation and root-cause reports"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(7)",
+    "HHS OIG GCPG Element 7",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Analysis and Remediation"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "vendor-oversight",
+   "name": "Vendor and contractor oversight procedure",
+   "icon": "truck",
+   "summary": "How {business} checks, contracts with and watches the vendors, agents and contractors who do work its rules cover.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "When a vendor does work for {business}, {business} is often still responsible for how it is done. This procedure applies to any third party that handles {business}'s customers, money, personal information, licensed activity, safety, or dealings with government."
+      }
+     ]
+    },
+    {
+     "h": "Before hiring",
+     "blocks": [
+      {
+       "ol": [
+        "The person who wants the vendor fills in a short request: what the vendor will do, and whether it touches customers, money, personal data, licensed work, safety or government officials.",
+        "The compliance lead ({compliance_lead}) rates the vendor Low, Medium or High risk based on those answers.",
+        "For all vendors: confirm the business is registered and in good standing, and check government exclusion or sanctions lists that apply to your industry.",
+        "For Medium and High risk: check licenses, insurance, references, complaints and enforcement history, and ask for their own compliance policies.",
+        "For High risk: get the owner's approval in writing before signing."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "The contract",
+     "blocks": [
+      {
+       "ol": [
+        "Requires the vendor to follow the laws and {business} policies that apply to its work.",
+        "Lets {business} ask for records and check the vendor's work.",
+        "Requires the vendor to report problems, data breaches and regulator contact to {business} quickly.",
+        "Lets {business} end the contract for compliance violations.",
+        "States who owns and protects data and what happens to it at the end."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "During the relationship",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Risk level",
+         "Check",
+         "How often",
+         "Who"
+        ],
+        [
+         "Low",
+         "Confirm still active and needed",
+         "Once a year",
+         "Contract owner"
+        ],
+        [
+         "Medium",
+         "Review performance, complaints, license and insurance",
+         "Once a year",
+         "Contract owner and compliance lead"
+        ],
+        [
+         "High",
+         "Review performance, ask for certifications or audit results, spot-check their work",
+         "Twice a year or more",
+         "Compliance lead"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Vendor list (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Vendor",
+         "Service",
+         "Risk level",
+         "Due diligence date",
+         "Contract end date",
+         "Last review",
+         "Issues"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a list of the few vendors that touch customers or money, save their license and insurance certificates, and recheck once a year.",
+    "small": "Owner approves all vendors; office manager keeps the list and certificates.",
+    "mid": "Formal vendor intake, risk rating, standard compliance clauses, and yearly reviews of High-risk vendors by the compliance lead.",
+    "large": "Third-party risk management program with tiered due diligence, contract clause library, continuous monitoring tools, right-to-audit exercised for top vendors, and reporting to a risk committee."
+   },
+   "records": [
+    "Vendor list with risk ratings",
+    "Due diligence files and approvals (keep for the life of the contract plus at least 5 years)",
+    "Review notes and any issues found"
+   ],
+   "citations": [
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Third Party Management",
+    "USSG §8B2.1(b)(4) (communicating standards to agents)"
+   ],
+   "source_ids": [
+    "doj-eccp",
+    "ussg-ch8-2025"
+   ]
+  },
+  {
+   "id": "monitoring-testing",
+   "name": "Monitoring and independent testing (audit) plan",
+   "icon": "check",
+   "summary": "Sets the routine checks managers do and the yearly independent test that shows whether the {business} compliance program actually works.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Monitoring catches problems early. Independent testing checks the whole program with fresh eyes. {business} does both, sized to its risks."
+      }
+     ]
+    },
+    {
+     "h": "Routine monitoring",
+     "blocks": [
+      {
+       "table": [
+        [
+         "What is checked",
+         "Sample",
+         "How often",
+         "Who checks",
+         "Where results go"
+        ],
+        [
+         "Licenses, permits and registrations current",
+         "All",
+         "Monthly",
+         "{compliance_lead}",
+         "Compliance calendar"
+        ],
+        [
+         "Required filings made on time",
+         "All due that month",
+         "Monthly",
+         "{compliance_lead}",
+         "Monthly report to {owner}"
+        ],
+        [
+         "New staff paperwork and training complete",
+         "All new hires",
+         "Monthly",
+         "Manager",
+         "Training log"
+        ],
+        [
+         "Top-risk controls from the risk assessment",
+         "5 to 10 records per control",
+         "Quarterly",
+         "Manager closest to the work",
+         "Quarterly report"
+        ],
+        [
+         "Complaints and speak-up reports handled on time",
+         "All open items",
+         "Monthly",
+         "{compliance_lead}",
+         "Monthly report to {owner}"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Yearly independent test",
+     "blocks": [
+      {
+       "ol": [
+        "By {review_date} each year, {owner} chooses a tester who does not run the compliance program: an outside accountant or consultant, or a staff member who does not do the work being tested. The compliance lead may not test their own program.",
+        "The tester uses the seven elements as a checklist: written policies, oversight, screening, training, monitoring and reporting, enforcement, and response to problems.",
+        "For each top risk, the tester picks a sample of records and checks that the control worked.",
+        "The tester interviews a few staff to see whether they know the policies and how to report concerns.",
+        "The tester writes a report rating each area Good, Needs work or Not working, with findings.",
+        "The compliance lead writes an action plan with owners and due dates for every finding within 30 days.",
+        "{owner} (and the board, if any) reviews the report and action plan.",
+        "The compliance lead tracks every action to completion and the next year's test checks that fixes worked."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Findings tracker (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Finding",
+         "Rating",
+         "Action",
+         "Owner",
+         "Due date",
+         "Date fixed",
+         "Verified by"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do a monthly 15-minute self-check of licenses and filings. Once a year, ask your accountant, a peer business owner or a consultant to walk through your records with you.",
+    "small": "Managers spot-check quarterly. For the yearly test, use an outside accountant or consultant, or swap reviews with another trusted business.",
+    "mid": "Formal quarterly monitoring reports and a yearly outside or internal-audit test of the program. Findings go to the leadership team and board.",
+    "large": "Internal audit with a risk-based multi-year plan, separate second-line compliance monitoring, data analytics, outside review of the program every few years, and audit committee oversight."
+   },
+   "records": [
+    "Monitoring checklists and results",
+    "Yearly test reports and action plans (keep at least 5 years)",
+    "Findings tracker"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(5)(A)-(B)",
+    "31 CFR 1022.210(d)(4)",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Continuous Improvement, Periodic Testing, and Review"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "ecfr-1022-210",
+    "doj-eccp"
+   ]
+  },
+  {
+   "id": "regulator-inspection",
+   "name": "Regulator inspection and request handling",
+   "icon": "gavel",
+   "summary": "How {business} receives inspectors, answers document requests and follows up on findings from {regulator} and other agencies.",
+   "sections": [
+    {
+     "h": "Who handles it",
+     "blocks": [
+      {
+       "p": "The compliance lead ({compliance_lead}) is the main contact for {regulator} and other agencies. {owner} is the backup. Other staff should be polite, ask the visitor to wait in a public area, and call the compliance lead or {owner} right away."
+      }
+     ]
+    },
+    {
+     "h": "When an inspector arrives",
+     "blocks": [
+      {
+       "ol": [
+        "Greet the inspector politely. Ask for identification and a business card, and write down their name, agency, and the time.",
+        "Ask what the visit is about and its scope. Ask whether they have a warrant, subpoena or written request, and ask for a copy.",
+        "Call the compliance lead or {owner}. If the visit involves a search warrant, a subpoena or criminal investigators, call {business}'s lawyer right away.",
+        "The compliance lead stays with the inspector during the visit, takes notes, and photographs what the inspector photographs where allowed.",
+        "Answer questions truthfully. If you don't know, say so and offer to find out. Do not guess.",
+        "Never hide, change or destroy any record.",
+        "Copy every document given to the inspector and log it.",
+        "At the end, ask what the inspector found and what happens next. Ask for a copy of any report."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Written requests and findings",
+     "blocks": [
+      {
+       "ol": [
+        "Log every letter, email or request from an agency on the day it arrives.",
+        "Note the deadline and put it on the compliance calendar with a reminder 5 business days before.",
+        "Gather the records, have a second person check them for completeness, and send them with a cover letter listing what is included.",
+        "If you need more time, ask in writing before the deadline.",
+        "For any finding or citation, fix the problem, keep proof (photos, new policy, training log), and send a written response by the deadline.",
+        "Small businesses in Ohio: a first-time paperwork violation of a state information-collection rule usually must have its fine waived if corrected within a reasonable time (Ohio Rev. Code 119.14). Ask about it.",
+        "If federal enforcement seems unfair or excessive, {owner} may file a comment with the SBA National Ombudsman. Filing does not change {business}'s rights or duties with the agency.",
+        "Report every inspection and its outcome to {owner} and add any findings to the risk assessment."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Inspection and request log (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Agency and inspector",
+         "Scope",
+         "Documents provided",
+         "Findings",
+         "Response due",
+         "Response sent",
+         "Closed"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You are the contact. Keep a folder with your license {license}, last inspection report and key records ready to hand over.",
+    "small": "Owner and one backup handle inspections. Post a short 'what to do if an inspector arrives' card at the front desk.",
+    "mid": "Compliance lead runs inspections with site managers, uses a request log and a document production checklist, and briefs leadership afterward.",
+    "large": "Inspection response team at each site, central regulatory affairs office, outside counsel for significant matters, and tracking of all regulator findings to closure with board reporting."
+   },
+   "records": [
+    "Inspection and request log",
+    "Copies of all documents provided and all agency letters, reports and responses (keep at least 5 years or as {regulator} requires)"
+   ],
+   "citations": [
+    "SBA Office of the National Ombudsman",
+    "Ohio Rev. Code 119.14"
+   ],
+   "source_ids": [
+    "sba-ombudsman",
+    "orc-119-14"
+   ]
+  },
+  {
+   "id": "policy-management",
+   "name": "Policy management procedure",
+   "icon": "doc",
+   "summary": "How {business} writes, numbers, approves, shares and reviews its policies each year so everyone uses the current version.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Policies only help if they are current, approved and easy to find. This procedure covers every policy and procedure of {business}."
+      }
+     ]
+    },
+    {
+     "h": "Numbering and format",
+     "blocks": [
+      {
+       "ol": [
+        "Each policy has a number by area: 100s governance and compliance, 200s people and HR, 300s money and finance, 400s operations and safety, 500s customers and privacy, 600s industry and license rules.",
+        "Each policy starts with a header: number, title, owner, approved by, effective date, last reviewed, next review.",
+        "Each policy uses plain words, numbered steps, says who does what and how often, and names the record that proves it was done.",
+        "Each policy lists the law or rule it carries out, with a link."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Approval and changes",
+     "blocks": [
+      {
+       "ol": [
+        "Anyone may suggest a new policy or a change by telling the compliance lead ({compliance_lead}).",
+        "The policy owner drafts the policy or change and checks it against the law and the risk assessment.",
+        "The compliance lead reviews it for consistency with other policies.",
+        "{owner} approves it in writing (the board approves governance policies if {business} has a board).",
+        "The compliance lead posts the new version, removes the old one from use, and keeps the old one in the archive.",
+        "Staff affected are told about the change and trained if needed, and this is recorded in the training log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Yearly review",
+     "blocks": [
+      {
+       "ol": [
+        "Each year by {review_date}, every policy owner reviews their policies.",
+        "They check for law changes, new risks, audit findings, incidents and whether staff actually follow the steps.",
+        "They update the policy, or confirm in writing that no change is needed.",
+        "The compliance lead updates the policy list and reports to {owner} which policies were reviewed and changed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Policy list (fill in)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "No.",
+         "Title",
+         "Owner",
+         "Approved by",
+         "Effective date",
+         "Last reviewed",
+         "Next review"
+        ],
+        [
+         "101",
+         "Compliance program charter",
+         "{compliance_lead}",
+         "{owner}",
+         "{effective}",
+         "",
+         "{review_date}"
+        ],
+        [
+         "102",
+         "Speak-up and non-retaliation",
+         "{compliance_lead}",
+         "{owner}",
+         "{effective}",
+         "",
+         "{review_date}"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep your policies in one document or folder with a date on each, and review them all on one day each year.",
+    "small": "Owner approves; one shared folder with a 'current' sub-folder and an 'archive' sub-folder.",
+    "mid": "Named owner per policy, standard template, approval workflow, and an intranet page staff can search.",
+    "large": "Policy management software with version control, attestations, mapping of each policy to laws and controls, a policy committee, and a site-level owner for local procedures."
+   },
+   "records": [
+    "Policy list",
+    "Every approved version and its approval (keep while in effect plus at least 5 years)",
+    "Yearly review sign-offs"
+   ],
+   "citations": [
+    "USSG §8B2.1(b)(1)",
+    "HHS OIG GCPG Element 1",
+    "DOJ Evaluation of Corporate Compliance Programs (Sept. 2024), Policies and Procedures"
+   ],
+   "source_ids": [
+    "ussg-ch8-2025",
+    "oig-gcpg-pdf",
+    "doj-eccp"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ussg-ch8-2025",
+   "kind": "government",
+   "publisher": "U.S. Sentencing Commission",
+   "title": "2025 Guidelines Manual, Annotated Chapter Eight (Sentencing of Organizations), including §8B2.1 Effective Compliance and Ethics Program and §8C2.5 Culpability Score",
+   "url": "https://www.ussc.gov/guidelines/2025-guidelines-manual/annotated-2025-chapter-8",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ussg-2026-amend",
+   "kind": "government",
+   "publisher": "U.S. Sentencing Commission",
+   "title": "Reader-friendly amendments effective November 1, 2026",
+   "url": "https://www.ussc.gov/sites/default/files/pdf/amendment-process/reader-friendly-amendments/202605_RF.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "doj-eccp",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Justice, Criminal Division",
+   "title": "Evaluation of Corporate Compliance Programs (updated September 2024)",
+   "url": "https://www.justice.gov/criminal-fraud/page/file/937501/download",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "doj-policy-materials",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Justice, Criminal Division, Fraud Section",
+   "title": "Corporate enforcement policy materials (list of current policies and dates)",
+   "url": "https://www.justice.gov/criminal/criminal-fraud/policy-materials",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "doj-cep-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Justice, Office of the Deputy Attorney General",
+   "title": "Corporate Enforcement and Voluntary Self-Disclosure Policy (Department-wide, issued March 6, 2026)",
+   "url": "https://www.justice.gov/dag/media/1430731/dl?inline",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "doj-priorities-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Justice, Criminal Division",
+   "title": "White Collar and Corporate Enforcement Priorities (November 12, 2026)",
+   "url": "https://www.justice.gov/criminal/media/1471631/dl?inline",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oig-gcpg-page",
+   "kind": "regulator",
+   "publisher": "HHS Office of Inspector General",
+   "title": "General Compliance Program Guidance (published November 6, 2023)",
+   "url": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oig-gcpg-pdf",
+   "kind": "regulator",
+   "publisher": "HHS Office of Inspector General",
+   "title": "General Compliance Program Guidance, full document (PDF)",
+   "url": "https://oig.hhs.gov/documents/compliance-guidance/1135/HHS-OIG-GCPG-2023.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1022-210",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1022.210, Anti-money laundering programs for money services businesses",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-B/section-1022.210",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fincen-nprm-2026",
+   "kind": "regulator",
+   "publisher": "FinCEN",
+   "title": "FinCEN proposes rule to fundamentally reform financial institution programs (April 7, 2026)",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-proposes-rule-fundamentally-reform-financial-institution-programs",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-5usc553",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute",
+   "title": "5 U.S.C. 553, Rule making",
+   "url": "https://www.law.cornell.edu/uscode/text/5/553",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-5usc603",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute",
+   "title": "5 U.S.C. 603, Initial regulatory flexibility analysis",
+   "url": "https://www.law.cornell.edu/uscode/text/5/603",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-5usc610",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute",
+   "title": "5 U.S.C. 610, Periodic review of rules",
+   "url": "https://www.law.cornell.edu/uscode/text/5/610",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "sba-ombudsman",
+   "kind": "government",
+   "publisher": "U.S. Small Business Administration",
+   "title": "Office of the National Ombudsman",
+   "url": "https://www.sba.gov/about-sba/oversight-advocacy/office-national-ombudsman",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "advocacy-2010-cost",
+   "kind": "research",
+   "publisher": "U.S. Small Business Administration, Office of Advocacy",
+   "title": "The Impact of Federal Regulatory Costs on Small Firms (FY2010 research, 2008 cost data)",
+   "url": "https://www.sba.gov/sites/default/files/2018-06/The-Impact-of-Federal-Regulatory-Costs-on-Small-Firms-PR-FY2010.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "nam-crain-2023",
+   "kind": "research",
+   "publisher": "National Association of Manufacturers (study by Nicole V. Crain and W. Mark Crain)",
+   "title": "The Cost of Federal Regulation to the U.S. Economy, Manufacturing and Small Business (October 2023)",
+   "url": "https://nam.org/wp-content/uploads/2023/11/NAM-3731-Crains-Study-R3-V2-FIN.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "advocacy-testimony-2025",
+   "kind": "government",
+   "publisher": "U.S. Small Business Administration, Office of Advocacy",
+   "title": "Testimony of the Chief Counsel for Advocacy to the Senate Committee on Small Business and Entrepreneurship (November 19, 2025)",
+   "url": "https://advocacy.sba.gov/wp-content/uploads/2025/11/FINAL-Mulligan-Testimony_11192025.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-119-14",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 119.14, Waiver of penalties for first-time paperwork offenses by small businesses",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-119.14",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-107-53",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 107.53, Business impact analysis instrument (Common Sense Initiative)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-107.53",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-106-021",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 106.021, Grounds for JCARR to recommend invalidating a proposed rule",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-106.021",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "csi-2025-report",
+   "kind": "government",
+   "publisher": "Ohio Common Sense Initiative (Office of the Lieutenant Governor)",
+   "title": "Common Sense Initiative 2025 Annual Report",
+   "url": "https://dam.assets.ohio.gov/image/upload/governor.ohio.gov/csi/Common_Sense_Initiative_2025_Annual_Report.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "jcarr-home",
+   "kind": "government",
+   "publisher": "Ohio General Assembly, Joint Committee on Agency Rule Review",
+   "title": "JCARR home page (Rule Watch Ohio, agendas, contact)",
+   "url": "https://www.jcarr.state.oh.us/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-legislature",
+   "kind": "government",
+   "publisher": "Ohio General Assembly",
+   "title": "Ohio Legislature home page (Who Represents Me lookup, House and Senate directories)",
+   "url": "https://www.legislature.ohio.gov/",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-sos-start",
+   "kind": "government",
+   "publisher": "Ohio Secretary of State",
+   "title": "Ohio Business Roadmap: Starting a Business",
+   "url": "https://www.ohiosos.gov/business/ohio-business-roadmap/starting-a-business",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-29cfr1904-33",
+   "kind": "statute",
+   "publisher": "Cornell Legal Information Institute",
+   "title": "29 CFR 1904.33, Retention and updating of OSHA injury and illness records",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1904.33",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "irs-emp-records",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Employment tax recordkeeping",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "uscis-i9-retention",
+   "kind": "regulator",
+   "publisher": "U.S. Citizenship and Immigration Services",
+   "title": "I-9 Central: Retention and Storage",
+   "url": "https://uscis.gov/node/41388",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "regs-comment-guide",
+   "kind": "government",
+   "publisher": "Regulations.gov (Office of the Federal Register, National Archives)",
+   "title": "Public Comment on Federal Regulations (how to find a docket and write an effective comment)",
+   "url": "https://www.regulations.gov/assets/files/Public-Comment-on-Federal-Regulations_Final.pdf",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title5-section553&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved; read Cornell LII copy instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title5-section603&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "site under maintenance page; read Cornell LII copy instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title5-section610&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved; read Cornell LII copy instead"
+  },
+  {
+   "url": "https://advocacy.sba.gov/regulatory-reform/small-businesses-most-wanted-reform/",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jcr-bill-analysis-as-enacted-136th-general-assembly.pdf",
+   "on": "2026-12-19",
+   "result": "not retrieved: research tool's shared fetch limit was reached"
+  },
+  {
+   "url": "https://www.law.cornell.edu/cfr/text/8/274a.2",
+   "on": "2026-12-19",
+   "result": "page returned navigation only, no regulation text"
+  },
+  {
+   "url": "https://www.regulations.gov/assets/files/Public-Comment-on-Federal-Regulations_Final.pdf",
+   "on": "2026-12-19",
+   "result": "first two tries refused by the research tool's shared fetch limit; read successfully on a later try"
+  }
+ ],
+ "gaps": [
+  "HHS OIG's General Compliance Program Guidance section on small and large entities (Section IV) could not be read in full: the PDF text returned to the research tool stopped partway through Element 6. Small-entity advice here comes from the Sentencing Guidelines (Application Note 2(C)).",
+  "The 2026 Sentencing Guidelines amendments (effective November 1, 2026) were checked and did not change §8B2.1 or §8C2.5; they changed the §8C2.4 fine table for inflation. The citations here use the 2025 manual text.",
+  "The eCFR page for 31 CFR 1022.210 was served from a stored copy showing Title 31 current as of October 23, 2026. FinCEN's April 2026 proposed program rule had not become final in anything we found; check before relying on the current text.",
+  "No federal law found sets one retention period for every business record. Form I-9 retention follows a USCIS calculation we could not read in full (the regulation text page returned no text); the template leaves that period for the business to fill in from USCIS.",
+  "Fair Labor Standards Act payroll retention (29 CFR Part 516), EEOC record rules and the IRS general 3-year rule were not read because the research tool's shared fetch limit ran out; the retention template leaves those rows blank to fill in.",
+  "The SBA cost-per-employee figures come from a 2010 Advocacy-published study using 2008 data and a 2023 trade-group study; we found no newer Office of Advocacy per-employee estimate.",
+  "We could not confirm whether Ohio House Bill 96 (136th General Assembly) changed JCARR or CSI procedures; the JCARR invalidation grounds cited are from the version of Ohio Rev. Code 106.021 effective June 8, 2022.",
+  "The regulations.gov and federalregister.gov home pages were not read directly; the comment steps come from the regulations.gov guide 'Public Comment on Federal Regulations' and 5 U.S.C. 553.",
+  "No single official list of every state's business regulators was confirmed, so state_directory is empty."
+ ]
+}

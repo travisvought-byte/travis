@@ -1,0 +1,1907 @@
+{
+ "id": "food",
+ "name": "Food businesses: restaurants, food trucks, home bakers and small makers",
+ "short": "Food businesses",
+ "icon": "food",
+ "audience": "Restaurants, food trucks and mobile vendors, caterers, home bakers and cottage food makers, farmers market sellers, and small food manufacturers.",
+ "as_of": "2026-12-19",
+ "summary": "Restaurants, food trucks and stores are licensed and inspected locally under a state food code based on FDA's model Food Code; in Ohio that is R.C. Chapter 3717 and Ohio Adm. Code 3717-1. Food makers who sell to other businesses also answer to FDA for registration, preventive controls and labeling. Small operators most often trip on cooling, sick-worker rules, allergen labels and knowing which exemption fits them.",
+ "regulators": [
+  {
+   "name": "U.S. Food and Drug Administration (FDA), Human Foods Program",
+   "level": "federal",
+   "role": "Writes the model Food Code that states adopt for restaurants and stores, and writes and enforces federal rules for food makers: facility registration, preventive controls, traceability and labeling.",
+   "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+   "source_ids": [
+    "fda-foodcode",
+    "ecfr-1-230",
+    "ecfr-117-126"
+   ]
+  },
+  {
+   "name": "Ohio Department of Health and local boards of health (health districts)",
+   "level": "state",
+   "role": "Local health districts license and inspect restaurants, food trucks, caterers and other food service operations under Ohio Revised Code Chapter 3717 and the Ohio Uniform Food Safety Code (Ohio Adm. Code 3717-1). The Department of Health approves food protection training (Ohio Adm. Code 3701-21-25).",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3717",
+   "source_ids": [
+    "orc-3717",
+    "oac-3701-21-25"
+   ]
+  },
+  {
+   "name": "Ohio Department of Agriculture, Division of Food Safety",
+   "level": "state",
+   "role": "Shares retail food establishment rules with health districts under Chapter 3717, licenses food processing establishments, registers home bakeries, and oversees cottage food production.",
+   "url": "https://agri.ohio.gov/divisions/food-safety/licenses/home-bakery-registration",
+   "source_ids": [
+    "orc-3717",
+    "orc-3715-021",
+    "oda-home-bakery",
+    "oac-901-3-20"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Figure out which kind of food business you are",
+   "detail": "In Ohio, a place that serves food ready to eat is a food service operation; a store that sells food is a retail food establishment; a plant that makes or packs food for resale is a food processing establishment. A home kitchen making only allowed shelf-stable foods may be a cottage food operation with no license.",
+   "citation": "R.C. 3717.21, 3717.41; R.C. 3715.01(A)(19), 3715.021(A)",
+   "source_ids": [
+    "orc-3717",
+    "orc-3715-01",
+    "orc-3715-021"
+   ]
+  },
+  {
+   "step": "Check whether you are exempt before you apply",
+   "detail": "Ohio exempts some sellers from licensing, such as cottage food sold from the home, farmers market vendors selling allowed foods, and church or veterans group meals on up to 7 straight days or 52 separate days a licensing period. Read the exemption list that fits you.",
+   "citation": "R.C. 3717.22(B); R.C. 3717.42(B)",
+   "source_ids": [
+    "orc-3717-22",
+    "orc-3717-42"
+   ]
+  },
+  {
+   "step": "Get your license from the right office",
+   "detail": "Restaurants, caterers and stores apply to the licensor where they operate, usually the local health district. A food truck applies where the business is headquartered, and every other Ohio licensor must recognize that mobile license.",
+   "citation": "R.C. 3717.21, 3717.41, 3717.43",
+   "source_ids": [
+    "orc-3717",
+    "orc-3717-43"
+   ]
+  },
+  {
+   "step": "Get the right food safety training",
+   "detail": "Ohio needs at least one trained person in charge per shift at most licensed operations, and at least one manager-certified employee at risk level III and IV operations.",
+   "citation": "Ohio Adm. Code 3701-21-25(K); 3717-1-02.4(A)(3)",
+   "source_ids": [
+    "oac-3701-21-25",
+    "oac-3717-1-02-4"
+   ]
+  },
+  {
+   "step": "Write your core procedures",
+   "detail": "At minimum: an employee illness policy, a vomit and diarrhea cleanup procedure (required in Ohio), a cooling and temperature log, a cleaning schedule and an allergen procedure. The templates below give you a start.",
+   "citation": "Ohio Adm. Code 3717-1-02.4(C)(18); 3717-1-02.1",
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "oac-3717-1-02-1"
+   ]
+  },
+  {
+   "step": "If you make or pack food for other businesses, check FDA registration",
+   "detail": "Restaurants, retail food establishments and farms do not register with FDA. A facility that makes, packs or holds food for resale to other businesses registers before it starts and renews every even year between October 1 and December 31.",
+   "citation": "21 CFR 1.226, 1.230",
+   "source_ids": [
+    "ecfr-1-226",
+    "ecfr-1-230"
+   ]
+  },
+  {
+   "step": "If you register with FDA, check the preventive controls rule",
+   "detail": "Find out whether you are a qualified facility (very small business under $1 million a year in food, adjusted for inflation). If you are, you file an attestation instead of a full food safety plan.",
+   "citation": "21 CFR 117.3, 117.5(a), 117.201",
+   "source_ids": [
+    "ecfr-117-3",
+    "ecfr-117-5",
+    "ecfr-117-201"
+   ]
+  },
+  {
+   "step": "Label packaged food correctly",
+   "detail": "Declare all 9 major allergens, including sesame. Check whether a nutrition label exemption fits your size.",
+   "citation": "FALCPA; FASTER Act; 21 CFR 101.9(j)",
+   "source_ids": [
+    "fda-allergens",
+    "lii-101-9",
+    "fda-nle"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "food-which-license",
+   "title": "Which license do you need?",
+   "plain": "Ohio sorts food businesses by what they do. Serving food ready to eat makes you a food service operation. Selling food in a store makes you a retail food establishment. Making or packing food for others to resell makes you a food processing establishment, licensed by the Ohio Department of Agriculture. Long lists of exemptions cover small sellers: cottage food from the home, farmers market produce and cottage foods, small displays of prepackaged snacks, and short nonprofit fundraisers.",
+   "how": [
+    "Write one sentence describing what you sell, where, and to whom.",
+    "Check the exemption lists in R.C. 3717.22(B) (stores) and 3717.42(B) (food service).",
+    "If not exempt, call your local health district and ask which license type and risk level fits your menu.",
+    "Food trucks: apply in the health district where your business is headquartered.",
+    "Plants and wholesale bakers: apply to the Ohio Department of Agriculture for a food processing establishment license."
+   ],
+   "qa": [
+    {
+     "q": "Do I need a license to sell cookies at a farmers market in Ohio?",
+     "a": "no",
+     "detail": "Farmers market vendors may sell cottage food products without a retail food license, along with fresh produce, listed syrups and honey, and prepackaged shelf-stable food in a display under 100 cubic feet.",
+     "citation": "R.C. 3717.22(B)(2)",
+     "source_ids": [
+      "orc-3717-22"
+     ]
+    },
+    {
+     "q": "Does my food truck need a separate license in every Ohio county?",
+     "a": "no",
+     "detail": "A mobile license from the health district of your headquarters must be recognized by every other licensor in Ohio. Temporary event licenses are different: up to 10 per licensing period from one licensor, one per event.",
+     "citation": "R.C. 3717.43",
+     "source_ids": [
+      "orc-3717-43"
+     ]
+    },
+    {
+     "q": "Can our church or veterans post serve a fish fry without a food license?",
+     "a": "depends",
+     "detail": "Yes if it serves individual portions on its own premises for no more than 7 consecutive days or 52 separate days in a licensing period.",
+     "citation": "R.C. 3717.42(B)(5)",
+     "source_ids": [
+      "orc-3717-42"
+     ]
+    },
+    {
+     "q": "Can I sell home-cooked meals from my own kitchen in Ohio?",
+     "a": "depends",
+     "detail": "Ohio law (as last amended effective October 3, 2023) exempts an owner-occupied home serving up to 115 meals a week to guests on site (with a posted notice), and a person making up to 20 meals or items such as pies a week at home for off-site service.",
+     "citation": "R.C. 3717.42(B)(13), (B)(14)",
+     "source_ids": [
+      "orc-3717-42"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-3717",
+    "orc-3717-22",
+    "orc-3717-42",
+    "orc-3717-43",
+    "orc-3715-021"
+   ]
+  },
+  {
+   "id": "food-person-in-charge",
+   "title": "Person in charge and food safety training",
+   "plain": "Someone must be in charge, and know the food code, every hour you are open. In Ohio that person must be able to show knowledge during an inspection, which includes having no critical violations and answering the inspector's questions. Most operations licensed after March 1, 2010 need at least one person-in-charge certified per shift. Risk level III and IV operations also need at least one employee with manager certification in food protection.",
+   "how": [
+    "Name a person in charge for every shift and post the schedule.",
+    "Get each person in charge through an Ohio-approved person-in-charge course, or manager certification.",
+    "For risk level III or IV, get at least one supervisor manager-certified through an approved course and exam.",
+    "Keep copies of certificates on site for the inspector.",
+    "Use the duties list in Ohio Adm. Code 3717-1-02.4(C) as your shift checklist."
+   ],
+   "qa": [
+    {
+     "q": "Does a food truck in Ohio need a manager-certified employee?",
+     "a": "no",
+     "detail": "Mobile and temporary operations are exempt from the manager certification rule in 3717-1-02.4(A)(3). High-risk mobile operations licensed after the rule's effective date still need at least one certified person in charge per license holder at each event.",
+     "citation": "Ohio Adm. Code 3717-1-02.4(A)(4); 3701-21-25(K)(4)",
+     "source_ids": [
+      "oac-3717-1-02-4",
+      "oac-3701-21-25"
+     ]
+    },
+    {
+     "q": "Can a manager certificate replace the person-in-charge certificate?",
+     "a": "yes",
+     "detail": "A person in charge who shows proof of manager certification does not also need person-in-charge certification, unless the operation was tied to an outbreak or sanitation failure.",
+     "citation": "Ohio Adm. Code 3701-21-25(K)(3)",
+     "source_ids": [
+      "oac-3701-21-25"
+     ]
+    },
+    {
+     "q": "Do veterans get faster processing of Ohio food training approvals?",
+     "a": "yes",
+     "detail": "Service members, veterans and their spouses or surviving spouses get priority processing with proof such as a DD214 or VA ID card.",
+     "citation": "Ohio Adm. Code 3701-21-25(E)",
+     "source_ids": [
+      "oac-3701-21-25"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "oac-3701-21-25"
+   ]
+  },
+  {
+   "id": "food-employee-health",
+   "title": "Sick workers: what must be reported",
+   "plain": "Food workers must tell the person in charge when they have vomiting, diarrhea, jaundice, sore throat with fever, or an infected cut or boil. They must also report a diagnosis of certain illnesses, such as norovirus, hepatitis A, Shigella, Shiga toxin E. coli and Salmonella. The person in charge must restrict or exclude the worker, and must notify the health district when a worker is diagnosed with a listed illness. The 2026 FDA Food Code adds that the illness policy must be written down and kept available; Ohio's current rule does not yet say that, but writing it down is the simplest way to prove you do it.",
+   "how": [
+    "Give every new hire the illness policy before their first shift and get a signature.",
+    "Post the symptom list where staff clock in.",
+    "When a worker reports a symptom, restrict them from food and clean surfaces; send them home if vomiting or diarrhea.",
+    "When a worker reports a diagnosed listed illness, exclude or restrict them and call the health district the same day.",
+    "Let the worker return only with a health care provider release or licensor approval, or for symptoms only, when symptoms stop and no listed illness caused them."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to tell the health department when a cook has norovirus?",
+     "a": "yes",
+     "detail": "The person in charge must notify the licensor when a food employee is diagnosed with any illness listed in 3717-1-02.1(A)(2), which includes norovirus.",
+     "citation": "Ohio Adm. Code 3717-1-02.1(B)",
+     "source_ids": [
+      "oac-3717-1-02-1"
+     ]
+    },
+    {
+     "q": "Does Ohio list more reportable illnesses than the classic big six?",
+     "a": "yes",
+     "detail": "Ohio's list also includes Campylobacter, Cryptosporidium, Cyclospora, Entamoeba histolytica, Giardia, Vibrio cholerae and Yersinia.",
+     "citation": "Ohio Adm. Code 3717-1-02.1(A)(2)",
+     "source_ids": [
+      "oac-3717-1-02-1"
+     ]
+    },
+    {
+     "q": "Do I need a written vomit and diarrhea cleanup procedure?",
+     "a": "yes",
+     "detail": "Ohio requires the person in charge to make sure written procedures exist for responding to vomiting or diarrheal events.",
+     "citation": "Ohio Adm. Code 3717-1-02.4(C)(18)",
+     "source_ids": [
+      "oac-3717-1-02-4"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-3717-1-02-1",
+    "oac-3717-1-02-4",
+    "fda-foodcode-2026-release",
+    "fda-foodcode-2026-changes"
+   ]
+  },
+  {
+   "id": "food-time-temperature",
+   "title": "Holding, cooling and date marking",
+   "plain": "Food that needs temperature control stays at 41 F or colder, or 135 F or hotter. Cooked food must cool from 135 F to 70 F within 2 hours, and to 41 F within 6 hours total. Ready-to-eat food kept in the fridge more than 24 hours gets a date and is thrown out within 7 days, counting the day it was made as day 1. You may skip temperature control for a short time if you mark the food and use it within 4 hours (or within 6 hours for cold food that never passes 70 F).",
+   "how": [
+    "Check cold and hot holding temperatures at least every 4 hours and log them.",
+    "Cool in shallow pans, ice baths or chill sticks; check at 2 hours and 6 hours and log both readings.",
+    "Label ready-to-eat food with a discard date 7 days out (day of prep is day 1).",
+    "If using time instead of temperature, write the discard time on the food and throw it out when time is up.",
+    "Calibrate thermometers weekly in ice water."
+   ],
+   "qa": [
+    {
+     "q": "Can I cool a big pot of chili on the counter overnight?",
+     "a": "no",
+     "detail": "Cooked food must drop from 135 F to 70 F within 2 hours and to 41 F within 6 hours total. A deep pot on a counter will not make it.",
+     "citation": "Ohio Adm. Code 3717-1-03.4(D)(1)",
+     "source_ids": [
+      "oac-3717-1-03-4"
+     ]
+    },
+    {
+     "q": "Does opened deli meat need a date label?",
+     "a": "yes",
+     "detail": "Plant-packaged ready-to-eat food that needs refrigeration gets a 7-day date counted from when the package is opened, if kept more than 24 hours.",
+     "citation": "Ohio Adm. Code 3717-1-03.4(G)(2)",
+     "source_ids": [
+      "oac-3717-1-03-4"
+     ]
+    },
+    {
+     "q": "Does the 2026 Food Code change how I can cool food?",
+     "a": "depends",
+     "detail": "The 2026 Food Code adds a new cooling method and lets the regulator approve an alternative cooling method. It applies in Ohio only after Ohio adopts it into its rules.",
+     "citation": "2026 Food Code 3-501.15",
+     "source_ids": [
+      "fda-foodcode-2026-changes"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-3717-1-03-4",
+    "fda-foodcode-2026-changes"
+   ]
+  },
+  {
+   "id": "food-allergens",
+   "title": "Allergens: labels and the kitchen",
+   "plain": "Federal law names 9 major food allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. Sesame was added by the FASTER Act starting January 1, 2023. Packaged food must name each allergen source, either in the ingredient list (like whey (milk)) or in a Contains line. Unpackaged food at restaurants is mostly outside the federal labeling law, but in Ohio the person in charge must make sure staff get allergy awareness training. A may contain statement is voluntary and cannot replace good practices.",
+   "how": [
+    "Keep an allergen matrix for every menu item and recipe.",
+    "Train every server and cook on the 9 allergens and what to do when a guest asks.",
+    "Store allergen ingredients on bottom shelves and use separate, labeled utensils.",
+    "Read supplier labels on every delivery; recipes change.",
+    "For packaged goods, add a Contains line that names the specific tree nut, fish or shellfish."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to list sesame on my packaged products?",
+     "a": "yes",
+     "detail": "Since January 1, 2023, sesame is a major allergen and must be declared like the other eight.",
+     "citation": "FASTER Act; FALCPA",
+     "source_ids": [
+      "fda-allergens"
+     ]
+    },
+    {
+     "q": "Is a may contain warning required by law?",
+     "a": "no",
+     "detail": "Advisory statements are voluntary, should be used only for unavoidable cross-contact, and must be truthful.",
+     "citation": "FDA allergen guidance",
+     "source_ids": [
+      "fda-allergens"
+     ]
+    },
+    {
+     "q": "Do my restaurant staff need allergy training in Ohio?",
+     "a": "yes",
+     "detail": "The person in charge must make sure employees are trained in food allergy awareness.",
+     "citation": "Ohio Adm. Code 3717-1-02.4(C)",
+     "source_ids": [
+      "oac-3717-1-02-4"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-allergens",
+    "oac-3717-1-02-4"
+   ]
+  },
+  {
+   "id": "food-home-cottage",
+   "title": "Cottage food, home bakeries and home meals",
+   "plain": "Ohio lets you make certain shelf-stable foods at home with no license: baked goods that do not need refrigeration, jams and jellies, candy, granola, popcorn, roasted coffee, dry mixes, dry herbs and similar items on the state list. You may not make foods that need temperature control, acidified or low-acid canned foods, or anything not on the list, and you may not sell cottage food outside Ohio. Products need a label that meets Ohio law and federal labeling rules. If you want to bake items that do need refrigeration, such as cream pies or cheesecake, you register as a home bakery with the Ohio Department of Agriculture: $10 a year, an inspection, no pets in the home and no carpet in the kitchen.",
+   "how": [
+    "Check your product against the list in Ohio Adm. Code 901:3-20-04.",
+    "Make a label for each product that meets R.C. 3715.023 and 21 CFR Part 101, including allergens.",
+    "Sell in Ohio only; sales directly from your home, at farmers markets and through licensed stores are allowed.",
+    "For refrigerated baked goods, request a home bakery inspection from ODA.",
+    "If not on a public water supply, get a recent water test before a home bakery inspection."
+   ],
+   "qa": [
+    {
+     "q": "Can I sell my cottage food jam to a customer in Indiana?",
+     "a": "no",
+     "detail": "Ohio cottage food operations may not sell their products outside Ohio.",
+     "citation": "Ohio Adm. Code 901:3-20-05",
+     "source_ids": [
+      "oac-901-3-20"
+     ]
+    },
+    {
+     "q": "Can I make cheesecake under the cottage food rules?",
+     "a": "no",
+     "detail": "Cottage foods cannot be potentially hazardous (needing temperature control). Cheesecake needs a home bakery registration or a licensed kitchen.",
+     "citation": "R.C. 3715.025; Ohio Adm. Code 901:3-20-05",
+     "source_ids": [
+      "orc-3715-025",
+      "oac-901-3-20",
+      "oda-home-bakery"
+     ]
+    },
+    {
+     "q": "Can a local coffee shop sell my cottage food?",
+     "a": "yes",
+     "detail": "Properly labeled cottage food products may be offered for sale or used by licensed retail food establishments and food service operations.",
+     "citation": "Ohio Adm. Code 901:3-20-02",
+     "source_ids": [
+      "oac-901-3-20"
+     ]
+    },
+    {
+     "q": "Is there an annual sales cap on Ohio cottage food?",
+     "a": "no",
+     "detail": "The Ohio statutes and rules read for this course set no dollar cap; the limits are on what you make and where you sell.",
+     "citation": "R.C. 3715.025; Ohio Adm. Code 901:3-20",
+     "source_ids": [
+      "orc-3715-025",
+      "oac-901-3-20"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-3715-01",
+    "orc-3715-025",
+    "oac-901-3-20",
+    "oda-home-bakery",
+    "lsc-agr-fees"
+   ]
+  },
+  {
+   "id": "food-fda-makers",
+   "title": "FDA rules for food makers: registration and preventive controls",
+   "plain": "If you make, pack or hold food that is sold to other businesses, you probably must register your facility with FDA before you start and renew every even year from October 1 to December 31. Restaurants, farms and retail food establishments (more than half of sales direct to consumers) do not register. Registered facilities fall under the preventive controls rule in 21 CFR Part 117: a written food safety plan prepared by a preventive controls qualified individual (PCQI). Very small businesses (under $1 million a year in food, adjusted for inflation) are qualified facilities and file an attestation every two years instead.",
+   "how": [
+    "Check whether more than half of your food sales go directly to consumers; if so you are a retail food establishment and do not register.",
+    "If you must register, do it online before you start making food, and put the October-December even-year renewal on your calendar.",
+    "Each year by July 1, document whether you are a qualified facility.",
+    "If qualified, file Form FDA 3942a attestation; if not, have a PCQI write the full food safety plan.",
+    "If you are qualified and do not attest to running preventive controls, put your name and full business address on the label or at point of sale."
+   ],
+   "qa": [
+    {
+     "q": "Does my restaurant have to register with FDA?",
+     "a": "no",
+     "detail": "Restaurants and retail food establishments are exempt from FDA food facility registration.",
+     "citation": "21 CFR 1.226",
+     "source_ids": [
+      "ecfr-1-226"
+     ]
+    },
+    {
+     "q": "Do I need a full food safety plan if my plant sells $600,000 a year?",
+     "a": "no",
+     "detail": "A business with under $1,000,000 a year in food (3-year average, inflation-adjusted) is a very small business and a qualified facility. It submits attestations under 117.201 instead.",
+     "citation": "21 CFR 117.3, 117.5(a), 117.201",
+     "source_ids": [
+      "ecfr-117-3",
+      "ecfr-117-5",
+      "ecfr-117-201"
+     ]
+    },
+    {
+     "q": "Must the food safety plan be written by a trained person?",
+     "a": "yes",
+     "detail": "A preventive controls qualified individual must prepare or oversee the plan. That person has FDA-recognized training or equal job experience.",
+     "citation": "21 CFR 117.126(a)(2); 117.3",
+     "source_ids": [
+      "ecfr-117-126",
+      "ecfr-117-3"
+     ]
+    },
+    {
+     "q": "Does every small food business need a Nutrition Facts panel?",
+     "a": "no",
+     "detail": "Food sold directly to consumers by a business with no more than $500,000 in gross sales, or no more than $50,000 in food sales to consumers, is exempt if it makes no nutrition claims. A low-volume exemption (under 100 FTE employees, under 100,000 units) needs an annual notice to FDA.",
+     "citation": "21 CFR 101.9(j)(1); FDA small business exemption",
+     "source_ids": [
+      "lii-101-9",
+      "fda-nle"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1-226",
+    "ecfr-1-227",
+    "ecfr-1-230",
+    "ecfr-117-3",
+    "ecfr-117-5",
+    "ecfr-117-126",
+    "ecfr-117-201",
+    "lii-101-9",
+    "fda-nle"
+   ]
+  },
+  {
+   "id": "food-traceability",
+   "title": "The food traceability rule (FSMA 204)",
+   "plain": "FDA's traceability rule makes businesses that handle foods on the Food Traceability List keep records of key events (receiving, shipping, transforming) tied to a lot code, and hand them to FDA within 24 hours when asked. The original compliance date was January 20, 2026. FDA proposed moving it to July 20, 2028, and Congress directed FDA not to enforce the rule before that date. Restaurants and stores averaging no more than $250,000 a year in food sales (inflation-adjusted) are fully exempt. Restaurants that buy straight from a farm only need to keep the farm's name and address for 180 days.",
+   "how": [
+    "Check whether you buy or sell foods on the Food Traceability List.",
+    "If your average annual food sales are at or under $250,000, note the exemption in your files.",
+    "If covered, start a traceability plan: how you assign and record lot codes, and who the contact is.",
+    "For farm-direct buys, keep the farm name and address for 180 days.",
+    "Watch FDA's page for the final compliance date."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to follow the traceability rule in 2026?",
+     "a": "no",
+     "detail": "FDA proposed a new compliance date of July 20, 2028, and said it will follow Congress's direction not to enforce before then.",
+     "citation": "21 CFR 1 subpart S; 90 FR 38084",
+     "source_ids": [
+      "fda-traceability",
+      "fr-2025-14967"
+     ]
+    },
+    {
+     "q": "Is my small diner exempt from the traceability rule?",
+     "a": "depends",
+     "detail": "Exempt if your average annual food sales over the past 3 years were no more than $250,000, adjusted for inflation.",
+     "citation": "21 CFR 1.1305(i)",
+     "source_ids": [
+      "ecfr-1-1305"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-traceability",
+    "fr-2025-14967",
+    "ecfr-1-1305"
+   ]
+  },
+  {
+   "id": "food-code-2026",
+   "title": "What's new in the 2026 FDA Food Code",
+   "plain": "FDA issued a new Food Code on September 17, 2026, after a Supplement to the 2022 code in November 2024. The Food Code is a model; it becomes law only when your state or county adopts it. Main changes: written employee illness policies, a new cooling option, an exception allowing double gloves, food defense training, a mobile food establishment definition, and updates on sanitizer temperatures and allergen cross-contact. Ohio's current food safety rules took effect in September 2024, before the 2026 edition.",
+   "how": [
+    "Write down your employee illness policy now; it is the main new requirement.",
+    "Add food defense (preventing tampering) to staff training.",
+    "Watch for Ohio rule changes to OAC 3717-1 that adopt 2026 language.",
+    "If you run a food truck, watch how Ohio adopts the new mobile food establishment definition."
+   ],
+   "qa": [
+    {
+     "q": "Is the 2026 Food Code already law in Ohio?",
+     "a": "no",
+     "detail": "Ohio's Uniform Food Safety Code rules in OAC 3717-1 took effect September 5, 2024. The 2026 edition becomes Ohio law only after Ohio amends its rules.",
+     "citation": "Ohio Adm. Code 3717-1; FDA Food Code 2026",
+     "source_ids": [
+      "fda-foodcode-2026",
+      "oac-3717-1-02-4"
+     ]
+    },
+    {
+     "q": "Does the 2026 Food Code require a written illness policy?",
+     "a": "yes",
+     "detail": "The 2026 edition requires employee illness policies to be written, maintained and available.",
+     "citation": "2026 Food Code 2-501.11",
+     "source_ids": [
+      "fda-foodcode-2026-release",
+      "fda-foodcode-2026-changes"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-foodcode",
+    "fda-foodcode-2026",
+    "fda-foodcode-2026-changes",
+    "fda-foodcode-2026-release",
+    "fda-foodcode-2022-supp"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "food-illness-policy",
+   "required": "required",
+   "who": "Every Ohio food service operation and retail food establishment",
+   "citation": "Ohio Adm. Code 3717-1-02.1; 3717-1-02.4(C)(18); 2026 Food Code 2-501.11",
+   "must_include": [
+    "The symptoms workers must report (vomiting, diarrhea, jaundice, sore throat with fever, infected lesions)",
+    "The diagnosed illnesses workers must report",
+    "When the person in charge restricts or excludes a worker",
+    "Notice to the licensor when a worker is diagnosed with a listed illness",
+    "How a worker is cleared to return",
+    "Written procedure for cleaning up vomit and diarrhea"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-1",
+    "oac-3717-1-02-4",
+    "fda-foodcode-2026-release"
+   ]
+  },
+  {
+   "template": "food-temp-cooling",
+   "required": "expected",
+   "who": "Any operation that cooks, cools, holds or date-marks food that needs temperature control",
+   "citation": "Ohio Adm. Code 3717-1-03.4",
+   "must_include": [
+    "Cold holding at 41 F or below and hot holding at 135 F or above",
+    "Two-stage cooling: 135 F to 70 F in 2 hours, to 41 F in 6 hours total",
+    "7-day date marking, day of prep counted as day 1",
+    "Time as a public health control limits (4 hours, or 6 hours cold) if used"
+   ],
+   "source_ids": [
+    "oac-3717-1-03-4"
+   ]
+  },
+  {
+   "template": "food-amc-retail",
+   "required": "expected",
+   "who": "Every licensed operation; the person in charge must be present all hours and show knowledge at inspection",
+   "citation": "Ohio Adm. Code 3717-1-02.4",
+   "must_include": [
+    "Who is person in charge each shift",
+    "Shift duties from 3717-1-02.4(C): handwashing, cooking, cooling, holding, sanitizing checks",
+    "Training and certification records",
+    "No operation in living or sleeping quarters"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "oac-3701-21-25"
+   ]
+  },
+  {
+   "template": "food-allergen-control",
+   "required": "expected",
+   "who": "Restaurants (allergy awareness training) and anyone selling packaged food (labeling)",
+   "citation": "Ohio Adm. Code 3717-1-02.4(C); FALCPA; FASTER Act",
+   "must_include": [
+    "Staff allergy awareness training",
+    "Declaring all 9 major allergens on packaged food",
+    "Cross-contact controls"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "fda-allergens"
+   ]
+  },
+  {
+   "template": "food-cleaning-sanitizing",
+   "required": "good-practice",
+   "who": "Every food operation",
+   "citation": "Ohio Adm. Code 3717-1-02.4(C)",
+   "must_include": [
+    "Who cleans what and how often",
+    "Sanitizer checks with test strips",
+    "Records of completed cleaning"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4"
+   ]
+  },
+  {
+   "template": "food-pc-plan",
+   "required": "required",
+   "who": "FDA-registered facilities that are not qualified facilities or otherwise exempt",
+   "citation": "21 CFR 117.126",
+   "must_include": [
+    "Written hazard analysis",
+    "Written preventive controls",
+    "Written supply-chain program",
+    "Written recall plan",
+    "Monitoring procedures",
+    "Corrective action procedures",
+    "Verification procedures",
+    "Prepared or overseen by a PCQI"
+   ],
+   "source_ids": [
+    "ecfr-117-126"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Renew FDA food facility registration",
+   "when": "Every even-numbered year, October 1 to December 31",
+   "citation": "21 CFR 1.230(b)",
+   "source_ids": [
+    "ecfr-1-230"
+   ]
+  },
+  {
+   "what": "Document whether you are a qualified facility",
+   "when": "Every year by July 1",
+   "citation": "21 CFR 117.201(c)(1)",
+   "source_ids": [
+    "ecfr-117-201"
+   ]
+  },
+  {
+   "what": "Submit qualified facility attestation (Form FDA 3942a)",
+   "when": "Every 2 years, October 1 to December 31 (the cycle began in 2020); new facilities before starting; notify FDA by July 31 if status changes",
+   "citation": "21 CFR 117.201(c)",
+   "source_ids": [
+    "ecfr-117-201"
+   ]
+  },
+  {
+   "what": "File small business nutrition labeling exemption notice (low-volume products)",
+   "when": "Every year; online filings go through FDA Industry Systems starting October 5, 2026",
+   "citation": "21 CFR 101.9(j); FDA small business exemption page",
+   "source_ids": [
+    "fda-nle"
+   ]
+  },
+  {
+   "what": "Renew Ohio home bakery registration ($10)",
+   "when": "Registration year runs October 1 to September 30",
+   "citation": "R.C. 911.02 (per ODA)",
+   "source_ids": [
+    "oda-home-bakery",
+    "lsc-agr-fees"
+   ]
+  },
+  {
+   "what": "Renew Ohio food processing establishment license",
+   "when": "File by January 31 for the annual fee; late renewal adds $50 per 30 days",
+   "citation": "R.C. 3715.041(F)",
+   "source_ids": [
+    "lsc-agr-fees"
+   ]
+  },
+  {
+   "what": "Notify the health district of a worker diagnosed with a listed illness",
+   "when": "When the person in charge learns of the diagnosis",
+   "citation": "Ohio Adm. Code 3717-1-02.1(B)",
+   "source_ids": [
+    "oac-3717-1-02-1"
+   ]
+  },
+  {
+   "what": "Food traceability rule compliance",
+   "when": "Not enforced before July 20, 2028 (proposed new compliance date)",
+   "citation": "21 CFR 1 subpart S; 90 FR 38084",
+   "source_ids": [
+    "fda-traceability",
+    "fr-2025-14967"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Slow cooling of big batches",
+   "detail": "Large pots and deep containers miss the 2-hour and 6-hour cooling limits. Use shallow pans or ice baths and log temperatures at 2 and 6 hours; discard food that misses the limits.",
+   "source_ids": [
+    "oac-3717-1-03-4"
+   ]
+  },
+  {
+   "title": "No person in charge who knows the code",
+   "detail": "Ohio judges the person in charge partly by whether the inspection finds critical violations and whether they can answer questions. Schedule a trained person every shift.",
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "oac-3701-21-25"
+   ]
+  },
+  {
+   "title": "Missing sesame and other allergens on labels",
+   "detail": "Sesame became a major allergen on January 1, 2023. Re-check every label and every supplier ingredient for all 9 allergens.",
+   "source_ids": [
+    "fda-allergens"
+   ]
+  },
+  {
+   "title": "Cottage food that crosses the line",
+   "detail": "Cream fillings, cheesecake, canned salsa or out-of-state shipping put a cottage food maker outside the exemption. Use a home bakery registration or licensed kitchen for those.",
+   "source_ids": [
+    "oac-901-3-20",
+    "orc-3715-025",
+    "oda-home-bakery"
+   ]
+  },
+  {
+   "title": "Forgetting the even-year FDA renewals",
+   "detail": "Registration renewal and qualified facility attestations both fall in October to December. Missing them leaves your registration or exemption out of date.",
+   "source_ids": [
+    "ecfr-1-230",
+    "ecfr-117-201"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Event vendors need a new temporary license for each event",
+   "who": "Caterers, festival and fair vendors without a mobile license",
+   "problem": "Ohio issues temporary licenses one per event, up to 10 per licensing period from one licensor, and they cannot be renewed. A vendor working festivals across several counties applies again in each health district. A mobile license, by contrast, is recognized statewide.",
+   "reform_ideas": [
+    {
+     "idea": "Let one license cover events statewide for vendors who meet mobile standards",
+     "example": "Ohio already requires every licensor to recognize a mobile license issued by the headquarters health district (R.C. 3717.43). FDA's 2026 Food Code adds a new mobile food establishment definition states can adopt.",
+     "source_ids": [
+      "orc-3717-43",
+      "fda-foodcode-2026-release"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-3717-43"
+   ]
+  },
+  {
+   "title": "Home food makers are limited by product list and state lines",
+   "who": "Home bakers, jam and candy makers, cottage food sellers",
+   "problem": "Ohio cottage food is limited to items on the state list, no foods needing temperature control, and no sales outside Ohio. Home bakeries that make refrigerated goods need an inspection, no pets in the home and no kitchen carpet.",
+   "reform_ideas": [
+    {
+     "idea": "Widen home food exemptions with simple limits instead of a facility license",
+     "example": "Ohio law, last amended by H.B. 33 effective October 3, 2023, exempts owner-occupied homes serving up to 115 meals a week to guests and home cooks making up to 20 meals or items a week for off-site service (R.C. 3717.42(B)(13), (B)(14)).",
+     "source_ids": [
+      "orc-3717-42"
+     ]
+    },
+    {
+     "idea": "Ask the Director of Agriculture to add products to the cottage food list",
+     "example": "R.C. 3715.025 directs the Director to adopt rules listing more allowed foods, as long as none need temperature control.",
+     "source_ids": [
+      "orc-3715-025"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-901-3-20",
+    "oda-home-bakery"
+   ]
+  },
+  {
+   "title": "Traceability recordkeeping for small handlers",
+   "who": "Restaurants, grocers and distributors handling foods on the Food Traceability List",
+   "problem": "Covered businesses must record key data for each receiving, shipping and transformation event and produce sortable records within 24 hours. The original January 2026 date proved hard for industry to meet.",
+   "reform_ideas": [
+    {
+     "idea": "Delay or phase in the compliance date",
+     "example": "FDA's proposed rule (90 FR 38084, August 7, 2025) moves compliance to July 20, 2028, and Congress directed no enforcement before then.",
+     "source_ids": [
+      "fr-2025-14967",
+      "fda-traceability"
+     ]
+    },
+    {
+     "idea": "Raise or expand small-business exemptions",
+     "example": "The rule already exempts retailers and restaurants averaging no more than $250,000 a year in food and gives farm-direct buyers a partial exemption (21 CFR 1.1305(i), (j)).",
+     "source_ids": [
+      "ecfr-1-1305"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-traceability",
+    "ecfr-1-1305"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "FDA writes federal food rules under the Federal Food, Drug, and Cosmetic Act and the Food Safety Modernization Act, and publishes the model Food Code. In Ohio, the Department of Health and Department of Agriculture write the Uniform Food Safety Code (Ohio Adm. Code 3717-1) under R.C. Chapter 3717, with a Retail Food Safety Advisory Council (R.C. 3717.02). The Department of Agriculture writes cottage food and food processing rules under R.C. Chapter 3715.",
+  "comment_url": "https://www.federalregister.gov/documents/2025/08/07/2025-14967/requirements-for-additional-traceability-records-for-certain-foods-compliance-date-extension",
+  "feedback_url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+  "lawmakers": "Federally: the House Energy and Commerce Committee and Senate HELP Committee oversee FDA; the Agriculture appropriations subcommittees fund it. In Ohio: the House and Senate committees on agriculture and on health review food bills; the Joint Committee on Agency Rule Review (JCARR) reviews new state rules.",
+  "source_ids": [
+   "fr-2025-14967",
+   "fda-foodcode",
+   "orc-3717",
+   "orc-3715-025"
+  ]
+ },
+ "templates": [
+  {
+   "id": "food-amc-retail",
+   "name": "Food safety plan (active managerial control) for a retail kitchen or food truck",
+   "icon": "food",
+   "summary": "Sets out who is in charge each shift and the daily checks that keep food safe and inspections clean.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This plan explains how {business} at {address} keeps food safe every hour it is open. It follows {regulator} rules under license {license}. {owner} ({owner_title}) owns this plan. Effective {effective}. Next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Person in charge",
+     "blocks": [
+      {
+       "ol": [
+        "{business} names a person in charge (PIC) for every shift on the posted schedule.",
+        "Each PIC holds a current person-in-charge or manager food protection certificate. Copies are kept in the binder at the hand sink office.",
+        "The PIC stays on site the whole shift. If the PIC must leave, they hand off to another certified person and write the time in the shift log.",
+        "The PIC answers inspector questions and walks with the inspector."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Opening checklist (PIC, daily)",
+     "blocks": [
+      {
+       "ol": [
+        "Check that no staff member reports vomiting, diarrhea, jaundice, sore throat with fever or an infected wound. Record yes/no for each person.",
+        "Check hand sinks: soap, paper towels, warm water, nothing stored in the sink.",
+        "Read and log every cooler and freezer temperature. Coolers must be 41 F or colder.",
+        "Check items cooled overnight; confirm the 2-hour and 6-hour cooling readings were logged.",
+        "Throw out ready-to-eat food past its date label.",
+        "Set up sanitizer buckets and test with strips."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "During service (PIC, every 4 hours)",
+     "blocks": [
+      {
+       "ol": [
+        "Log hot holding (135 F or hotter) and cold holding (41 F or colder).",
+        "Watch handwashing and glove use; correct on the spot.",
+        "Check cook temperatures on proteins with a probe thermometer and log them.",
+        "Change sanitizer buckets when dirty or below strength."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Closing checklist (PIC, daily)",
+     "blocks": [
+      {
+       "ol": [
+        "Start cooling logs for any hot food being stored.",
+        "Date-label everything kept overnight (day of prep = day 1, discard by day 7).",
+        "Clean and sanitize all food-contact surfaces.",
+        "Sign the daily log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Customer complaints and illness reports",
+     "blocks": [
+      {
+       "ol": [
+        "Any staff member who gets a complaint of illness tells the PIC right away.",
+        "The PIC records: date, customer name and contact (if given), what they ate, when, symptoms.",
+        "The PIC holds any leftover suspect food, labeled DO NOT USE.",
+        "If two or more unrelated customers report illness, or a guest reports a diagnosed illness, {owner} calls {regulator} the same day.",
+        "Keep complaint records for at least 2 years."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Owns the plan, keeps the license current, reviews logs weekly"
+        ],
+        [
+         "{compliance_lead}",
+         "Trains staff, checks certificates, runs the monthly self-inspection"
+        ],
+        [
+         "Person in charge",
+         "Runs the checklists each shift and signs the log"
+        ],
+        [
+         "All staff",
+         "Report illness, wash hands, follow the logs"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly self-inspection",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} walks the kitchen using the last {regulator} inspection report as a checklist.",
+        "Fix any finding within 7 days and write what was done.",
+        "Review this plan once a year or after any critical violation."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Contacts",
+     "blocks": [
+      {
+       "p": "Questions: {compliance_lead}, {phone}, {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A one-person truck or stand: you are owner, PIC and compliance lead. Use one daily log sheet with opening, every-4-hours and closing boxes. Keep it in the truck.",
+    "small": "2 to 10 people: post the PIC schedule weekly; the owner reviews logs every Monday.",
+    "mid": "11 to 100 people: name a compliance lead per location, use written sign-offs on logs, and run a monthly self-inspection with a quarterly review of trends.",
+    "large": "Over 100 people or several sites: a policy owner per site, a food safety committee that reviews inspection scores and complaints quarterly, outside audits, and separation between who logs and who verifies."
+   },
+   "records": [
+    "Daily opening, service and closing logs (keep 1 year; good practice)",
+    "PIC schedule and certificates (keep current copies on site)",
+    "Customer complaint log (keep 2 years; good practice)",
+    "Monthly self-inspection reports (keep 2 years; good practice)"
+   ],
+   "citations": [
+    "Ohio Adm. Code 3717-1-02.4",
+    "Ohio Adm. Code 3701-21-25",
+    "Ohio Adm. Code 3717-1-03.4"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4",
+    "oac-3701-21-25",
+    "oac-3717-1-03-4"
+   ]
+  },
+  {
+   "id": "food-illness-policy",
+   "name": "Employee health and illness reporting policy (with vomit cleanup procedure)",
+   "icon": "heart",
+   "summary": "Tells staff what illnesses to report, what happens next, and how to clean up after a vomiting or diarrhea event.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} keeps sick workers away from food so customers do not get sick. Every food employee reads and signs this policy before their first shift. Effective {effective}."
+      }
+     ]
+    },
+    {
+     "h": "What you must report to the person in charge",
+     "blocks": [
+      {
+       "ul": [
+        "Symptoms: vomiting, diarrhea, jaundice (yellow skin or eyes), sore throat with fever, or a cut, boil or wound with pus on your hands, wrists or arms.",
+        "A doctor's diagnosis of: norovirus, hepatitis A, Shigella, Shiga toxin E. coli (STEC), Salmonella Typhi, nontyphoidal Salmonella, Campylobacter, Cryptosporidium, Cyclospora, Entamoeba histolytica, Giardia, Vibrio cholerae or Yersinia.",
+        "Typhoid fever in the past 3 months.",
+        "Exposure: you ate food linked to an outbreak, or someone in your home has one of the illnesses above."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What the person in charge does",
+     "blocks": [
+      {
+       "ol": [
+        "Thank the worker for reporting. Reporting is never punished.",
+        "If the worker has vomiting or diarrhea: send them home and do not let them return until symptoms have stopped and no listed illness caused them, or a health care provider clears them.",
+        "For other symptoms: keep them away from food, clean equipment and utensils until cleared.",
+        "If the worker has a diagnosed listed illness: exclude them, and call {regulator} at once.",
+        "Write the report in the illness log: name, date, symptom or diagnosis, action taken, return date and who cleared them.",
+        "Before a worker returns from a diagnosed illness, get a written release from a health care provider or approval from {regulator}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Vomit and diarrhea cleanup procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Stop food service in the area and move customers and staff away.",
+        "Put on the cleanup kit: disposable gloves, mask, apron and shoe covers.",
+        "Cover the spill with absorbent powder or paper towels, then scoop it into a plastic bag.",
+        "Clean the area with soap and water, then disinfect with a product labeled for norovirus, using the label's contact time.",
+        "Throw out any exposed food.",
+        "Bag gloves and gear, tie the bag, wash hands and arms, and change clothes if splashed.",
+        "Record the event in the illness log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "All food employees",
+         "Report symptoms and diagnoses before or during a shift"
+        ],
+        [
+         "Person in charge",
+         "Restricts or excludes, logs, calls {regulator} for diagnoses"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Keeps cleanup kits stocked and reviews the log monthly"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Acknowledgment",
+     "blocks": [
+      {
+       "p": "I have read this policy and will report the symptoms and illnesses listed above. Name, signature and date."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Alone, you report to yourself: do not work while you have vomiting, diarrhea or a listed illness; post a closed sign and call {regulator} if diagnosed.",
+    "small": "Keep signed acknowledgments in one folder; restock one cleanup kit.",
+    "mid": "Train every PIC on this policy at hire and yearly; keep a cleanup kit at each station.",
+    "large": "Track illness reports across sites to spot clusters; HR keeps signed acknowledgments; the food safety committee reviews the log quarterly."
+   },
+   "records": [
+    "Signed employee acknowledgments (keep for length of employment)",
+    "Illness and exclusion log (keep 2 years; good practice)",
+    "Health care provider releases (keep with the log, confidential)",
+    "Cleanup event log"
+   ],
+   "citations": [
+    "Ohio Adm. Code 3717-1-02.1",
+    "Ohio Adm. Code 3717-1-02.4(C)(18)",
+    "2026 FDA Food Code 2-501.11"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-1",
+    "oac-3717-1-02-4",
+    "fda-foodcode-2026-release",
+    "fda-foodcode-2026-changes"
+   ]
+  },
+  {
+   "id": "food-cleaning-sanitizing",
+   "name": "Cleaning and sanitizing schedule",
+   "icon": "check",
+   "summary": "Lists what gets cleaned, how often, by whom, and how sanitizer strength is checked.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This schedule tells {business} staff what to clean and sanitize, how often, and how to prove it was done."
+      }
+     ]
+    },
+    {
+     "h": "Sanitizer rules",
+     "blocks": [
+      {
+       "ol": [
+        "Use only sanitizers labeled for food-contact surfaces.",
+        "Mix to the concentration on the product label.",
+        "Test every bucket and the dish machine or three-compartment sink with the matching test strips at setup and every 4 hours.",
+        "Write the reading in the sanitizer log. If it is low, remake it and retest."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Schedule",
+     "blocks": [
+      {
+       "table": [
+        [
+         "What",
+         "How often",
+         "Who"
+        ],
+        [
+         "Prep tables and cutting boards",
+         "After each task and at least every 4 hours in use",
+         "Cook"
+        ],
+        [
+         "Slicers and mixers",
+         "After each use",
+         "Cook"
+        ],
+        [
+         "Hand sinks",
+         "Daily and when soiled",
+         "Closer"
+        ],
+        [
+         "Coolers (inside)",
+         "Weekly",
+         "Closer"
+        ],
+        [
+         "Floors and drains",
+         "Daily",
+         "Closer"
+        ],
+        [
+         "Hood filters",
+         "Weekly",
+         "Assigned staff"
+        ],
+        [
+         "Ice machine",
+         "Monthly or per maker's manual",
+         "Assigned staff"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Three-compartment sink",
+     "blocks": [
+      {
+       "ol": [
+        "Scrape.",
+        "Wash in hot soapy water.",
+        "Rinse in clean water.",
+        "Sanitize at label strength for label contact time.",
+        "Air dry. Do not towel dry."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Check and sign",
+     "blocks": [
+      {
+       "ol": [
+        "The person in charge initials each completed task on the posted chart.",
+        "{compliance_lead} reviews charts weekly and fixes gaps with the team."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use one chart taped inside the truck or kitchen door; test strips at setup and mid-day are enough for a short service.",
+    "small": "Assign tasks by role on the chart; the owner checks it weekly.",
+    "mid": "One chart per station; the compliance lead audits weekly and trends missed tasks.",
+    "large": "Use a digital checklist with time stamps; site managers verify; quarterly outside audits."
+   },
+   "records": [
+    "Sanitizer test log (keep 1 year; good practice)",
+    "Cleaning chart initials (keep 90 days; good practice)"
+   ],
+   "citations": [
+    "Ohio Adm. Code 3717-1-02.4(C)"
+   ],
+   "source_ids": [
+    "oac-3717-1-02-4"
+   ]
+  },
+  {
+   "id": "food-temp-cooling",
+   "name": "Temperature logging and cooling procedure",
+   "icon": "doc",
+   "summary": "Sets the holding, cooling and date-marking steps and the logs that prove them.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} keeps foods that need temperature control out of the danger zone and can prove it with logs."
+      }
+     ]
+    },
+    {
+     "h": "Temperature limits",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Step",
+         "Limit"
+        ],
+        [
+         "Cold holding",
+         "41 F or colder"
+        ],
+        [
+         "Hot holding",
+         "135 F or hotter"
+        ],
+        [
+         "Cooling stage 1",
+         "135 F to 70 F within 2 hours"
+        ],
+        [
+         "Cooling total",
+         "135 F to 41 F within 6 hours"
+        ],
+        [
+         "Cooling food made from room-temperature ingredients",
+         "41 F or colder within 4 hours"
+        ],
+        [
+         "Date marking",
+         "Discard within 7 days, day of prep is day 1"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Holding procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Check every hot and cold unit at opening and every 4 hours.",
+        "Write the temperature, time and initials in the log.",
+        "If cold food is above 41 F or hot food below 135 F, check how long it has been out of range; reheat, re-chill or throw it out according to the person in charge's decision and note the action."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Cooling procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Divide food into shallow pans (about 2 inches deep) or use an ice bath or chill stick.",
+        "Write the start time and temperature on the cooling log.",
+        "Check at 2 hours. If above 70 F, reheat and restart cooling, or discard.",
+        "Check again by 6 hours total. If above 41 F, discard.",
+        "Cover and label once at 41 F."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Date marking",
+     "blocks": [
+      {
+       "ol": [
+        "Label ready-to-eat food that needs refrigeration and will be kept more than 24 hours with the item and discard date.",
+        "Count the day of prep, or the day a factory package is opened, as day 1.",
+        "Throw out anything past its date or without a label."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Time as a public health control (optional)",
+     "blocks": [
+      {
+       "ol": [
+        "Only use it with written approval in this plan.",
+        "Mark the time food leaves temperature control.",
+        "Serve or discard within 4 hours. For cold food that started at 41 F and stays at or below 70 F, the limit is 6 hours."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Thermometers",
+     "blocks": [
+      {
+       "ol": [
+        "Calibrate probe thermometers weekly in an ice-water slurry (should read 32 F).",
+        "Log calibration and replace thermometers that will not adjust."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A single clipboard log works. A home baker under the cottage food rules does not hold foods that need temperature control, so this applies only to home bakeries and licensed kitchens.",
+    "small": "Keep logs on the cooler doors; the owner reviews them weekly.",
+    "mid": "Use wireless cooler sensors where affordable plus manual cooling logs; compliance lead reviews daily exceptions.",
+    "large": "Sensor alerts to managers, central review of out-of-range events, and quarterly verification by someone outside the kitchen."
+   },
+   "records": [
+    "Holding temperature log (keep 1 year; good practice)",
+    "Cooling log (keep 1 year; good practice)",
+    "Thermometer calibration log"
+   ],
+   "citations": [
+    "Ohio Adm. Code 3717-1-03.4"
+   ],
+   "source_ids": [
+    "oac-3717-1-03-4",
+    "fda-foodcode-2026-changes"
+   ]
+  },
+  {
+   "id": "food-allergen-control",
+   "name": "Allergen control procedure",
+   "icon": "shield",
+   "summary": "Keeps the 9 major allergens labeled, separated and explained to customers.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} protects customers with food allergies. The 9 major allergens are milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame."
+      }
+     ]
+    },
+    {
+     "h": "Allergen matrix",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps a chart of every menu item or product and which of the 9 allergens it contains.",
+        "Update the chart whenever a recipe or supplier changes.",
+        "Check supplier labels at every delivery; flag any new allergen."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "When a customer asks",
+     "blocks": [
+      {
+       "ol": [
+        "Servers never guess. They check the allergen chart or ask the person in charge.",
+        "The person in charge tells the kitchen in writing on the ticket, marked ALLERGY.",
+        "The cook washes hands, changes gloves and uses clean, sanitized equipment and utensils.",
+        "The person in charge or cook delivers the plate directly.",
+        "If we cannot make it safely, we say so."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Storage and prep",
+     "blocks": [
+      {
+       "ul": [
+        "Store allergen ingredients below other foods and in labeled, covered containers.",
+        "Use separate color-coded boards and utensils for allergen-free prep where possible.",
+        "Clean and sanitize shared equipment between products."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Packaged products",
+     "blocks": [
+      {
+       "ol": [
+        "Name every allergen source in the ingredient list in parentheses, such as whey (milk), or in a Contains line next to the ingredients.",
+        "Name the specific tree nut, fish or shellfish.",
+        "Use may contain statements only for unavoidable cross-contact; they never replace cleaning.",
+        "Review every label against the current recipe before each print run."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "p": "Every employee gets allergy awareness training at hire and yearly. The person in charge keeps the sign-in sheet."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep the allergen chart on one page and print labels from a single checked template.",
+    "small": "Post the allergen chart at the pass and in the server station.",
+    "mid": "Assign one person to approve recipe and supplier changes; retrain yearly.",
+    "large": "Central recipe database drives labels and menus; label changes need a second reviewer; complaint trends reviewed quarterly."
+   },
+   "records": [
+    "Allergen matrix with revision dates",
+    "Supplier label checks",
+    "Training sign-in sheets",
+    "Label approval records (for packaged products)"
+   ],
+   "citations": [
+    "FALCPA",
+    "FASTER Act",
+    "Ohio Adm. Code 3717-1-02.4(C)"
+   ],
+   "source_ids": [
+    "fda-allergens",
+    "oac-3717-1-02-4"
+   ]
+  },
+  {
+   "id": "food-pc-plan",
+   "name": "Preventive controls food safety plan outline (food makers) with recall plan",
+   "icon": "doc",
+   "summary": "An outline for the written food safety plan FDA requires of registered facilities, including a recall and complaint procedure any maker can use.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This plan covers the food made, packed or held by {business} at {address} (FDA registration on file). It was prepared or overseen by {compliance_lead}, our preventive controls qualified individual (PCQI). Effective {effective}; reviewed at least once a year and whenever a product or process changes. Next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Step 1: Qualified facility check (every July 1)",
+     "blocks": [
+      {
+       "ol": [
+        "{owner} totals food sales for the past 3 calendar years.",
+        "If the average is under $1,000,000 (adjusted for inflation), {business} is a qualified facility and files Form FDA 3942a every 2 years from October 1 to December 31 instead of the full plan below.",
+        "Record the calculation and keep it with this plan."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 2: Hazard analysis",
+     "blocks": [
+      {
+       "ol": [
+        "List each product and process step.",
+        "For each step, list biological, chemical (including allergens) and physical hazards.",
+        "Decide which hazards need a preventive control, and write why."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 3: Preventive controls",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Control type",
+         "Example",
+         "Who"
+        ],
+        [
+         "Process control",
+         "Bake to a validated temperature",
+         "Production lead"
+        ],
+        [
+         "Allergen control",
+         "Label check and line cleaning",
+         "QA"
+        ],
+        [
+         "Sanitation control",
+         "Cleaning ready-to-eat contact surfaces",
+         "Sanitation crew"
+        ],
+        [
+         "Supply-chain control",
+         "Approved supplier with certificate",
+         "Purchasing"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 4: Monitoring, corrective action and verification",
+     "blocks": [
+      {
+       "ol": [
+        "For each control write: what is checked, how, how often and by whom.",
+        "Write what staff do when a check fails: stop, segregate product, fix the cause, record it.",
+        "Verify: the PCQI reviews monitoring and corrective action records on the schedule written in this plan; calibrate instruments; run environmental or product testing where needed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 5: Recall plan",
+     "blocks": [
+      {
+       "ol": [
+        "{owner} leads any recall and calls {regulator} and FDA.",
+        "Pull the lot list and customer list within 24 hours.",
+        "Notify direct customers by phone and email, with what to do with the product.",
+        "Issue a public notice if the product reached consumers.",
+        "Check that customers removed the product and record how much came back.",
+        "Destroy or rework recalled product and record it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Customer complaints",
+     "blocks": [
+      {
+       "ol": [
+        "Log every complaint: date, product, lot, problem.",
+        "{compliance_lead} reviews complaints weekly for patterns.",
+        "Illness or allergen complaints go to {owner} the same day and are checked against the recall plan."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Most one-person makers are qualified facilities: do the July 1 check and the attestation, and still keep the recall and complaint sections.",
+    "small": "The owner can take PCQI training; keep the plan in one binder.",
+    "mid": "Name a PCQI and a backup; hold quarterly plan reviews and a mock recall yearly.",
+    "large": "PCQI per plant, food safety committee reporting to leadership, independent audits and twice-yearly mock recalls."
+   },
+   "records": [
+    "Food safety plan and hazard analysis",
+    "Monitoring, corrective action and verification records",
+    "Qualified facility calculation and attestation copies",
+    "Recall and complaint logs"
+   ],
+   "citations": [
+    "21 CFR 117.126",
+    "21 CFR 117.201",
+    "21 CFR 117.3"
+   ],
+   "source_ids": [
+    "ecfr-117-126",
+    "ecfr-117-201",
+    "ecfr-117-3"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fda-foodcode",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "FDA Food Code (overview and editions)",
+   "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-foodcode-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Food Code 2026",
+   "url": "https://www.fda.gov/food/fda-food-code/food-code-2026",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-foodcode-2026-changes",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Summary of Changes in the 2026 FDA Food Code",
+   "url": "https://www.fda.gov/food/fda-food-code/summary-changes-2026-fda-food-code",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-foodcode-2026-release",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "FDA Releases 2026 Food Code (constituent update, September 17, 2026)",
+   "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-2026-food-code",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-foodcode-2022-supp",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "FDA Releases Supplement to the 2022 Food Code (constituent update, November 4, 2024)",
+   "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-supplement-2022-food-code",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-117-3",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 117.3, Definitions (qualified facility, very small business, small business, PCQI)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-117/subpart-A/section-117.3",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-117-5",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 117.5, Exemptions",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-117/subpart-A/section-117.5",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-117-126",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 117.126, Food safety plan",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-117/subpart-C/section-117.126",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-117-201",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 117.201, Modified requirements that apply to a qualified facility",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-117/subpart-D/section-117.201",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1-226",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 1.226, Who does not have to register under this subpart?",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-H/section-1.226",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1-227",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 1.227, Definitions (retail food establishment)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-H/section-1.227",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1-230",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 1.230, When must you register or renew your registration?",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-H/section-1.230",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-1-1305",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR 1.1305, Exemptions from the food traceability rule (subpart S)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-S/subject-group-ECFR4fd4e7d5f8f2ad1/section-1.1305",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-traceability",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods",
+   "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2025-14967",
+   "kind": "statute",
+   "publisher": "Federal Register (Office of the Federal Register)",
+   "title": "Requirements for Additional Traceability Records for Certain Foods: Compliance Date Extension, proposed rule, 90 FR 38084 (August 7, 2025), Docket FDA-2014-N-0053",
+   "url": "https://www.federalregister.gov/documents/2025/08/07/2025-14967/requirements-for-additional-traceability-records-for-certain-foods-compliance-date-extension",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-allergens",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Food Allergies (FALCPA, FASTER Act, major food allergens)",
+   "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-101-9",
+   "kind": "compilation",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "21 CFR 101.9, Nutrition labeling of food (paragraph (j) exemptions)",
+   "url": "https://www.law.cornell.edu/cfr/text/21/101.9",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-nle",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Small Business Nutrition Labeling Exemption",
+   "url": "https://www.fda.gov/food/labeling-nutrition-guidance-documents-regulatory-information/small-business-nutrition-labeling-exemption",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-3717-1-02-1",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Adm. Code 3717-1-02.1, Management and personnel: employee health (eff. September 5, 2024)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3717-1-02.1",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-3717-1-02-4",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Adm. Code 3717-1-02.4, Management and personnel: supervision, person in charge (eff. September 5, 2024)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3717-1-02.4",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-3717-1-03-4",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Adm. Code 3717-1-03.4, Limitation of growth of organisms of public health concern (eff. September 5, 2024)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3717-1-03.4",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-3701-21-25",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Adm. Code 3701-21-25, Food protection certification (eff. September 1, 2024)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-21-25",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3717",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code Chapter 3717, Retail food establishments; food service operations",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3717",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3717-22",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3717.22, Excluded operations and entities (retail food establishments)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3717.22",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3717-42",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3717.42, Exemptions from food service operation licensing (as amended by H.B. 33, eff. October 3, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3717.42",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3717-43",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3717.43, Mobile and temporary food service operation licensing",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3717.43",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3715-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3715.01, Definitions (cottage food production operation, potentially hazardous food)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3715.01",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3715-021",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3715.021, Standards and good manufacturing practices for food processing establishments",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3715.021",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-3715-025",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Revised Code 3715.025, Restrictions on cottage food production operations",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3715.025",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-901-3-20",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov, Legislative Service Commission)",
+   "title": "Ohio Adm. Code Chapter 901:3-20, Cottage food production (rules 901:3-20-01 to -05, eff. January 22, 2016)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-901:3-20",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oda-home-bakery",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Agriculture, Division of Food Safety",
+   "title": "Home Bakery Registration",
+   "url": "https://agri.ohio.gov/divisions/food-safety/licenses/home-bakery-registration",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lsc-agr-fees",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "State agency fees: Department of Agriculture (January 30, 2026)",
+   "url": "https://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2026-state-agency-fees-agr.pdf",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://agri.ohio.gov/wps/wcm/connect/gov/91fb902b-b03a-4cf4-b595-993d93a6945a/Cottage+Food+Fact+Sheet.pdf",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3715.023",
+   "on": "2026-12-19",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-911.02",
+   "on": "2026-12-19",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  }
+ ],
+ "gaps": [
+  "The fetch tool served stored copies of several eCFR pages dated October 2026 (117.3, 117.5, 117.126, 117.201); later amendments between then and December 19, 2026 were not checked. The web-fetch budget ran out before every page could be re-read.",
+  "Could not confirm that FDA has published a FINAL rule moving the traceability compliance date to July 20, 2028; FDA's page says it will follow Congress's direction not to enforce before that date and still shows the old January 20, 2026 date in one section.",
+  "Could not read R.C. 3715.023 (cottage food label contents) or R.C. 911.02 (home bakery) directly; the web-fetch budget was exhausted. Exact label wording is not stated here.",
+  "Could not read 21 CFR 101.9(j)(18) directly (eCFR returned an error); the low-volume exemption numbers come from FDA's own exemption page.",
+  "Did not confirm which FDA Food Code edition Ohio's 2024 rules are based on, or whether Ohio has begun adopting the 2026 Food Code.",
+  "Did not read Ohio license fee amounts for food service or retail licenses; fees are set by each health district under R.C. 3717.25 and 3717.45 using the state cost method (R.C. 3717.07).",
+  "Did not read a list of every state's retail food regulator; state_directory is left empty. FDA's Food Code page links a directory of FDA retail food specialists.",
+  "Did not find a primary source with dollar figures for cottage food caps or food truck permit counts in other states (e.g., Wyoming Food Freedom Act, Texas cottage food law), so no cross-state numbers are given.",
+  "Record retention periods in the templates marked good practice are not set by Ohio's food code; FDA Part 117 retention (subpart F) was not read.",
+  "Did not read 21 CFR 117.1 or 117.135-117.170 directly; the plan outline follows 117.126(b), and review timing in the template is good practice, not the rule's schedule.",
+  "Did not confirm which bill first added the home meal exemptions in R.C. 3717.42(B)(13)-(14); the section was last amended by H.B. 33 (135th G.A.), effective October 3, 2023."
+ ]
+}

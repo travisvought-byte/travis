@@ -1,0 +1,1787 @@
+{
+ "id": "alcohol",
+ "name": "Alcohol sales: bars, restaurants, stores and small producers",
+ "short": "Alcohol sales",
+ "icon": "glass",
+ "audience": "Bars, restaurants, carryouts and grocery stores with liquor permits, event hosts using temporary permits, veterans posts and clubs with club permits, and small breweries, wineries and distilleries.",
+ "as_of": "2026-12-19",
+ "summary": "Alcohol is licensed twice: the federal Alcohol and Tobacco Tax and Trade Bureau (TTB) registers every seller and issues permits to producers, importers and wholesalers, and each state issues the permit that lets you sell. In Ohio that is the Division of Liquor Control, with rules from the Liquor Control Commission and enforcement by the Ohio Investigative Unit. Small operators most often get caught on four things: selling to someone under 21, serving someone already drunk, selling or letting people drink after hours, and drink specials that break the happy hour rule.",
+ "regulators": [
+  {
+   "name": "Alcohol and Tobacco Tax and Trade Bureau (TTB)",
+   "level": "federal",
+   "role": "Registers every alcohol dealer, issues basic permits to distillers, wineries, importers and wholesalers, approves breweries by Brewer's Notice, and enforces federal trade practice (tied-house) rules",
+   "url": "https://www.ttb.gov/nrc/retail-beverage-alcohol-dealers",
+   "source_ids": [
+    "ttb-retail-dealers",
+    "lii-27usc203",
+    "ttb-brewery"
+   ]
+  },
+  {
+   "name": "Ohio Division of Liquor Control (Ohio Department of Commerce)",
+   "level": "state",
+   "role": "Issues and renews Ohio liquor permits, including temporary F-class event permits",
+   "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/LIQR/Temporary_Permits_Chart_rev_10-25.pdf",
+   "source_ids": [
+    "odlc-temp-chart",
+    "lsc-permits",
+    "ttb-state-authorities"
+   ]
+  },
+  {
+   "name": "Ohio Liquor Control Commission",
+   "level": "state",
+   "role": "Writes the liquor rules in Ohio Administrative Code chapter 4301:1-1 (hours, happy hours, conduct on premises) and hears violation cases against permit holders",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4301:1-1-49",
+   "source_ids": [
+    "oac-4301-1-1-49",
+    "oac-4301-1-1-50",
+    "orc-4301-69"
+   ]
+  },
+  {
+   "name": "Ohio Investigative Unit (Ohio State Highway Patrol)",
+   "level": "state",
+   "role": "Plainclothes agents who enforce liquor law at permit premises, run underage compliance checks and trace alcohol back to where it was sold after crashes",
+   "url": "https://investigativeunit.ohio.gov/oiu-about.aspx",
+   "source_ids": [
+    "oiu-about"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "Alcohol beverage authorities in every state, Canada and Puerto Rico (TTB)",
+  "url": "https://www.ttb.gov/business-central/alcohol-beverage-authorities-in-united-states-canada-and-puerto-rico",
+  "source_ids": [
+   "ttb-state-authorities"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Pick the right state permit for what you will sell",
+   "detail": "In Ohio, beer carryout is C-1, wine carryout is C-2, beer by the drink is D-1, wine by the drink is D-2, a full bar in a restaurant or night club is D-5, and a private club is D-4. Fees run from $252 (C-1) to $2,344 (D-5).",
+   "citation": "R.C. 4303.11-4303.18; LSC Members Brief, Apr. 10, 2025",
+   "source_ids": [
+    "lsc-permits",
+    "orc-4303-18"
+   ]
+  },
+  {
+   "step": "Check whether a permit is available in your town",
+   "detail": "Ohio caps most retail permits by population: one C-1 or C-2 per 1,000 people and one D-1, D-2, D-3, D-4 or D-5 per 2,000 people in each city or township. If your area is at its cap, you need to buy an existing permit or use an exception.",
+   "citation": "R.C. 4303.29(B)(2)",
+   "source_ids": [
+    "orc-4303-29"
+   ]
+  },
+  {
+   "step": "Register with TTB before you open",
+   "detail": "Every place that sells alcohol, including retailers, files TTB Form 5630.5d (Alcohol Dealer Registration) or registers in TTB Permits Online before starting business. One form can cover several locations.",
+   "citation": "27 CFR 31.71, 31.111, 31.112",
+   "source_ids": [
+    "ecfr-27-31",
+    "ttb-retail-dealers"
+   ]
+  },
+  {
+   "step": "Producers and wholesalers: get your federal permit first",
+   "detail": "Distilleries, wineries, importers and wholesalers need a federal basic permit. Breweries and brewpubs qualify with a Brewer's Notice filed in Permits Online.",
+   "citation": "27 U.S.C. 203",
+   "source_ids": [
+    "lii-27usc203",
+    "ttb-brewery"
+   ]
+  },
+  {
+   "step": "Write your ID check and refusal procedure",
+   "detail": "Ohio gives you a defense if you were fooled by a fake ID, but only if staff checked an accepted ID, compared it to the buyer and checked it for changes. A written procedure and a refusal log show you did that every time.",
+   "citation": "R.C. 4301.639",
+   "source_ids": [
+    "orc-4301-639"
+   ]
+  },
+  {
+   "step": "Train every server and clerk before their first shift",
+   "detail": "The Ohio Investigative Unit offers a free online Alcohol Server Knowledge (ASK) course with a certificate. Keep each certificate in the employee file.",
+   "citation": "OIU educational programs",
+   "source_ids": [
+    "oiu-programs"
+   ]
+  },
+  {
+   "step": "Post your hours and your drink price schedule",
+   "detail": "Set last call to fit your permit's hours. Keep a drink price schedule on the premises that stays the same for the whole calendar month; reduced-price specials must end by 9 p.m.",
+   "citation": "OAC 4301:1-1-49; OAC 4301:1-1-50",
+   "source_ids": [
+    "oac-4301-1-1-49",
+    "oac-4301-1-1-50"
+   ]
+  },
+  {
+   "step": "Set up your purchase records",
+   "detail": "Keep every invoice for beer, wine and spirits you receive (or a book record with date, quantity and source) at your place of business for at least three years.",
+   "citation": "27 CFR 31.181, 31.191",
+   "source_ids": [
+    "ecfr-27-31"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "alc-permits",
+   "title": "Which permits you need: federal and Ohio",
+   "plain": "Two governments license alcohol. The federal TTB does not license a bar or store, but every seller must register with it. Producers, importers and wholesalers need a federal basic permit; breweries need a Brewer's Notice. The state permit is the one that actually lets you sell, and in Ohio the permit class decides what you can sell, where it can be drunk, and your hours. Most Ohio retail permits are capped by population, so a new business in a busy town may have to buy an existing permit.",
+   "how": [
+    "List what you will sell (beer, wine, mixed drinks, spirits) and whether it is drunk on site or carried out.",
+    "Match it to an Ohio permit class (C-1, C-2, D-1, D-2, D-3, D-5, or D-4 for clubs) and note its fee.",
+    "Check the population quota for your city or township under R.C. 4303.29; if it is full, look at buying or transferring an existing permit or the economic development exception.",
+    "Add a D-6 permit if you want to sell on Sunday.",
+    "File TTB Form 5630.5d for each location before you open, and refile by July 1 if anything changes.",
+    "Producers: get your federal basic permit or Brewer's Notice before you produce or ship."
+   ],
+   "qa": [
+    {
+     "q": "Does a bar or carryout need a federal permit?",
+     "a": "no",
+     "detail": "Retailers do not need a federal basic permit, but they must register with TTB on Form 5630.5d before opening, at each location. A retailer that sells to other dealers for resale needs a wholesaler's basic permit.",
+     "citation": "27 U.S.C. 203(c); 27 CFR 31.71; TTB retail dealer guide",
+     "source_ids": [
+      "lii-27usc203",
+      "ecfr-27-31",
+      "ttb-retail-laws"
+     ]
+    },
+    {
+     "q": "Do I have to re-register with TTB every year?",
+     "a": "depends",
+     "detail": "Only if something changed. The filing is due before you start and on or before July 1 each year after that, but no new form is needed if nothing changed. File within 30 days of going out of business.",
+     "citation": "27 CFR 31.111, 31.138",
+     "source_ids": [
+      "ecfr-27-31",
+      "ttb-retail-dealers"
+     ]
+    },
+    {
+     "q": "Can a veterans post or social club sell drinks to anyone who walks in?",
+     "a": "no",
+     "detail": "Ohio's D-4 club permit allows sales by the drink only to club members, on the premises. It is generally for clubs that have existed at least three years. Public events need a temporary permit.",
+     "citation": "R.C. 4303.17; LSC Members Brief",
+     "source_ids": [
+      "lsc-permits"
+     ]
+    },
+    {
+     "q": "Does a brewery need a federal basic permit like a winery does?",
+     "a": "no",
+     "detail": "The federal basic permit law covers distillers, wineries, importers and wholesalers, but not brewing. Breweries and brewpubs qualify with TTB by filing a Brewer's Notice instead.",
+     "citation": "27 U.S.C. 203(b)",
+     "source_ids": [
+      "lii-27usc203",
+      "ttb-brewery"
+     ]
+    },
+    {
+     "q": "Can I open a new full bar anywhere in Ohio if I pay the fee?",
+     "a": "depends",
+     "detail": "D-5 permits are capped at one per 2,000 residents in each city or township, Airports, certain parks and some other sites are exempt from the cap.",
+     "citation": "R.C. 4303.29(B)",
+     "source_ids": [
+      "orc-4303-29"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lsc-permits",
+    "orc-4303-29",
+    "orc-4303-18",
+    "lii-27usc203",
+    "ecfr-27-31",
+    "ttb-brewery"
+   ]
+  },
+  {
+   "id": "alc-underage",
+   "title": "Selling to people under 21 and checking ID",
+   "plain": "In Ohio you may not sell or give beer or liquor to anyone under 21, and you may not let an underage person drink on your property. The law gives you a defense if someone fooled you with a fake ID, but only if staff did a real check: the ID was an accepted type with a photo showing the person was old enough, staff compared it to the person and looked for changes, and staff had reason to believe the buyer was of age. Ohio Investigative Unit agents run compliance checks with underage buyers, so the check has to happen every time.",
+   "how": [
+    "Card everyone who looks under a set age (many businesses use 40) and anyone buying for a group.",
+    "Accept only a driver's license, commercial driver's license, state ID card, U.S. military ID or a U.S. or foreign passport.",
+    "Check the photo, birth date, expiration and signs of tampering; compare the face and description to the person.",
+    "Refuse the sale when anything does not match, and write the refusal in the refusal log.",
+    "Refuse sales where an adult appears to be buying for someone under 21."
+   ],
+   "qa": [
+    {
+     "q": "If someone shows me a good fake ID, am I in trouble?",
+     "a": "depends",
+     "detail": "You have a defense if the buyer showed an accepted ID with a photo showing legal age, you made a good-faith check that it matched and was not altered, and you had reason to believe the buyer was of age.",
+     "citation": "R.C. 4301.639",
+     "source_ids": [
+      "orc-4301-639"
+     ]
+    },
+    {
+     "q": "Is a military ID acceptable proof of age in Ohio?",
+     "a": "yes",
+     "detail": "A military ID issued by the U.S. Department of Defense is on the list, along with driver's licenses, state ID cards and U.S. or foreign passports.",
+     "citation": "R.C. 4301.639",
+     "source_ids": [
+      "orc-4301-639"
+     ]
+    },
+    {
+     "q": "Can a 20-year-old's parent buy them a beer at my bar?",
+     "a": "depends",
+     "detail": "Ohio allows an underage person to be given alcohol when a parent, legal guardian or spouse who is 21 or older supervises. Your business may still choose a stricter house rule.",
+     "citation": "R.C. 4301.69(A)",
+     "source_ids": [
+      "orc-4301-69"
+     ]
+    },
+    {
+     "q": "Does the state do sting checks with underage buyers?",
+     "a": "yes",
+     "detail": "The Ohio Investigative Unit runs compliance checks to see whether permit premises sell alcohol or tobacco to underage buyers.",
+     "citation": "OIU",
+     "source_ids": [
+      "oiu-about"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4301-69",
+    "orc-4301-639",
+    "orc-4301-22",
+    "oiu-about"
+   ]
+  },
+  {
+   "id": "alc-intoxicated",
+   "title": "Serving someone who is already drunk",
+   "plain": "Ohio law says a permit holder and its staff may not sell or furnish beer or liquor to an intoxicated person. This applies to every server, bartender and clerk, not just the owner. When an alcohol-related crash happens, Ohio Investigative Unit agents can trace the drinks back to where they were bought. Staff also may not work while intoxicated, and the owner may not knowingly let an intoxicated worker keep working.",
+   "how": [
+    "Teach staff the visible signs of intoxication (slurred speech, stumbling, loud or aggressive behavior, spilling drinks).",
+    "Count and pace drinks; slow service before cutting off.",
+    "Cut off politely, offer water or food, and call a ride.",
+    "Write every cut-off in the incident and refusal log with time and staff name.",
+    "Bar staff from drinking on shift."
+   ],
+   "qa": [
+    {
+     "q": "Can I serve one more drink to a regular who is clearly drunk but promises to take a cab?",
+     "a": "no",
+     "detail": "The rule has no exception for a ride home: you may not sell or furnish alcohol to an intoxicated person.",
+     "citation": "R.C. 4301.22(B)",
+     "source_ids": [
+      "orc-4301-22"
+     ]
+    },
+    {
+     "q": "Can my bartender have a few drinks while working?",
+     "a": "no",
+     "detail": "Permit holders and employees may not work while intoxicated, and the permit holder may not knowingly let an intoxicated worker continue.",
+     "citation": "OAC 4301:1-1-52",
+     "source_ids": [
+      "oac-4301-1-1-52"
+     ]
+    },
+    {
+     "q": "Can the state find out where a drunk driver bought drinks?",
+     "a": "yes",
+     "detail": "The Ohio Investigative Unit runs trace-back investigations after alcohol-related crashes to find whether alcohol was illegally sold to an underage or intoxicated person.",
+     "citation": "OIU",
+     "source_ids": [
+      "oiu-about"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4301-22",
+    "oac-4301-1-1-52",
+    "oiu-about"
+   ]
+  },
+  {
+   "id": "alc-hours",
+   "title": "Hours of sale, last call and Sunday sales",
+   "plain": "Ohio sets the latest time you may sell, and for on-premises permits the latest time customers may drink. Beer and wine permits such as D-1 and D-2 cannot sell from 1 a.m. to 5:30 a.m.; D-5 and other late permits cannot sell from 2:30 a.m. to 5:30 a.m. The no-drinking rule for bars covers the same hours, so drinks must be off tables by closing. Sunday sales need a permit that allows them (usually a D-6), and a city can set an earlier Sunday closing.",
+   "how": [
+    "Find your permit's group in OAC 4301:1-1-49 and write down your stop time.",
+    "Set last call early enough that every drink is finished before the stop time.",
+    "Pick up all open containers at the stop time; the consumption ban applies to the premises.",
+    "Check your city's Sunday rules and whether you hold a D-6.",
+    "Lock or cover coolers in a carryout at the stop time."
+   ],
+   "qa": [
+    {
+     "q": "If I stop selling at 2:30 a.m., can customers finish their drinks at 2:45?",
+     "a": "no",
+     "detail": "For permits that allow on-premises drinking, consumption is also banned during the no-sale hours.",
+     "citation": "OAC 4301:1-1-49",
+     "source_ids": [
+      "oac-4301-1-1-49"
+     ]
+    },
+    {
+     "q": "Can a D-1 beer bar stay open selling beer until 2:30 a.m.?",
+     "a": "no",
+     "detail": "D-1 and D-2 permits are in the group that may not sell from 1 a.m. to 5:30 a.m.",
+     "citation": "OAC 4301:1-1-49",
+     "source_ids": [
+      "oac-4301-1-1-49"
+     ]
+    },
+    {
+     "q": "Do I need anything extra to sell on Sunday?",
+     "a": "yes",
+     "detail": "Sunday sales need a permit that allows them, usually the D-6 ($500, or $400 for C-2 holders). A city may set an earlier Sunday closing.",
+     "citation": "R.C. 4301.22(C); R.C. 4303.182",
+     "source_ids": [
+      "orc-4301-22",
+      "lsc-permits"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4301-1-1-49",
+    "orc-4301-22",
+    "lsc-permits"
+   ]
+  },
+  {
+   "id": "alc-specials",
+   "title": "Happy hours, drink specials and free samples",
+   "plain": "Ohio lets bars sell drinks below the regular price only before 9 p.m. You may not sell two drinks when a customer orders one, sell unlimited drinks for a flat price, run drinking games or give alcohol as a prize, or pour a bigger drink without raising the price to match. You must keep a drink price schedule that stays the same for the whole calendar month. Free samples are limited to certain permit holders and small amounts.",
+   "how": [
+    "End every reduced-price special by 9 p.m.",
+    "Do not run two-for-one, bottomless or all-you-can-drink deals.",
+    "Post or keep a monthly price schedule that takes effect at noon on the first day of the month and does not change mid-month.",
+    "If you give free tastings, keep to four samples per customer in 24 hours: 2 ounces of beer or wine, or a quarter ounce of spirits, to paying customers 21 and over, on site.",
+    "Do not give away beer or liquor in any other way."
+   ],
+   "qa": [
+    {
+     "q": "Can I run a 10 p.m. to midnight half-price special?",
+     "a": "no",
+     "detail": "Reduced prices are allowed only before 9 p.m.",
+     "citation": "OAC 4301:1-1-50",
+     "source_ids": [
+      "oac-4301-1-1-50"
+     ]
+    },
+    {
+     "q": "Can I offer bottomless mimosas at brunch for a set price?",
+     "a": "no",
+     "detail": "Ohio bans selling an unlimited number of drinks during a set time for a fixed price.",
+     "citation": "OAC 4301:1-1-50",
+     "source_ids": [
+      "oac-4301-1-1-50"
+     ]
+    },
+    {
+     "q": "Can I change my drink prices halfway through the month?",
+     "a": "no",
+     "detail": "Prices on your schedule stay in effect for at least one calendar month, starting at noon on the first day. Drinks you have not sold in the past six months may be added on other days.",
+     "citation": "OAC 4301:1-1-50",
+     "source_ids": [
+      "oac-4301-1-1-50"
+     ]
+    },
+    {
+     "q": "Can my D-5 bar pour free tastings of a new beer?",
+     "a": "yes",
+     "detail": "D permit holders may give paying customers 21 and over up to four free samples in 24 hours, drunk on site: 2 ounces of beer or wine, or a quarter ounce of spirits each.",
+     "citation": "R.C. 4301.22(D)",
+     "source_ids": [
+      "orc-4301-22"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4301-1-1-50",
+    "orc-4301-22"
+   ]
+  },
+  {
+   "id": "alc-staff",
+   "title": "Staff ages, conduct and training",
+   "plain": "Ohio sets minimum ages for staff. No one under 19 may sell beer across a bar, no one under 21 may sell wine, mixed drinks or spirits across a bar, and no one under 18 may otherwise handle, serve or sell alcohol. Workers of any age may stock sealed containers and clear empty glasses. The Liquor Control Commission also bans fights, drugs, theft, illegal weapons, benefit fraud, human trafficking and sales of tobacco or nicotine to anyone under 21 on the premises. We found no Ohio law requiring server training, but the state offers a free course.",
+   "how": [
+    "Check each new hire's age against the job: bar, floor, register or stock.",
+    "Train every server and clerk before their first shift; the Ohio Investigative Unit's ASK course is free and online.",
+    "Keep a training record and certificate for each worker.",
+    "Teach staff to call management and police for fights, drugs or weapons, and log the incident.",
+    "Refresh training at least once a year and after any violation."
+   ],
+   "qa": [
+    {
+     "q": "Can my 18-year-old server bring beer to tables?",
+     "a": "yes",
+     "detail": "Only people under 18 are barred from serving in general. But an 18-year-old may not sell beer across the bar (19 and over) or wine, mixed drinks or spirits across the bar (21 and over).",
+     "citation": "R.C. 4301.22(A)(3)",
+     "source_ids": [
+      "orc-4301-22"
+     ]
+    },
+    {
+     "q": "Can a 16-year-old busser clear empty glasses?",
+     "a": "yes",
+     "detail": "Workers of any age may handle open containers while clearing tables or empty glasses, and may stock sealed containers.",
+     "citation": "R.C. 4301.22(A)(4)",
+     "source_ids": [
+      "orc-4301-22"
+     ]
+    },
+    {
+     "q": "Does Ohio require my bartenders to take a server course?",
+     "a": "no",
+     "detail": "We found no Ohio statute that requires it. House Bill 504 (135th General Assembly, 2023-2024) proposed mandatory server training with civil liability protection and stayed in the House Civil Justice Committee. Your insurer, landlord or city may still ask for it.",
+     "citation": "Ohio H.B. 504 (135th G.A.)",
+     "source_ids": [
+      "ohio-hb504-135",
+      "oiu-programs"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4301-22",
+    "oac-4301-1-1-52",
+    "oiu-programs",
+    "ohio-hb504-135"
+   ]
+  },
+  {
+   "id": "alc-events",
+   "title": "Events, festivals and DORAs",
+   "plain": "Nonprofits, clubs and employers can sell at events with Ohio's temporary F-class permits. The basic F permit ($40) lets a group of 10 or more, a union, a charity or an employer sell beer for up to five days, twice in 30 days. The F-2 ($150) lets a nonprofit sell beer and wine by the drink, but not spirits, for up to four days, once in 30 days, and can be issued jointly with a bar's D permit. Event proceeds may never go to any one person's profit. Cities and townships can also create Designated Outdoor Refreshment Areas (DORAs) where people carry drinks from participating permit holders in non-glass containers.",
+   "how": [
+    "Pick the permit that fits the group and event (see the Division's temporary permits chart).",
+    "Apply well before the event; the Division may share your application with local police and consider objections.",
+    "Draw a clear, supervised boundary for the sales area.",
+    "Staff the sales area with trained, ID-checking volunteers 21 and over.",
+    "Keep sales inside the hours your permit allows.",
+    "Keep the permit on site and a record of where proceeds went."
+   ],
+   "qa": [
+    {
+     "q": "Can our veterans post sell mixed drinks at a public fundraiser on an F-2 permit?",
+     "a": "no",
+     "detail": "The F-2 covers beer and intoxicating liquor by the drink but excludes spirituous liquor.",
+     "citation": "R.C. 4303.202",
+     "source_ids": [
+      "orc-4303-202"
+     ]
+    },
+    {
+     "q": "Can we get an F permit for a beer tent every weekend in summer?",
+     "a": "no",
+     "detail": "An F permit lasts up to five days, and the same applicant can get no more than two in any 30-day period.",
+     "citation": "R.C. 4303.20",
+     "source_ids": [
+      "orc-4303-20"
+     ]
+    },
+    {
+     "q": "Can a for-profit promoter keep the profits from an F-permit event?",
+     "a": "no",
+     "detail": "Temporary permit proceeds may never be for the profit or gain of any individual.",
+     "citation": "R.C. 4303.20; Division of Liquor Control temporary permits chart",
+     "source_ids": [
+      "orc-4303-20",
+      "odlc-temp-chart"
+     ]
+    },
+    {
+     "q": "Can my bar join our town's DORA?",
+     "a": "depends",
+     "detail": "A, A-1c, A-2 and most D permit holders inside the DORA can be designated, and so can F permit holders sponsoring events there. Drinks must go out in plastic or other non-glass containers.",
+     "citation": "R.C. 4301.82",
+     "source_ids": [
+      "orc-4301-82"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4303-20",
+    "orc-4303-202",
+    "odlc-temp-chart",
+    "orc-4301-82"
+   ]
+  },
+  {
+   "id": "alc-tied-house",
+   "title": "Supplier gifts, records and buying rules",
+   "plain": "Federal tied-house rules stop beer, wine and spirits companies from controlling retailers with gifts or free goods. They list what a supplier may give or sell you: product displays worth up to $300 per brand per store, signs and menus with permanent advertising, outside signs costing $400 or less, glassware and supplies sold at no less than the supplier's cost and paid within 30 days, and limited samples. Retailers also have their own federal duties: buy spirits only from wholesalers and other approved sources, never refill liquor bottles, and keep every purchase invoice for three years.",
+   "how": [
+    "Write down every item a supplier offers and compare it to the list of allowed exceptions.",
+    "Do not take payment, credit or free goods for placing, displaying or featuring a brand.",
+    "Pay for glassware, ice, CO2 and similar supplies within 30 days.",
+    "Buy spirits only from licensed wholesale dealers, distilleries or the approved going-out-of-business and estate sources; do not buy stock from another bar or store.",
+    "Never refill or top off a liquor bottle, not even with water.",
+    "File all purchase invoices by month and keep them at least three years."
+   ],
+   "qa": [
+    {
+     "q": "Can a distributor give my store a free beer cooler?",
+     "a": "no",
+     "detail": "Federal rules allow product displays (racks, bins, shelving) up to $300 per brand, but equipment must be sold to you at no less than the supplier's cost and paid within 30 days.",
+     "citation": "27 CFR 6.83, 6.88",
+     "source_ids": [
+      "ecfr-27-6-d"
+     ]
+    },
+    {
+     "q": "Can I buy a case of vodka from the bar down the street when I run out?",
+     "a": "no",
+     "detail": "Retailers may buy spirits only from wholesale dealers, distilleries, certain estate or bankruptcy sellers, and dealers selling their entire stock when going out of business.",
+     "citation": "TTB retail dealer guide (26 U.S.C. 5121 records rule)",
+     "source_ids": [
+      "ttb-retail-laws"
+     ]
+    },
+    {
+     "q": "Do I have to keep my liquor purchase invoices for three years?",
+     "a": "yes",
+     "detail": "Keep them at least three years at your place of business, available to TTB officers during business hours. Scans that accurately copy the original are allowed.",
+     "citation": "27 CFR 31.181, 31.191, 31.192",
+     "source_ids": [
+      "ecfr-27-31"
+     ]
+    },
+    {
+     "q": "Can a brewery rep put up an outside sign with their logo on my bar?",
+     "a": "depends",
+     "detail": "Federal rules allow outside signs with permanent advertising that cost $400 or less, with no payment to you for displaying them. Ohio separately bars retailers from displaying brand signs outside the premises, so in Ohio keep brand signs inside or in show windows for products you sell.",
+     "citation": "27 CFR 6.102; R.C. 4301.22(E)",
+     "source_ids": [
+      "ecfr-27-6-d",
+      "orc-4301-22"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-27-6-d",
+    "ttb-retail-laws",
+    "ecfr-27-31",
+    "orc-4301-22"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "alcohol-id-service",
+   "required": "expected",
+   "who": "Every Ohio permit holder that sells to the public",
+   "citation": "R.C. 4301.69; R.C. 4301.639; R.C. 4301.22(B)",
+   "must_include": [
+    "Who must be carded and which IDs are accepted (driver's license, CDL, state ID, U.S. military ID, passport)",
+    "How staff check the photo, birth date, expiration and signs of tampering and compare them to the buyer",
+    "When and how to refuse, including suspected adult purchases for minors",
+    "How to spot and refuse an intoxicated customer",
+    "A refusal log"
+   ],
+   "source_ids": [
+    "orc-4301-69",
+    "orc-4301-639",
+    "orc-4301-22"
+   ]
+  },
+  {
+   "template": "alcohol-incident-log",
+   "required": "good-practice",
+   "who": "Bars, restaurants, carryouts and event hosts",
+   "citation": "R.C. 4301.639; OAC 4301:1-1-52",
+   "must_include": [
+    "Every ID refusal and cut-off, with time, reason and staff name",
+    "Fights, drugs, weapons and other incidents banned by OAC 4301:1-1-52 and what staff did",
+    "Visits by Ohio Investigative Unit agents or police",
+    "Manager review and follow-up"
+   ],
+   "source_ids": [
+    "orc-4301-639",
+    "oac-4301-1-1-52",
+    "oiu-about"
+   ]
+  },
+  {
+   "template": "alcohol-training-plan",
+   "required": "good-practice",
+   "who": "Anyone who sells, serves or supervises alcohol sales",
+   "citation": "R.C. 4301.22(A)(3); OIU ASK course",
+   "must_include": [
+    "Training before the first shift and a yearly refresher",
+    "Minimum ages by job",
+    "ID checks, intoxication signs, hours and happy hour rules",
+    "A signed training record for each worker"
+   ],
+   "source_ids": [
+    "orc-4301-22",
+    "oiu-programs"
+   ]
+  },
+  {
+   "template": "alcohol-hours-closing",
+   "required": "expected",
+   "who": "Every retail permit holder",
+   "citation": "OAC 4301:1-1-49; OAC 4301:1-1-50",
+   "must_include": [
+    "The stop time for your permit, weekdays and Sunday",
+    "Last call timing and clearing drinks before the stop time",
+    "End of reduced-price specials by 9 p.m.",
+    "Monthly price schedule"
+   ],
+   "source_ids": [
+    "oac-4301-1-1-49",
+    "oac-4301-1-1-50"
+   ]
+  },
+  {
+   "template": "alcohol-event-permit",
+   "required": "good-practice",
+   "who": "Nonprofits, clubs, employers and bars running events",
+   "citation": "R.C. 4303.20; R.C. 4303.202",
+   "must_include": [
+    "Which temporary permit fits and its limits",
+    "The defined, supervised sales area",
+    "Staffing and ID checks",
+    "Hours and where proceeds go"
+   ],
+   "source_ids": [
+    "orc-4303-20",
+    "orc-4303-202",
+    "odlc-temp-chart"
+   ]
+  },
+  {
+   "template": "alcohol-supplier-gifts",
+   "required": "required",
+   "who": "Every alcohol dealer (purchase records); every retailer dealing with suppliers (tied-house limits)",
+   "citation": "27 CFR 31.181, 31.191; 27 CFR part 6 subpart D",
+   "must_include": [
+    "Purchase invoices for all beer, wine and spirits received, kept three years",
+    "Records of sales of 20 wine gallons or more to one buyer at one time",
+    "A check of every supplier item against the allowed exceptions",
+    "Buying spirits only from approved sources"
+   ],
+   "source_ids": [
+    "ecfr-27-31",
+    "ecfr-27-6-d",
+    "ttb-retail-laws"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Register each location with TTB (Form 5630.5d)",
+   "when": "Before you start selling",
+   "citation": "27 CFR 31.71, 31.111",
+   "source_ids": [
+    "ecfr-27-31",
+    "ttb-retail-dealers"
+   ]
+  },
+  {
+   "what": "Update your TTB registration",
+   "when": "On or before July 1 each year, only if your information changed",
+   "citation": "27 CFR 31.111",
+   "source_ids": [
+    "ecfr-27-31",
+    "ttb-retail-dealers"
+   ]
+  },
+  {
+   "what": "Tell TTB you closed",
+   "when": "Within 30 days of going out of business",
+   "citation": "27 CFR 31.138",
+   "source_ids": [
+    "ecfr-27-31",
+    "ttb-retail-dealers"
+   ]
+  },
+  {
+   "what": "Get an EIN if you registered without one",
+   "when": "No later than 7 days after filing your first registration",
+   "citation": "27 CFR 31.115(b)",
+   "source_ids": [
+    "ecfr-27-31"
+   ]
+  },
+  {
+   "what": "Set your monthly drink price schedule",
+   "when": "Takes effect at noon on the first day of each month and stays the whole month",
+   "citation": "OAC 4301:1-1-50",
+   "source_ids": [
+    "oac-4301-1-1-50"
+   ]
+  },
+  {
+   "what": "Keep purchase invoices and dealer records",
+   "when": "At least three years (TTB can require three more)",
+   "citation": "27 CFR 31.191",
+   "source_ids": [
+    "ecfr-27-31"
+   ]
+  },
+  {
+   "what": "Temporary event permits",
+   "when": "F permit: up to 5 days, no more than 2 per 30 days. F-2: up to 4 days, no more than 1 per 30 days",
+   "citation": "R.C. 4303.20; R.C. 4303.202",
+   "source_ids": [
+    "orc-4303-20",
+    "orc-4303-202"
+   ]
+  },
+  {
+   "what": "Ohio's hours-of-sale rule comes up for its five-year review (a chance to comment)",
+   "when": "Review date January 11, 2027",
+   "citation": "OAC 4301:1-1-49",
+   "source_ids": [
+    "oac-4301-1-1-49"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Selling to an underage buyer during a compliance check",
+   "detail": "Ohio Investigative Unit agents send underage buyers into bars and carryouts. A clerk who skips the ID check, or glances at it without comparing the photo and birth date, loses the fake-ID defense. Card every time and log refusals.",
+   "source_ids": [
+    "oiu-about",
+    "orc-4301-639"
+   ]
+  },
+  {
+   "title": "Serving one more to someone already drunk",
+   "detail": "Serving an intoxicated person breaks R.C. 4301.22(B), and after a crash agents trace drinks back to the seller. Train staff to cut off early and write down each cut-off.",
+   "source_ids": [
+    "orc-4301-22",
+    "oiu-about"
+   ]
+  },
+  {
+   "title": "Letting customers finish drinks after closing",
+   "detail": "The hours rule bans drinking on the premises during no-sale hours, not just selling. Set last call early enough to clear every glass by the stop time.",
+   "source_ids": [
+    "oac-4301-1-1-49"
+   ]
+  },
+  {
+   "title": "Late-night or bottomless drink specials",
+   "detail": "Discounts after 9 p.m., two-for-ones, bottomless deals, drinking games and alcohol as a prize all break the happy hour rule.",
+   "source_ids": [
+    "oac-4301-1-1-50"
+   ]
+  },
+  {
+   "title": "Underage staff pouring at the bar",
+   "detail": "An 18-year-old may wait tables but may not sell beer across the bar, and no one under 21 may sell wine, mixed drinks or spirits across the bar. Match schedules to ages.",
+   "source_ids": [
+    "orc-4301-22"
+   ]
+  },
+  {
+   "title": "Borrowing stock from another store or refilling bottles",
+   "detail": "Retailers may buy spirits only from approved sources, not from another retailer, and may never refill a liquor bottle or add water to it. Both carry federal penalties of up to $1,000 and a year in prison.",
+   "source_ids": [
+    "ttb-retail-laws"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Population caps on permits",
+   "who": "New restaurants, bars and carryouts in towns that have reached their quota",
+   "problem": "Ohio allows one C-1 or C-2 permit per 1,000 residents and one D-1, D-2, D-3, D-4 or D-5 per 2,000 residents in each city or township. Once an area is at its cap, a new business cannot get a fresh permit and must buy or transfer an existing one, on top of state fees such as $2,344 for a D-5.",
+   "reform_ideas": [
+    {
+     "idea": "Widen the economic development exception that lets permits move into capped areas",
+     "example": "R.C. 4303.29(B)(2)(b) already lets C-1, C-2, D-1, D-2, D-3 and D-5 permits move to an approved economic development project in a capped area.",
+     "source_ids": [
+      "orc-4303-29"
+     ]
+    },
+    {
+     "idea": "Add more types of places that are exempt from the cap",
+     "example": "R.C. 4303.29(B)(3)-(8) already exempts airports with commercial service, soldiers' memorials, government golf courses, the state fairgrounds, voter-approved zoos and a large Lake Erie park district.",
+     "source_ids": [
+      "orc-4303-29"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4303-29",
+    "orc-4303-18"
+   ]
+  },
+  {
+   "title": "Tight limits on event permits for nonprofits and veterans posts",
+   "who": "Charities, veterans posts, clubs and festival organizers",
+   "problem": "The $40 F permit covers beer only, for up to five days, no more than twice in 30 days. The $150 F-2 allows beer and wine but no spirits, up to four days, once in 30 days. Groups that run frequent fundraisers or want to serve mixed drinks need a longer permit or a bar partner.",
+   "reform_ideas": [
+    {
+     "idea": "Let small nonprofits hold a longer seasonal event permit",
+     "example": "Ohio already offers longer permits for some groups: the F-12 lasts up to 90 days and the F-8, F-9 and F-10 up to nine months.",
+     "source_ids": [
+      "odlc-temp-chart"
+     ]
+    },
+    {
+     "idea": "Expand joint permits with existing bars",
+     "example": "R.C. 4303.202 lets an F-2 be issued jointly with a D permit holder, who shares responsibility; a D holder may receive unlimited joint F-2 permits.",
+     "source_ids": [
+      "orc-4303-202"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4303-20",
+    "orc-4303-202",
+    "odlc-temp-chart"
+   ]
+  },
+  {
+   "title": "Liability for over-serving with no state training standard",
+   "who": "Bar and restaurant owners and their servers",
+   "problem": "Servers face violations for serving an intoxicated person, and owners face trace-back investigations after crashes. Ohio has a free voluntary course but no required training standard, so owners get no legal credit for training their staff.",
+   "reform_ideas": [
+    {
+     "idea": "Require approved server training and protect businesses that complete it",
+     "example": "Ohio House Bill 504 (135th General Assembly), 'Hayden's Law', would have required alcohol server training and given civil liability immunity to those who complete and use it. It stayed in the House Civil Justice Committee.",
+     "source_ids": [
+      "ohio-hb504-135"
+     ]
+    },
+    {
+     "idea": "Keep training voluntary and free through the state",
+     "example": "The Ohio Investigative Unit already offers its Alcohol Server Knowledge course online and in person at no cost.",
+     "source_ids": [
+      "oiu-programs"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4301-22",
+    "oiu-about",
+    "ohio-hb504-135",
+    "oiu-programs"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "Federal: TTB writes the dealer registration, recordkeeping and trade practice (tied-house) rules under the Federal Alcohol Administration Act and the Internal Revenue Code. Ohio: the General Assembly sets permit classes, quotas, fees and core rules in Revised Code chapters 4301 and 4303; the Liquor Control Commission writes the detailed rules in Ohio Administrative Code chapter 4301:1-1 (hours, happy hours, conduct). Each rule carries a five-year review date when the public can comment; the hours rule's next review is January 11, 2027.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": "https://www.ttb.gov/nrc/retail-beverage-alcohol-dealers",
+  "lawmakers": "In Congress, the committees that oversee the Treasury Department and federal alcohol taxes handle TTB. In Ohio, liquor bills go to House and Senate committees chosen bill by bill; the 2023-2024 server training bill (H.B. 504) went to the House Civil Justice Committee. Write your own state representative and senator, and the sponsors of any liquor bill you care about.",
+  "source_ids": [
+   "ttb-retail-laws",
+   "ttb-retail-dealers",
+   "oac-4301-1-1-49",
+   "ohio-hb504-135",
+   "lsc-permits"
+  ]
+ },
+ "templates": [
+  {
+   "id": "alcohol-id-service",
+   "name": "Responsible alcohol service and ID checking policy",
+   "icon": "check",
+   "summary": "Sets how {business} checks ID, refuses sales to anyone under 21 or anyone intoxicated, and records every refusal.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This policy explains how {business} at {address} sells and serves alcohol under permit {license}. It applies to every owner, manager, bartender, server, cashier and volunteer who sells, serves or hands over alcohol. Effective {effective}. Next review {review_date}."
+      },
+      {
+       "p": "{business} does not sell or give beer or liquor to anyone under 21, or to anyone who is intoxicated, and does not let anyone under 21 drink on our premises."
+      }
+     ]
+    },
+    {
+     "h": "Who we card",
+     "blocks": [
+      {
+       "ul": [
+        "Every customer who looks under 40.",
+        "Every person in a group when one person is buying for others.",
+        "Every customer, every time, at events and on nights set by the manager.",
+        "Delivery and pickup orders: card the person receiving the alcohol."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "IDs we accept",
+     "blocks": [
+      {
+       "p": "We accept only a valid, unexpired ID with a photo:"
+      },
+      {
+       "ul": [
+        "Driver's license or commercial driver's license (any state)",
+        "State identification card",
+        "U.S. military ID issued by the Department of Defense",
+        "U.S. or foreign passport"
+       ]
+      },
+      {
+       "p": "We do not accept school IDs, work badges, birth certificates, photocopies or phone pictures of an ID."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: checking an ID",
+     "blocks": [
+      {
+       "ol": [
+        "Ask for the ID and take it into your hand. Do not check it while the customer holds it.",
+        "Look at the birth date. Work out the age: the customer must have been born on or before today's date 21 years ago.",
+        "Check the expiration date. Refuse expired IDs.",
+        "Compare the photo, height, eye color and other details to the person in front of you.",
+        "Feel and look for tampering: raised edges, cuts, glue, mismatched fonts, a photo laid on top.",
+        "Ask a question if unsure (middle name, ZIP code, zodiac sign) and watch for hesitation.",
+        "If any step fails, refuse the sale politely and fill in the refusal log.",
+        "If a scanner is used, still do steps 3 to 5; a scanner does not replace a visual check."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: refusing a sale",
+     "blocks": [
+      {
+       "ol": [
+        "Say: \"I'm sorry, I can't serve you tonight.\" Do not argue or accuse.",
+        "Do not sell to anyone else in the group if you believe the alcohol is for someone under 21.",
+        "Call the manager on duty if the customer argues.",
+        "Do not keep an ID unless your manager and local police tell you to; describe a suspected fake in the log.",
+        "Write the refusal in the log before the end of the shift."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: intoxicated customers",
+     "blocks": [
+      {
+       "p": "Staff must not sell or furnish alcohol to an intoxicated person, and must not work while intoxicated."
+      },
+      {
+       "ol": [
+        "Watch for signs: slurred speech, stumbling, loud or aggressive behavior, spilled drinks, glassy eyes, falling asleep.",
+        "Slow service: offer water and food, wait before the next drink.",
+        "Cut off when signs appear. Tell the manager and other staff so no one else serves the customer.",
+        "Offer to call a ride or a taxi. Do not let the customer drive if you can safely prevent it; call police if they insist.",
+        "Log the cut-off with time, signs seen and staff name."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves this policy, makes sure every worker is trained, reviews the refusal log each month"
+        ],
+        [
+         "{compliance_lead}",
+         "Trains staff, checks the log weekly, handles questions from the Ohio Investigative Unit or {regulator}"
+        ],
+        [
+         "Manager on duty",
+         "Backs staff on refusals and cut-offs, signs the log at closing"
+        ],
+        [
+         "Every server and clerk",
+         "Checks ID every time, refuses when unsure, logs every refusal"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Discipline and support",
+     "blocks": [
+      {
+       "p": "No one will be disciplined for refusing a sale in good faith. A worker who sells without checking ID may be retrained, suspended or let go. Questions go to {compliance_lead} at {phone} or {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you run the counter alone, keep this policy and the log at the register. Card everyone under 40, write refusals in a notebook with the date and time, and review it monthly.",
+    "small": "Post the accepted-ID list at each register or service well. The owner reviews the refusal log weekly and talks with any worker who has no refusals over a busy month.",
+    "mid": "Name a compliance lead. Run your own secret-shopper checks with adults 21 to 25 who must be carded, and keep the results. Managers sign the log at every close.",
+    "large": "Set one policy for all locations with a named owner at each site. Report refusals, cut-offs and any violation to leadership quarterly. Have someone outside each site test compliance at least twice a year."
+   },
+   "records": [
+    "Refusal and cut-off log, kept at least three years (good practice; no Ohio rule sets a period)",
+    "Signed acknowledgment of this policy for each worker, kept for their employment plus three years",
+    "Results of in-house ID checks"
+   ],
+   "citations": [
+    "R.C. 4301.69",
+    "R.C. 4301.639",
+    "R.C. 4301.22(B)",
+    "OAC 4301:1-1-52"
+   ],
+   "source_ids": [
+    "orc-4301-69",
+    "orc-4301-639",
+    "orc-4301-22",
+    "oac-4301-1-1-52"
+   ]
+  },
+  {
+   "id": "alcohol-incident-log",
+   "name": "Incident and refusal log procedure",
+   "icon": "doc",
+   "summary": "Gives {business} one log for ID refusals, cut-offs, fights and visits by agents or police, and a routine for reviewing it.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} keeps a written log so we can show that staff checked IDs, refused sales and handled problems the right way. A clear record helps support the fake-ID defense in R.C. 4301.639 and shows how we handle conduct banned on licensed premises."
+      }
+     ]
+    },
+    {
+     "h": "What goes in the log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Event",
+         "What to write"
+        ],
+        [
+         "ID refusal",
+         "Date, time, reason (no ID, expired, mismatch, suspected fake, buying for minor), description of the person and ID, staff name"
+        ],
+        [
+         "Cut-off",
+         "Date, time, signs of intoxication seen, what staff offered (water, food, ride), staff name"
+        ],
+        [
+         "Incident",
+         "Fight, threat, drugs, weapon, theft, injury, police called: what happened, who was involved (description), what staff did"
+        ],
+        [
+         "Agent or police visit",
+         "Date, time, agency, officer or agent name and badge number if given, reason, any paperwork left"
+        ],
+        [
+         "Compliance check",
+         "Date, time, result, staff on duty"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Keep the log (paper book or a shared digital form) at each register or service station.",
+        "The worker who handles the event writes the entry before the end of the shift.",
+        "The manager on duty reads and initials every entry at closing.",
+        "For a fight, weapon, drugs or injury: call 911 first if needed, then the manager, then log it.",
+        "For a visit from the Ohio Investigative Unit or police: be polite, ask for a card, call {owner} or {compliance_lead}, and log the visit the same day.",
+        "{compliance_lead} reviews the log every week and looks for patterns (same customer, same shift, same worker).",
+        "{owner} reviews a monthly summary and decides on any retraining or house bans."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Privacy",
+     "blocks": [
+      {
+       "p": "Describe people instead of copying ID numbers. Do not photograph IDs unless the owner has a written reason. Keep the log where customers cannot see it."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A bound notebook under the counter works. Write the entry right after the event and review it on the first of each month.",
+    "small": "Use one shared notebook or form per location. The owner reads it weekly.",
+    "mid": "Use a digital form so entries are time-stamped. The compliance lead sends a monthly summary to the owner.",
+    "large": "Use one system across sites with site managers signing off daily. Report trends to leadership quarterly and keep a record of any corrective action."
+   },
+   "records": [
+    "Incident and refusal log, kept at least three years (good practice)",
+    "Monthly review notes and any corrective action taken"
+   ],
+   "citations": [
+    "R.C. 4301.639",
+    "OAC 4301:1-1-52"
+   ],
+   "source_ids": [
+    "orc-4301-639",
+    "oac-4301-1-1-52",
+    "oiu-about"
+   ]
+  },
+  {
+   "id": "alcohol-training-plan",
+   "name": "Staff training plan for servers and clerks",
+   "icon": "people",
+   "summary": "Lays out what every {business} worker learns about alcohol sales, when, and how it is recorded.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Every person who sells, serves or supervises alcohol at {business} is trained before their first shift and every year after. As of this policy, Ohio law does not require server training, but we train because sales to minors or intoxicated people put our permit at risk. The Ohio Investigative Unit's Alcohol Server Knowledge (ASK) course is free and online."
+      }
+     ]
+    },
+    {
+     "h": "Minimum ages by job",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Job",
+         "Minimum age in Ohio"
+        ],
+        [
+         "Stock sealed containers, clear empty glasses",
+         "Any age"
+        ],
+        [
+         "Serve or sell alcohol other than across a bar (servers, cashiers)",
+         "18"
+        ],
+        [
+         "Sell beer across a bar",
+         "19"
+        ],
+        [
+         "Sell wine, mixed drinks or spirits across a bar",
+         "21"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What training covers",
+     "blocks": [
+      {
+       "ul": [
+        "Our ID checking and refusal procedure, with practice on real and sample IDs",
+        "Accepted IDs in Ohio",
+        "Signs of intoxication and how to cut someone off",
+        "Our hours, last call and Sunday rules",
+        "Happy hour limits: no reduced prices after 9 p.m., no two-for-ones, no bottomless deals, no drinking games",
+        "Free sample limits",
+        "Conduct banned on the premises: fights, drugs, weapons, theft, benefit fraud, tobacco to anyone under 21",
+        "How to log refusals and incidents",
+        "What to do when an agent or police officer visits"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Schedule",
+     "blocks": [
+      {
+       "ol": [
+        "Before first shift: complete the ASK course or an equal course, read this policy, and sign the acknowledgment.",
+        "First week: shadow a trained worker on at least one busy shift.",
+        "Every year by {review_date}: refresher course and policy re-read.",
+        "After any violation, failed check or near miss: retrain the workers involved within 7 days.",
+        "{compliance_lead} keeps the training roster and reminds workers 30 days before refreshers are due."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Records",
+     "blocks": [
+      {
+       "p": "For each worker, {compliance_lead} keeps: date of hire, date of birth (to match job duties), course name and completion date, certificate copy, and signed acknowledgment."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Take the free ASK course yourself and keep the certificate on the wall or in a folder. Retake it every year.",
+    "small": "Have every worker take the course before working alone. Keep certificates in one folder.",
+    "mid": "Track training in a spreadsheet with due dates. Managers take a supervisor-level course and run a short pre-shift refresher monthly.",
+    "large": "Assign a training owner per site and report completion rates to leadership quarterly. Block scheduling of untrained workers in your scheduling system."
+   },
+   "records": [
+    "Training roster with completion dates",
+    "Course certificates",
+    "Signed policy acknowledgments, kept for employment plus three years (good practice)"
+   ],
+   "citations": [
+    "R.C. 4301.22(A)(3)",
+    "R.C. 4301.22(A)(4)",
+    "OAC 4301:1-1-50",
+    "OAC 4301:1-1-52"
+   ],
+   "source_ids": [
+    "orc-4301-22",
+    "oiu-programs",
+    "oac-4301-1-1-50",
+    "oac-4301-1-1-52",
+    "ohio-hb504-135"
+   ]
+  },
+  {
+   "id": "alcohol-hours-closing",
+   "name": "Hours, closing and last-call procedure",
+   "icon": "lock",
+   "summary": "Sets the stop time for {business}'s permit, how last call works and how the place closes so no sales or drinking happen after hours.",
+   "sections": [
+    {
+     "h": "Our hours",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Day",
+         "Alcohol sales and drinking must stop by"
+        ],
+        [
+         "Monday to Saturday",
+         "____ a.m. (1 a.m. for permits like D-1 and D-2; 2:30 a.m. for D-5 and other late permits)"
+        ],
+        [
+         "Sunday",
+         "____ (needs a permit that allows Sunday sales, such as a D-6; check city rules)"
+        ],
+        [
+         "Earliest sales start",
+         "5:30 a.m."
+        ]
+       ]
+      },
+      {
+       "p": "{owner} fills in the times from our permit {license} and OAC 4301:1-1-49 and updates them if our permit or city rules change."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: last call and closing",
+     "blocks": [
+      {
+       "ol": [
+        "30 minutes before the stop time: announce last call. No doubles or pitchers after this point.",
+        "15 minutes before: stop all alcohol sales and close tabs.",
+        "At the stop time: collect every open drink from tables, the bar and patios. Customers may not keep drinking.",
+        "Lock or cover coolers and back-bar stock in a carryout or grocery store.",
+        "The manager walks the premises, including patios and restrooms, and signs the closing checklist.",
+        "No staff drinking after close on the premises during no-sale hours.",
+        "Log any customer who refused to give up a drink."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Drink specials",
+     "blocks": [
+      {
+       "ul": [
+        "All reduced-price specials end by 9 p.m.",
+        "No two-for-ones, no bottomless or all-you-can-drink deals, no drinking games, no alcohol as prizes.",
+        "Bigger pours cost proportionately more.",
+        "{compliance_lead} posts the drink price schedule by noon on the first of each month; prices do not change during the month."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Set a phone alarm for last call and the stop time. Lock the cooler at the stop time every night.",
+    "small": "Use a printed closing checklist signed by the closer each night.",
+    "mid": "Program the register to block alcohol sales after the stop time and before 9 p.m. ends on specials. Managers sign a closing checklist.",
+    "large": "Set point-of-sale time locks at every site, and audit closing checklists and register reports monthly."
+   },
+   "records": [
+    "Nightly closing checklist",
+    "Monthly drink price schedule",
+    "Register reports showing alcohol sale times"
+   ],
+   "citations": [
+    "OAC 4301:1-1-49",
+    "OAC 4301:1-1-50",
+    "R.C. 4301.22(C)",
+    "R.C. 4303.18"
+   ],
+   "source_ids": [
+    "oac-4301-1-1-49",
+    "oac-4301-1-1-50",
+    "orc-4301-22",
+    "orc-4303-18",
+    "lsc-permits"
+   ]
+  },
+  {
+   "id": "alcohol-event-permit",
+   "name": "Special event and temporary permit checklist",
+   "icon": "target",
+   "summary": "Walks {business} through choosing, applying for and running an event under an Ohio temporary F-class permit.",
+   "sections": [
+    {
+     "h": "Step 1: Pick the permit",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Permit",
+         "Main points (check the Division's current chart)"
+        ],
+        [
+         "F ($40)",
+         "Beer only. Groups of 10 or more, unions, charities, or employers with 10 or more employees. Up to 5 days; no more than 2 per 30 days."
+        ],
+        [
+         "F-2 ($150)",
+         "Beer and wine by the drink, no spirits. Nonprofit associations or corporations. Up to 4 days; 1 per 30 days. Can be joint with a bar's D permit."
+        ],
+        [
+         "F-6 ($50)",
+         "501(c)(3) nonprofits. Up to 72 hours; 6 per year."
+        ],
+        [
+         "F-12 ($500)",
+         "Special functions by groups of 10 or more, unions or charities. Up to 90 days; 1 per year."
+        ]
+       ]
+      },
+      {
+       "p": "Proceeds from a temporary permit event may never go to any one person's profit or gain."
+      }
+     ]
+    },
+    {
+     "h": "Step 2: Apply",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the event site allows the sales you plan (local option: some permits need a wet area).",
+        "Gather the organization's purpose statement, list of officers, event location, dates and purpose.",
+        "Draw a map of the sales area with a clear boundary that police can supervise.",
+        "File with the Ohio Division of Liquor Control well ahead of the event; the Division shares applications with local law enforcement and considers objections.",
+        "Keep the issued permit and post it at the event."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 3: Run the event",
+     "blocks": [
+      {
+       "ol": [
+        "Staff the sales area only with trained workers or volunteers 21 and over.",
+        "Card every buyer and use wristbands for checked guests.",
+        "Limit drinks per purchase and stop sales at the hours the permit allows.",
+        "Serve only inside the marked boundary; inside a DORA, use non-glass containers.",
+        "Keep a cut-off and refusal log at the booth.",
+        "Count cash and record sales at the end of each day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 4: After the event",
+     "blocks": [
+      {
+       "ol": [
+        "Record total sales, costs and where proceeds went.",
+        "Keep the permit, application, staff list, logs and proceeds record together.",
+        "Note lessons for next time and the date the next permit can be issued (30-day limits)."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "For a small group, one organizer can handle the application, but recruit at least two volunteers 21 and over for every sales shift.",
+    "small": "Assign one officer to the permit and one to volunteer scheduling.",
+    "mid": "Partner with a D permit holder on a joint F-2 if you need experienced bar staff, and get a written agreement on who does what.",
+    "large": "For festivals, use a written security and alcohol plan shared with local police, a sales area supervisor per booth, and a daily debrief."
+   },
+   "records": [
+    "Permit and application",
+    "Volunteer list with ages and training",
+    "Refusal and incident log",
+    "Proceeds record showing no individual profit"
+   ],
+   "citations": [
+    "R.C. 4303.20",
+    "R.C. 4303.202",
+    "R.C. 4301.82"
+   ],
+   "source_ids": [
+    "orc-4303-20",
+    "orc-4303-202",
+    "odlc-temp-chart",
+    "orc-4301-82"
+   ]
+  },
+  {
+   "id": "alcohol-supplier-gifts",
+   "name": "Tied-house, supplier gifts and purchase records procedure",
+   "icon": "scale",
+   "summary": "Tells {business} what it may accept from beer, wine and spirits suppliers, where it may buy, and which purchase records it keeps.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Federal law limits what alcohol suppliers may give retailers, so one supplier cannot buy control of our shelves or taps. Federal law also requires us to keep purchase records. This procedure keeps {business} inside those limits."
+      }
+     ]
+    },
+    {
+     "h": "What we may accept (federal exceptions, 27 CFR part 6 subpart D)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Item",
+         "Limit"
+        ],
+        [
+         "Product displays (racks, bins, shelving)",
+         "Up to $300 per brand per location at one time, with permanent advertising"
+        ],
+        [
+         "Point-of-sale materials (posters, menus, trays) and consumer advertising items",
+         "Must carry permanent advertising; no payment to us for using them"
+        ],
+        [
+         "Outside signs",
+         "Cost $400 or less, permanent advertising, no payment for display (Ohio separately bars brand signs outside retail premises)"
+        ],
+        [
+         "Glassware, ice, CO2, dispensing accessories",
+         "We buy them at no less than the supplier's cost and pay within 30 days"
+        ],
+        [
+         "Samples",
+         "Only for a brand we have not bought from that supplier in 12 months; up to 3 gallons of beer, 3 liters of wine, 3 liters of spirits per brand"
+        ],
+        [
+         "Stocking and rotating",
+         "Supplier may stock its own products only; no resetting our store"
+        ],
+        [
+         "Educational seminars",
+         "Allowed; supplier may not pay our travel or lodging"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What we do not accept",
+     "blocks": [
+      {
+       "ul": [
+        "Cash, rebates or credit for placing, featuring or displaying a brand",
+        "Free equipment such as coolers or tap systems",
+        "Payment for our advertising, other than allowed listings with two or more unrelated retailers",
+        "Anything not on the list above without written approval from {owner}"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: supplier offers",
+     "blocks": [
+      {
+       "ol": [
+        "Any worker who receives an offer from a supplier or distributor sends it to {compliance_lead} before accepting.",
+        "{compliance_lead} checks it against the table above and writes the decision in the supplier log.",
+        "Pay supplier invoices for supplies within 30 days.",
+        "Keep the supplier log with the purchase invoices."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: buying and records",
+     "blocks": [
+      {
+       "ol": [
+        "Buy spirits only from licensed wholesalers, distilleries, or approved estate, bankruptcy and going-out-of-business sources. Never buy stock from another bar or store.",
+        "Never refill a liquor bottle or add anything to its contents, and do not keep used liquor bottles except to return, destroy or recycle them.",
+        "Report any spirits bottle that arrives without an intact tamper-evident closure.",
+        "File every invoice for beer, wine and spirits received, by month. The invoice shows date, quantity and source.",
+        "If we ever sell 20 wine gallons or more to one buyer at one time, record the date, buyer name and address, kind and amount, and case serial numbers, with a signed delivery receipt. Selling to other dealers for resale needs a federal wholesaler's permit.",
+        "Keep all records at least three years at our place of business; scans are fine if they are accurate and easy to find.",
+        "Register each location with TTB on Form 5630.5d, update it by July 1 if anything changes, and file within 30 days if we close."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep invoices in one folder per year and a one-page supplier log. Say no to anything free that is not on the allowed list.",
+    "small": "The owner approves every supplier offer. Scan invoices monthly.",
+    "mid": "Name a purchasing lead who signs off on offers and keeps the supplier log. Reconcile invoices to inventory monthly.",
+    "large": "Centralize purchasing approval, train each site's managers on the tied-house limits, and have someone outside purchasing audit supplier deals once a year."
+   },
+   "records": [
+    "Purchase invoices for all alcohol received, kept at least three years (27 CFR 31.181, 31.191)",
+    "Records of any sale of 20 wine gallons or more with signed delivery receipts (27 CFR 31.181(b))",
+    "Supplier offer log",
+    "TTB registration copy for each location"
+   ],
+   "citations": [
+    "27 CFR part 6 subpart D",
+    "27 CFR 31.71",
+    "27 CFR 31.111",
+    "27 CFR 31.181",
+    "27 CFR 31.191",
+    "R.C. 4301.22(E)"
+   ],
+   "source_ids": [
+    "ecfr-27-6-d",
+    "ecfr-27-31",
+    "ttb-retail-laws",
+    "ttb-retail-dealers",
+    "orc-4301-22"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-27-31",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "27 CFR part 31, Alcohol beverage dealers (registration 31.71-31.138, records 31.181-31.192)",
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-31",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ttb-retail-dealers",
+   "kind": "regulator",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB)",
+   "title": "Retail beverage alcohol dealers: registration requirements",
+   "url": "https://www.ttb.gov/nrc/retail-beverage-alcohol-dealers",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ttb-retail-laws",
+   "kind": "regulator",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB)",
+   "title": "Liquor laws and regulations for retail dealers",
+   "url": "https://www.ttb.gov/laws-regulations-and-public-guidance/liquor-laws-regulations-retail-dealers",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ecfr-27-6-d",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "27 CFR part 6, subpart D, Exceptions (things a supplier may give or sell a retailer)",
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-6/subpart-D",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-27usc203",
+   "kind": "compilation",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "27 U.S.C. 203, Unlawful businesses without permit (basic permits)",
+   "url": "https://www.law.cornell.edu/uscode/text/27/203",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ttb-brewery",
+   "kind": "regulator",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB)",
+   "title": "Brewery or brewpub: start-up steps (Brewer's Notice)",
+   "url": "https://www.ttb.gov/business-central/brewery-brewpub",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ttb-state-authorities",
+   "kind": "regulator",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB)",
+   "title": "Alcohol beverage authorities in United States, Canada, and Puerto Rico",
+   "url": "https://www.ttb.gov/business-central/alcohol-beverage-authorities-in-united-states-canada-and-puerto-rico",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4301-69",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4301.69, Offenses involving underage persons",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4301.69",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4301-639",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4301.639, False identification accepted in good faith (affirmative defense)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4301.639",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4301-22",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4301.22, Rules for sale of beer and intoxicating liquor",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4301.22",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-4301-1-1-49",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code 4301:1-1-49, Hours of sale of alcoholic beverages",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4301:1-1-49",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-4301-1-1-50",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code 4301:1-1-50, Limitations on happy hours and similar retail price reductions",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4301:1-1-50",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oac-4301-1-1-52",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code 4301:1-1-52, Entertainment, prohibited activities (improper conduct)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4301:1-1-52",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4303-29",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4303.29, Permit limits and population quotas",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4303.29",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4303-18",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4303.18, D-5 permit",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4303.18",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4303-20",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4303.20, F permit",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4303.20",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4303-202",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4303.202, F-2 permit",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4303.202",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-4301-82",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4301.82, Designated outdoor refreshment areas (DORA)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4301.82",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "odlc-temp-chart",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Commerce, Division of Liquor Control",
+   "title": "Temporary permits chart (rev. 10/25)",
+   "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/LIQR/Temporary_Permits_Chart_rev_10-25.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lsc-permits",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "Ohio Liquor Permits, Members Brief (April 10, 2025)",
+   "url": "https://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/ohio-liquor-permits.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oiu-about",
+   "kind": "regulator",
+   "publisher": "Ohio Investigative Unit (Ohio State Highway Patrol)",
+   "title": "About the Ohio Investigative Unit",
+   "url": "https://investigativeunit.ohio.gov/oiu-about.aspx",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "oiu-programs",
+   "kind": "regulator",
+   "publisher": "Ohio Investigative Unit (Ohio State Highway Patrol)",
+   "title": "OIU educational programs (Alcohol Server Knowledge course)",
+   "url": "https://www.investigativeunit.ohio.gov/oiu-programs.aspx",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-hb504-135",
+   "kind": "government",
+   "publisher": "Ohio House of Representatives",
+   "title": "House Bill 504, 135th General Assembly: Enact Hayden's Law regarding alcohol server training",
+   "url": "https://ohiohouse.gov/legislation/135/hb504",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title27-section203&num=0&edition=prelim",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved (used Cornell LII copy instead)"
+  },
+  {
+   "url": "https://www.ttb.gov/wine/state-alcohol-beverage-control-boards",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://www.aol.com/ohio-lawmakers-could-require-state-091744646.html",
+   "on": "2026-12-19",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb465/00_IN/attachments/analysis",
+   "on": "2026-12-19",
+   "result": "not fetched: shared fetch budget ran out"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4301.24",
+   "on": "2026-12-19",
+   "result": "not fetched: shared fetch budget ran out"
+  }
+ ],
+ "gaps": [
+  "Ohio server training: we found no Ohio statute that requires it (inferred from H.B. 504 of the 135th General Assembly, which proposed it and stayed in committee, and from the OIU's voluntary course). We did not confirm whether any 136th General Assembly bill reintroduced it, and we did not read a primary source listing which other states require server training.",
+  "Ohio tied-house law (R.C. 4301.24) and local option elections (R.C. 4301.32 and following) were not read because the shared fetch budget ran out; the lessons cite federal tied-house rules and R.C. 4301.22(E) only.",
+  "No sourced figure for the market price of buying or transferring an existing Ohio permit in a capped area.",
+  "Self-distribution and direct-shipping limits for small Ohio breweries, wineries and distilleries, and related 136th General Assembly bills, were not researched; reform ideas for small producers are missing.",
+  "Ohio permit renewal dates and the application lead time for temporary permits were not confirmed from a primary source.",
+  "OAC 4301:1-1-52 (improper conduct) shows an effective date of May 1, 2026; we did not compare it with the prior version to see what changed.",
+  "The Ohio Division of Liquor Control's and Liquor Control Commission's own home pages were not read; the regulator entries link to pages we did read.",
+  "Federal brewery bond, excise tax return frequency and label approval steps for small producers were not covered; TTB's brewery page read lists only the Brewer's Notice."
+ ]
+}

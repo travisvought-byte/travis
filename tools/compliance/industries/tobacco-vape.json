@@ -1,0 +1,1867 @@
+{
+ "id": "tobacco-vape",
+ "name": "Tobacco, vape and hemp product retail",
+ "short": "Tobacco, vape and hemp retail",
+ "icon": "store",
+ "audience": "Convenience stores, gas stations, smoke and vape shops, and online sellers of cigarettes, cigars, e-cigarettes, nicotine pouches and hemp-derived products.",
+ "as_of": "2026-12-19",
+ "summary": "The FDA sets the national retail rules: sell only to people 21 and older, check photo ID for anyone under 30, and sell only tobacco and vape products the FDA has authorized. Shipping to customers adds ATF's PACT Act rules and a near-total ban on mailing vapes. States add licenses, signs and their own penalties, and hemp THC products changed under both a new federal hemp definition and Ohio's S.B. 56 in 2026.",
+ "regulators": [
+  {
+   "name": "FDA Center for Tobacco Products (CTP)",
+   "level": "federal",
+   "role": "Writes and enforces the retail sales rules (21 CFR part 1140), runs undercover compliance checks, issues warning letters, civil money penalties and no-tobacco-sale orders, and decides which products are authorized for sale.",
+   "url": "https://www.fda.gov/tobacco-products/compliance-enforcement-training/ctp-compliance-enforcement",
+   "source_ids": [
+    "fda-ctp-compliance",
+    "ecfr-1140"
+   ]
+  },
+  {
+   "name": "Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)",
+   "level": "federal",
+   "role": "Enforces the PACT Act for remote and delivery sales of cigarettes, smokeless tobacco and e-cigarettes: registration, monthly state reports and the noncompliant seller list.",
+   "url": "https://www.atf.gov/alcohol-tobacco/prevent-all-cigarette-trafficking-pact-act",
+   "source_ids": [
+    "atf-pact"
+   ]
+  },
+  {
+   "name": "U.S. Postal Service",
+   "level": "federal",
+   "role": "Treats cigarettes, smokeless tobacco and e-cigarettes as nonmailable except for narrow exceptions.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-10-21/html/2021-22787.htm",
+   "source_ids": [
+    "fr-2021-22787",
+    "uscode-18-1716e"
+   ]
+  },
+  {
+   "name": "U.S. Customs and Border Protection (CBP)",
+   "level": "federal",
+   "role": "Works with FDA to seize unauthorized e-cigarettes at ports of entry.",
+   "url": "https://www.fda.gov/news-events/press-announcements/hhs-cbp-seize-865-million-worth-illegal-e-cigarettes-largest-ever-operation",
+   "source_ids": [
+    "fda-cbp-chicago-2025"
+   ]
+  },
+  {
+   "name": "County auditor (Ohio)",
+   "level": "local",
+   "role": "Issues the yearly Ohio cigarette retail dealer license for each place of business.",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5743.15",
+   "source_ids": [
+    "ohio-rc-5743-15"
+   ]
+  },
+  {
+   "name": "Ohio Division of Cannabis Control and Ohio Department of Agriculture",
+   "level": "state",
+   "role": "Under S.B. 56, hemp products over the new THC limits are treated as marijuana and may be sold only through licensed dispensaries; the Superintendent of Cannabis Control keeps Ohio's cannabinoid lists and the Department of Agriculture licenses hemp processing.",
+   "url": "https://www.legislature.ohio.gov/download?key=27450",
+   "source_ids": [
+    "ohio-lsc-sb56",
+    "ohio-senate-sb56"
+   ]
+  },
+  {
+   "name": "Ohio Department of Taxation (Tax Commissioner)",
+   "level": "state",
+   "role": "Licenses cigarette wholesalers and distributors of other tobacco products and vapor products, and collects the related excise taxes.",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5743.61",
+   "source_ids": [
+    "ohio-rc-5743-61",
+    "ohio-rc-5743-15"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "CDC STATE System: tobacco laws in every state (licensure, minimum sales age, taxes, e-cigarettes)",
+  "url": "https://cdc.gov/statesystem",
+  "source_ids": [
+   "cdc-state-system"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Get your state and local licenses before your first sale",
+   "detail": "In Ohio, each store that sells cigarettes needs a retail dealer license from the county auditor, renewed every year by June 1, at $125 per location. Check your county and city for added tobacco or vape licenses.",
+   "citation": "Ohio R.C. 5743.15(B)",
+   "source_ids": [
+    "ohio-rc-5743-15"
+   ]
+  },
+  {
+   "step": "Set your ID rule: 21 and older, photo ID for anyone under 30",
+   "detail": "Federal law bars sales to anyone under 21 and requires a photo ID with date of birth for buyers under 30. Ohio's law also bars a sale made without first verifying proof of age, so the simplest Ohio rule is to check every buyer.",
+   "citation": "21 U.S.C. 387f(d)(5); 21 CFR 1140.14; Ohio R.C. 2927.02(B)(1)",
+   "source_ids": [
+    "lii-21-387f",
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "step": "Post the required age sign",
+   "detail": "Ohio requires a clearly visible sign, letters at least one-half inch high, saying sales to anyone under 21 are prohibited by law.",
+   "citation": "Ohio R.C. 2927.02(B)(2)",
+   "source_ids": [
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "step": "Train every clerk before their first shift and keep a signed record",
+   "detail": "FDA's penalty schedule is lower for retailers with an approved training program: the first violation carries no fine for a trained retailer, up to $365 for others.",
+   "citation": "21 U.S.C. 333 note; 91 FR 3665 (2026)",
+   "source_ids": [
+    "fr-2026-01688",
+    "fda-retailer-training"
+   ]
+  },
+  {
+   "step": "Check every e-cigarette and nicotine pouch against FDA's authorized lists",
+   "detail": "FDA says only the listed products may be lawfully sold in the U.S.: 48 e-cigarettes (as of August 28, 2026) and 67 nicotine pouches (as of October 30, 2026). Pull anything not on the list.",
+   "citation": "FDA lists of authorized e-cigarettes and nicotine pouches",
+   "source_ids": [
+    "fda-authorized-ends",
+    "fda-authorized-pouches"
+   ]
+  },
+  {
+   "step": "Keep cigarettes and smokeless behind the counter, and stop free samples and loose singles",
+   "detail": "Cigarettes and smokeless tobacco must be sold face to face, with no self-service displays or vending machines unless no one under 21 is ever allowed in. No free samples, no singles, and no packs under 20 cigarettes.",
+   "citation": "21 CFR 1140.14(a); 1140.16(b)-(d); Ohio R.C. 2927.02(B)(4)-(8)",
+   "source_ids": [
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "step": "If you ship to customers, register under the PACT Act before the first shipment",
+   "detail": "File ATF Form 5070.1 and a statement with each state's tobacco tax administrator, file monthly reports by the 10th, verify age before the sale and require an adult signature at delivery. Do not use the U.S. mail for vapes.",
+   "citation": "15 U.S.C. 376, 376a; 18 U.S.C. 1716E",
+   "source_ids": [
+    "atf-pact",
+    "lii-15-376",
+    "lii-15-376a",
+    "fr-2021-22787"
+   ]
+  },
+  {
+   "step": "Re-check your hemp shelf against the 2026 rules",
+   "detail": "Ohio's S.B. 56 (effective March 20, 2026) and the federal hemp definition change (in effect December 11, 2026, with the synthetic-cannabinoid piece in effect November 12, 2026) treat most intoxicating hemp products over 0.4 mg total THC per container as marijuana.",
+   "citation": "7 U.S.C. 1639o as amended by Pub. L. 119-37 and 119-103; Ohio R.C. 928.01(C)",
+   "source_ids": [
+    "crs-in12620",
+    "crs-lsb11496",
+    "ohio-lsc-sb56"
+   ]
+  },
+  {
+   "step": "Look up your store's FDA record",
+   "detail": "FDA's Tobacco Compliance Outcomes database shows whether a store received a warning letter, a civil money penalty or a no-tobacco-sale order, or passed with no violations.",
+   "citation": "FDA CTP compliance and enforcement",
+   "source_ids": [
+    "fda-ctp-compliance"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "tv-age-id",
+   "title": "Tobacco 21 and checking ID",
+   "plain": "Since December 2019, federal law makes it illegal for any retailer to sell any tobacco product to anyone under 21. That covers cigarettes, cigars, smokeless, e-cigarettes, e-liquids and nicotine pouches. FDA's rule says you must check a photo ID that shows date of birth for every buyer under 30. Ohio's law covers the same products plus rolling papers and e-liquids with or without nicotine, and it bars any sale made without first verifying proof of age from a short list of IDs. Ohio has no 'they looked old enough' defense.",
+   "how": [
+    "Card everyone in Ohio. Federally, card anyone who could possibly be under 30.",
+    "Accept only the IDs Ohio lists: driver's license, commercial driver's license, military ID, passport, or Ohio state ID card.",
+    "Check the date of birth against today's date every time. Use the register's age prompt or a printed 'born on or before' date chart that is updated daily.",
+    "Refuse the sale if there is no ID, the ID is expired or damaged, or the photo does not match. Log the refusal.",
+    "Refuse 'third-party' buys when you see an adult buying for someone under 21 who is with them.",
+    "Do not let an employee under 18 sell tobacco. In Ohio, employees aged 18 to 20 may sell if you allow it."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to card a customer who is clearly 45?",
+     "a": "depends",
+     "detail": "Federal rule: no ID check is required for anyone over 29. Ohio's statute is stricter on its face: it bars a sale made without first verifying proof of age and sets no age cutoff, so the safe Ohio practice is to card every buyer.",
+     "citation": "21 CFR 1140.14(a)(2)(ii), (b)(2)(ii); Ohio R.C. 2927.02(B)(1)",
+     "source_ids": [
+      "ecfr-1140",
+      "ohio-rc-2927-02"
+     ]
+    },
+    {
+     "q": "Can I sell a vape to a 20-year-old who shows a military ID?",
+     "a": "no",
+     "detail": "The federal ban covers 'any person younger than 21 years of age' with no military exception, and Ohio's ban is also under 21.",
+     "citation": "21 U.S.C. 387f(d)(5); Ohio R.C. 2927.02(B)(1)",
+     "source_ids": [
+      "lii-21-387f",
+      "ohio-rc-2927-02"
+     ]
+    },
+    {
+     "q": "Does the ID have to have a photo?",
+     "a": "yes",
+     "detail": "FDA requires photographic identification containing the buyer's date of birth.",
+     "citation": "21 CFR 1140.14(a)(2)(i)",
+     "source_ids": [
+      "ecfr-1140"
+     ]
+    },
+    {
+     "q": "In Ohio, can a parent buy tobacco for their 19-year-old in my store?",
+     "a": "no",
+     "detail": "Ohio law gives an affirmative defense when the under-21 buyer is with a parent, guardian or spouse 21 or older, but federal law bars any retailer sale to anyone under 21 with no such exception. Ohio also makes it a crime to give false information about a minor's age to get the product for them.",
+     "citation": "Ohio R.C. 2927.02(B)(3), (D); 21 U.S.C. 387f(d)(5)",
+     "source_ids": [
+      "ohio-rc-2927-02",
+      "lii-21-387f"
+     ]
+    },
+    {
+     "q": "What does an Ohio underage sale cost the clerk or store?",
+     "a": "depends",
+     "detail": "It is a fourth-degree misdemeanor (third-degree with a prior conviction), plus fines of up to $250 for a first offense, rising to $1,500 with four or more prior convictions. FDA penalties are separate.",
+     "citation": "Ohio R.C. 2927.02(G), (H)",
+     "source_ids": [
+      "ohio-rc-2927-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-21-387f",
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "id": "tv-how-you-sell",
+   "title": "How you may sell: counters, displays, vending, samples and pack size",
+   "plain": "Cigarettes and smokeless tobacco must be sold face to face, handed over by a clerk. Self-service displays and vending machines are allowed only in places where no one under 21 is ever present or allowed in. E-cigarettes and other newer products may not be sold from vending machines either, unless the place is adult-only. Nobody may hand out free samples, with one narrow exception for smokeless tobacco in a closed adult-only tent. You may not break open packs to sell loose cigarettes, and a pack must hold at least 20.",
+   "how": [
+    "Keep cigarettes, smokeless tobacco and e-cigarettes behind the counter or in locked cases a clerk opens.",
+    "Take down any vending machine unless the whole space is 21-plus at all times. In Ohio a machine outside a 21-plus area must be in plain view and control of staff, locked when you are closed, and carry the posted under-21 notice.",
+    "Turn away free-sample and coupon offers from vendors. Ohio bars both.",
+    "Never sell single cigarettes or split packages. Ohio also bars roll-your-own tobacco packages under 0.6 ounces.",
+    "Remove or fix any noncompliant display or advertising in your store, even if a manufacturer put it there."
+   ],
+   "qa": [
+    {
+     "q": "Can customers pick cigarettes off an open shelf?",
+     "a": "no",
+     "detail": "Only in a facility where you make sure no one under 21 is present or allowed in at any time.",
+     "citation": "21 CFR 1140.14(a)(3); 1140.16(c)",
+     "source_ids": [
+      "ecfr-1140"
+     ]
+    },
+    {
+     "q": "Can I put a vape vending machine in my bar?",
+     "a": "depends",
+     "detail": "Federally, only if you ensure no one under 21 is present or permitted to enter at any time. Ohio adds its own rules for machines in places open to the public.",
+     "citation": "21 CFR 1140.14(b)(3); Ohio R.C. 2927.02(C)",
+     "source_ids": [
+      "ecfr-1140",
+      "ohio-rc-2927-02"
+     ]
+    },
+    {
+     "q": "Can I give a free sample of a new nicotine pouch to a regular adult customer?",
+     "a": "no",
+     "detail": "The federal ban covers free samples of all tobacco products. The only exception is smokeless tobacco inside a qualified adult-only facility that meets a long list of conditions. Ohio bans free samples and coupons outright.",
+     "citation": "21 CFR 1140.16(d); Ohio R.C. 2927.02(B)(8)",
+     "source_ids": [
+      "ecfr-1140",
+      "ohio-rc-2927-02"
+     ]
+    },
+    {
+     "q": "Can I sell a pack of 10 cigarettes?",
+     "a": "no",
+     "detail": "The federal minimum is 20 cigarettes per package, and Ohio sets the same floor.",
+     "citation": "21 CFR 1140.16(b); Ohio R.C. 2927.02(B)(4)",
+     "source_ids": [
+      "ecfr-1140",
+      "ohio-rc-2927-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "id": "tv-authorized",
+   "title": "Only authorized products: e-cigarettes, pouches and the FDA lists",
+   "plain": "A new tobacco product needs an FDA marketing order before it can be legally sold. FDA keeps public lists of the products it has authorized and says these are the only e-cigarettes and nicotine pouches that may be lawfully sold in the United States. As of late 2026 that is 48 e-cigarettes from five companies (Glas, JUUL, Logic, NJOY and R.J. Reynolds Vapor) and 67 nicotine pouches (on!, Velo and ZYN). Most flavored disposables on the market are not on the list. FDA says it may send a warning letter first but is not required to, and it seeks the maximum penalty in these cases.",
+   "how": [
+    "Print FDA's authorized e-cigarette and nicotine pouch lists and keep them at receiving.",
+    "Before you buy a new item, match the brand, product name, flavor and strength to the list. A brand name alone is not enough: authorization covers specific products.",
+    "Ask every supplier for a written statement that each product is FDA-authorized, and keep invoices showing who sold it to you.",
+    "Check the FDA list page monthly. FDA posts new authorizations there first.",
+    "Pull anything not on the list and record what you pulled and what you did with it.",
+    "Do not rely on 'application pending' or 'PMTA submitted' labels. FDA's pages say only the listed products may be lawfully sold."
+   ],
+   "qa": [
+    {
+     "q": "My distributor says a disposable's application is pending. Can I sell it?",
+     "a": "no",
+     "detail": "FDA states that the products on its authorized list are the only e-cigarettes that may be lawfully sold in the U.S. In May 2026 FDA withdrew its 2020 enforcement guidance and said it does not intend to prioritize enforcement against certain products with pending applications, but a lower enforcement priority is not an authorization, and FDA had not published its list of pending products as of August 2026.",
+     "citation": "FDA list of authorized ENDS (current as of August 28, 2026)",
+     "source_ids": [
+      "fda-authorized-ends",
+      "gao-27-108105"
+     ]
+    },
+    {
+     "q": "Can I sell ZYN nicotine pouches?",
+     "a": "yes",
+     "detail": "The ZYN and ZYN ULTRA products on FDA's list are authorized, along with listed on!, on! PLUS and Velo products, 67 products in all. Sell only to people 21 and older.",
+     "citation": "FDA list of authorized nicotine pouches (current as of October 30, 2026)",
+     "source_ids": [
+      "fda-authorized-pouches"
+     ]
+    },
+    {
+     "q": "Has FDA authorized any flavor other than tobacco and menthol?",
+     "a": "yes",
+     "detail": "On May 5, 2026 FDA authorized four Glas pods and called it its first authorization of non-tobacco, non-menthol e-cigarettes. Only those specific products are covered.",
+     "citation": "FDA press announcement, May 5, 2026",
+     "source_ids": [
+      "fda-glas-2026"
+     ]
+    },
+    {
+     "q": "What can selling unauthorized vapes cost a store?",
+     "a": "depends",
+     "detail": "Up to $21,903 per violation in 2025-adjusted dollars, and FDA says it intends to seek the maximum. As of August 2026 FDA had sent more than 1,000 warning letters to retailers and filed 192 civil money penalty complaints (146 against stores, 46 against online sellers). In June 2026 the Fifth Circuit held one such FDA penalty unconstitutional, and GAO reported FDA's plans for these penalties were unclear.",
+     "citation": "21 U.S.C. 333(f)(9)(A); 91 FR 3665",
+     "source_ids": [
+      "fda-unauthorized-actions",
+      "fr-2026-01688",
+      "gao-27-108105"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-authorized-ends",
+    "fda-authorized-pouches",
+    "fda-unauthorized-actions",
+    "fda-glas-2026",
+    "fda-cbp-chicago-2025"
+   ]
+  },
+  {
+   "id": "tv-enforcement",
+   "title": "FDA compliance checks, penalties and no-sale orders",
+   "plain": "FDA runs undercover compliance checks: an underage buyer tries to make a purchase without saying it is an inspection. A first violation usually brings a warning letter. Repeat violations bring civil money penalties that climb with each violation, and five or more violations within 36 months can bring a no-tobacco-sale order that stops all tobacco sales at that location for a set time. You can settle or ask for a hearing before an administrative law judge. Penalties are lower if you run an approved training program.",
+   "how": [
+    "Treat every sale as a possible check. There is no warning before an undercover buy.",
+    "Read any FDA warning letter the day it arrives and answer it in writing by the deadline the letter gives.",
+    "Write down what you changed after a violation: retraining, new register prompts, discipline.",
+    "Search your address in FDA's Tobacco Compliance Outcomes database to see your record.",
+    "If you get a complaint, read it closely. You can settle, or answer and ask for a hearing. Missing the answer deadline can mean a default."
+   ],
+   "qa": [
+    {
+     "q": "Will my first underage sale cost money?",
+     "a": "depends",
+     "detail": "With an approved training program, the first violation has no fine (FDA sends a warning letter). Without one, the 2025-adjusted maximum is $365.",
+     "citation": "21 U.S.C. 333 note; 91 FR 3665 (Jan. 28, 2026)",
+     "source_ids": [
+      "fr-2026-01688",
+      "fda-ctp-compliance"
+     ]
+    },
+    {
+     "q": "How high can the underage-sale penalties go?",
+     "a": "depends",
+     "detail": "2025-adjusted maximums for a trained retailer: $365 for a second violation in 12 months, $727 for a third in 24 months, $2,920 for a fourth in 24 months, $7,300 for a fifth in 36 months, and $14,602 for a sixth in 48 months. Without training the second and third are $727 and $1,461.",
+     "citation": "21 U.S.C. 333 note; 91 FR 3665",
+     "source_ids": [
+      "fr-2026-01688"
+     ]
+    },
+    {
+     "q": "Can FDA shut down my tobacco sales?",
+     "a": "yes",
+     "detail": "FDA may seek a no-tobacco-sale order against a retailer with five or more repeated violations within 36 months. During the order you cannot sell regulated tobacco products at that location.",
+     "citation": "FDA CTP compliance and enforcement",
+     "source_ids": [
+      "fda-ctp-compliance"
+     ]
+    },
+    {
+     "q": "Is retailer training required by law?",
+     "a": "no",
+     "detail": "FDA says training is not required under the Tobacco 21 law. The law sets a lower penalty schedule for retailers with an approved training program; FDA says it intends to write regulations setting standards for approved programs and, until then, its August 2018 guidance gives interim recommendations.",
+     "citation": "FDA Retailer Training and Enforcement; Tobacco Retailer Training Programs guidance (2018)",
+     "source_ids": [
+      "fda-retailer-training",
+      "fr-2026-01688",
+      "fda-training-guidance"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-ctp-compliance",
+    "fr-2026-01688",
+    "fda-retailer-training"
+   ]
+  },
+  {
+   "id": "tv-remote",
+   "title": "Online, phone and delivery sales: the PACT Act and the mail ban",
+   "plain": "If a customer orders by internet, phone or mail, or you hand the product to a carrier, it is a 'delivery sale' under the PACT Act. Since March 27, 2021 the Act treats e-cigarettes like cigarettes. Before your first shipment into a state you must file a statement with ATF and that state's tobacco tax administrator, then file a monthly report of every shipment by the 10th of the next month. You must verify the buyer's age before the sale, prepay state and local taxes, label the package, keep each shipment at 10 pounds or less, and use a carrier that gets an adult signature with ID at the door. The U.S. Postal Service will not carry cigarettes, smokeless tobacco or e-cigarettes except in narrow cases.",
+   "how": [
+    "File ATF Form 5070.1 (and 5070.1A if needed) and register with each state and local tax office where you ship, before shipping.",
+    "Check each state's own rules first. Some ban remote vape sales or flavored products entirely.",
+    "Verify name, date of birth and home address against a commercial age-verification database built from government records, before you accept payment.",
+    "Pay the state and local excise taxes and affix any required stamps before the product leaves.",
+    "Print the required tax statement on the outside of each package and on the bill of lading.",
+    "Use a private carrier service that requires an adult signature and photo ID at delivery. Never use the U.S. mail for vapes.",
+    "Send each state its monthly shipment report by the 10th and keep records until the end of the fourth full calendar year after the sale."
+   ],
+   "qa": [
+    {
+     "q": "Do the PACT Act rules apply to vapes and e-liquid?",
+     "a": "yes",
+     "detail": "Since the 2020 amendment took effect (90 days after December 27, 2020), the Act's definition of 'cigarette' includes electronic nicotine delivery systems.",
+     "citation": "15 U.S.C. 375(2)(A)(ii)(II), 375(7)",
+     "source_ids": [
+      "lii-15-375"
+     ]
+    },
+    {
+     "q": "Can I mail vapes to customers through USPS?",
+     "a": "no",
+     "detail": "USPS's 2021 rule made e-cigarettes nonmailable, effective October 21, 2021. The exceptions (within Alaska or Hawaii, licensed business-to-business, certain individual non-commercial mailings) do not cover sales to consumers.",
+     "citation": "18 U.S.C. 1716E; 86 FR 58398",
+     "source_ids": [
+      "uscode-18-1716e",
+      "fr-2021-22787"
+     ]
+    },
+    {
+     "q": "Are the monthly state shipment reports due by the 10th?",
+     "a": "yes",
+     "detail": "Yes, by the 10th day of each month, covering every shipment into that state in the previous month: buyer name and address, brand and quantity, and who delivered it.",
+     "citation": "15 U.S.C. 376(a)(2)",
+     "source_ids": [
+      "lii-15-376"
+     ]
+    },
+    {
+     "q": "Is there a weight limit per order?",
+     "a": "yes",
+     "detail": "No single sale or delivery may weigh more than 10 pounds.",
+     "citation": "15 U.S.C. 376a(b)(3)",
+     "source_ids": [
+      "lii-15-376a"
+     ]
+    },
+    {
+     "q": "Does Ohio require age verification for internet vape sales?",
+     "a": "yes",
+     "detail": "Ohio requires age verification for internet and other remote sales of alternative nicotine products, papers and non-cigarette tobacco products, and bars delivery services from delivering to anyone under 21.",
+     "citation": "Ohio R.C. 2927.02(B)(6), (F)",
+     "source_ids": [
+      "ohio-rc-2927-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "atf-pact",
+    "lii-15-375",
+    "lii-15-376",
+    "lii-15-376a",
+    "uscode-18-1716e",
+    "fr-2021-22787",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "id": "tv-hemp",
+   "title": "Hemp THC products after the 2025-2026 changes",
+   "plain": "The 2018 Farm Bill defined hemp by delta-9 THC only, which let delta-8 gummies, THC drinks and similar products reach store shelves. A federal law signed November 12, 2025 (Pub. L. 119-37) rewrote the definition: hemp is now measured by total THC including THCA, and finished products with more than 0.4 mg total THC per container, or with synthetic cannabinoids, are no longer hemp. The synthetic-cannabinoid piece took effect November 12, 2026, and a September 2026 law (Pub. L. 119-103) moved the rest to December 11, 2026. Ohio got there first: S.B. 56, effective March 20, 2026, adopted the same limits in Ohio law and sends intoxicating hemp sales, including THC drinks, to licensed marijuana dispensaries.",
+   "how": [
+    "Inventory every hemp-derived THC product: gummies, vapes, flower, pre-rolls, drinks, tinctures.",
+    "For each one, find the lab certificate and the total THC per container (including THCA). Over 0.4 mg per container, or any synthetic cannabinoid, means it is no longer hemp under federal law, and in Ohio it is treated as marijuana.",
+    "Remove products that fail. Record what you pulled, quantities and what you did with them (return to supplier, destroy).",
+    "Keep non-intoxicating products (for example CBD items under the limits) only with a current lab certificate on file.",
+    "Watch for FDA's cannabinoid lists and Ohio's matching lists from the Superintendent of Cannabis Control; they decide which cannabinoids count."
+   ],
+   "qa": [
+    {
+     "q": "Can my Ohio gas station still sell delta-8 gummies?",
+     "a": "no",
+     "detail": "Under S.B. 56 (effective March 20, 2026), hemp-derived products over 0.4 mg total THC per container are not hemp in Ohio and are treated as marijuana, sold only through licensed dispensaries.",
+     "citation": "Ohio R.C. 928.01(C) as amended by S.B. 56",
+     "source_ids": [
+      "ohio-lsc-sb56",
+      "ohio-senate-sb56"
+     ]
+    },
+    {
+     "q": "Can I sell hemp THC drinks in Ohio?",
+     "a": "no",
+     "detail": "The legislature's plan to let stores and bars sell regulated THC drinks through 2026 was line-item vetoed by the Governor. Drinkable cannabinoid products are limited to licensed dispensaries.",
+     "citation": "S.B. 56 (136th G.A.), partial veto",
+     "source_ids": [
+      "ohio-senate-sb56",
+      "ohio-lsc-sb56"
+     ]
+    },
+    {
+     "q": "Is the federal change in effect now?",
+     "a": "yes",
+     "detail": "The ban on synthetic cannabinoids took effect November 12, 2026, and the rest of the new hemp definition was delayed to December 11, 2026. Bills to delay it two more years (H.R. 7024, H.R. 7010, S. 3686) or repeal it (H.R. 6209) had been filed as of late October 2026.",
+     "citation": "7 U.S.C. 1639o as amended; Pub. L. 119-37; Pub. L. 119-103",
+     "source_ids": [
+      "crs-lsb11496",
+      "crs-in12620"
+     ]
+    },
+    {
+     "q": "Does the 0.3% rule still matter?",
+     "a": "yes",
+     "detail": "Hemp plants and intermediate products must stay within the 0.3% total THC limit (now counting THCA) on a dry weight basis. The 0.4 mg per container cap applies to finished consumer products.",
+     "citation": "7 U.S.C. 1639o; Ohio R.C. 928.01(C)",
+     "source_ids": [
+      "crs-in12620",
+      "ohio-lsc-sb56"
+     ]
+    }
+   ],
+   "source_ids": [
+    "crs-in12620",
+    "crs-lsb11496",
+    "ohio-lsc-sb56",
+    "ohio-senate-sb56"
+   ]
+  },
+  {
+   "id": "tv-ohio",
+   "title": "Ohio worked example: licenses, signs and state penalties",
+   "plain": "Ohio, the Heart of America, layers its own rules on top of FDA's. Each store selling cigarettes needs a county auditor's retail dealer license, renewed yearly by June 1. Ohio's age law covers cigarettes, other tobacco, vapor products, e-liquids and rolling papers, requires a posted under-21 sign, bars clerks under 18 from selling, and sets its own fines. Cigarette wholesalers, and distributors of other tobacco products and vapor products, need separate licenses from the Tax Commissioner.",
+   "how": [
+    "Apply to your county auditor for a cigarette retail dealer license for each location ($125 per location; prorated for a late start but not under $25).",
+    "Calendar the renewal: license years start June 1.",
+    "Post the under-21 sign at each register, letters at least one-half inch high.",
+    "If you bring vapor products or other tobacco products into Ohio yourself instead of buying from a licensed Ohio distributor, ask the Ohio Department of Taxation whether you need a distributor license ($125 vapor-only, $1,000 tobacco or combined, renewed by February 1).",
+    "Buy only from licensed Ohio wholesalers and keep invoices.",
+    "Check your city or county for any added local tobacco retail rules."
+   ],
+   "qa": [
+    {
+     "q": "Do I need a separate Ohio license for each store?",
+     "a": "yes",
+     "detail": "The retail license is per physical place of business, issued by the county auditor.",
+     "citation": "Ohio R.C. 5743.15(B)(1)",
+     "source_ids": [
+      "ohio-rc-5743-15"
+     ]
+    },
+    {
+     "q": "Does Ohio's cigarette retail license cover vapes?",
+     "a": "no",
+     "detail": "R.C. 5743.15 licenses cigarette sellers only. Vapor distributors need a separate Department of Taxation license ($125 a year per place of business for vapor-only), and vapor sales follow Ohio's age rules in R.C. 2927.02.",
+     "citation": "Ohio R.C. 5743.15; R.C. 5743.61(B); R.C. 2927.02(A)(8)",
+     "source_ids": [
+      "ohio-rc-5743-15",
+      "ohio-rc-5743-61",
+      "ohio-rc-2927-02"
+     ]
+    },
+    {
+     "q": "Can a 17-year-old work my register?",
+     "a": "depends",
+     "detail": "They can work, but Ohio bars letting an employee under 18 sell any tobacco product. Have an adult ring tobacco sales.",
+     "citation": "Ohio R.C. 2927.02(B)(7), (E)(2)",
+     "source_ids": [
+      "ohio-rc-2927-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ohio-rc-5743-15",
+    "ohio-rc-2927-02",
+    "ohio-rc-5743-61"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "tv-id-check-policy",
+   "required": "expected",
+   "who": "Every store and online seller of tobacco, vapor, nicotine pouch or hemp products",
+   "citation": "21 CFR 1140.14; Ohio R.C. 2927.02(B)(1), (B)(2)",
+   "must_include": [
+    "No sales to anyone under 21",
+    "Photo ID with date of birth for anyone under 30 (in Ohio, verify proof of age before any sale)",
+    "Which IDs are accepted (Ohio: driver's license, CDL, military ID, passport, state ID card)",
+    "What to do when ID is missing, expired, fake or for a third-party buyer",
+    "A refusal log",
+    "Posted under-21 sign (Ohio: letters at least one-half inch high)"
+   ],
+   "source_ids": [
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "template": "tv-training",
+   "required": "good-practice",
+   "who": "Any retailer with clerks; the law sets lower penalties for retailers with an approved training program, and FDA's 2018 guidance gives interim recommendations until it writes standards",
+   "citation": "21 U.S.C. 333 note; FDA Tobacco Retailer Training Programs guidance (August 2018)",
+   "must_include": [
+    "Training before a clerk's first tobacco sale",
+    "The federal and state age rules and accepted IDs",
+    "How to refuse a sale",
+    "Signed acknowledgment kept on file",
+    "Refresher training and discipline for violations"
+   ],
+   "source_ids": [
+    "fr-2026-01688",
+    "fda-retailer-training",
+    "fda-training-guidance"
+   ]
+  },
+  {
+   "template": "tv-product-sourcing",
+   "required": "expected",
+   "who": "Every seller of e-cigarettes, e-liquids, nicotine pouches or hemp-derived products",
+   "citation": "FDA authorized product lists; 7 U.S.C. 1639o as amended; Ohio R.C. 928.01(C)",
+   "must_include": [
+    "A current product list matched to FDA's authorized lists",
+    "Supplier statements and invoices",
+    "A monthly check of FDA's list pages",
+    "Lab certificates showing total THC per container for hemp items",
+    "A pull-and-dispose record for anything that fails"
+   ],
+   "source_ids": [
+    "fda-authorized-ends",
+    "fda-authorized-pouches",
+    "fda-unauthorized-actions",
+    "crs-in12620",
+    "ohio-lsc-sb56"
+   ]
+  },
+  {
+   "template": "tv-remote-sales",
+   "required": "required",
+   "who": "Anyone who sells cigarettes, smokeless tobacco or e-cigarettes by internet, phone or mail, or ships to consumers",
+   "citation": "15 U.S.C. 376, 376a; 18 U.S.C. 1716E",
+   "must_include": [
+    "ATF and state registration before the first shipment into a state",
+    "Age and identity verification against a commercial database before the sale",
+    "Taxes paid and stamps affixed before shipping",
+    "Package labeling and the 10-pound limit",
+    "Adult signature and photo ID at delivery",
+    "Monthly reports to each state by the 10th",
+    "Records kept by state, city and ZIP code through the end of the fourth full calendar year"
+   ],
+   "source_ids": [
+    "atf-pact",
+    "lii-15-376",
+    "lii-15-376a",
+    "uscode-18-1716e",
+    "fr-2021-22787"
+   ]
+  },
+  {
+   "template": "tv-inspection-response",
+   "required": "good-practice",
+   "who": "Every tobacco retailer",
+   "citation": "FDA compliance check, civil money penalty and no-tobacco-sale order process",
+   "must_include": [
+    "Who handles an inspector or a letter",
+    "Answering warning letters and complaints by their deadlines",
+    "Root-cause review and retraining after any violation",
+    "Tracking violations against FDA's 12, 24, 36 and 48 month windows"
+   ],
+   "source_ids": [
+    "fda-ctp-compliance",
+    "fr-2026-01688"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Ohio cigarette retail dealer license (each location)",
+   "when": "Every year, on or before June 1; the license year starts June 1",
+   "citation": "Ohio R.C. 5743.15(B)(1)",
+   "source_ids": [
+    "ohio-rc-5743-15"
+   ]
+  },
+  {
+   "what": "Ohio tobacco or vapor distributor license (if you distribute other tobacco or vapor products in Ohio)",
+   "when": "Every year, on or before February 1",
+   "citation": "Ohio R.C. 5743.61(B)",
+   "source_ids": [
+    "ohio-rc-5743-61"
+   ]
+  },
+  {
+   "what": "PACT Act statement to ATF and each state's tobacco tax administrator",
+   "when": "Before your first shipment or advertisement into that state",
+   "citation": "15 U.S.C. 376(a)(1)",
+   "source_ids": [
+    "lii-15-376",
+    "atf-pact"
+   ]
+  },
+  {
+   "what": "PACT Act monthly shipment report to each state you shipped into",
+   "when": "By the 10th day of each month, for the previous month",
+   "citation": "15 U.S.C. 376(a)(2)",
+   "source_ids": [
+    "lii-15-376"
+   ]
+  },
+  {
+   "what": "Keep delivery sale records",
+   "when": "Until the end of the fourth full calendar year that begins after the sale",
+   "citation": "15 U.S.C. 376a(c)(2)",
+   "source_ids": [
+    "lii-15-376a"
+   ]
+  },
+  {
+   "what": "Answer an FDA warning letter or civil money penalty complaint",
+   "when": "By the deadline printed in the letter or complaint",
+   "citation": "FDA CTP compliance and enforcement",
+   "source_ids": [
+    "fda-ctp-compliance"
+   ]
+  },
+  {
+   "what": "Ohio S.B. 56 hemp and marijuana changes",
+   "when": "Took effect March 20, 2026",
+   "citation": "S.B. 56, 136th General Assembly",
+   "source_ids": [
+    "ohio-lsc-sb56"
+   ]
+  },
+  {
+   "what": "Federal hemp definition change",
+   "when": "Synthetic-cannabinoid exclusion November 12, 2026; the rest December 11, 2026",
+   "citation": "Pub. L. 119-37; Pub. L. 119-103",
+   "source_ids": [
+    "crs-lsb11496"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Skipping the ID because the buyer looks old enough",
+   "detail": "FDA's compliance checks use underage buyers who do not say it is an inspection. Card anyone under 30 (everyone in Ohio) and check the date of birth, not just that an ID exists.",
+   "source_ids": [
+    "fda-ctp-compliance",
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "title": "Trusting a distributor's 'it's legal' on disposable vapes",
+   "detail": "FDA has sent more than 1,000 warning letters to retailers and filed 192 penalty complaints for unauthorized products, seeking the maximum. Match each product to FDA's authorized list yourself.",
+   "source_ids": [
+    "fda-unauthorized-actions",
+    "fda-authorized-ends"
+   ]
+  },
+  {
+   "title": "Shipping vapes by U.S. mail or without an adult-signature carrier",
+   "detail": "E-cigarettes have been nonmailable since October 21, 2021, and every delivery sale needs an adult signature with photo ID at the door. Mailing nonmailable tobacco carries a civil penalty of 10 times the retail value plus possible criminal charges.",
+   "source_ids": [
+    "fr-2021-22787",
+    "uscode-18-1716e",
+    "lii-15-376a"
+   ]
+  },
+  {
+   "title": "Treating the first warning letter as a freebie",
+   "detail": "Violations stack: penalties climb with each one inside 12 to 48 month windows, and five or more in 36 months can bring a no-tobacco-sale order for that location.",
+   "source_ids": [
+    "fda-ctp-compliance",
+    "fr-2026-01688"
+   ]
+  },
+  {
+   "title": "Keeping intoxicating hemp on Ohio shelves after March 20, 2026",
+   "detail": "Under S.B. 56, hemp products over 0.4 mg total THC per container are treated as marijuana in Ohio and belong only in licensed dispensaries.",
+   "source_ids": [
+    "ohio-lsc-sb56",
+    "ohio-senate-sb56"
+   ]
+  },
+  {
+   "title": "Free samples, singles and open vending",
+   "detail": "Vendor promo samples, loose cigarettes, packs under 20 and vending machines in public areas are all common violations under both FDA and Ohio rules.",
+   "source_ids": [
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "A short authorized list, and the store takes the penalty",
+   "who": "Vape shops, convenience stores and online sellers",
+   "problem": "Only 48 e-cigarettes from five companies were authorized as of August 2026, while GAO found unauthorized flavored e-cigarettes at four of five stores it visited in 2025. From fiscal 2019 through 2025 FDA found unauthorized-sale violations in 1,031 inspections of about 888 stores and fined 156 stores and 69 online sellers. Each violation can run up to $21,903, and FDA says it seeks the maximum. Meanwhile FDA's application backlog from 2020 still existed in 2026, so many makers' products sit in limbo and the store cannot tell from the shelf what is pending.",
+   "reform_ideas": [
+    {
+     "idea": "Ask FDA to clear the application backlog on a published timetable and publish the list of products with pending applications.",
+     "example": "GAO recommended in September 2026 that FDA collect the data needed to monitor whether it meets its timeliness goals for tobacco applications, and noted FDA had not made its pending-product list public as of August 2026.",
+     "source_ids": [
+      "gao-27-108105"
+     ]
+    },
+    {
+     "idea": "Ask FDA to focus enforcement upstream on importers and distributors rather than small retail counters.",
+     "example": "FDA and CBP seized 4.7 million unauthorized e-cigarette units worth an estimated $86.5 million in one Chicago operation in September 2025, and FDA contacted 37 importers and entry filers; GAO reports FDA refused nearly 67 percent of youth-appealing unauthorized imports by fiscal 2025.",
+     "source_ids": [
+      "fda-cbp-chicago-2025",
+      "gao-27-108105"
+     ]
+    },
+    {
+     "idea": "Ask FDA to authorize more non-tobacco, non-menthol products that meet its standard so adult customers have legal options.",
+     "example": "On May 5, 2026 FDA authorized four Glas pods, its first authorization of non-tobacco, non-menthol e-cigarettes, and withdrew its 2020 enforcement guidance the same month.",
+     "source_ids": [
+      "fda-glas-2026",
+      "gao-27-108105"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-authorized-ends",
+    "gao-27-108105",
+    "fda-unauthorized-actions"
+   ]
+  },
+  {
+   "title": "Hemp rule whiplash in one year",
+   "who": "Ohio smoke shops, gas stations and CBD stores that built inventory around hemp THC products",
+   "problem": "Ohio products legal in 2025 became marijuana under S.B. 56 on March 20, 2026, with THC drinks limited to dispensaries after a line-item veto. The federal definition then changed in two steps (November 12 and December 11, 2026), and as of late October 2026 FDA had not yet published the cannabinoid lists the new federal law relies on. Stores had to pull stock with little time to sell through, and the dividing lines (which cannabinoids count, what a 'container' is) were still being set.",
+   "reform_ideas": [
+    {
+     "idea": "Ask Congress for more time before the new definition applies, or to repeal it.",
+     "example": "H.R. 7024, H.R. 7010 and S. 3686 would delay the new federal hemp definition two more years; H.R. 6209 would repeal the changes (as listed by the Congressional Research Service, October 2026).",
+     "source_ids": [
+      "crs-lsb11496"
+     ]
+    },
+    {
+     "idea": "Ask for a regulated hemp product framework (testing, labeling, age 21) instead of a per-container ban.",
+     "example": "CRS reports some industry groups prefer regulation of hemp consumer products through FDA; Ohio's S.B. 56 states the General Assembly's intent to consider a fuller framework for hemp drinks beyond December 31, 2026 if federal limits change.",
+     "source_ids": [
+      "crs-in12620",
+      "crs-lsb11496",
+      "ohio-lsc-sb56"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ohio-lsc-sb56",
+    "ohio-senate-sb56",
+    "crs-lsb11496",
+    "crs-in12620"
+   ]
+  },
+  {
+   "title": "Shipping rules built for big sellers",
+   "who": "Small online shops that ship e-liquid or devices to customers in other states",
+   "problem": "Selling online means registering with ATF and with every state's tax office you ship to, filing a monthly report per state by the 10th, prepaying each state's taxes, paying for a commercial age-verification database and an adult-signature carrier, keeping each shipment under 10 pounds and keeping records for more than four years. USPS cannot be used. For a one-person shop, the paperwork scales with the number of states, not with sales volume.",
+   "reform_ideas": [
+    {
+     "idea": "Ask ATF and the states for a single shared electronic filing point for monthly PACT Act reports instead of one filing per state.",
+     "example": "The statute already sends one monthly memorandum per state plus copies to local and tribal tax authorities; ATF's PACT Act page directs sellers to check each state's own forms and procedures. No single federal portal was found in the sources reviewed.",
+     "source_ids": [
+      "lii-15-376",
+      "atf-pact"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-15-376",
+    "lii-15-376a",
+    "atf-pact",
+    "fr-2021-22787"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "FDA's Center for Tobacco Products writes the retail rules (21 CFR part 1140) and decides product authorizations under the Federal Food, Drug, and Cosmetic Act as amended by the Tobacco Control Act; HHS sets the yearly inflation-adjusted penalty amounts. ATF enforces the PACT Act (15 U.S.C. 375-378) and USPS wrote the e-cigarette mail rule. Congress set the minimum age (21) and the new hemp definition (in the November 2025 appropriations law). In Ohio, the General Assembly writes R.C. 2927.02 and the hemp definition in R.C. 928.01, and the Superintendent of Cannabis Control keeps Ohio's cannabinoid lists.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": "https://www.fda.gov/tobacco-products/retail/retailer-training-and-enforcement",
+  "lawmakers": "Federal tobacco rules sit in the Federal Food, Drug, and Cosmetic Act, so changes go through the House and Senate committees that handle FDA and public health; the hemp definition was changed in the agriculture appropriations part of a spending law, so the House and Senate Agriculture and Appropriations committees handle hemp bills such as H.R. 7024, H.R. 7010, S. 3686 and H.R. 6209. In Ohio, write your state representative and senator about R.C. 2927.02 and S.B. 56; FDA questions go to AskCTP@fda.hhs.gov or 1-877-CTP-1373.",
+  "source_ids": [
+   "fda-retailer-training",
+   "fda-cmp-guidance",
+   "fr-2026-01688",
+   "atf-pact",
+   "fr-2021-22787",
+   "crs-in12620",
+   "crs-lsb11496",
+   "ohio-lsc-sb56",
+   "ohio-rc-2927-02"
+  ]
+ },
+ "templates": [
+  {
+   "id": "tv-id-check-policy",
+   "name": "Age verification and ID check policy (with refusal log)",
+   "icon": "check",
+   "summary": "Sets one clear ID rule for every sale of tobacco, vapor, nicotine and hemp products at {business}, and creates a refusal log that shows the rule is used.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "{business} at {address} sells tobacco products, vapor products, nicotine pouches and related items only to adults 21 and older. This policy applies to every register, every employee and every sale, including pickup and delivery orders. It takes effect {effective} and is reviewed by {review_date}. Questions go to {compliance_lead} at {phone} or {email}."
+      }
+     ]
+    },
+    {
+     "h": "The rule",
+     "blocks": [
+      {
+       "ul": [
+        "No sale of any tobacco, vapor, nicotine or hemp product to anyone under 21. No exceptions for military service, a parent's permission or a regular customer.",
+        "Check a valid photo ID with date of birth for every buyer. (Federal law requires a check for anyone under 30. {state_name} law may require a check before every sale; in Ohio, card everyone.)",
+        "Accepted IDs: state driver's license, commercial driver's license, state ID card, military ID, passport. No school IDs, photocopies, phone pictures or expired IDs.",
+        "Do not sell to an adult when you have reason to believe they are buying for someone under 21 who is with them.",
+        "Employees under 18 may not ring up tobacco sales."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: every tobacco sale",
+     "blocks": [
+      {
+       "ol": [
+        "Ask for ID before you scan the product.",
+        "Hold the ID in your hand. Check the photo against the face, the expiration date and the security features.",
+        "Compare the date of birth to today's 21st-birthday date on the register prompt or the daily date card at the register.",
+        "If the register asks, scan or key the date of birth. Never override the prompt with a guessed date.",
+        "If everything checks out, complete the sale and hand the product over the counter.",
+        "If anything fails, refuse politely: 'I'm sorry, I can't sell this without a valid ID showing you are 21.' Do not argue or explain how to get around the rule.",
+        "Write the refusal in the refusal log before your next customer if the line allows, and always before the end of your shift."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Fake, borrowed or altered IDs",
+     "blocks": [
+      {
+       "ol": [
+        "Refuse the sale.",
+        "Do not keep or damage the ID unless {state_name} law gives you that power; hand it back.",
+        "Note the reason in the refusal log ('photo mismatch', 'altered date').",
+        "Tell {compliance_lead} the same day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Signs and register setup",
+     "blocks": [
+      {
+       "ul": [
+        "Post the under-21 sign at each register where customers can see it. Ohio requires letters at least one-half inch high saying sales to anyone under 21 are prohibited by law.",
+        "Set the point-of-sale system to require an age check for every tobacco, vapor, nicotine and hemp item.",
+        "Print or update the 'born on or before' date card each morning if the register has no prompt."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Refusal log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date and time",
+         "Register",
+         "Clerk initials",
+         "Product asked for",
+         "Reason refused (no ID, under 21, expired, mismatch, third-party buy)",
+         "Manager review (initials)"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves this policy, backs clerks who refuse sales, and applies discipline for violations."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the log, checks it weekly, runs spot checks and updates the register setup."
+        ],
+        [
+         "Every clerk",
+         "Checks ID on every sale and logs every refusal."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Checks and discipline",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} reviews the refusal log every week. A register with no refusals for a month gets a closer look.",
+        "At least once a quarter, {compliance_lead} watches a sample of sales or reviews camera footage to confirm IDs are checked.",
+        "A clerk who sells without checking ID is retrained the same week. A second miss within 12 months leads to written warning; a third leads to removal from tobacco sales or termination, as {owner} decides.",
+        "Any underage sale found by an inspector is handled under the inspection response procedure."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner is the clerk and the compliance lead. Keep the refusal log as a notebook under the register and review it monthly. A register age prompt does most of the work.",
+    "small": "Name one shift lead per shift to answer ID questions. Review the log weekly and post the daily date card at each register.",
+    "mid": "Name a compliance lead for each store. Do quarterly spot checks with camera review, keep logs in a shared folder, and report refusal counts and violations to the owner monthly.",
+    "large": "Set one written standard for all sites, with a policy owner at each site. Use point-of-sale age-scan software with reports, an outside mystery-shop program, and quarterly reporting to leadership. Separate the person who audits from the store manager."
+   },
+   "records": [
+    "Refusal log: keep at least 48 months, the longest window FDA uses to count repeat violations (no rule sets this period)",
+    "Spot-check and camera review notes: same period",
+    "Signed copy of this policy for each clerk: for the length of employment plus 48 months"
+   ],
+   "citations": [
+    "21 U.S.C. 387f(d)(5)",
+    "21 CFR 1140.14",
+    "Ohio R.C. 2927.02(A)(6), (B)(1), (B)(2), (B)(7)"
+   ],
+   "source_ids": [
+    "lii-21-387f",
+    "ecfr-1140",
+    "ohio-rc-2927-02",
+    "fr-2026-01688"
+   ]
+  },
+  {
+   "id": "tv-training",
+   "name": "Employee training and sign-off procedure",
+   "icon": "people",
+   "summary": "Trains every clerk on the age, ID, product and sales rules before their first tobacco sale, and keeps the signed proof that can lower FDA penalties.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} trains every employee who sells tobacco, vapor, nicotine or hemp products before they make a sale. Training records show regulators and the owner that each clerk knows the rules. FDA's penalty schedule is lower for retailers with an approved training program. This procedure takes effect {effective}; {compliance_lead} owns it and reviews it by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Who must be trained and when",
+     "blocks": [
+      {
+       "ul": [
+        "Every new cashier, before their first shift on a register that sells tobacco.",
+        "Every current cashier, at least once a year.",
+        "Any cashier involved in an underage sale or failed check, within 7 days.",
+        "Everyone, within 30 days after a rule change (for example a new FDA list, a state law or a new hemp rule)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "What training covers",
+     "blocks": [
+      {
+       "ol": [
+        "No sales under 21; photo ID with date of birth; {business}'s rule to card every buyer.",
+        "Accepted and rejected IDs, how to spot a fake, and how to refuse politely.",
+        "Third-party buys and what to do when a minor is with an adult buyer.",
+        "Products: what counts as tobacco (including vapes, e-liquid, pouches, papers), and that staff must never sell an item that is not on the approved product list.",
+        "How sales are made: behind the counter, no free samples, no single cigarettes or split packs.",
+        "Hemp THC products: which items {business} no longer sells and why.",
+        "What happens if an inspector or undercover buyer visits, and who to call.",
+        "The refusal log and how to fill it in.",
+        "Consequences: FDA and {state_name} penalties and {business}'s discipline policy."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "How training is given",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} uses FDA's free retailer training materials, FDA's Tobacco Retailer Training Programs guidance (2018) and this policy as the core material.",
+        "Training is done in person or by video, followed by a short quiz (at least 8 of 10 correct to pass).",
+        "The trainee practices three ID checks at a register with the trainer, including one refusal.",
+        "The trainee and trainer sign the sign-off form. The clerk may not sell tobacco until it is signed.",
+        "{compliance_lead} files the form and adds the date to the training roster."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training sign-off form",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Employee name",
+         "Date trained",
+         "Trainer",
+         "Quiz score",
+         "Practice ID checks done (Y/N)",
+         "Employee signature",
+         "Trainer signature"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "p": "Statement signed by the employee: I was trained on {business}'s age verification and tobacco sales policy. I understand I must check ID and refuse sales to anyone under 21, and that selling to a minor can lead to discipline, fines and loss of {business}'s ability to sell tobacco."
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Pays for training time and approves the program each year."
+        ],
+        [
+         "{compliance_lead}",
+         "Trains, keeps the roster, schedules yearly refreshers and post-violation retraining."
+        ],
+        [
+         "Managers",
+         "Do not schedule an untrained clerk on a tobacco register."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you are the only seller, train yourself with FDA's free materials once a year and sign and date your own record. Train any family member or part-timer before they cover the register.",
+    "small": "The owner or one lead trains new hires on day one. Keep a one-page roster with next refresher dates.",
+    "mid": "A compliance lead runs monthly new-hire sessions, tracks refreshers in the scheduling system and blocks untrained staff from tobacco registers.",
+    "large": "Use a learning system with quizzes and automatic refresher reminders, a policy owner per site, and quarterly completion reports to leadership. Have a person outside store management audit completion."
+   },
+   "records": [
+    "Signed training sign-off form for each employee: keep for the length of employment plus at least 48 months (FDA counts violations over windows up to 48 months; no rule sets this period)",
+    "Training roster with dates and next refresher due",
+    "Quiz results and copies of the training materials used each year"
+   ],
+   "citations": [
+    "21 U.S.C. 333 note (penalties with and without an approved training program)",
+    "21 CFR 1140.14",
+    "Ohio R.C. 2927.02(B)(7)"
+   ],
+   "source_ids": [
+    "fda-retailer-training",
+    "fda-training-guidance",
+    "fr-2026-01688",
+    "ecfr-1140",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "id": "tv-product-sourcing",
+   "name": "Product sourcing and authorized-product check procedure",
+   "icon": "doc",
+   "summary": "Keeps only legally sellable e-cigarettes, nicotine pouches and hemp products on {business}'s shelves by checking every item against FDA's lists and the hemp THC limits.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "{business} sells only products that may be lawfully sold. FDA says the e-cigarettes and nicotine pouches on its authorized lists are the only ones that may be lawfully sold in the United States. Hemp-derived products must meet the federal and {state_name} hemp limits. {compliance_lead} owns this procedure, effective {effective}, reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Approved product list",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps an approved product list: brand, exact product name, flavor, nicotine strength or THC content, supplier, and the date it was checked.",
+        "An e-cigarette or nicotine pouch goes on the list only if it matches an entry on FDA's authorized list exactly. A brand name alone is not enough.",
+        "A hemp item goes on the list only with a lab certificate from an accredited lab showing total THC (including THCA) per container at or below 0.4 mg and no synthetic cannabinoids. In Ohio, hemp products over that limit are treated as marijuana and are not sold here.",
+        "Cigarettes, cigars, smokeless and roll-your-own are bought only from licensed {state_name} wholesalers with tax stamps where required."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before ordering a new item",
+     "blocks": [
+      {
+       "ol": [
+        "The buyer sends the item details to {compliance_lead}.",
+        "{compliance_lead} checks FDA's authorized e-cigarette or nicotine pouch list, or the lab certificate for hemp.",
+        "If it matches, {compliance_lead} adds it to the approved list with the date. If not, the order is not placed.",
+        "The supplier signs a statement that each item is FDA-authorized (or hemp-compliant) and that it will notify {business} of any change."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: receiving",
+     "blocks": [
+      {
+       "ol": [
+        "The receiver compares each delivered item to the invoice and the approved list.",
+        "Anything not on the list is set aside, not shelved, and reported to {compliance_lead} the same day.",
+        "Invoices and supplier statements are filed by supplier and date."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: monthly shelf check",
+     "blocks": [
+      {
+       "ol": [
+        "Once a month, {compliance_lead} checks FDA's authorized lists for changes and the latest hemp rules.",
+        "Walk every display, backstock and storage area. Compare each item to the approved list.",
+        "Pull any item that is not on the list. Record it on the pull log.",
+        "Return pulled stock to the supplier for credit or destroy it, and record which."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Pull log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Product (brand, name, flavor, strength)",
+         "Quantity",
+         "Reason pulled (not authorized / over THC limit / no lab certificate)",
+         "Returned or destroyed",
+         "Supplier credit received",
+         "Initials"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves suppliers and accepts the cost of pulling stock."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the approved list, checks FDA lists monthly, approves new items, keeps the pull log."
+        ],
+        [
+         "Receivers and clerks",
+         "Shelve only listed items; report anything that looks new or unfamiliar."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Print FDA's authorized lists, highlight what you carry and tape them inside the stock room door. Do the monthly check on the same day each month.",
+    "small": "One person keeps the approved list in a shared spreadsheet; receivers check deliveries against it.",
+    "mid": "Load the approved list into the point-of-sale system so unlisted items cannot be scanned. Do monthly shelf checks per store and keep supplier statements on file.",
+    "large": "Centralize purchasing, block unlisted SKUs at the item-master level, audit stores quarterly, and require supplier contracts with compliance warranties and return-for-credit terms."
+   },
+   "records": [
+    "Approved product list with check dates",
+    "Supplier statements and invoices: keep at least 48 months (no rule sets this period)",
+    "Hemp lab certificates for every lot sold",
+    "Pull log"
+   ],
+   "citations": [
+    "FDA lists of authorized e-cigarettes and nicotine pouches",
+    "7 U.S.C. 1639o as amended by Pub. L. 119-37",
+    "Ohio R.C. 928.01(C)"
+   ],
+   "source_ids": [
+    "fda-authorized-ends",
+    "fda-authorized-pouches",
+    "fda-unauthorized-actions",
+    "crs-in12620",
+    "crs-lsb11496",
+    "ohio-lsc-sb56",
+    "ohio-rc-5743-15"
+   ]
+  },
+  {
+   "id": "tv-remote-sales",
+   "name": "Remote, online and delivery sales procedure (PACT Act)",
+   "icon": "truck",
+   "summary": "Lays out the registration, age verification, tax, packaging, delivery, reporting and record steps {business} follows for every phone, internet, mail-order or delivery sale.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every sale where the customer is not standing at {business}'s counter: website, app, phone or mail orders, and anything handed to a carrier or delivery service. Under the PACT Act these are 'delivery sales', and the rules cover cigarettes, smokeless tobacco and e-cigarettes. {compliance_lead} owns this procedure, effective {effective}, reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Before the first shipment into any state",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the state and city allow remote sales of the product. Some ban remote vape sales or flavored products.",
+        "File ATF Form 5070.1 (and 5070.1A if needed) with ATF.",
+        "File the required statement with that state's tobacco tax administrator (and local or tribal tax offices where they tax tobacco): business name and trade names, all business addresses and phone numbers, email, websites, and an in-state agent for service.",
+        "Register for that state's tobacco or vapor excise tax and stamps if it has them.",
+        "Sign up with a carrier service that delivers only with an adult signature and photo ID check. Do not use the U.S. Postal Service for cigarettes, smokeless tobacco or e-cigarettes."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: every order",
+     "blocks": [
+      {
+       "ol": [
+        "Collect the buyer's full name, date of birth and home address.",
+        "Verify them against a commercial age and identity database built mainly from government records. Do not own or edit that database. If the buyer fails, cancel the order and log it.",
+        "Check the product is on {business}'s approved product list and allowed in the destination state.",
+        "Keep each shipment at 10 pounds or less.",
+        "Pay the destination state and local excise taxes and affix any required stamps before the package leaves.",
+        "Label the outside of the package (same side as the address) and the bill of lading with the required statement that the package contains tobacco or nicotine products and that federal law requires payment of all applicable excise taxes.",
+        "Ship by a carrier service that requires the buyer or another adult of legal age to sign and show photo ID at delivery."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: monthly reports (by the 10th)",
+     "blocks": [
+      {
+       "ol": [
+        "On the 1st business day of each month, {compliance_lead} pulls every shipment from the previous month, grouped by state, then city or town, then ZIP code.",
+        "For each state, prepare the report: buyer name and address, brand and quantity, and the name, address and phone of the carrier.",
+        "File it with that state's tobacco tax administrator, and send copies to local and tribal tax authorities where required, by the 10th.",
+        "Save proof of filing."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Records",
+     "blocks": [
+      {
+       "p": "Keep a record of every delivery sale, organized by state, then city or town, then ZIP code, until the end of the fourth full calendar year that begins after the sale. Make it available to state tax administrators, local and tribal tax authorities, state attorneys general and the U.S. Attorney General on request."
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Decides which states {business} ships to and signs registrations."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps registrations current, runs monthly reports, checks the noncompliant list notices and audits orders."
+        ],
+        [
+         "Order staff",
+         "Run age verification on every order, pack, label and hand off only to the approved carrier."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Ship to as few states as you can; each one adds a registration and a monthly report. Use e-commerce software that runs age verification at checkout and produces the monthly report by state and ZIP.",
+    "small": "One person owns the monthly filing calendar with a reminder on the 1st. Keep a state-by-state sheet of rules, tax rates and filing contacts.",
+    "mid": "Automate age verification and report generation, reconcile reports to sales every month, and have a second person review before filing.",
+    "large": "Assign a tax and compliance team, map every state's remote-sale and flavor rules, audit carrier signature compliance quarterly, and review the program yearly with outside counsel or auditors."
+   },
+   "records": [
+    "ATF Form 5070.1 and each state registration",
+    "Age verification result for every order",
+    "Tax payment and stamp records",
+    "Monthly state reports and proof of filing",
+    "Delivery sale records by state, city and ZIP: until the end of the fourth full calendar year after the sale (15 U.S.C. 376a(c)(2))"
+   ],
+   "citations": [
+    "15 U.S.C. 375",
+    "15 U.S.C. 376",
+    "15 U.S.C. 376a",
+    "18 U.S.C. 1716E",
+    "86 FR 58398 (USPS, 2021)",
+    "Ohio R.C. 2927.02(B)(6), (F)"
+   ],
+   "source_ids": [
+    "atf-pact",
+    "lii-15-375",
+    "lii-15-376",
+    "lii-15-376a",
+    "uscode-18-1716e",
+    "fr-2021-22787",
+    "ohio-rc-2927-02"
+   ]
+  },
+  {
+   "id": "tv-inspection-response",
+   "name": "Inspection and compliance check response procedure",
+   "icon": "shield",
+   "summary": "Tells {business}'s staff what to do when an inspector visits, when an undercover check happens, and when a warning letter or penalty complaint arrives.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "FDA, {state_name} and local agencies inspect tobacco retailers, often with an underage buyer who does not say it is an inspection. This procedure makes sure {business} responds on time, fixes the cause and keeps a record. {compliance_lead} owns it, effective {effective}, reviewed by {review_date}. Contact: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "When an inspector identifies themselves",
+     "blocks": [
+      {
+       "ol": [
+        "Be polite. Ask for identification and a business card, and write down the name and agency.",
+        "Call {compliance_lead} or {owner}.",
+        "Answer questions truthfully. Show requested records (licenses, training records, product invoices) that you keep.",
+        "Write down what the inspector looked at, any photos taken, any products or receipts collected, and anything they said was a problem.",
+        "Keep a copy of any document the inspector leaves."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "When you learn a sale was a compliance check",
+     "blocks": [
+      {
+       "ol": [
+        "The clerk writes down the time, register, product and what ID (if any) was shown, before the end of the shift.",
+        "{compliance_lead} saves camera footage and the register receipt for that sale.",
+        "Results are often mailed later. Look up {business}'s record in FDA's Tobacco Compliance Outcomes database."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "When a warning letter arrives",
+     "blocks": [
+      {
+       "ol": [
+        "Open it the day it arrives and give it to {compliance_lead} and {owner}.",
+        "Read the violation and the response deadline. Put the deadline on the calendar.",
+        "Find the cause (no ID check, register override, unauthorized product on shelf).",
+        "Fix it: retrain the clerk and all staff, remove products, update the register setup.",
+        "Reply in writing before the deadline, describing what was done, with copies of training records or pull logs.",
+        "File the letter, the reply and proof of sending."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "When a civil money penalty or no-tobacco-sale order complaint arrives",
+     "blocks": [
+      {
+       "ol": [
+        "Treat it as urgent. Note the answer deadline in the complaint; missing it can lead to a default.",
+        "Decide with {owner} whether to settle or answer and ask for a hearing before an administrative law judge. Consider getting legal advice.",
+        "Gather records: training sign-offs, refusal logs, camera footage, receipts, the approved product list.",
+        "If you raise inability to pay, gather financial records.",
+        "Track every violation date: FDA counts repeat violations in 12, 24, 36 and 48 month windows, and five in 36 months can lead to a no-tobacco-sale order."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Violation tracker",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date of violation",
+         "Agency",
+         "Type (underage sale, unauthorized product, other)",
+         "Letter or complaint received",
+         "Deadline",
+         "Response sent",
+         "Fix made",
+         "Counts toward window ends"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Decides on settlements and hearings; signs replies."
+        ],
+        [
+         "{compliance_lead}",
+         "Receives inspectors, keeps the violation tracker, drafts replies and runs retraining."
+        ],
+        [
+         "Clerks",
+         "Call the lead when an inspector arrives and write down any sale they think was a check."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a folder with your license, training record and product invoices at the store, and check FDA's compliance database for your address every quarter.",
+    "small": "Post the call list (owner and lead) at each register. One person keeps the violation tracker.",
+    "mid": "Each store manager is the first contact; the compliance lead handles all letters and replies and reports violations to the owner monthly.",
+    "large": "Route all agency letters to one compliance mailbox, use a central violation tracker across sites, report to leadership or the board quarterly, and have legal review every penalty complaint."
+   },
+   "records": [
+    "Inspection notes and documents left by inspectors",
+    "Warning letters, replies and proof of sending",
+    "Penalty complaints, settlements and decisions",
+    "Violation tracker: keep at least 48 months after the last violation (FDA's longest counting window; no rule sets this period)"
+   ],
+   "citations": [
+    "21 U.S.C. 333 note",
+    "91 FR 3665 (2026)",
+    "FDA compliance check and no-tobacco-sale order process"
+   ],
+   "source_ids": [
+    "fda-ctp-compliance",
+    "fr-2026-01688",
+    "fda-cmp-guidance"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-1140",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "21 CFR part 1140, Cigarettes, smokeless tobacco and covered tobacco products (sections 1140.1 to 1140.16)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-K/part-1140",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-21-387f",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "21 U.S.C. 387f, General provisions respecting control of tobacco products (subsection (d)(5), minimum age of sale)",
+   "url": "https://www.law.cornell.edu/uscode/text/21/387f",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-ctp-compliance",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration, Center for Tobacco Products",
+   "title": "CTP Compliance and Enforcement (compliance checks, warning letters, civil money penalties, no-tobacco-sale orders)",
+   "url": "https://www.fda.gov/tobacco-products/compliance-enforcement-training/ctp-compliance-enforcement",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-retailer-training",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Retailer Training and Enforcement",
+   "url": "https://www.fda.gov/tobacco-products/retail/retailer-training-and-enforcement",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-cmp-guidance",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Civil Money Penalties and No-Tobacco-Sale Orders for Tobacco Retailers (Revised guidance; contact AskCTP)",
+   "url": "https://www.fda.gov/tobacco-products/rules-regulations-guidance/civil-money-penalties-and-no-tobacco-sale-orders-tobacco-retailers-revised",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2026-01688",
+   "kind": "statute",
+   "publisher": "Federal Register (HHS), via govinfo.gov",
+   "title": "Annual Civil Monetary Penalties Inflation Adjustment, 91 FR 3665 (January 28, 2026)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-28/html/2026-01688.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-unauthorized-actions",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Advisory and Enforcement Actions Against Industry for Unauthorized Tobacco Products (as of August 17, 2026)",
+   "url": "https://fda.gov/tobacco-products/compliance-enforcement-training/advisory-and-enforcement-actions-against-industry-unauthorized-tobacco-products",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-cbp-chicago-2025",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration (press announcement)",
+   "title": "HHS, CBP seize illegal e-cigarettes in largest-ever operation (September 10, 2025)",
+   "url": "https://www.fda.gov/news-events/press-announcements/hhs-cbp-seize-865-million-worth-illegal-e-cigarettes-largest-ever-operation",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-authorized-ends",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "E-Cigarettes, Vapes, and other Electronic Nicotine Delivery Systems (ENDS) Authorized by the FDA (content current as of August 28, 2026)",
+   "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-glas-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration (press announcement)",
+   "title": "FDA Expands Market Access, Authorizes New ENDS Products (May 5, 2026)",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-expands-market-access-authorizes-new-ends-products",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-authorized-pouches",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Nicotine Pouch Products Authorized by the FDA (content current as of October 30, 2026)",
+   "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/nicotine-pouch-products-authorized-fda",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "atf-pact",
+   "kind": "regulator",
+   "publisher": "Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)",
+   "title": "Prevent All Cigarette Trafficking (PACT) Act",
+   "url": "https://www.atf.gov/alcohol-tobacco/prevent-all-cigarette-trafficking-pact-act",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-15-375",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "15 U.S.C. 375, Definitions (cigarette includes an electronic nicotine delivery system; delivery sale)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/375",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-15-376",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "15 U.S.C. 376, Reports to State tobacco tax administrator",
+   "url": "https://www.law.cornell.edu/uscode/text/15/376",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-15-376a",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "15 U.S.C. 376a, Delivery sales",
+   "url": "https://www.law.cornell.edu/uscode/text/15/376a",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "uscode-18-1716e",
+   "kind": "statute",
+   "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+   "title": "18 U.S.C. 1716E, Tobacco products as nonmailable",
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section1716E&num=0&edition=prelim",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fr-2021-22787",
+   "kind": "statute",
+   "publisher": "Federal Register (U.S. Postal Service), via govinfo.gov",
+   "title": "Treatment of E-Cigarettes in the Mail, final rule, 86 FR 58398 (October 21, 2021)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-10-21/html/2021-22787.htm",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "crs-in12620",
+   "kind": "government",
+   "publisher": "Congressional Research Service (congress.gov)",
+   "title": "Change to Federal Definition of Hemp and Implications for Federal Enforcement, IN12620 (December 3, 2025)",
+   "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12620/IN12620.2.pdf",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "crs-lsb11496",
+   "kind": "compilation",
+   "publisher": "EveryCRSReport.com (copy of a Congressional Research Service Legal Sidebar)",
+   "title": "Delay in Changes to Hemp Definition: Cannabinoids Not Capable of Being Naturally Produced by the Cannabis Plant, LSB11496 (October 28, 2026)",
+   "url": "https://www.everycrsreport.com/reports/LSB11496.html",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-lsc-sb56",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "Final Analysis, S.B. 56, 136th General Assembly (corrected version, April 2, 2026)",
+   "url": "https://www.legislature.ohio.gov/download?key=27450",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-senate-sb56",
+   "kind": "government",
+   "publisher": "Ohio Senate",
+   "title": "Ohio's New Marijuana and Hemp Law (January 1, 2026)",
+   "url": "https://ohiosenate.gov/news/on-the-record/ohios-new-marijuana-and-hemp-law",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-rc-2927-02",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2927.02, Illegal distribution of cigarettes, other tobacco products, or alternative nicotine products (effective March 20, 2025)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2927.02",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-rc-5743-15",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 5743.15, Cigarette dealer licenses (effective October 3, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5743.15",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "cdc-state-system",
+   "kind": "government",
+   "publisher": "Centers for Disease Control and Prevention",
+   "title": "State Tobacco Activities Tracking and Evaluation (STATE) System (page last updated March 13, 2025)",
+   "url": "https://cdc.gov/statesystem",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "fda-training-guidance",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Tobacco Retailer Training Programs, Guidance for Industry (final, August 2018)",
+   "url": "https://www.fda.gov/tobacco-products/rules-regulations-guidance/tobacco-retailer-training-programs",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "gao-27-108105",
+   "kind": "government",
+   "publisher": "U.S. Government Accountability Office",
+   "title": "Tobacco Products: FDA Oversight of E-Cigarettes Is Evolving as It Works to Overcome Challenges, GAO-27-108105 (published November 9, 2026; released December 9, 2026)",
+   "url": "https://files.gao.gov/reports/GAO-27-108105/index.html",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohio-rc-5743-61",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 5743.61, Tobacco and vapor distributor licenses (effective October 3, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5743.61",
+   "retrieved_on": "2026-12-19"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-21.xml?part=1140",
+   "on": "2026-12-19",
+   "result": "Refused by this session's network proxy (HTTP 403); the eCFR web page for part 1140 was read instead"
+  },
+  {
+   "url": "https://www.fda.gov/tobacco-products/rules-regulations-guidance/civil-money-penalties-and-no-tobacco-sale-orders-tobacco-retailers-responses-frequently-asked",
+   "on": "2026-12-19",
+   "result": "Loaded only the guidance introduction; no penalty schedule or counting rules in the text served"
+  }
+ ],
+ "gaps": [
+  "Approved training programs: FDA's 2018 guidance page says FDA intends to write regulations setting standards for approved retailer training programs. I could not confirm whether those regulations exist yet or how FDA decides which penalty column (with or without training) applies to a given store; FDA's enforcement page shows a warning letter for a first violation.",
+  "The full text of FDA's 2018 training guidance and its civil money penalty guidance was not served, so the training template uses common practice rather than FDA's listed elements, and the record-keeping periods in the templates (48 months) are a suggestion based on FDA's longest counting window, not a rule.",
+  "The eCFR page for 21 CFR part 1140 displayed content current as of October 22, 2026; later amendments, if any, were not checked.",
+  "Federal hemp: CRS (October 28, 2026) reports the synthetic-cannabinoid exclusion took effect November 12, 2026 and the rest was delayed to December 11, 2026 by Pub. L. 119-103. I could not confirm from a primary source that no further delay passed between October 28 and December 19, 2026, or whether FDA has since published the required cannabinoid lists. The CRS sidebar was read on a third-party copy (EveryCRSReport), not congress.gov.",
+  "Governor DeWine's 2025 executive order on intoxicating hemp was not read; S.B. 56 (effective March 20, 2026) is the current Ohio law described here. Criminal exposure for an Ohio store that keeps selling over-limit hemp (now treated as marijuana) was not confirmed.",
+  "The year Ohio raised its sales age to 21 was not confirmed from a source read here; the current R.C. 2927.02 is effective March 20, 2025.",
+  "Ohio's vapor and other tobacco product excise tax rules (R.C. 5743.51 and related sections) were not read, and R.C. 5743.61 does not say when a retailer that buys from an out-of-state seller must hold a distributor license. Local Ohio tobacco retail licenses were not surveyed.",
+  "In June 2026 the Fifth Circuit held an FDA civil money penalty for selling unauthorized tobacco products unconstitutional (reported by GAO); the case name, scope and FDA's response were not confirmed.",
+  "PACT Act penalties (15 U.S.C. 377) and the exact USPS Publication 52 wording for e-cigarettes were not read.",
+  "FDA's response deadline for warning letters is set in each letter; no standard period was confirmed."
+ ]
+}
