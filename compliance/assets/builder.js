@@ -54,13 +54,18 @@
     return best;
   }
 
+  // Template summaries name the business with placeholders; read them generically in the picker.
+  function plain(s) {
+    return esc(s).replace(/\{business\}/g, 'your business').replace(/\{regulator\}/g, 'your regulator')
+      .replace(/\{state_name\}/g, 'your state').replace(/\{(owner|owner_title|compliance_lead)\}/g, 'the person in charge').replace(/\{\w+\}/g, '');
+  }
   function row(t, ids, on) {
     var progs = programsFor(t.id, ids), best = strongest(progs);
     var tag = best ? '<span class="tag ' + REQ[best.p.required][0] + '">' + REQ[best.p.required][1] + '</span>' : '';
     var key = 'pol-' + t.id;
     var checked = touched.hasOwnProperty(t.id) ? touched[t.id] : on;
     return '<label for="' + key + '"><input type="checkbox" id="' + key + '" name="pol" value="' + esc(t.id) + '"' + (checked ? ' checked' : '') + '>' +
-      '<span><strong>' + esc(t.name) + '</strong>' + tag + '<br><span class="muted">' + esc(t.summary) + '</span></span></label>';
+      '<span><strong>' + esc(t.name) + '</strong>' + tag + '<br><span class="muted">' + plain(t.summary) + '</span></span></label>';
   }
 
   function draw() {

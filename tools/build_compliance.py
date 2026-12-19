@@ -407,6 +407,13 @@ US_STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado
              "Washington", "West Virginia", "Wisconsin", "Wyoming", "Puerto Rico", "Guam", "U.S. Virgin Islands"]
 
 
+def short_text(s, n):
+    if len(s) <= n:
+        return s
+    cut = s[:n].rsplit(" ", 1)[0].rstrip(",;:(")
+    return cut + "…"
+
+
 def builder(courses):
     b = []
     b.append(f'<div class="hero">{ico("scale", "big")}<div><h1>Free policy and procedure builder</h1>'
@@ -417,7 +424,7 @@ def builder(courses):
     for c in courses:
         if c["id"] == "basics":
             continue
-        b.append(f'<label><input type="checkbox" name="course" value="{c["id"]}"> {ico(c["icon"])}<span><b>{esc(c["short"])}</b><small>{esc(c["audience"][:110])}{"…" if len(c["audience"]) > 110 else ""}</small></span></label>')
+        b.append(f'<label><input type="checkbox" name="course" value="{c["id"]}"> {ico(c["icon"])}<span><b>{esc(c["short"])}</b><small>{esc(short_text(c["audience"], 110))}</small></span></label>')
     b.append(f'</div><p class="muted">Cannabis business? Use the <a href="{REEFER_BUILDER}">cannabis policy builder on The Reefer</a>, which knows 40 state programs. The core program documents below fit every business, so you can build them here too.</p></fieldset>')
     b.append('<fieldset><legend><span class="num">2</span>How big is it?</legend><div class="sizes-pick">')
     for i, (k, name, what) in enumerate(SIZES):
