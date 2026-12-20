@@ -1165,7 +1165,9 @@
    ],
    "source_ids": [
     "hhs-privacy-summary"
-   ]
+   ],
+   "risk": "Most privacy failures are ordinary: a chart shared with the wrong person, more detail sent than needed, a complaint nobody answers. The control is a named privacy official, clear rules on when information may be shared, and minimum necessary applied to routine disclosures.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to ask for the dated policy version in effect at the time, your complaint log and files, signed authorizations, and your minimum necessary rules for routine disclosures."
   },
   {
    "id": "hp-access-procedure",
@@ -1314,7 +1316,9 @@
     "ecfr-164-528",
     "orc-3701-741",
     "hhs-privacy-summary"
-   ]
+   ],
+   "risk": "Patients have a right to their own records, and slow answers or unfair fees are what lead patients to complain. The control is a dated log for every request, set deadlines with written extension notices, and a fair, predictable fee.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to compare the received and completed dates in your request log against the deadlines, and to ask for denial and extension notices and the titles of staff who handle requests."
   },
   {
    "id": "hp-risk-analysis",
@@ -1536,7 +1540,9 @@
     "hhs-security-summary",
     "ocr-ransomware-2026",
     "fr-2022-07210"
-   ]
+   ],
+   "risk": "You cannot protect electronic patient information you have not found, and ransomware, phishing and lost devices hit small offices too. The control is a written inventory of every system, a scored risk analysis, and a plan that brings each risk down on a schedule.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to ask for your asset inventory and scored risk analysis, evidence that planned fixes were completed, and your system activity review log, and to check it was redone after changes."
   },
   {
    "id": "hp-ba-management",
@@ -1664,7 +1670,9 @@
     "ecfr-164-504",
     "hhs-security-summary",
     "orc-1349-19"
-   ]
+   ],
+   "risk": "Many breaches start at a vendor, such as a billing service, IT support or cloud storage, rather than at the office itself. The control is a signed business associate agreement before any patient information is shared, a short security check, and a current vendor list.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to ask for your business associate list and pick vendors from it to see the signed agreement, the security questionnaire, and any cure, termination or return records."
   },
   {
    "id": "hp-breach-response",
@@ -1824,7 +1832,9 @@
     "ecfr-164-subpart-d",
     "hhs-security-summary",
     "orc-1349-19"
-   ]
+   ],
+   "risk": "Incidents happen. The harm grows when staff sit on them, guess at whether they are reportable, or miss notice deadlines. The control is same-day reporting and containment, a documented four-factor risk assessment, and notices sent to the right people on time.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to ask for your incident and breach log, the four-factor assessment behind each decision, and copies of notices with mailing proof and HHS portal confirmations, then check the dates."
   },
   {
    "id": "hp-training-sanctions",
@@ -1967,7 +1977,9 @@
    "source_ids": [
     "hhs-privacy-summary",
     "hhs-security-summary"
-   ]
+   ],
+   "risk": "Policies only protect patients if the people handling records know them and see that breaking them has consequences. The control is training before access and every year, signed records of who attended, regular security reminders, and sanctions applied fairly and consistently.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to pick staff members and ask for their training sign-in records and signed acknowledgments, the materials used that year, security reminders sent, and sanctions records for past violations."
   },
   {
    "id": "hp-device-access",
@@ -2113,7 +2125,9 @@
    "source_ids": [
     "hhs-security-summary",
     "ocr-ransomware-2026"
-   ]
+   ],
+   "risk": "Shared logins, weak passwords, unencrypted laptops and accounts left open after someone leaves are how patient information walks out quietly. The control is one login per person, access by role, multi-factor sign-in where offered, encrypted devices, and same-day removal of access.",
+   "tested": "Expect an HHS Office for Civil Rights investigator to ask for user access approvals and removals, your quarterly access reviews, the device inventory with encryption status, audit log review notes, and wiping certificates for old devices."
   }
  ],
  "sources": [

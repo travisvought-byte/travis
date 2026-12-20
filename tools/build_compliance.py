@@ -224,7 +224,7 @@ def course_page(d, all_courses):
     tpl = {t["id"]: t for t in d["templates"]}
     basics_tpl = {t["id"]: t for t in all_courses["basics"]["templates"]} if cid != "basics" else {}
     b.append(f'<h2 id="policies">{ico("scale")}Written policies you need</h2>')
-    b.append('<p>What the rules call for in writing, and what inspectors and auditors expect to see. Each one links to a free template you can tailor in the policy builder.</p><ul class="progs">')
+    b.append('<p>What the rules call for in writing, why each rule exists, and how inspectors and auditors check it. Each one links to a free template you can tailor in the policy builder.</p><ul class="progs">')
     for p in d["programs"]:
         t = tpl.get(p["template"]) or basics_tpl.get(p["template"]) or {"name": p["template"]}
         cls, word = REQ.get(p["required"], ("good", p["required"]))
@@ -232,6 +232,7 @@ def course_page(d, all_courses):
         cit = f'<span class="cite">{esc(p["citation"])}</span>' if p.get("citation") else ""
         b.append(f'<li><div class="prog-h"><b>{esc(t["name"])}</b><span class="tag {cls}">{word}</span></div>'
                  f'<p class="who">{esc(p.get("who"))} {cit}{R.cite(p.get("source_ids"))}</p>'
+                 + (f'<p class="why"><b>Why it exists:</b> {esc(t["risk"])}</p><p class="why"><b>How it gets checked:</b> {esc(t["tested"])}</p>' if t.get("risk") else "")
                  + (f'<details><summary>What it must cover</summary><ul>{must}</ul></details>' if must else "")
                  + f'<a class="mini" href="/compliance/builder/?courses={cid}&amp;pick={esc(p["template"])}">Build this policy</a></li>')
     b.append("</ul>")
@@ -346,7 +347,7 @@ def home(courses):
     b.append("</ul>")
     b.append('<p>Larger businesses get a version and approval table on every policy, a named owner for each, and the shared program documents regulators look for first: a compliance charter, a risk assessment, independent testing and board reporting.</p>')
     b.append(f'<h2 id="how">{ico("gavel")}How this school is built</h2>')
-    b.append('<ul class="how"><li>Every claim links to a named source, with the date it was read. Laws and rules come from the code itself or the regulator wherever possible.</li>'
+    b.append('<ul class="how"><li>Every policy starts from why the rule exists and how a regulator or auditor checks it, so it works in practice and not only on paper.</li><li>Every claim links to a named source, with the date it was read. Laws and rules come from the code itself or the regulator wherever possible.</li>'
              '<li>Ohio is the worked example for state rules. Each course points to a list of every state\'s regulator where an official one exists.</li>'
              '<li>Nothing you type in the builder leaves your browser. There\'s no sign-up and no tracking of what you write.</li>'
              '<li>It is not legal advice. For a specific legal question, talk to a lawyer licensed in your state.</li></ul>')

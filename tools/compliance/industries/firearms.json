@@ -1006,7 +1006,9 @@
     "lii-478-102",
     "ecfr-478-129",
     "fr-retention-nprm"
-   ]
+   ],
+   "risk": "The Form 4473 and background check are the last chance to stop a prohibited person or straw buyer. The control is a fixed order: the buyer answers alone, staff check ID and age, run the check after signing, and stop if anything is off.",
+   "tested": "Expect an ATF industry operations investigator to review a sample of Forms 4473, including ones never completed, checking every answer, the ID record, the background check date and response, and that firearm details match the A&D record."
   },
   {
    "id": "ffl-ad-record",
@@ -1123,7 +1125,9 @@
    "source_ids": [
     "lii-478-125",
     "ecfr-478-129"
-   ]
+   ],
+   "risk": "When the book and the shelf disagree, a missing gun can go unnoticed for months and a trace comes back empty. The control is same-day logging in and out, and a daily reconciliation proving every entry matches a firearm on hand or a transfer record.",
+   "tested": "Expect an ATF industry operations investigator to count serialized inventory against open A&D entries, trace dispositions to Forms 4473 or licensee records, and check entry dates against the logging deadlines in the rule."
   },
   {
    "id": "ffl-theft-loss",
@@ -1200,7 +1204,9 @@
     "lii-usc-923",
     "ecfr-478-129",
     "orc-2923-20"
-   ]
+   ],
+   "risk": "An unreported stolen or lost firearm can be used in a crime with no trail leading back, and delay makes recovery less likely. The procedure starts the 48-hour clock at discovery, limits the search, and reports to ATF and police even while searching.",
+   "tested": "Expect an ATF industry operations investigator to compare inventory gaps with filed Form 3310.11 copies, check discovery times against report dates, and ask for the police report numbers and cause reviews on file."
   },
   {
    "id": "ffl-multiple-sales",
@@ -1257,7 +1263,9 @@
    "source_ids": [
     "lii-usc-923",
     "ecfr-478-129"
-   ]
+   ],
+   "risk": "Several handgun purchases by one buyer in a short window are a known sign of trafficking, and the report gives police a timely lead. The control is a records search before every handgun hand-over, a same-day Form 3310.4 filing, and a weekly check for misses.",
+   "tested": "Expect an ATF industry operations investigator to search handgun dispositions for one buyer across five business days, match any hits to filed Form 3310.4 copies, and check that each related 4473 notes the report."
   },
   {
    "id": "ffl-inspection-prep",
@@ -1356,7 +1364,9 @@
     "lii-usc-923",
     "atf-inspection-policy-2025",
     "atf-facts-fy2025"
-   ]
+   ],
+   "risk": "Inspection findings usually reflect problems that built up quietly between visits, and repeated or willful violations put the license itself at risk. The control is a quarterly self-audit run the way an inspector would, with every problem written up and fixed before anyone arrives.",
+   "tested": "Expect an ATF industry operations investigator to run their own inventory and form review, ask for prior inspection reports and how earlier findings were fixed, and look at the self-audit reports and corrective actions on file."
   },
   {
    "id": "ffl-security-storage",
@@ -1436,7 +1446,9 @@
    ],
    "source_ids": [
     "lii-usc-923"
-   ]
+   ],
+   "risk": "Burglaries and grab-and-run thefts at gun stores put firearms straight into illegal hands, and the store stays accountable for every one. The control is locked cases, counted handling, after-hours safe storage, tight key and code control, and safety devices on hand for every handgun sale.",
+   "tested": "Expect an ATF industry operations investigator to check that secure storage or safety devices are in stock and offered with handgun sales, ask how inventory is secured after hours, and review key and code control records."
   }
  ],
  "sources": [

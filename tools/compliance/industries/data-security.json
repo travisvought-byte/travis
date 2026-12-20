@@ -1300,7 +1300,9 @@
         "irs-p4557",
         "ecfr-681",
         "ftc-red-flags-guide"
-      ]
+      ],
+      "risk": "Small firms holding Social Security numbers, tax returns and account numbers are steady targets for identity thieves, and most breaches exploit gaps nobody owned. The WISP puts one Qualified Individual in charge and ties every safeguard to a written risk assessment and a yearly report.",
+      "tested": "Expect an FTC or state attorney general inquiry after an incident to ask for the signed WISP, the Qualified Individual's yearly report to the owner, the risk assessment, and written approvals for any MFA or encryption exception."
     },
     {
       "id": "data-risk-assessment",
@@ -1561,7 +1563,9 @@
         "irs-p5708",
         "irs-p4557",
         "orc-1354"
-      ]
+      ],
+      "risk": "You cannot protect data you do not know you have, and forgotten copies on a scanner, phone or old laptop are where exposures often start. The assessment lists where customer data lives, rates what could go wrong, and records each fix or accepted risk.",
+      "tested": "Expect an FTC or state attorney general inquiry to ask for the dated, signed assessment and prior years, check that its inventory matches the systems actually in use, and look for written owner acceptance of any risk left unfixed."
     },
     {
       "id": "access-mfa-policy",
@@ -1666,7 +1670,9 @@
         "ftc-safeguards-guide",
         "irs-p4557",
         "cisa-four-essentials"
-      ]
+      ],
+      "risk": "Stolen or shared passwords are the most common way into a small business's email and client files, and former staff with live accounts are a quiet risk. The control is one account per person, MFA wherever customer data lives, access by role and prompt removal.",
+      "tested": "Expect an FTC or state attorney general inquiry to ask for the access request log, offboarding checklists and quarterly access reviews, compare active accounts with current staff, and ask for written approvals for any system without MFA."
     },
     {
       "id": "incident-breach-procedure",
@@ -1831,7 +1837,9 @@
         "irs-p4557",
         "irs-p5708",
         "ncsl-breach"
-      ]
+      ],
+      "risk": "In a breach, the damage grows with every hour of confusion and every missed deadline for telling regulators and customers. The procedure records when the business first knew, contains the problem, preserves evidence, and works through each required notice in order.",
+      "tested": "Expect an FTC or state attorney general inquiry to ask when the business first learned of the incident, compare that date with the FTC submission and customer notices, and review the incident log and after-action report."
     },
     {
       "id": "service-provider-oversight",
@@ -1933,7 +1941,9 @@
         "ecfr-314",
         "ftc-safeguards-guide",
         "ftc-ascension"
-      ]
+      ],
+      "risk": "A business stays responsible for customer data even after handing it to a vendor, and many breaches happen at the vendor. The control is to vet each provider before sharing data, require security terms in the contract, and check on each by risk level.",
+      "tested": "Expect an FTC or state attorney general inquiry to ask for the vendor list with ratings, signed contracts with the security clause, completed questionnaires or security reports, and proof of data return or destruction when a contract ended."
     },
     {
       "id": "pci-card-handling",
@@ -2067,7 +2077,9 @@
         "pci-blog-saqs",
         "mastercard-levels",
         "usc-1681c"
-      ]
+      ],
+      "risk": "Card numbers written down, emailed or stored without need, and tampered terminals, are how skimming and card fraud losses start. The control is to keep card data out of the business wherever possible, check terminals daily and complete the processor's yearly validation.",
+      "tested": "Expect a card processor's PCI review to ask for the signed SAQ and attestation, any required quarterly scan reports, the terminal list with daily tamper checks, and a sample receipt showing only the allowed digits."
     },
     {
       "id": "security-training-aup",
@@ -2169,7 +2181,9 @@
         "irs-p5708",
         "irs-p4557",
         "cisa-four-essentials"
-      ]
+      ],
+      "risk": "Most breaches start with a person: a clicked link, a reused password or a payment change request nobody verified. The control is clear rules of behavior, training before access and every year, call-back checks on payment changes, and early reporting that is never punished.",
+      "tested": "Expect an FTC or state attorney general inquiry to ask for signed acknowledgments for every staff member and contractor, the training log with dates, topics and attendees, and phishing test results if the business runs them."
     }
   ],
   "sources": [

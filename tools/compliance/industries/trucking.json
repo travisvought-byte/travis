@@ -1235,7 +1235,9 @@
     "lii-382-603",
     "odapc-random-rates",
     "ch-clearinghouse-ii"
-   ]
+   ],
+   "risk": "An impaired driver in a heavy truck can kill people, and testing only works if drivers know the rules and supervisors act on what they see. The control is a signed-for written policy, random and event-based testing through a C/TPA, and trained supervisors.",
+   "tested": "Expect an FMCSA or state compliance review to ask for signed driver receipts, random selection lists and results from your C/TPA, post-accident and reasonable suspicion records, and supervisor training certificates."
   },
   {
    "id": "trk-dq-file",
@@ -1389,7 +1391,9 @@
     "lii-391-45",
     "ecfr-391-51",
     "lii-382-701"
-   ]
+   ],
+   "risk": "Putting someone behind the wheel without checking their license, medical status, driving record and past employers is how unsafe drivers move from one carrier to the next. The control is a complete file built before the first trip and rechecked every year.",
+   "tested": "Expect an FMCSA or state compliance review to pick drivers and open their qualification files, checking the application, Clearinghouse query, pre-employment test, medical certificate, annual record review and previous employer inquiries."
   },
   {
    "id": "trk-hos-eld",
@@ -1507,7 +1511,9 @@
     "lii-395-3",
     "lii-395-8",
     "fmcsa-eld-pre2000"
-   ]
+   ],
+   "risk": "Tired drivers make the mistakes that cause serious crashes, and hours limits only help if trips are planned to fit them and logs are actually checked. The control is dispatch planned within the federal limits, accurate ELD records, and regular log review with driver counseling.",
+   "tested": "Expect an officer at a roadside inspection to review the driver's current ELD record, and an FMCSA compliance review to compare logs with supporting documents and ask for your log review and counseling notes."
   },
   {
    "id": "trk-maintenance",
@@ -1614,7 +1620,9 @@
     "lii-396-11",
     "lii-396-17",
     "lii-396-21"
-   ]
+   ],
+   "risk": "A defect a driver notices but nobody repairs puts unsafe equipment back on the road. The control is a file for every unit, a daily DVIR when a defect is found or reported, repairs certified before the vehicle runs again, and a yearly inspection.",
+   "tested": "Expect a roadside inspector to look over the truck itself and its annual inspection, and an FMCSA compliance review to ask for vehicle files, DVIRs with signed repair certifications, and inspection, repair and maintenance records."
   },
   {
    "id": "trk-accident",
@@ -1747,7 +1755,9 @@
     "lii-390-15",
     "lii-382-303",
     "lii-382-209"
-   ]
+   ],
+   "risk": "After a crash, missed testing, lost evidence and an incomplete register leave a carrier unable to show what happened or that it followed the rules. The control is clear driver steps at the scene, an office testing decision, and a register entry for every accident.",
+   "tested": "Expect an FMCSA compliance review to ask for your accident register, copies of state and insurer accident reports, and post-accident test records, including the written reason whenever a required test was not given."
   },
   {
    "id": "trk-clearinghouse",
@@ -1831,7 +1841,9 @@
     "ch-query-plan",
     "fmcsa-query-cost",
     "ch-clearinghouse-ii"
-   ]
+   ],
+   "risk": "A driver who failed or refused a test with one carrier can try to hire on with another without saying so. The control is a full query before any safety-sensitive work, a limited query for every driver each year, and signed consents on file.",
+   "tested": "Expect an FMCSA compliance review to compare your driver list with your Clearinghouse query history, checking that each driver had a full query before starting and a yearly query since, and to ask for signed limited-query consents."
   }
  ],
  "sources": [

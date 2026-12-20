@@ -1074,7 +1074,9 @@
     "irs-f990",
     "lii-26-4958",
     "ohioag-board-guide"
-   ]
+   ],
+   "risk": "Insider deals are where nonprofits most easily lose money and public trust, usually because nobody said the interest out loud. The control is yearly written disclosure, the conflicted person stepping out of the decision, and minutes that record both.",
+   "tested": "Expect the IRS through Form 990 questions, your auditor or donors to ask whether you have a policy and how you monitor it, and to see signed annual disclosure statements and minutes showing disclosure, recusal and the vote."
   },
   {
    "id": "np-whistleblower",
@@ -1167,7 +1169,9 @@
    "source_ids": [
     "irs-f990",
     "lii-18-1513"
-   ]
+   ],
+   "risk": "Wrongdoing in a small organization is usually spotted by someone inside, and people stay quiet when they fear losing their job or standing. The control is a clear way to report, including around the chain of command, a logged review, and protection from retaliation.",
+   "tested": "Expect the IRS through Form 990 questions, the state attorney general or your auditor to ask whether you have a written policy, and to see staff acknowledgments and a report log showing each concern was reviewed and closed."
   },
   {
    "id": "np-document-retention",
@@ -1311,7 +1315,9 @@
     "irs-i990",
     "orc-1702-15",
     "lii-18-1519"
-   ]
+   ],
+   "risk": "Organizations get hurt both ways: records thrown out that were needed to file, answer donors or defend a claim, and records destroyed at the wrong moment. The control is a written schedule, logged destruction, and an immediate hold when an investigation or dispute arises.",
+   "tested": "Expect the IRS through Form 990 questions or your auditor to ask whether you have a written policy, and to check the destruction log, any hold notices and release letters, and the minutes where the board approved it."
   },
   {
    "id": "np-gift-acknowledgment",
@@ -1399,7 +1405,9 @@
     "lii-26-170",
     "lii-26-6115",
     "lii-26-6714"
-   ]
+   ],
+   "risk": "Donors cannot deduct larger gifts without a proper receipt, and gifts that go unlogged or sit undeposited are where money most easily goes missing. The control is same-day gift logging, prompt deposits matched by a second person, and an acknowledgment for every gift.",
+   "tested": "Expect your auditor or the IRS to sample gifts from your gift log and match each one to the deposit and a copy of the acknowledgment, and to check event valuation worksheets and restricted gift agreements."
   },
   {
    "id": "np-compensation-review",
@@ -1505,7 +1513,9 @@
     "ecfr-53-4958-6",
     "lii-26-4958",
     "irs-f990"
-   ]
+   ],
+   "risk": "Paying an insider more than fair value is exactly what the excess benefit rules target, and it is hard to defend after the fact. The control is the three IRS steps: disinterested directors decide, comparison data comes first, and the minutes record the basis.",
+   "tested": "Expect the IRS through Form 990 questions or your auditor to ask whether you followed a review process, and to see the comparison data, the worksheet, and minutes showing who voted, who stepped out and why the amount was reasonable."
   },
   {
    "id": "np-board-minutes",
@@ -1611,7 +1621,9 @@
     "orc-1702",
     "irs-f990",
     "ohioag-board-guide"
-   ]
+   ],
+   "risk": "When board decisions are not written down, the organization cannot show it was governed at all, and disputes become one person's word against another's. The control is regular meetings with a quorum, every decision made by motion and vote, and signed, approved minutes.",
+   "tested": "Expect the IRS through Form 990 questions, your auditor or donors to ask whether meetings and written actions were documented, and to see signed minutes, written consents and the record that the board received the Form 990 before filing."
   },
   {
    "id": "np-financial-controls",
@@ -1732,7 +1744,9 @@
    "source_ids": [
     "ohioag-board-guide",
     "lii-2cfr-200-501"
-   ]
+   ],
+   "risk": "Money goes missing in small organizations when one trusted person handles it from start to finish with no one checking. The control is splitting duties so different people log, deposit, approve, sign and reconcile, and no one approves a payment to themselves.",
+   "tested": "Expect your auditor or the state attorney general to sample payments and ask for the invoice, approval and quotes behind each one, then check that bank reconciliations were signed and reviewed by someone other than the check signer."
   }
  ],
  "sources": [

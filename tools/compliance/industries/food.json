@@ -1010,7 +1010,9 @@
     "oac-3717-1-02-4",
     "oac-3701-21-25",
     "oac-3717-1-03-4"
-   ]
+   ],
+   "risk": "Most foodborne illness comes from a handful of everyday failures: sick workers, poor handwashing, and food held at the wrong temperature. The plan puts a certified person in charge on every shift and makes daily opening, service and closing checks the routine.",
+   "tested": "Expect a local health inspector to ask who the person in charge is, see their certificate, take temperatures in coolers and hot holding, and compare the readings with the daily logs and recent self-inspections."
   },
   {
    "id": "food-illness-policy",
@@ -1126,7 +1128,9 @@
     "oac-3717-1-02-4",
     "fda-foodcode-2026-release",
     "fda-foodcode-2026-changes"
-   ]
+   ],
+   "risk": "One sick worker can spread norovirus or hepatitis A to many customers in a single shift. The control is a signed policy on what to report, exclusion or restriction until cleared, a call to the regulator for listed illnesses, and a set vomit cleanup.",
+   "tested": "Expect a local health inspector to ask the person in charge which symptoms and illnesses workers must report, check signed acknowledgments and the illness log, and look for a cleanup kit and the written cleanup procedure."
   },
   {
    "id": "food-cleaning-sanitizing",
@@ -1245,7 +1249,9 @@
    ],
    "source_ids": [
     "oac-3717-1-02-4"
-   ]
+   ],
+   "risk": "Surfaces that look clean can still carry germs, and sanitizer mixed too weak does little while sanitizer mixed too strong can taint food. The control is a written schedule of who cleans what, label-strength sanitizer tested on a set schedule, and initialed proof.",
+   "tested": "Expect a local health inspector to test a sanitizer bucket or the three-compartment sink with test strips, compare the reading with the sanitizer log, and look at the posted cleaning chart for gaps."
   },
   {
    "id": "food-temp-cooling",
@@ -1377,7 +1383,9 @@
    "source_ids": [
     "oac-3717-1-03-4",
     "fda-foodcode-2026-changes"
-   ]
+   ],
+   "risk": "Bacteria grow fastest in the danger zone, and slow cooling of large batches is a common cause of outbreaks. The control is set holding and cooling limits, checks on a fixed schedule, date marking, calibrated thermometers, and logs that show each step was done.",
+   "tested": "Expect a local health inspector to probe foods in hot and cold holding, ask how a large batch is cooled, review cooling and holding logs, and check date labels and thermometer calibration records."
   },
   {
    "id": "food-allergen-control",
@@ -1473,7 +1481,9 @@
    "source_ids": [
     "fda-allergens",
     "oac-3717-1-02-4"
-   ]
+   ],
+   "risk": "A single wrong ingredient or shared utensil can send an allergic customer to the hospital, and guessing at the counter is where it usually starts. The control is a current allergen chart, written allergy tickets, clean equipment, separate storage, and labels checked against recipes.",
+   "tested": "Expect a local health inspector to ask a server what happens when a customer reports an allergy, check the allergen chart and training sign-in sheets, and, for packaged foods, compare labels with current recipes."
   },
   {
    "id": "food-pc-plan",
@@ -1608,7 +1618,9 @@
     "ecfr-117-126",
     "ecfr-117-201",
     "ecfr-117-3"
-   ]
+   ],
+   "risk": "In a food plant, one missed hazard can reach many customers before anyone notices, so prevention and a fast recall matter most. The plan identifies hazards step by step, assigns controls with monitoring and corrective action, and sets up recall and complaint handling.",
+   "tested": "Expect an FDA investigator to ask for the written food safety plan and hazard analysis, review monitoring, corrective action and verification records, check the qualified facility calculation, and ask how a recall would run."
   }
  ],
  "sources": [

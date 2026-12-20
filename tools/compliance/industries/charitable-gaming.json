@@ -1066,7 +1066,9 @@
     "orc-2915-09",
     "orc-2915-10",
     "ohioago-bingo"
-   ]
+   ],
+   "risk": "Bingo handles a lot of cash in small amounts, so money can go missing easily and it is hard to prove it did not. The control is a two-person count, prizes paid with a witness, and a daily sheet that reconciles paper, receipts and prizes.",
+   "tested": "Expect the attorney general's charitable gaming staff to pick a session, check the daily sheet against deposit slips, bank statements and expense receipts, and compare paper sold with the serial number inventory."
   },
   {
    "id": "instant-bingo-deal-control",
@@ -1151,7 +1153,9 @@
     "orc-2915-13",
     "oac-109-1-4",
     "ohioago-bingo"
-   ]
+   ],
+   "risk": "Pull tab deals are where skimming is easiest, because a missing ticket or prize is hard to see without serial numbers. The control tracks every deal from distributor invoice to deposit, so tickets, prizes and cash always match.",
+   "tested": "Expect the attorney general's charitable gaming staff to pick a deal serial number and trace it from the distributor invoice through the deal log and unsold tickets to a deposit within 7 days of close."
   },
   {
    "id": "cash-handling-and-records",
@@ -1264,7 +1268,9 @@
     "oac-109-1-4",
     "oac-109-1-5",
     "ohioago-bingo"
-   ]
+   ],
+   "risk": "Volunteers rotate and cash moves fast, so trust alone is not a control. Two-person counts, key logs, prompt deposits and monthly bank reconciliations make every dollar traceable and protect honest workers from suspicion.",
+   "tested": "Expect the attorney general's charitable gaming staff to ask for the written internal control system, signed count sheets, key and device logs, deposit records, monthly bank reconciliations and the November 1 inventory."
   },
   {
    "id": "volunteer-roster-and-training",
@@ -1341,7 +1347,9 @@
     "oac-109-1-5",
     "ohioago-tips-2026",
     "ohioago-bingo"
-   ]
+   ],
+   "risk": "Bingo workers must be eligible and unpaid, and one ineligible or paid worker can put the license at risk. The roster records age checks and signed conviction and no-pay statements, and shows who is trained and allowed to handle money.",
+   "tested": "Expect the attorney general's charitable gaming staff to compare session sign-in sheets with the approved roster, check the age checks and signed conviction and no-pay statements, and review the training log."
   },
   {
    "id": "prize-payout-w2g",
@@ -1438,7 +1446,9 @@
     "irs-iw2g",
     "irs-p3079",
     "fr-2026-07519"
-   ]
+   ],
+   "risk": "Large prizes carry state record rules and federal tax reporting, and mistakes show up later as penalties or winners missing the forms they need. The control is verifying each large win, collecting winner details at the $600 line, and filing W-2Gs correctly.",
+   "tested": "Expect the attorney general's charitable gaming staff or the IRS to compare the prize log for prizes of $600 or more with the W-2Gs, Forms 5754 and withholding records you kept."
   },
   {
    "id": "raffle-procedure",
@@ -1518,7 +1528,9 @@
     "irs-iw2g",
     "irs-p3079",
     "lsc-hb476-analysis"
-   ]
+   ],
+   "risk": "Raffles look simple, but only certain organizations may hold them and every drawing has to be fair and provable. The control is written rules before sales, numbered tickets, a witnessed drawing, and proof of where the net profit went.",
+   "tested": "Expect the attorney general's charitable gaming staff to ask for the raffle rules and approval, the ticket log or stubs, the witnessed drawing record, prize payout records and proof of the net profit distribution."
   }
  ],
  "sources": [

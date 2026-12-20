@@ -184,7 +184,8 @@
     h += '<h2 class="first">Contents</h2><ol>' + items.map(function (x) { return '<li>' + esc(x.t.name) + '</li>'; }).join('') + '<li>Staff acknowledgment</li></ol>';
     items.forEach(function (x, i) {
       var t = x.t;
-      h += '<h2>' + (i + 1) + '. ' + esc(t.name) + '</h2><p><strong>' + fill(t.summary, v) + '</strong></p>' + ruleBox(t, ids);
+      h += '<h2>' + (i + 1) + '. ' + esc(t.name) + '</h2><p><strong>' + fill(t.summary, v) + '</strong></p>' +
+        (t.risk ? '<div class="why"><p><strong>Why this policy exists:</strong> ' + fill(t.risk, v) + '</p>' + (t.tested ? '<p><strong>How it gets checked:</strong> ' + fill(t.tested, v) + '</p>' : '') + '</div>' : '') + ruleBox(t, ids);
       (t.sections || []).forEach(function (s) { h += '<h3>' + fill(s.h, v) + '</h3>' + blocks(s.blocks || [], v); });
       var note = t.by_size && t.by_size[sz];
       if (note) h += '<div class="sz"><strong>For a business your size (' + SIZE_NAME[sz].toLowerCase() + '):</strong> ' + fill(note, v) + '</div>';
@@ -212,7 +213,7 @@
   function docHtml() {
     return '<!doctype html><html><head><meta charset="utf-8"><title>Policies and procedures</title><style>body{font:11pt Calibri,Arial,sans-serif;color:#111;max-width:48rem;margin:auto}' +
       'table{border-collapse:collapse;width:100%}th,td{border:1px solid #999;padding:4px;text-align:left;vertical-align:top}.req{background:#fff4dc;padding:6px;border-left:4px solid #c79a2b}' +
-      '.sz{background:#e6f0e9;padding:6px;border-left:4px solid #143229}h2{page-break-before:always}h2.first{page-break-before:auto}</style></head><body>' + clean() + '</body></html>';
+      '.sz{background:#e6f0e9;padding:6px;border-left:4px solid #143229}.why{background:#f2f6f3;padding:6px 12px;border-left:4px solid #143229}h2{page-break-before:always}h2.first{page-break-before:auto}</style></head><body>' + clean() + '</body></html>';
   }
   function download(name, type, text) {
     var a = document.createElement('a');

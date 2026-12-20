@@ -1038,7 +1038,9 @@
     "orc-4301-639",
     "orc-4301-22",
     "oac-4301-1-1-52"
-   ]
+   ],
+   "risk": "A sale to someone under 21 or to someone already intoxicated can hurt people on the road and puts the permit at risk. The control is steady carding, a short list of accepted IDs, the right to refuse, and a written record of every refusal.",
+   "tested": "Expect liquor control agents to send an underage decoy to try a purchase, then ask for your refusal and cut-off log, each worker's signed acknowledgment of this policy, and results of your in-house ID checks."
   },
   {
    "id": "alcohol-incident-log",
@@ -1130,7 +1132,9 @@
     "orc-4301-639",
     "oac-4301-1-1-52",
     "oiu-about"
-   ]
+   ],
+   "risk": "When an agent, officer or lawyer asks what happened on a given night, memory is not evidence. A single log of refusals, cut-offs, fights and agent visits, reviewed monthly, shows staff handled things the right way and supports the fake-ID defense.",
+   "tested": "Expect liquor control agents or police to ask for the log entries for a specific date or incident, and to see your monthly review notes and any corrective action that followed."
   },
   {
    "id": "alcohol-training-plan",
@@ -1239,7 +1243,9 @@
     "oac-4301-1-1-50",
     "oac-4301-1-1-52",
     "ohio-hb504-135"
-   ]
+   ],
+   "risk": "Untrained staff are the shortest path to a sale to a minor or an intoxicated customer, and the permit pays the price. The control is training before the first shift and every year after, matched to the minimum age for each job.",
+   "tested": "Expect liquor control agents to check that the person serving is old enough for that job, then ask for your training roster with completion dates, course certificates and signed policy acknowledgments."
   },
   {
    "id": "alcohol-hours-closing",
@@ -1328,7 +1334,9 @@
     "orc-4301-22",
     "orc-4303-18",
     "lsc-permits"
-   ]
+   ],
+   "risk": "Sales and drinking after the permit's stop time lead to violations and late-night trouble that neighbors and police notice. The control is a fixed last-call routine, drinks collected at the stop time, and stock locked or covered so nothing sells after hours.",
+   "tested": "Expect liquor control agents to visit near closing time, then ask for your nightly closing checklists, register reports showing the times of alcohol sales, and the monthly drink price schedule."
   },
   {
    "id": "alcohol-event-permit",
@@ -1432,7 +1440,9 @@
     "orc-4303-202",
     "odlc-temp-chart",
     "orc-4301-82"
-   ]
+   ],
+   "risk": "Temporary permits carry tight limits on who may hold them, what may be sold and for how long, and proceeds may never go to any one person's profit. The control is picking the right permit, staffing with trained volunteers and documenting where the money went.",
+   "tested": "Expect liquor control agents to check the permit on site, sometimes with a decoy buy, and to ask for the application, the volunteer list with ages and training, the refusal and incident log, and the proceeds record."
   },
   {
    "id": "alcohol-supplier-gifts",
@@ -1558,7 +1568,9 @@
     "ttb-retail-laws",
     "ttb-retail-dealers",
     "orc-4301-22"
-   ]
+   ],
+   "risk": "Tied-house rules exist so one supplier cannot buy control of a retailer's shelves or taps through gifts, payments or free equipment. The control is a clear list of what may be accepted, a log of supplier offers, and complete purchase records.",
+   "tested": "Expect federal or state liquor investigators to ask for purchase invoices for alcohol received, your supplier offer log and TTB registration, and to compare displays and signs on site against the allowed limits."
   }
  ],
  "sources": [

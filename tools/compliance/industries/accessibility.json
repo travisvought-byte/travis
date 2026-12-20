@@ -1068,7 +1068,9 @@
     "ada-tax-incentives",
     "ohio-rc-3781-111",
     "ohio-rc-4112-05"
-   ]
+   ],
+   "risk": "Most access claims start with a physical barrier a customer hit in the parking lot, at the door or in the restroom. The control is a named owner, a yearly walk-through survey, and a dated log showing each barrier found and when it was fixed.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to ask for your yearly surveys, the barrier log with fix dates and costs, and your complaint log, then compare them with what they see on site."
   },
   {
    "id": "ada-service-animal-policy",
@@ -1139,7 +1141,9 @@
     "lii-36-302",
     "ada-service-animals-faq",
     "ecfr-36-104"
-   ]
+   ],
+   "risk": "The usual failure is a well-meaning employee who asks for papers, charges a pet fee or turns a customer away, which is a denial of service. The control is a short script that tells staff the two questions they may ask and nothing more.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to ask how staff were trained, see the signed training sign-offs, and read your incident notes for any time an animal was asked to leave."
   },
   {
    "id": "ada-communication-procedure",
@@ -1231,7 +1235,9 @@
     "ada-effective-communication",
     "lii-36-301",
     "irs-f8826-pdf"
-   ]
+   ],
+   "risk": "A customer who is deaf, blind or has a speech disability is shut out when staff cannot communicate with them, even in a fully accessible building. The control is aids kept ready, a named person who arranges them, and no charge to the customer.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to ask for your request and aid log, check that aids were provided at no charge, and read any undue burden decision signed by {owner}."
   },
   {
    "id": "ada-modification-procedure",
@@ -1290,7 +1296,9 @@
     "lii-36-302",
     "lii-36-301",
     "ohio-rc-4112-05"
-   ]
+   ],
+   "risk": "Rigid rules applied the same way to everyone can lock out customers with disabilities, and a flat no given without thought is where claims begin. The control is a quick, documented way to say yes when the change does not alter what the business offers.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to ask for the request log with outcomes, read the written explanation for each denial, and look for notes showing the policy was reviewed each year."
   },
   {
    "id": "ada-digital-policy",
@@ -1349,7 +1357,9 @@
    "source_ids": [
     "ada-web-guidance",
     "fr-2026-07663"
-   ]
+   ],
+   "risk": "An inaccessible website, app or online ordering system blocks customers who use screen readers or keyboards, often at their first contact with the business. The control is one clear standard, WCAG 2.1 Level AA, checked before launch, tested on a schedule and required of vendors.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to try your key pages with a keyboard and screen reader, then ask for your quarterly scans, yearly manual test, barrier report log and vendor contract clauses."
   },
   {
    "id": "ada-events-checklist",
@@ -1440,7 +1450,9 @@
     "ecfr-36-304",
     "ada-effective-communication",
     "ada-web-guidance"
-   ]
+   ],
+   "risk": "Events fail attendees with disabilities when access is an afterthought, such as a stage with no ramp or no interpreter booked. The control is a timed checklist that confirms the venue in writing and invites accommodation requests early enough to meet them.",
+   "tested": "Expect a plaintiff's attorney or the Department of Justice to ask for the venue checklist and written answers, your accommodation request log, and interpreter or captioning invoices showing requests were met."
   }
  ],
  "sources": [

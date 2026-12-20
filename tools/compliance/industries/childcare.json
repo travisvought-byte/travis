@@ -1249,7 +1249,9 @@
     "oac-5180-2-12-16",
     "dcy-tl-48",
     "ecfr-98-41"
-   ]
+   ],
+   "risk": "In a fire, storm or lockdown, young children cannot get themselves out, and the minutes lost to confusion are the ones that matter. The control is a plan everyone has practiced: set roles, attendance in hand, and a head count at every move.",
+   "tested": "Expect a licensing specialist to ask for the drill log, compare drill dates and types against the rule, check that emergency numbers and evacuation diagrams are posted, and ask staff where the relocation site is."
   },
   {
    "id": "childcare-medication",
@@ -1345,7 +1347,9 @@
     "oac-5180-2-12-15",
     "ecfr-98-41",
     "ada-childcare"
-   ]
+   ],
+   "risk": "Medication errors in child care usually come from a missing permission, an unclear dose or a dose nobody wrote down, and a small child has little margin. The control is written permission, labeled containers, the five rights check and a record of every dose.",
+   "tested": "Expect a licensing specialist to compare a child's signed permission form with the pharmacy label and the administration record, check that medicine is stored out of reach, and ask how a missed or wrong dose is handled."
   },
   {
    "id": "childcare-incident-reporting",
@@ -1449,7 +1453,9 @@
    "source_ids": [
     "oac-5180-2-12-16",
     "dcy-tl-48"
-   ]
+   ],
+   "risk": "Families lose trust when they hear about an injury late, and repeat injuries usually trace back to a hazard nobody looked for. The control is a same-day written report, a copy to the family, timely state reports for serious events, and a monthly pattern review.",
+   "tested": "Expect a licensing specialist to pull incident reports, check for parent signatures and same-day dates, match serious events to filings in the licensing system, and ask to see the monthly review log and what was fixed."
   },
   {
    "id": "childcare-abuse-reporting",
@@ -1557,7 +1563,9 @@
     "orc-2151-99",
     "oac-5180-2-12-19",
     "oac-5180-2-12-10"
-   ]
+   ],
+   "risk": "Abuse goes on longest when staff wait for permission, investigate on their own, or assume someone else will call. The control makes every staff member a direct reporter who calls right away, writes down what they saw, and is never punished for a good-faith report.",
+   "tested": "Expect a licensing specialist to check abuse recognition training records for every staff member, ask staff who they would call and whether they need permission first, and review how a suspected staff member is kept away from children."
   },
   {
    "id": "childcare-safe-sleep",
@@ -1658,7 +1666,9 @@
     "oac-5180-2-12-20",
     "cpsc-cribs",
     "ecfr-98-41"
-   ]
+   ],
+   "risk": "Sleep-related infant deaths are tied to stomach sleeping, soft bedding and unsafe cribs, and they happen quietly during routine naps. The control is the same routine at every nap: back to sleep, an empty crib that meets the federal crib standard, and frequent checks.",
+   "tested": "Expect a licensing specialist to walk the infant room during nap time, look at crib spacing and contents, check the crib compliance file and any physician waivers, and review the daily crib check log."
   },
   {
    "id": "childcare-staff-records",
@@ -1804,7 +1814,9 @@
     "oac-5180-2-12-10",
     "ecfr-98-43",
     "ecfr-98-44"
-   ]
+   ],
+   "risk": "The worst harm in child care often comes from one person who should never have been near children, or from a lapsed check nobody tracked. The control keeps people away from children until cleared, supervised until final eligibility, and tracks every renewal and training date.",
+   "tested": "Expect a licensing specialist to pick names from the staff schedule and ask for each person's eligibility letter or registry record, training certificates and renewal dates, and to check the substitute workday log."
   },
   {
    "id": "childcare-release",
@@ -1885,7 +1897,9 @@
    "source_ids": [
     "oac-5180-2-12-19",
     "oac-5180-2-12-15"
-   ]
+   ],
+   "risk": "Handing a child to the wrong adult, or an impaired one, cannot be undone, and custody disputes make it more likely. The control is a written authorized list, ID checks for anyone unfamiliar, a sign-out record and a clear plan for problems.",
+   "tested": "Expect a licensing specialist to compare sign-out records with enrollment forms and authorized pick-up lists, check that court orders are in the child's file, and ask staff what they do when someone not on the list arrives."
   }
  ],
  "sources": [

@@ -1206,7 +1206,9 @@
     "usc-653a",
     "oac-5101-12-10-90-1",
     "orc-4151"
-   ]
+   ],
+   "risk": "Hiring mistakes pile up quietly: a late or incomplete Form I-9, a missed new hire report, or the wrong pay type. The control is one checklist for every hire, with a deadline for each step and the employee choosing which documents to show.",
+   "tested": "Expect an immigration I-9 audit to pull forms for current and former employees, check Section 1 and Section 2 dates against start dates, look at any retained document copies, and compare the forms with payroll records."
   },
   {
    "id": "emp-time-pay",
@@ -1369,7 +1371,9 @@
     "orc-4109-07",
     "lsc-minor-labor",
     "irs-p15"
-   ]
+   ],
+   "risk": "Wage claims usually come from unrecorded work, overtime paid at the wrong rate, or a salaried job that does not actually qualify as exempt. The control is accurate daily time records, weekly review and confirmation, and a yearly check of every exempt classification.",
+   "tested": "Expect a Department of Labor wage and hour investigator to request payroll records and time cards, compare hours worked with hours paid, recheck overtime math, and ask why each exempt employee meets the salary and duties tests."
   },
   {
    "id": "emp-harassment",
@@ -1495,7 +1499,9 @@
     "orc-4112-01",
     "eeoc-pwfa",
     "eeoc-harassment-rescind"
-   ]
+   ],
+   "risk": "Harassment that goes unreported grows into turnover, lost work and legal claims, and retaliation after a report is often the bigger problem. The control is several ways to report, a prompt and fair investigation, steps to stop contact meanwhile, and a firm no-retaliation rule.",
+   "tested": "Expect a civil rights agency investigating a charge to ask for the written policy and signed acknowledgments, the complaint log and investigation file, and proof of when the report was acknowledged and what action followed."
   },
   {
    "id": "emp-safety-program",
@@ -1624,7 +1630,9 @@
     "ecfr-1904-33",
     "ecfr-1904-39",
     "ecfr-1904-41"
-   ]
+   ],
+   "risk": "Most workplace injuries trace back to a hazard someone had already seen, and unreported injuries leave that hazard in place. The program finds and fixes hazards on a schedule, trains staff on chemicals, handles injuries without punishing reports, and keeps the OSHA log.",
+   "tested": "Expect an OSHA inspector to ask for the OSHA 300 log, 300A summaries and 301 reports, the chemical list and safety data sheets, and training records, then walk the work areas and compare them with the inspection checklists."
   },
   {
    "id": "emp-emergency-plan",
@@ -1755,7 +1763,9 @@
    ],
    "source_ids": [
     "ecfr-1910-38"
-   ]
+   ],
+   "risk": "In a fire, storm or threat, people get hurt when nobody knows the exits, the meeting spot or who counts heads. The plan sets how to report an emergency, how to get out or shelter, who shuts down equipment, and how everyone is accounted for.",
+   "tested": "Expect an OSHA inspector to ask to see the emergency action plan kept at the workplace, ask employees how they would report an emergency and where they would meet, and check that marked exits match the posted floor map."
   },
   {
    "id": "emp-handbook",
@@ -1887,7 +1897,9 @@
    "source_ids": [
     "ecfr-825-104",
     "ecfr-825-110"
-   ]
+   ],
+   "risk": "Rules applied differently to different people are a common root of disputes and claims, and unwritten rules are hard to apply evenly. The handbook puts attendance, conduct, leave and discipline in writing, protects legally protected leave, and gets each employee's signed acknowledgment.",
+   "tested": "Expect a Department of Labor wage and hour investigator to ask for signed handbook acknowledgments, discipline records and leave requests and approvals, and to check that protected leave was never counted against anyone."
   }
  ],
  "sources": [

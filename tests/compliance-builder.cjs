@@ -27,6 +27,7 @@ setTimeout(() => {
   if (/\{(business|owner|regulator|state_name)\}/.test(t)) fail('placeholder left unfilled');
   if (!t.includes('Document control') || !t.includes('Policy owners')) fail('enterprise tables missing');
   if (!t.includes('Staff acknowledgment')) fail('acknowledgment missing');
+  if (!t.includes('Why this policy exists') || !t.includes('How it gets checked')) fail('why and how-checked missing');
   const h2 = out.querySelectorAll('h2').length;
   console.log('ok: ' + boxes.length + ' policies listed, ' + checked + ' ticked, manual has ' + h2 + ' sections');
   // solo with nothing picked: core docs only

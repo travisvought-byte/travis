@@ -1197,7 +1197,9 @@
     "ecfr-1022-210",
     "lii-1022-380",
     "lii-1010-430"
-   ]
+   ],
+   "risk": "Money services businesses attract people moving criminal proceeds because they handle cash and move money fast. The program puts one person in charge, sizes controls to the real risk of each service, trains staff, and has the whole program tested independently.",
+   "tested": "Expect IRS examiners to ask for your current risk assessment and yearly updates, the compliance officer designation, training logs, independent review reports with fixes, and your FinCEN registration and agent list."
   },
   {
    "id": "id-records-ctr",
@@ -1335,7 +1337,9 @@
     "lii-1010-430",
     "lii-31usc5324",
     "fincen-swb-gto-2026"
-   ]
+   ],
+   "risk": "ID records and cash reports are how investigators follow money later, and gaps let criminals hide in plain sight. The control is knowing each transaction line, collecting the right ID and details every time, and catching cash over $10,000 across related visits.",
+   "tested": "Expect IRS examiners to pull a sample of transfers, money order sales and currency exchanges, check that the required ID details were recorded, and match your daily cash logs against filed CTRs."
   },
   {
    "id": "sar-procedure",
@@ -1464,7 +1468,9 @@
     "lii-31usc5324",
     "lii-1027-210",
     "lii-1010-100"
-   ]
+   ],
+   "risk": "Front-line staff see suspicious patterns first, such as splitting transactions to avoid a report, and a red flag that goes nowhere is a missed report. The control is a simple internal referral, a documented decision by the compliance officer, and strict confidentiality.",
+   "tested": "Expect IRS examiners to trace internal referrals through to a decision, read the notes behind both filed and no-file decisions, and check SAR copies, supporting papers and the law enforcement contact log."
   },
   {
    "id": "ofac-screening",
@@ -1577,7 +1583,9 @@
     "ecfr-501-604",
     "ofac-framework",
     "fr-2025-04864"
-   ]
+   ],
+   "risk": "Dealing with a person, company or place blocked under U.S. sanctions can put money in the hands of the people the rules are meant to cut off. The control is screening before transactions, documented clearing of possible matches, and blocking, rejecting and reporting where required.",
+   "tested": "Expect an examiner or independent reviewer to rerun sample names against OFAC's lists, read your match clearing notes, check blocked and rejected transaction reports, and ask for training and testing records."
   },
   {
    "id": "form-8300-procedure",
@@ -1665,7 +1673,9 @@
     "lii-1010-330",
     "irs-8300",
     "lii-31usc5324"
-   ]
+   ],
+   "risk": "Large cash payments for cars, jewelry or contracting work are a classic way to turn criminal cash into goods, and any business can be used that way. The control is spotting cash over $10,000 in one deal or related deals and filing Form 8300.",
+   "tested": "Expect an IRS examiner to compare your cash received log with filed Forms 8300, check that related payments were added together, and ask for copies of the January 31 customer statements and proof of mailing."
   },
   {
    "id": "aml-independent-review",
@@ -1778,7 +1788,9 @@
     "ecfr-1022-210",
     "lii-1027-210",
     "ofac-framework"
-   ]
+   ],
+   "risk": "A compliance officer cannot objectively grade their own program, and weak spots tend to stay hidden until an exam finds them. The control is a scheduled test by someone independent, with written findings, an action plan and proof that each finding was fixed.",
+   "tested": "Expect IRS examiners to ask for your most recent review reports, workpapers and samples, check that the reviewer was independent of the compliance officer, and confirm each finding was closed with proof."
   }
  ],
  "sources": [

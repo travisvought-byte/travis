@@ -1066,7 +1066,9 @@
     "ecfr-1140",
     "ohio-rc-2927-02",
     "fr-2026-01688"
-   ]
+   ],
+   "risk": "Underage sales put nicotine in young people's hands, often because a clerk judged age by looks or familiarity. The control is one simple rule, check ID for every buyer on every sale, backed by a refusal log showing the rule is used.",
+   "tested": "Expect FDA or state agents to send an underage buyer to your register without warning, and after a failed check to ask for your refusal log, spot-check and camera notes, and each clerk's signed copy of this policy."
   },
   {
    "id": "tv-training",
@@ -1205,7 +1207,9 @@
     "fr-2026-01688",
     "ecfr-1140",
     "ohio-rc-2927-02"
-   ]
+   ],
+   "risk": "A clerk never shown how to check an ID, spot a fake or refuse a sale is the weak point in any store. The control is training before the first sale, yearly refreshers, retraining after a failed check, and signed proof on file.",
+   "tested": "Expect FDA or state agents, after an underage compliance check, to ask for the clerk's signed training sign-off, your training roster with dates and refreshers due, and the materials used, since documented training can lower penalties."
   },
   {
    "id": "tv-product-sourcing",
@@ -1350,7 +1354,9 @@
     "crs-lsb11496",
     "ohio-lsc-sb56",
     "ohio-rc-5743-15"
-   ]
+   ],
+   "risk": "Plenty of e-cigarettes, pouches and hemp items offered by wholesalers cannot lawfully be sold, and a brand name alone does not tell you which. The control is an approved list checked item by item against FDA's lists, hemp lab certificates, and a pull log.",
+   "tested": "Expect FDA or state inspectors to compare products on your shelves with your approved product list and FDA's authorized lists, and to ask for supplier invoices, hemp lab certificates for each lot, and your pull log."
   },
   {
    "id": "tv-remote-sales",
@@ -1472,7 +1478,9 @@
     "uscode-18-1716e",
     "fr-2021-22787",
     "ohio-rc-2927-02"
-   ]
+   ],
+   "risk": "Online, phone and delivery orders remove the face-to-face ID check, which makes them an easy path for minors and for untaxed product. The control is registering in each state before shipping, age verification on every order, adult-signature delivery, and complete records and reports.",
+   "tested": "Expect ATF, a state tax administrator or state agents to ask for your ATF Form 5070.1 and state registrations, the age verification result for sampled orders, tax and stamp records, and proof that monthly state reports were filed."
   },
   {
    "id": "tv-inspection-response",
@@ -1619,7 +1627,9 @@
     "fda-ctp-compliance",
     "fr-2026-01688",
     "fda-cmp-guidance"
-   ]
+   ],
+   "risk": "A failed check or warning letter left unanswered turns a fixable problem into penalties that grow with each repeat violation. The control is a calm script for staff during a visit, quick notes on what happened, a written fix, and a violation tracker.",
+   "tested": "Expect FDA or state agents to return for follow-up compliance checks after a violation, and to look for your warning letter replies with proof of sending, your inspection notes, and a violation tracker showing what was fixed."
   }
  ],
  "sources": [
