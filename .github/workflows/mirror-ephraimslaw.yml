@@ -1,0 +1,36 @@
+name: Mirror Ephraim's Law
+# Ephraim's Law is built in travisvought-byte/EphraimsLaw. Until ephraimslaw.org has its own address,
+# this copies the built pages here so they are served at https://travisvought.com/ephraimslaw/.
+on:
+  schedule:
+    - cron: '41 * * * *'   # hourly; a run with nothing new ends in seconds
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror-ephraimslaw
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the built pages
+        run: |
+          git clone --depth 1 https://github.com/travisvought-byte/EphraimsLaw "$RUNNER_TEMP/el"
+          src="$RUNNER_TEMP/el"
+          test -s "$src/index.html"
+          test -s "$src/help.html"
+          mkdir -p ephraimslaw
+          rsync -a --delete --exclude '.git/' --exclude '.github/' --exclude '.gitattributes' \
+            --exclude 'CLAUDE.md' --exclude 'README.md' --exclude 'src/' --exclude 'data/' \
+            --exclude 'scripts/' --exclude 'sitemap.xml' "$src/" ephraimslaw/
+          echo "EL_SHA=$(git -C "$src" rev-parse --short HEAD)" >> "$GITHUB_ENV"
+      - name: Commit if anything changed
+        run: |
+          git add -A ephraimslaw
+          if git diff --cached --quiet; then echo "Already up to date."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mirror Ephraim's Law from EphraimsLaw@${EL_SHA}"
+          git push
