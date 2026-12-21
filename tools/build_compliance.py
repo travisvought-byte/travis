@@ -207,17 +207,17 @@ def states_page(c, sd):
              '<thead><tr><th scope="col">State</th><th scope="col">Who\'s in charge</th><th scope="col">License lookup</th><th scope="col">Law or rules</th><th scope="col">Status</th></tr></thead><tbody>')
     for r in sd["states"]:
         ags = "<br>".join((f'<a href="{esc(a["url"])}">{esc(a["name"])}</a>' if a.get("url") else esc(a["name"]))
-                          + (f' <span class="note">{esc(a["covers"])}</span>' if a.get("covers") else "") for a in r.get("agencies") or [])
+                          + (f' <span class="stn">{esc(a["covers"])}</span>' if a.get("covers") else "") for a in r.get("agencies") or [])
         if r.get("note"):
-            ags += f'<span class="note">{esc(r["note"])}</span>'
+            ags += f'<span class="stn">{esc(r["note"])}</span>'
         look = f'<a href="{esc(r["lookup_url"])}">Look up a license<span class="sr"> in {esc(r["name"])}</span></a>' if r.get("lookup_url") else ""
         ru = r.get("rules") or {}
         law = (f'<a href="{esc(ru["url"])}">{esc(ru.get("cite") or "Law")}</a>' if ru.get("url") else esc(ru.get("cite", "")))
         src = r.get("source_urls") or []
         srcs = (" ".join(f'<a class="srcl" href="{esc(u)}">source {i}<span class="sr"> for {esc(r["name"])}</span></a>' for i, u in enumerate(src, 1))
-                + (f'<span class="note">read {esc(human_date(r["retrieved_on"]))}</span>' if r.get("retrieved_on") and src else ""))
+                + (f'<span class="stn">read {esc(human_date(r["retrieved_on"]))}</span>' if r.get("retrieved_on") and src else ""))
         cls = ' class="oh"' if r["code"] == "OH" else ""
-        b.append(f'<tr{cls} data-s="{esc((r["name"] + " " + r["code"]).lower())}"><th scope="row">{esc(r["name"])}</th><td>{ags or "<span class=note>Not checked yet</span>"}</td>'
+        b.append(f'<tr{cls} data-s="{esc((r["name"] + " " + r["code"]).lower())}"><th scope="row">{esc(r["name"])}</th><td>{ags or "<span class=stn>Not checked yet</span>"}</td>'
                  f'<td>{look}</td><td>{law}</td><td><span class="stat">{esc(STATUS[r["status"]])}</span> {srcs}</td></tr>')
     b.append("</tbody></table></div>")
     if sd.get("national"):
