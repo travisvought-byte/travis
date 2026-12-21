@@ -3,6 +3,8 @@
 
     python3 tools/compliance_check.py                      # every file
     python3 tools/compliance_check.py tools/compliance/industries/aml.json
+    python3 tools/compliance_check.py --states             # every 50-state file (states/*.json)
+    python3 tools/compliance_check.py --states tools/compliance/states/salons.json
 
 Exits non-zero and prints each problem when a file breaks the rules in tools/compliance/SCHEMA.md.
 """
@@ -171,7 +173,109 @@ def all_template_ids(skip):
     return seen
 
 
+STATES_DIR = os.path.join(HERE, "compliance", "states")
+STATES = [("AL", "Alabama"), ("AK", "Alaska"), ("AZ", "Arizona"), ("AR", "Arkansas"), ("CA", "California"),
+          ("CO", "Colorado"), ("CT", "Connecticut"), ("DE", "Delaware"), ("DC", "District of Columbia"),
+          ("FL", "Florida"), ("GA", "Georgia"), ("HI", "Hawaii"), ("ID", "Idaho"), ("IL", "Illinois"),
+          ("IN", "Indiana"), ("IA", "Iowa"), ("KS", "Kansas"), ("KY", "Kentucky"), ("LA", "Louisiana"),
+          ("ME", "Maine"), ("MD", "Maryland"), ("MA", "Massachusetts"), ("MI", "Michigan"), ("MN", "Minnesota"),
+          ("MS", "Mississippi"), ("MO", "Missouri"), ("MT", "Montana"), ("NE", "Nebraska"), ("NV", "Nevada"),
+          ("NH", "New Hampshire"), ("NJ", "New Jersey"), ("NM", "New Mexico"), ("NY", "New York"),
+          ("NC", "North Carolina"), ("ND", "North Dakota"), ("OH", "Ohio"), ("OK", "Oklahoma"), ("OR", "Oregon"),
+          ("PA", "Pennsylvania"), ("RI", "Rhode Island"), ("SC", "South Carolina"), ("SD", "South Dakota"),
+          ("TN", "Tennessee"), ("TX", "Texas"), ("UT", "Utah"), ("VT", "Vermont"), ("VA", "Virginia"),
+          ("WA", "Washington"), ("WV", "West Virginia"), ("WI", "Wisconsin"), ("WY", "Wyoming")]
+STATUSES = {"checked", "partial", "no-state-license", "not-checked"}
+HTTPS = re.compile(r"^https://[^\s]+$")
+
+
+def check_states(path):
+    errs = []
+    today = datetime.date.today().isoformat()
+    try:
+        d = json.load(open(path))
+    except Exception as e:
+        return [f"not valid JSON: {e}"]
+    cid = os.path.splitext(os.path.basename(path))[0]
+    if d.get("course") != cid:
+        errs.append(f"course should be {cid!r}")
+    if not os.path.exists(os.path.join(DIR, cid + ".json")):
+        errs.append(f"no course file industries/{cid}.json")
+    if not DATE.match(str(d.get("as_of", ""))) or d.get("as_of", "") > today:
+        errs.append("as_of must be a past or present YYYY-MM-DD")
+    if not str(d.get("what", "")).strip():
+        errs.append("what is empty")
+    for n in d.get("national", []):
+        if not n.get("title") or not HTTPS.match(str(n.get("url", ""))):
+            errs.append(f"national entry needs title and https url: {n}")
+        if n.get("kind") not in ("official", "secondary"):
+            errs.append(f"national kind must be official or secondary: {n.get('title')}")
+        if not DATE.match(str(n.get("retrieved_on", ""))) or n.get("retrieved_on", "") > today:
+            errs.append(f"national retrieved_on bad: {n.get('title')}")
+    rows = d.get("states", [])
+    codes = [(r.get("code"), r.get("name")) for r in rows]
+    if codes != STATES:
+        missing = [c for c, _ in STATES if c not in {x for x, _ in codes}]
+        errs.append(f"states must be the 50 states plus DC in alphabetical order by name with exact names; missing {missing}")
+    for r in rows:
+        w = r.get("code", "?")
+        st = r.get("status")
+        if st not in STATUSES:
+            errs.append(f"{w}: status {st!r}")
+        ags = r.get("agencies") or []
+        for a in ags:
+            if not a.get("name"):
+                errs.append(f"{w}: agency without a name")
+            if a.get("url") and not HTTPS.match(a["url"]):
+                errs.append(f"{w}: agency url must be https: {a['url']}")
+        for k in ("lookup_url",):
+            if r.get(k) and not HTTPS.match(r[k]):
+                errs.append(f"{w}: {k} must be https")
+        ru = r.get("rules")
+        if ru is not None:
+            if not ru.get("cite") and not ru.get("url"):
+                errs.append(f"{w}: rules needs cite or url (or null)")
+            if ru.get("url") and not HTTPS.match(ru["url"]):
+                errs.append(f"{w}: rules url must be https")
+        src = r.get("source_urls") or []
+        for u in src:
+            if not HTTPS.match(str(u)):
+                errs.append(f"{w}: source url must be https: {u}")
+        if st == "not-checked":
+            if ags or r.get("lookup_url") or ru:
+                errs.append(f"{w}: not-checked rows carry no agency, lookup or rules")
+            continue
+        if not src:
+            errs.append(f"{w}: {st} row needs at least one source_url it was read from")
+        if not DATE.match(str(r.get("retrieved_on", ""))) or r.get("retrieved_on", "") > today:
+            errs.append(f"{w}: retrieved_on must be a past or present YYYY-MM-DD")
+        if st in ("checked", "partial") and not any(a.get("url") for a in ags):
+            errs.append(f"{w}: {st} row needs an agency with a url")
+        if st == "checked" and not (r.get("lookup_url") or ru):
+            errs.append(f"{w}: checked row needs a lookup_url or rules (else use partial)")
+        if st == "no-state-license" and not r.get("note"):
+            errs.append(f"{w}: no-state-license row needs a note saying who handles it")
+    return errs
+
+
+def main_states(argv):
+    files = argv or sorted(glob.glob(os.path.join(STATES_DIR, "*.json")))
+    bad = 0
+    for f in files:
+        errs = check_states(f)
+        if errs:
+            bad += 1
+            print(f"{f}: {len(errs)} problem(s)")
+            for e in errs[:60]:
+                print("  -", e)
+        else:
+            print(f"{f}: ok")
+    return 1 if bad else 0
+
+
 def main(argv):
+    if argv and argv[0] == "--states":
+        return main_states(argv[1:])
     files = argv or sorted(glob.glob(os.path.join(DIR, "*.json")))
     basics = template_ids(os.path.join(DIR, "basics.json"))
     bad = 0

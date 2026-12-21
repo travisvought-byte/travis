@@ -125,3 +125,38 @@ Use only these. Write template text so it reads well when a placeholder is left 
 Templates are starting points to tailor, not legal advice; write them as the business's own document
 ("{business} will...", "Staff must..."), in plain words, with real procedures (numbered steps, who
 does what, how often, what record is kept), not vague statements.
+
+## states/<course-id>.json (every state's regulator, added December 21, 2026)
+One file per course that gets a 50-state page at `/compliance/<course-id>/states/`. Exactly 51 rows:
+the 50 states plus DC, in alphabetical order by name. Same evidence rules as above: a row's facts
+come only from pages actually read (listed in that row's `source_urls`), a failed fetch goes in
+`attempts`, never invent an agency, URL or citation.
+```json
+{
+  "course": "salons",
+  "as_of": "2026-12-21",
+  "what": "Which agency each row names, one plain sentence (e.g. the state board that licenses cosmetologists, barbers and salons).",
+  "national": [                                   // official or widely used all-state lists you relied on (may be empty)
+    {"title": "...", "url": "https://...", "publisher": "...", "kind": "official" , "retrieved_on": "2026-12-21"}   // kind: official | secondary
+  ],
+  "states": [
+    {"code": "OH", "name": "Ohio",
+     "status": "checked",                          // checked | partial | no-state-license | not-checked
+     "agencies": [{"name": "State Cosmetology and Barber Board", "url": "https://cos.ohio.gov/", "covers": "cosmetology, barbering, salons"}],
+     "lookup_url": "https://...",                  // official license lookup or verification page, or null
+     "rules": {"cite": "R.C. Chapter 4713", "url": "https://codes.ohio.gov/..."},   // or null
+     "note": "One short plain sentence, or empty.",
+     "source_urls": ["https://..."],               // pages actually read for this row
+     "retrieved_on": "2026-12-21"}
+  ],
+  "attempts": [{"url": "https://...", "on": "2026-12-21", "result": "403"}],
+  "gaps": ["What you could not establish and why"]
+}
+```
+- `checked`: agency confirmed from its own page or an official all-state list, plus lookup and/or rules read.
+- `partial`: agency confirmed, but the lookup or rules link was not confirmed (leave those null).
+- `no-state-license`: a page you read shows the state does not license this at the state level; name the
+  agency that does handle it (if any) and say so in `note` (for example "Licensed by cities and counties").
+- `not-checked`: nothing confirmed yet. `agencies` must be empty, `lookup_url` and `rules` null.
+- Every URL is https and points at the official source (a .gov or the agency's own domain) unless the
+  row's `note` says otherwise. Check a file: `python3 tools/compliance_check.py --states`

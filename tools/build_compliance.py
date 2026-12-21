@@ -11,6 +11,7 @@ import html, json, os, re, sys, glob, datetime
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA = os.path.join(ROOT, "tools", "compliance", "industries")
+STATES_DATA = os.path.join(ROOT, "tools", "compliance", "states")
 OUT = os.path.join(ROOT, "compliance")
 BASE = "https://travisvought.com/compliance/"
 GIVE = "https://www.zeffy.com/en-US/donation-form/giving-tuesday-no-veteran-left-isolated"
@@ -173,7 +174,73 @@ ANS = {"yes": ("yes", "Yes"), "no": ("no", "No"), "depends": ("depends", "It dep
 REQ = {"required": ("req", "Required"), "expected": ("exp", "Expected"), "good-practice": ("good", "Good practice")}
 
 
-def course_page(d, all_courses):
+def load_states():
+    out = {}
+    for f in sorted(glob.glob(os.path.join(STATES_DATA, "*.json"))):
+        with open(f, encoding="utf-8") as fh:
+            d = json.load(fh)
+        out[d["course"]] = d
+    return out
+
+
+STATUS = {"checked": "Checked", "partial": "Agency checked", "no-state-license": "No state license",
+          "not-checked": "Not checked yet"}
+
+
+def states_count(sd):
+    return sum(1 for r in sd["states"] if r["status"] != "not-checked")
+
+
+def states_page(c, sd):
+    cid = c["id"]
+    b = [f'<p class="crumb"><a href="/compliance/">Free Compliance School</a> / <a href="/compliance/{cid}/">{esc(c["name"])}</a> / Every state</p>']
+    b.append(f'<div class="hero">{ico(c["icon"], "big")}<div><h1>{esc(c["short"])}: who\'s in charge in every state</h1>'
+             f'<p class="lede">{esc(sd["what"])}</p></div></div>')
+    n = states_count(sd)
+    b.append(f'<p>{n} of 51 rows are filled in (the 50 states and DC), each from the official pages listed in its row, read {esc(human_date(sd["as_of"]))}. '
+             f'Find your state below, then open the agency to confirm the current rules and fees. The <a href="/compliance/{cid}/">course</a> uses Ohio as the worked example.</p>')
+    b.append('<div class="st-filter"><label for="st-q">Find a state</label><input id="st-q" type="search" autocomplete="off" '
+             'placeholder="Type a state name or code" aria-controls="st-table"><span id="st-n" class="st-key" role="status" aria-live="polite"></span></div>')
+    b.append('<p class="st-key"><b>Checked</b>: agency and its lookup or law were read. <b>Agency checked</b>: the agency was confirmed; the other links were not yet. '
+             '<b>No state license</b>: the state does not license this itself; the note says who does.</p>')
+    b.append(f'<div class="st-wrap"><table class="st" id="st-table"><caption>{esc(c["short"])}: regulator, license lookup and law by state</caption>'
+             '<thead><tr><th scope="col">State</th><th scope="col">Who\'s in charge</th><th scope="col">License lookup</th><th scope="col">Law or rules</th><th scope="col">Status</th></tr></thead><tbody>')
+    for r in sd["states"]:
+        ags = "<br>".join((f'<a href="{esc(a["url"])}">{esc(a["name"])}</a>' if a.get("url") else esc(a["name"]))
+                          + (f' <span class="note">{esc(a["covers"])}</span>' if a.get("covers") else "") for a in r.get("agencies") or [])
+        if r.get("note"):
+            ags += f'<span class="note">{esc(r["note"])}</span>'
+        look = f'<a href="{esc(r["lookup_url"])}">Look up a license<span class="sr"> in {esc(r["name"])}</span></a>' if r.get("lookup_url") else ""
+        ru = r.get("rules") or {}
+        law = (f'<a href="{esc(ru["url"])}">{esc(ru.get("cite") or "Law")}</a>' if ru.get("url") else esc(ru.get("cite", "")))
+        src = r.get("source_urls") or []
+        srcs = (" ".join(f'<a class="srcl" href="{esc(u)}">source {i}<span class="sr"> for {esc(r["name"])}</span></a>' for i, u in enumerate(src, 1))
+                + (f'<span class="note">read {esc(human_date(r["retrieved_on"]))}</span>' if r.get("retrieved_on") and src else ""))
+        cls = ' class="oh"' if r["code"] == "OH" else ""
+        b.append(f'<tr{cls} data-s="{esc((r["name"] + " " + r["code"]).lower())}"><th scope="row">{esc(r["name"])}</th><td>{ags or "<span class=note>Not checked yet</span>"}</td>'
+                 f'<td>{look}</td><td>{law}</td><td><span class="stat">{esc(STATUS[r["status"]])}</span> {srcs}</td></tr>')
+    b.append("</tbody></table></div>")
+    if sd.get("national"):
+        b.append(f'<h2 id="lists">{ico("gavel")}All-state lists used</h2><ul class="srcs">')
+        for x in sd["national"]:
+            kind = "Official" if x.get("kind") == "official" else "Secondary"
+            pub = f'{esc(x.get("publisher"))}. ' if x.get("publisher") else ""
+            b.append(f'<li><a href="{esc(x["url"])}">{esc(x["title"])}</a>. {pub}<span class="kind">{kind}</span>, read {esc(human_date(x["retrieved_on"]))}.</li>')
+        b.append("</ul>")
+    if sd.get("gaps"):
+        b.append('<details class="gaps"><summary>What we\'re still checking</summary><ul>' + "".join(f"<li>{esc(g)}</li>" for g in sd["gaps"]) + "</ul></details>")
+    b.append(f'<p class="cta"><a class="btn" href="/compliance/builder/?courses={cid}">{ico("doc")}Build your policies</a>'
+             f'<a class="btn ghost" href="/compliance/{cid}/">Back to the course</a></p>')
+    js = ('<script>(function(){var q=document.getElementById("st-q"),n=document.getElementById("st-n"),'
+          'rows=[].slice.call(document.querySelectorAll("#st-table tbody tr"));function f(){var v=q.value.trim().toLowerCase(),k=0;'
+          'rows.forEach(function(r){var on=!v||r.getAttribute("data-s").indexOf(v)>-1;r.hidden=!on;if(on)k++});'
+          'n.textContent=v?k+" of "+rows.length+" shown":""}q.addEventListener("input",f)})();</script>\n')
+    title = f'{c["short"]}: regulators in all 50 states and DC'
+    desc = f'Who regulates {c["short"].lower()} in each state, with license lookups and the law, from official sources. Free Compliance School.'
+    return page(f"{cid}/states/", title, desc, "\n".join(b), scripts=js)
+
+
+def course_page(d, all_courses, states=None):
     R = Refs(d)
     cid = d["id"]
     b = []
@@ -201,6 +268,8 @@ def course_page(d, all_courses):
         name = f'<a href="{esc(r["url"])}">{esc(r["name"])}</a>' if r.get("url") else esc(r["name"])
         b.append(f'<li><span class="where">{lvl}</span><b>{name}</b><span class="what">{esc(r.get("role"))}</span>{R.cite(r.get("source_ids"))}</li>')
     b.append("</ul>")
+    if states:
+        b.append(f'<p class="cta"><a class="btn ghost" href="/compliance/{cid}/states/">{ico("gavel")}Every state\'s regulator, license lookup and law</a></p>')
     sd = d.get("state_directory")
     if sd and sd.get("url"):
         b.append(f'<p>Outside Ohio? Start with <a href="{esc(sd["url"])}">{esc(sd["title"])}</a>.{R.cite(sd.get("source_ids"))}</p>')
@@ -493,9 +562,15 @@ def builder_data(c):
 def render():
     courses = load()
     by_id = {c["id"]: c for c in courses}
+    st = load_states()
+    for k in st:
+        if k not in by_id:
+            sys.exit(f"states/{k}.json has no course")
     files = {"index.html": home(courses), "builder/index.html": builder(courses), "reform/index.html": reform(courses)}
     for c in courses:
-        files[f"{c['id']}/index.html"] = course_page(c, by_id)
+        files[f"{c['id']}/index.html"] = course_page(c, by_id, st.get(c["id"]))
+        if c["id"] in st:
+            files[f"{c['id']}/states/index.html"] = states_page(c, st[c["id"]])
         files[f"data/{c['id']}.json"] = json.dumps(builder_data(c), ensure_ascii=False, separators=(",", ":"))
     index = [{"id": c["id"], "short": c["short"], "name": c["name"], "icon": c["icon"]} for c in courses]
     files["data/index.json"] = json.dumps(index, ensure_ascii=False, separators=(",", ":"))

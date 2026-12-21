@@ -25,6 +25,8 @@ jobs:
           node-version: "22"
       - name: Data follows the evidence rules
         run: python3 tools/compliance_check.py
+      - name: Check the 50-state lists
+        run: python3 tools/compliance_check.py --states
       - name: Built pages match the data
         run: python3 tools/build_compliance.py --check
       - name: Builder works
