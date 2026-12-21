@@ -10,7 +10,7 @@ import json, os, re, sys, glob, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(HERE, "compliance", "industries")
-ICONS = set("bank shield leaf store truck heart people food glass target child lock gavel check doc scale wheelchair".split())
+ICONS = set("bank shield leaf store truck heart people food glass target child lock gavel check doc scale wheelchair home car scissors hammer calculator phone tent medical gem".split())
 KINDS = set("statute regulator government organization compilation news research".split())
 LEVELS = {"federal", "state", "local", "industry"}
 ANSWERS = {"yes", "no", "depends"}
@@ -136,7 +136,7 @@ def check(path, basics_templates):
 
     for t in d["templates"]:
         w = f"template {t.get('id')}"
-        for k in ("name", "summary", "sections"):
+        for k in ("name", "summary", "sections", "risk", "tested"):
             if not t.get(k):
                 errs.append(f"{w}: no {k}")
         if t.get("icon") and t["icon"] not in ICONS:
@@ -161,12 +161,26 @@ def check(path, basics_templates):
     return errs
 
 
+def all_template_ids(skip):
+    seen = {}
+    for f in glob.glob(os.path.join(DIR, "*.json")):
+        if os.path.abspath(f) == os.path.abspath(skip):
+            continue
+        for i in template_ids(f):
+            seen[i] = os.path.basename(f)
+    return seen
+
+
 def main(argv):
     files = argv or sorted(glob.glob(os.path.join(DIR, "*.json")))
     basics = template_ids(os.path.join(DIR, "basics.json"))
     bad = 0
     for f in files:
         errs = check(f, basics if not f.endswith("basics.json") else set())
+        other = all_template_ids(f)
+        for i in sorted(template_ids(f)):
+            if i in other and not f.endswith("basics.json") and other[i] != "basics.json":
+                errs.append(f"template id {i} also used in {other[i]}")
         if errs:
             bad += 1
             print(f"{f}: {len(errs)} problem(s)")

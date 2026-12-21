@@ -1,0 +1,2089 @@
+{
+  "id": "tax-preparers",
+  "name": "Tax preparers and bookkeepers",
+  "short": "Tax preparers",
+  "icon": "calculator",
+  "audience": "Paid tax return preparers (unenrolled preparers, enrolled agents and small CPA firms), seasonal storefront preparers, and bookkeepers who prepare or e-file returns for clients.",
+  "as_of": "2026-12-21",
+  "summary": "The IRS sets the rules for anyone paid to prepare federal returns: a yearly PTIN, an EFIN and e-file rules if you file electronically, signing and copy rules, credit due diligence, and strict limits on using or sharing client tax information. There is no federal license for preparers who are not attorneys, CPAs or enrolled agents, so the IRS mainly polices preparers through penalties and the e-file program. What trips small shops up most: Form 8867 due diligence on refundable credits, consent forms under section 7216, sharing or lending an EFIN, and a missing written security plan.",
+  "regulators": [
+    {
+      "name": "Internal Revenue Service (Return Preparer Office and e-file program)",
+      "level": "federal",
+      "role": "Issues PTINs and EFINs, runs IRS e-file, assesses preparer penalties and can suspend or expel e-file providers",
+      "url": "https://www.irs.gov/ptin",
+      "source_ids": [
+        "ecfr-1-6109-2",
+        "irs-pub-3112",
+        "irs-preparer-penalties"
+      ]
+    },
+    {
+      "name": "IRS Office of Professional Responsibility (Circular 230)",
+      "level": "federal",
+      "role": "Enforces the practice rules for attorneys, CPAs, enrolled agents and Annual Filing Season Program participants who represent clients",
+      "url": "https://www.irs.gov/tax-professionals/annual-filing-season-program",
+      "source_ids": [
+        "irs-afsp",
+        "ecfr-10-30"
+      ]
+    },
+    {
+      "name": "Federal Trade Commission",
+      "level": "federal",
+      "role": "Enforces the Safeguards Rule (16 CFR part 314), which treats tax preparers as financial institutions that need a written information security program",
+      "url": "https://www.irs.gov/newsroom/irs-security-summit-remind-tax-pros-they-need-a-written-information-security-plan-to-protect-client-data",
+      "source_ids": [
+        "irs-ir-2026-92",
+        "irs-opr-2026-22"
+      ]
+    },
+    {
+      "name": "Ohio Department of Taxation (Tax Commissioner)",
+      "level": "state",
+      "role": "Enforces the preparer e-file requirement for Ohio returns and decides opt-out requests and penalty waivers",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.082",
+      "source_ids": [
+        "orc-5747-082",
+        "ohio-it-ef-optout"
+      ]
+    },
+    {
+      "name": "Municipal income tax administrators",
+      "level": "local",
+      "role": "Each Ohio city or village (or the agency it uses) administers its own income tax under R.C. chapter 718",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-718.05",
+      "source_ids": [
+        "orc-718-05"
+      ]
+    }
+  ],
+  "state_directory": null,
+  "first_steps": [
+    {
+      "step": "Get or renew your PTIN before you prepare any return for pay",
+      "detail": "Every paid preparer needs a PTIN. The fee is $18.75 for 2027, PTINs expire December 31 each year, and online renewal takes about 15 minutes.",
+      "citation": "Treas. Reg. 1.6109-2(d), (e); IRS PTIN FAQ",
+      "source_ids": [
+        "ecfr-1-6109-2",
+        "irs-ptin-faq-fee",
+        "irs-ir-2026-130"
+      ]
+    },
+    {
+      "step": "Write your security plan before tax season",
+      "detail": "The PTIN form (Form W-12, line 11) asks you to acknowledge that paid preparers must keep a written information security plan. The free Data security course here walks you through one.",
+      "citation": "Form W-12 instructions, line 11; 16 CFR part 314",
+      "source_ids": [
+        "irs-w12-instr",
+        "irs-ir-2026-92"
+      ]
+    },
+    {
+      "step": "Apply for an EFIN if you will e-file",
+      "detail": "Apply in IRS e-Services, list every Principal and Responsible Official, and expect fingerprints for anyone without a CPA, attorney or EA credential. Processing can take up to 45 days.",
+      "citation": "IRS Publication 3112",
+      "source_ids": [
+        "irs-pub-3112"
+      ]
+    },
+    {
+      "step": "Set up your engagement letter and section 7216 consent forms",
+      "detail": "You need the client's signed, dated consent before you use or share their return information for anything outside preparing the return. For Form 1040 clients the consent has its own format rules.",
+      "citation": "Treas. Reg. 301.7216-3; Rev. Proc. 2013-14",
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14"
+      ]
+    },
+    {
+      "step": "Build a due diligence file for every EITC, CTC, AOTC or head of household return",
+      "detail": "Complete Form 8867, keep the credit computation, ask and write down follow-up questions, and keep it all for 3 years. Each missed credit costs $665 for returns filed in 2027.",
+      "citation": "IRC 6695(g); Treas. Reg. 1.6695-2",
+      "source_ids": [
+        "ecfr-1-6695-2",
+        "irs-rp-2025-32"
+      ]
+    },
+    {
+      "step": "Set up your return log",
+      "detail": "Keep a copy of each return or a list with the client's name, TIN, tax year, type of return and the signing preparer, for 3 years after the close of the return period.",
+      "citation": "IRC 6107(b); Treas. Reg. 1.6107-1(b)",
+      "source_ids": [
+        "ecfr-1-6107-1"
+      ]
+    },
+    {
+      "step": "Review your ads and fee sheet",
+      "detail": "No false or misleading claims, no 'IRS' in your business name, no 'certified' unless you are a CPA, and refund loans must be labeled as loans.",
+      "citation": "31 CFR 10.30; IRS Publication 3112",
+      "source_ids": [
+        "ecfr-10-30",
+        "irs-pub-3112"
+      ]
+    },
+    {
+      "step": "Check your Ohio e-file duty and city tax setup",
+      "detail": "Ohio requires preparers of more than eleven original returns a year to e-file them, and most Ohio cities and villages levy their own income tax with their own returns and due dates.",
+      "citation": "R.C. 5747.082; R.C. chapter 718",
+      "source_ids": [
+        "orc-5747-082",
+        "orc-718-05"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tax-ptin",
+      "title": "Your PTIN: the number every paid preparer needs",
+      "plain": "If anyone pays you to prepare all or most of a federal return or refund claim, you need a preparer tax identification number (PTIN) and you must put it on every return you sign. Clerical staff who only type or copy do not need one; staff who interview clients and decide what goes on the return do. If you work for a firm, the firm's EIN goes on the return too. The PTIN costs $18.75 for 2027 and must be renewed every year by December 31. The same form asks you to acknowledge that the law requires you to keep a written information security plan.",
+      "how": [
+        "Renew online in your PTIN account before December 31 (paper Form W-12 takes about six weeks).",
+        "Make sure every employee who interviews clients or decides return entries has their own PTIN.",
+        "Never let anyone else use your PTIN, and never use someone else's.",
+        "Check the box on line 11 only after your written security plan actually exists.",
+        "If a PTIN has been expired or inactive for more than 3 years in a row, apply for a new one instead of renewing."
+      ],
+      "qa": [
+        {
+          "q": "Does my front-desk person who scans documents need a PTIN?",
+          "a": "no",
+          "detail": "The rule covers people paid to prepare or help prepare all or substantially all of a return. Clerical staff are not preparers; staff who interview clients and decide what goes on the return are.",
+          "citation": "Treas. Reg. 1.6109-2(g)",
+          "source_ids": [
+            "ecfr-1-6109-2"
+          ]
+        },
+        {
+          "q": "Do I pay the PTIN fee every year?",
+          "a": "yes",
+          "detail": "PTINs expire December 31 and must be renewed each year. The fee is $18.75 for 2027; it was $19.75 for 2021 through 2025.",
+          "citation": "Treas. Reg. 1.6109-2(e); IRS PTIN FAQ",
+          "source_ids": [
+            "irs-ptin-faq-fee",
+            "irs-ir-2026-130",
+            "irs-w12-instr"
+          ]
+        },
+        {
+          "q": "Does the firm's EIN also go on the return?",
+          "a": "depends",
+          "detail": "Yes when the preparer works for or is associated with another person (a firm). The firm's EIN goes on along with the preparer's PTIN, unless the return is the firm's own.",
+          "citation": "Treas. Reg. 1.6109-2(a)(1), (a)(3)",
+          "source_ids": [
+            "ecfr-1-6109-2"
+          ]
+        },
+        {
+          "q": "Is leaving off my PTIN only a paperwork problem?",
+          "a": "no",
+          "detail": "Each return without the preparer's identifying number is a $65 penalty for returns filed in 2027, up to $33,000 a year.",
+          "citation": "IRC 6695(c); Rev. Proc. 2025-32 sec. 4.54",
+          "source_ids": [
+            "irs-rp-2025-32"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-1-6109-2",
+        "irs-ptin-faq-fee",
+        "irs-ir-2026-130",
+        "irs-w12-instr"
+      ]
+    },
+    {
+      "id": "tax-who-can-do-what",
+      "title": "What credentialed and unenrolled preparers can do",
+      "plain": "Anyone with a PTIN can prepare returns for pay. Attorneys, CPAs and enrolled agents can also represent any client before the IRS on any matter. In 2014 a federal appeals court ruled in Loving v. IRS that simply preparing returns is not 'practice before the IRS', so the IRS cannot require testing or continuing education of preparers without a new law from Congress. The IRS answered with the voluntary Annual Filing Season Program (AFSP). Unenrolled preparers who finish it get a Record of Completion and limited representation rights; those who don't can only prepare returns and, for returns prepared after December 31, 2015, cannot represent clients at all.",
+      "how": [
+        "Decide whether you will join the AFSP: 18 hours of continuing education a year, including a six-hour refresher course with a test, plus a current PTIN and consent to Circular 230's duties.",
+        "If you hold a Record of Completion, represent only clients whose returns you prepared and signed, and only before revenue agents, customer service staff and the Taxpayer Advocate Service.",
+        "Refer appeals and collection matters to an attorney, CPA or enrolled agent.",
+        "Put your credentials in the IRS Directory of Federal Tax Return Preparers so clients can check you."
+      ],
+      "qa": [
+        {
+          "q": "Do I need a license to prepare federal returns for pay?",
+          "a": "no",
+          "detail": "Federally you need a PTIN, not a license or test. After Loving v. IRS (D.C. Cir. 2014) the IRS cannot require competency testing without new authority from Congress. Some states set their own rules.",
+          "citation": "Loving v. IRS, 742 F.3d 1013 (D.C. Cir. 2014)",
+          "source_ids": [
+            "tas-blog-tas-act-2025",
+            "irs-afsp"
+          ]
+        },
+        {
+          "q": "Can I answer an IRS audit letter for a client if I'm not an EA or CPA?",
+          "a": "depends",
+          "detail": "Only if you hold an AFSP Record of Completion for the year, you prepared and signed that return, and the matter is with a revenue agent, customer service or the Taxpayer Advocate Service. Appeals and collections are reserved for attorneys, CPAs and enrolled agents.",
+          "citation": "IRS Annual Filing Season Program",
+          "source_ids": [
+            "irs-afsp"
+          ]
+        },
+        {
+          "q": "Is the Annual Filing Season Program required?",
+          "a": "no",
+          "detail": "It is voluntary. It brings a Record of Completion, a listing in the IRS directory and limited representation rights.",
+          "citation": "IRS Annual Filing Season Program",
+          "source_ids": [
+            "irs-afsp",
+            "irs-ir-2026-130"
+          ]
+        }
+      ],
+      "source_ids": [
+        "irs-afsp",
+        "tas-blog-tas-act-2025",
+        "tas-purple-book-2024-lr4"
+      ]
+    },
+    {
+      "id": "tax-efile",
+      "title": "EFIN and IRS e-file rules",
+      "plain": "To e-file returns for clients you need to be an Authorized IRS e-file Provider with an electronic filing identification number (EFIN). Each office location that originates e-filed returns needs its own EFIN. The IRS checks the firm and each Principal and Responsible Official for tax compliance, past e-file problems and criminal history. An EFIN can never be shared, rented, sold or transferred, and you must update your application within 30 days of any change. The e-file handbook (Publication 1345) sets day-to-day duties: confirm client identity, get Form 8879 signed before you transmit, send returns within three calendar days, and report a security incident to the IRS by the next business day.",
+      "how": [
+        "Apply in e-Services, list every Principal and Responsible Official, and get fingerprints for anyone without a professional credential.",
+        "Update the application within 30 days when people, addresses or phone numbers change; remove people who leave.",
+        "Get a separate EFIN for each office location that originates returns.",
+        "Get Form 8879 signed and dated before you transmit, and keep it 3 years.",
+        "Transmit within three calendar days of having everything you need; do not stockpile returns.",
+        "Send refunds only to accounts in the taxpayer's own name, and never charge a separate fee for direct deposit."
+      ],
+      "qa": [
+        {
+          "q": "Can I let a friend file returns under my EFIN while I'm away?",
+          "a": "no",
+          "detail": "EFINs must never be shared, rented, leased, sold or transferred. Violations can lead to sanctions, up to suspension or expulsion from e-file.",
+          "citation": "IRS Publication 3112",
+          "source_ids": [
+            "irs-pub-3112"
+          ]
+        },
+        {
+          "q": "If I buy another preparer's business, do I get their EFIN?",
+          "a": "no",
+          "detail": "The buyer must get its own EFIN from the IRS. A change that needs a new EIN, such as going from sole proprietor to corporation, needs a new application.",
+          "citation": "IRS Publication 3112",
+          "source_ids": [
+            "irs-pub-3112"
+          ]
+        },
+        {
+          "q": "Can a client's refund be deposited into my business account so I can take my fee?",
+          "a": "no",
+          "detail": "Direct deposits must go to qualified accounts in the taxpayer's own name, and providers may not charge a separate fee for direct deposit.",
+          "citation": "IRS Publication 1345",
+          "source_ids": [
+            "irs-pub-1345"
+          ]
+        },
+        {
+          "q": "Do I mail Form 8879 to the IRS?",
+          "a": "no",
+          "detail": "Keep Forms 8878 and 8879 for 3 years from the return due date or the IRS received date, whichever is later, and send them only if the IRS asks.",
+          "citation": "IRS Publication 1345",
+          "source_ids": [
+            "irs-pub-1345"
+          ]
+        },
+        {
+          "q": "Is there a deadline to tell the IRS about a data breach?",
+          "a": "yes",
+          "detail": "Report a security incident to the IRS no later than the next business day after you confirm it. ERO-only providers contact their local IRS stakeholder liaison.",
+          "citation": "IRS Publication 1345",
+          "source_ids": [
+            "irs-pub-1345"
+          ]
+        }
+      ],
+      "source_ids": [
+        "irs-pub-3112",
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "id": "tax-sign-copy-keep",
+      "title": "Sign it, give a copy, keep a record",
+      "plain": "Federal law sets four simple duties for every return you prepare for pay: sign it, put your PTIN on it, give the client a complete copy, and keep a copy or a list for three years. The client's copy must match what you filed, schedules included, and must reach them no later than when you present the return for signature. Your list must show each client's name, taxpayer ID, tax year, type of return and which preparer signed. For returns filed in 2027, each missed duty is a $65 penalty, up to $33,000 a year per type of failure. Separately, a return that understates tax because of a position with no reasonable basis can cost the preparer $1,000 or half the fee, whichever is more.",
+      "how": [
+        "Give the client a complete copy (paper or electronic, as you both agree) at or before signing, and note the delivery.",
+        "Keep a full copy, or a list showing name, TIN, tax year, return type and the signing preparer.",
+        "Keep it 3 years after the close of the return period in which you presented the return for signature.",
+        "Have the preparer with primary responsibility for the return sign it, with their PTIN.",
+        "Do not take a position on a return unless you can explain the authority for it; document close calls."
+      ],
+      "qa": [
+        {
+          "q": "Is a list enough, or must I keep every return?",
+          "a": "yes",
+          "detail": "A list (or card file) is enough if it shows the taxpayer's name, TIN, tax year, type of return and the individual preparer who signed. Many shops keep full copies anyway because they help with notices.",
+          "citation": "Treas. Reg. 1.6107-1(b)(1)",
+          "source_ids": [
+            "ecfr-1-6107-1"
+          ]
+        },
+        {
+          "q": "Can I email the client their copy?",
+          "a": "yes",
+          "detail": "The copy may be delivered in any medium acceptable to both you and the client. It must match what was filed, including the e-filed portion.",
+          "citation": "Treas. Reg. 1.6107-1(a)(2)",
+          "source_ids": [
+            "ecfr-1-6107-1"
+          ]
+        },
+        {
+          "q": "What does it cost to skip signing returns?",
+          "a": "depends",
+          "detail": "$65 per return filed in 2027, capped at $33,000 a year; rising to $65 per return with a $34,500 cap for returns filed in 2028.",
+          "citation": "IRC 6695(b); Rev. Proc. 2025-32 sec. 4.54; Rev. Proc. 2026-35 sec. 3.59",
+          "source_ids": [
+            "irs-rp-2025-32",
+            "irs-rp-2026-35"
+          ]
+        },
+        {
+          "q": "Can I be fined for a client's understated tax?",
+          "a": "yes",
+          "detail": "Under IRC 6694(a) the penalty is $1,000 or 50% of your income from the return, whichever is greater, for an unreasonable position; $5,000 or 75% for willful or reckless conduct.",
+          "citation": "IRC 6694",
+          "source_ids": [
+            "irs-preparer-penalties"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-1-6107-1",
+        "irs-rp-2025-32",
+        "irs-preparer-penalties"
+      ]
+    },
+    {
+      "id": "tax-due-diligence",
+      "title": "Due diligence for EITC, CTC, AOTC and head of household",
+      "plain": "When you decide whether a client qualifies for the earned income credit, the child tax credit or additional child tax credit, the American opportunity credit, or head of household status, you owe four things: complete Form 8867, compute the credit (worksheet or your own record), ask follow-up questions when something looks incorrect, inconsistent or incomplete and write down the questions and answers at the time, and keep all of it for three years. Each credit or status you get wrong on process is its own penalty: $665 per failure for returns filed in 2027 and $690 for returns filed in 2028, with no annual cap. A firm can be penalized too if management knew, or the firm had no reasonable procedures.",
+      "how": [
+        "Use a written intake questionnaire for every client claiming a covered credit or head of household status.",
+        "Ask follow-up questions when facts don't add up (for example, children's residency, or business income with no records), and write the questions and answers in the file the same day.",
+        "Complete Form 8867 from what the client told you and what you reasonably know; submit it with the e-filed return.",
+        "Keep the credit worksheet or your own computation record.",
+        "Keep Form 8867, the computation, a note of how, when and from whom you got the information, and copies of documents you relied on, for 3 years.",
+        "Spot-check files during the season so the firm can show its procedures are 'reasonably designed and routinely followed'."
+      ],
+      "qa": [
+        {
+          "q": "Is the due diligence penalty per return?",
+          "a": "no",
+          "detail": "It is per failure: each covered credit and the head of household determination is counted separately. A return claiming EITC, CTC and head of household can mean three penalties.",
+          "citation": "Treas. Reg. 1.6695-2(a)",
+          "source_ids": [
+            "ecfr-1-6695-2"
+          ]
+        },
+        {
+          "q": "How much is the penalty for 2027 filings?",
+          "a": "depends",
+          "detail": "$665 per failure for returns filed in 2027, and $690 for returns filed in 2028, with no annual maximum.",
+          "citation": "IRC 6695(g); Rev. Proc. 2025-32 sec. 4.54; Rev. Proc. 2026-35 sec. 3.59",
+          "source_ids": [
+            "irs-rp-2025-32",
+            "irs-rp-2026-35"
+          ]
+        },
+        {
+          "q": "Can I just take the client's word for it?",
+          "a": "depends",
+          "detail": "You can rely on what the client tells you unless a reasonable, well-informed preparer would see it as incorrect, inconsistent or incomplete. Then you must ask more and document the questions and answers at the time.",
+          "citation": "Treas. Reg. 1.6695-2(b)(3)",
+          "source_ids": [
+            "ecfr-1-6695-2"
+          ]
+        },
+        {
+          "q": "Is there any way out of the penalty for a one-off mistake?",
+          "a": "yes",
+          "detail": "No penalty applies if your normal office procedures are reasonably designed and routinely followed and the failure was isolated and inadvertent.",
+          "citation": "Treas. Reg. 1.6695-2(d)",
+          "source_ids": [
+            "ecfr-1-6695-2"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-1-6695-2",
+        "irs-rp-2025-32",
+        "irs-rp-2026-35"
+      ]
+    },
+    {
+      "id": "tax-7216",
+      "title": "Using and sharing client tax information (section 7216)",
+      "plain": "Client tax information can be used to prepare the return and for a short list of uses the regulations allow. For anything else, such as offering the client a loan, insurance or investments, or sending data to another company, you need the client's written consent first, signed and dated. Consent cannot be backdated, and you cannot refuse to do the return because the client won't sign (except for consents inside the tax preparation process). Consent to use and consent to disclose must be on separate documents. For Form 1040 clients, the IRS sets the format: at least 12-point type on paper, mandatory statements, and an opt-in the client actively chooses. Misuse can bring a civil penalty of $250 per disclosure (up to $10,000 a year), or $1,000 per disclosure (up to $50,000) when tied to identity theft, and a misdemeanor charge.",
+      "how": [
+        "List every use and disclosure your firm makes beyond preparing the return (marketing, refund products, offshore or outsourced prep, software vendors) and decide which need consent.",
+        "Use a separate form for each type: disclosure consents on one document, use consents on another.",
+        "For 1040 clients, follow Rev. Proc. 2013-14: 12-point type on paper, only consent text on the page, the mandatory statements, and an affirmative signature.",
+        "Get the consent before the use or disclosure, and give the client a copy when they sign.",
+        "Do not ask for consent to market unrelated products after you hand the return over for signature, and do not ask again after a client says no.",
+        "Mask or redact SSNs before anything goes to a preparer outside the United States unless the IRS-approved safeguards are in place."
+      ],
+      "qa": [
+        {
+          "q": "Can I email my clients a newsletter about my other services?",
+          "a": "depends",
+          "detail": "Using return information to solicit unrelated products needs a separate use consent that lists each type of product. Revenue Ruling 2010-4 addresses certain contacts about tax law changes and newsletter providers.",
+          "citation": "Treas. Reg. 301.7216-3(a)(3)(i)(B); Rev. Rul. 2010-4",
+          "source_ids": [
+            "ecfr-301-7216-3",
+            "irs-7216-center"
+          ]
+        },
+        {
+          "q": "Can the consent be part of my engagement letter?",
+          "a": "depends",
+          "detail": "For business and other non-1040 clients, yes, any format works, including an engagement letter. For Form 1040 clients, the consent must follow the IRS format rules: its own pages with only consent text and the mandatory statements.",
+          "citation": "Treas. Reg. 301.7216-3(a)(3); Rev. Proc. 2013-14 sec. 5",
+          "source_ids": [
+            "ecfr-301-7216-3",
+            "irs-rp-2013-14"
+          ]
+        },
+        {
+          "q": "How long does a consent last?",
+          "a": "depends",
+          "detail": "As long as the consent states. If it states nothing, it lasts one year from the date the client signed.",
+          "citation": "Treas. Reg. 301.7216-3(b)(5)",
+          "source_ids": [
+            "ecfr-301-7216-3"
+          ]
+        },
+        {
+          "q": "Can a client sign the consent electronically?",
+          "a": "yes",
+          "detail": "Yes, if the client affirmatively enters at least 5 characters (a PIN, typed name or shared-secret answer) that the software does not fill in for them, and the screens can be printed.",
+          "citation": "Rev. Proc. 2013-14 secs. 5.03, 6.02",
+          "source_ids": [
+            "irs-rp-2013-14"
+          ]
+        },
+        {
+          "q": "Can I send a return to my offshore processing team with the SSN on it?",
+          "a": "no",
+          "detail": "For 1040 clients, a U.S. preparer may not get consent to send the SSN offshore; it must be masked first, unless IRS-defined data protection safeguards are in place and the consent says so.",
+          "citation": "Treas. Reg. 301.7216-3(b)(4)",
+          "source_ids": [
+            "ecfr-301-7216-3"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14",
+        "irs-7216-center",
+        "irs-preparer-penalties"
+      ]
+    },
+    {
+      "id": "tax-security-ghosts",
+      "title": "Data security, identity theft and ghost preparers",
+      "plain": "Under the Gramm-Leach-Bliley Act, tax and accounting professionals count as financial institutions, so the FTC Safeguards Rule requires a written information security plan, a named coordinator, a risk assessment, tested safeguards and vendor contracts that require security. Multi-factor authentication is required for anyone who accesses client information. Breaches that affect 500 or more people must be reported to the FTC, generally within 30 days, and incidents must be reported to the IRS by the next business day. Ghost preparers are people who prepare returns for pay but won't sign them or put a PTIN on them; the IRS calls that a major red flag. The free Data security course here builds the security plan itself; this lesson covers what is specific to tax offices.",
+      "how": [
+        "Write your security plan with the Data security course or IRS Publication 5708, and review it every year before PTIN renewal.",
+        "Turn on multi-factor authentication for tax software, e-Services, email and cloud storage.",
+        "Know your IRS stakeholder liaison contact before you need it.",
+        "Watch for signs of stolen client data: returns rejected because one was already filed, clients getting IRS letters about returns they didn't file, or e-file acknowledgments you didn't send.",
+        "If a client says their last preparer wouldn't sign or put a PTIN on the return, point them to Form 14157 to report it."
+      ],
+      "qa": [
+        {
+          "q": "Does a one-person tax business really need a written security plan?",
+          "a": "yes",
+          "detail": "The IRS says federal law requires tax and accounting professionals to create and maintain one, and the PTIN form asks you to acknowledge that. IRS Publication 5708 has a sample plan built mainly for small practices.",
+          "citation": "16 CFR part 314; Form W-12 instructions, line 11",
+          "source_ids": [
+            "irs-ir-2026-92",
+            "irs-w12-instr",
+            "irs-opr-2026-22"
+          ]
+        },
+        {
+          "q": "Must I tell the IRS if my office computer is hacked?",
+          "a": "yes",
+          "detail": "Report it no later than the next business day after you confirm the incident. If your website caused it, stop collecting taxpayer information through that site until it is fixed.",
+          "citation": "IRS Publication 1345",
+          "source_ids": [
+            "irs-pub-1345"
+          ]
+        },
+        {
+          "q": "Is it legal to prepare returns for pay without signing them?",
+          "a": "no",
+          "detail": "Paid preparers must sign and include their PTIN. Each unsigned return is a $65 penalty for 2027 filings, and the IRS treats refusing to sign as a major red flag for fraud.",
+          "citation": "IRC 6695(b), (c); IRS Tax Tip 2026-27",
+          "source_ids": [
+            "irs-ghost-tip-2026-27",
+            "irs-rp-2025-32"
+          ]
+        },
+        {
+          "q": "Which form reports a bad preparer?",
+          "a": "depends",
+          "detail": "Form 14157 reports preparer misconduct. A 1040 filer who wants the IRS to fix their own account after a preparer altered the return or took the refund also uses Form 14157-A. Form 14039 reports identity theft.",
+          "citation": "IRS: Report a tax return preparer",
+          "source_ids": [
+            "irs-complaint-preparer"
+          ]
+        }
+      ],
+      "source_ids": [
+        "irs-ir-2026-92",
+        "irs-opr-2026-22",
+        "irs-pub-1345",
+        "irs-ghost-tip-2026-27",
+        "irs-complaint-preparer"
+      ]
+    },
+    {
+      "id": "tax-ads-fees",
+      "title": "Advertising, fees and refund products",
+      "plain": "Ads cannot be false, misleading or deceptive. You cannot use 'IRS' or 'Internal Revenue Service' in your business name, or IRS or Treasury seals, and refund-anticipation loans must be clearly called loans. Enrolled agents may not call themselves 'certified'; they may say 'admitted to practice before the Internal Revenue Service.' Practitioners under Circular 230 may not charge an unconscionable fee or, with narrow exceptions, a fee based on the size of the refund. If you publish a fee schedule, you cannot charge more than it says for at least 30 days. A preparer who endorses or cashes a client's refund check faces a $665 penalty per check for 2027 filings.",
+      "how": [
+        "Check every ad and website claim about refunds against what IRS publications actually say.",
+        "Label any refund-transfer or refund-anticipation product plainly, with its cost.",
+        "Price by form or by hour, not as a percentage of the refund.",
+        "Keep copies of e-file advertising until the end of the calendar year after its last use, and keep direct mail and e-commerce messages with the recipient list for 36 months.",
+        "Never endorse, cash or deposit a client's refund check."
+      ],
+      "qa": [
+        {
+          "q": "Can I charge 10% of the refund?",
+          "a": "no",
+          "detail": "For practitioners under Circular 230, a fee based on a percentage of the refund is a contingent fee, which is barred except for exam-related amended returns, interest and penalty refund claims, and court cases.",
+          "citation": "31 CFR 10.27(b), (c)",
+          "source_ids": [
+            "ecfr-10-27"
+          ]
+        },
+        {
+          "q": "Can I name my shop 'IRS Tax Help'?",
+          "a": "no",
+          "detail": "E-file providers may not use 'IRS' or 'Internal Revenue Service' in a doing-business-as name or use IRS or Treasury seals.",
+          "citation": "IRS Publication 3112",
+          "source_ids": [
+            "irs-pub-3112"
+          ]
+        },
+        {
+          "q": "Can an enrolled agent advertise as a 'certified tax expert'?",
+          "a": "no",
+          "detail": "Enrolled agents may not use the term 'certified' or imply they work for the IRS.",
+          "citation": "31 CFR 10.30(a)(1)",
+          "source_ids": [
+            "ecfr-10-30"
+          ]
+        },
+        {
+          "q": "Can I cash a client's refund check to collect my fee?",
+          "a": "no",
+          "detail": "Endorsing or negotiating a refund check issued to a taxpayer is a $665 penalty per check for returns filed in 2027, with no cap.",
+          "citation": "IRC 6695(f); Rev. Proc. 2025-32 sec. 4.54",
+          "source_ids": [
+            "irs-rp-2025-32"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-10-27",
+        "ecfr-10-30",
+        "irs-pub-3112",
+        "irs-rp-2025-32"
+      ]
+    },
+    {
+      "id": "tax-ohio",
+      "title": "Ohio worked example: state e-file and city income tax",
+      "plain": "Ohio, the Heart of America, is the worked example. Ohio requires a tax return preparer who prepares more than eleven original returns covered by R.C. 5747.082 in a calendar year to file all of them electronically; the rule does not apply in a year after one in which the preparer did ten or fewer. Each return filed on paper above the threshold is a $50 penalty, which the Tax Commissioner can waive or refund for good cause, and a preparer can ask the Department of Taxation for an exclusion on form IT EF OPT OUT. Most Ohio cities and villages also levy their own income tax under R.C. chapter 718. Municipal returns must carry the preparer's signature (a facsimile is accepted) and a checkbox that lets the tax administrator talk to the preparer about limited matters. Individual municipal returns are due on the state individual return due date, business returns by the 15th day of the fourth month after year-end, and a federal extension automatically extends the municipal filing date, though not the payment.",
+      "how": [
+        "Count your original Ohio returns each year; above eleven, e-file all of them.",
+        "If you truly can't e-file, send form IT EF OPT OUT to the Department of Taxation's Electronic Filing Unit and keep its written decision.",
+        "For each client, find which cities they lived and worked in and who administers each city's tax (the city itself or a regional agency).",
+        "Sign every municipal return you prepare and tick the preparer-contact checkbox when the client agrees.",
+        "Use the federal extension for municipal filing deadlines, but remind clients to pay city tax by the original date.",
+        "Use generic municipal forms when a city's own form is a problem; administrators must accept a generic form with all required information."
+      ],
+      "qa": [
+        {
+          "q": "I prepare about 30 Ohio returns a year. Must I e-file them?",
+          "a": "yes",
+          "detail": "Preparers of more than eleven original returns in a calendar year must file all original returns electronically; each paper return over the threshold is a $50 penalty.",
+          "citation": "R.C. 5747.082(C), (D)",
+          "source_ids": [
+            "orc-5747-082"
+          ]
+        },
+        {
+          "q": "Is there any way out of Ohio's preparer e-file rule?",
+          "a": "depends",
+          "detail": "A preparer may request an exclusion on form IT EF OPT OUT, and the Tax Commissioner may waive or refund the penalty for good cause.",
+          "citation": "R.C. 5747.082(D); Ohio form IT EF OPT OUT",
+          "source_ids": [
+            "orc-5747-082",
+            "ohio-it-ef-optout"
+          ]
+        },
+        {
+          "q": "Does a federal extension also extend my client's city income tax return?",
+          "a": "yes",
+          "detail": "An automatic six-month federal extension automatically extends the municipal filing date. It does not extend the time to pay unless the administrator grants that separately.",
+          "citation": "R.C. 718.05(G)",
+          "source_ids": [
+            "orc-718-05"
+          ]
+        },
+        {
+          "q": "Can a city refuse my client's return because it isn't on the city's own form?",
+          "a": "no",
+          "detail": "Municipal tax administrators must accept generic forms that contain all the information the municipality requires.",
+          "citation": "R.C. 718.05(L)",
+          "source_ids": [
+            "orc-718-05"
+          ]
+        },
+        {
+          "q": "Can the city tax office talk to me about my client's return?",
+          "a": "depends",
+          "detail": "Only if the client ticks the return's authorization checkbox, and then only on limited matters such as missing information, exams, refund or payment status and math-error notices.",
+          "citation": "R.C. 718.05(K)",
+          "source_ids": [
+            "orc-718-05"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-5747-082",
+        "orc-718-05"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "template": "tax-engagement-7216-consent",
+      "required": "required",
+      "who": "Every preparer who uses or discloses client tax information for anything beyond preparing the return",
+      "citation": "IRC 7216; Treas. Reg. 301.7216-3; Rev. Proc. 2013-14",
+      "must_include": [
+        "Names of the preparer and the taxpayer",
+        "The purpose and the specific recipients of each disclosure",
+        "A description of each use, listing each product type for solicitations",
+        "The specific tax return information covered",
+        "Taxpayer's signature and date, obtained before the use or disclosure",
+        "Duration (one year if not stated)",
+        "For 1040 clients: the mandatory statements, 12-point type on paper, separate use and disclosure documents, affirmative opt-in"
+      ],
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14"
+      ]
+    },
+    {
+      "template": "tax-due-diligence-8867",
+      "required": "required",
+      "who": "Preparers who determine EITC, CTC/ACTC, AOTC eligibility or head of household status",
+      "citation": "IRC 6695(g); Treas. Reg. 1.6695-2",
+      "must_include": [
+        "Form 8867 completed and submitted",
+        "Credit computation worksheet or record",
+        "Reasonable inquiries with contemporaneous notes",
+        "Three-year record retention",
+        "Firm-level procedures that are reasonably designed and routinely followed"
+      ],
+      "source_ids": [
+        "ecfr-1-6695-2"
+      ]
+    },
+    {
+      "template": "tax-efile-efin-security",
+      "required": "required",
+      "who": "Every Authorized IRS e-file Provider (EFIN holder)",
+      "citation": "IRS Publications 3112 and 1345; 16 CFR part 314",
+      "must_include": [
+        "Who are the Principals and Responsible Officials, and 30-day updates",
+        "EFIN protection: no sharing, renting or transfer",
+        "Identity checks and Form 8879 before transmission",
+        "Three-day transmission and acknowledgment handling",
+        "Refunds only to the taxpayer's own account",
+        "Next-business-day security incident reporting"
+      ],
+      "source_ids": [
+        "irs-pub-3112",
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "template": "tax-record-retention",
+      "required": "required",
+      "who": "Every signing preparer and preparer firm",
+      "citation": "IRC 6107(b); Treas. Reg. 1.6107-1; 1.6695-2(b)(4)",
+      "must_include": [
+        "Copy of each return or a list with name, TIN, tax year, return type",
+        "Record of the signing preparer for each return",
+        "Three years after the close of the return period",
+        "Available for IRS inspection on request"
+      ],
+      "source_ids": [
+        "ecfr-1-6107-1",
+        "ecfr-1-6695-2"
+      ]
+    },
+    {
+      "template": "tax-quality-review-signing",
+      "required": "expected",
+      "who": "Firms with more than one preparer, and any preparer who wants the due diligence 'normal office procedures' defense",
+      "citation": "IRC 6694, 6695(b)-(c); Treas. Reg. 1.6695-2(c)-(d)",
+      "must_include": [
+        "Who signs and who reviews",
+        "PTIN on every return",
+        "Client copy delivered at signing",
+        "Review of positions with no clear authority"
+      ],
+      "source_ids": [
+        "ecfr-1-6695-2",
+        "irs-preparer-penalties"
+      ]
+    },
+    {
+      "template": "tax-advertising-fees",
+      "required": "expected",
+      "who": "E-file providers and Circular 230 practitioners who advertise or publish fees",
+      "citation": "31 CFR 10.27, 10.30; IRS Publication 3112",
+      "must_include": [
+        "No false or misleading claims",
+        "No IRS names or seals",
+        "Refund loans labeled as loans",
+        "No contingent fees except where allowed",
+        "Ad copy retention"
+      ],
+      "source_ids": [
+        "ecfr-10-27",
+        "ecfr-10-30",
+        "irs-pub-3112"
+      ]
+    },
+    {
+      "template": "tax-identity-theft-response",
+      "required": "expected",
+      "who": "Every preparer and EFIN holder",
+      "citation": "IRS Publication 1345; 16 CFR part 314",
+      "must_include": [
+        "Next-business-day report to the IRS",
+        "FTC notice for events affecting 500 or more people",
+        "Client notice and referral to Form 14039",
+        "Stopping website data collection if the website caused the incident"
+      ],
+      "source_ids": [
+        "irs-pub-1345",
+        "irs-ir-2026-92",
+        "irs-complaint-preparer"
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Renew every PTIN for the coming year",
+      "when": "By December 31 each year (2026 PTINs expire December 31, 2026)",
+      "citation": "Treas. Reg. 1.6109-2(e)",
+      "source_ids": [
+        "irs-ir-2026-130"
+      ]
+    },
+    {
+      "what": "Enrolled agent enrollment renewal for SSNs ending in 7, 8 or 9 (or no SSN)",
+      "when": "Current cycle runs through January 31, 2027",
+      "citation": "IR-2026-130",
+      "source_ids": [
+        "irs-ir-2026-130"
+      ]
+    },
+    {
+      "what": "Update your IRS e-file application",
+      "when": "Within 30 days of any change in Principals, Responsible Officials, addresses or phone numbers",
+      "citation": "IRS Publication 3112",
+      "source_ids": [
+        "irs-pub-3112"
+      ]
+    },
+    {
+      "what": "Transmit e-filed returns",
+      "when": "Within three calendar days after you have everything needed to file",
+      "citation": "IRS Publication 1345",
+      "source_ids": [
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "what": "Report a security incident to the IRS",
+      "when": "No later than the next business day after confirming it",
+      "citation": "IRS Publication 1345",
+      "source_ids": [
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "what": "Report a security event affecting 500 or more people to the FTC",
+      "when": "Generally within 30 days of discovery",
+      "citation": "16 CFR part 314",
+      "source_ids": [
+        "irs-ir-2026-92"
+      ]
+    },
+    {
+      "what": "Keep return copies or the return list",
+      "when": "3 years after the close of the return period in which the return was presented for signature",
+      "citation": "Treas. Reg. 1.6107-1(b)(2)",
+      "source_ids": [
+        "ecfr-1-6107-1"
+      ]
+    },
+    {
+      "what": "Keep Form 8867 and due diligence records",
+      "when": "3 years from the latest of the return due date, the e-file date, or other dates in the rule",
+      "citation": "Treas. Reg. 1.6695-2(b)(4)(ii)",
+      "source_ids": [
+        "ecfr-1-6695-2"
+      ]
+    },
+    {
+      "what": "Keep Forms 8879 and 8878",
+      "when": "3 years from the return due date or IRS received date, whichever is later",
+      "citation": "IRS Publication 1345",
+      "source_ids": [
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "what": "Ask for review of an e-file sanction",
+      "when": "In writing within 30 calendar days",
+      "citation": "IRS Publication 3112",
+      "source_ids": [
+        "irs-pub-3112"
+      ]
+    },
+    {
+      "what": "Ohio municipal income tax return, individuals",
+      "when": "On the date the state individual income tax return is due under R.C. 5747.08(G); extended with a federal extension to the 15th day of the tenth month after year-end",
+      "citation": "R.C. 718.05(G)",
+      "source_ids": [
+        "orc-718-05"
+      ]
+    },
+    {
+      "what": "Ohio municipal income tax return, businesses (net profit)",
+      "when": "15th day of the fourth month after year-end (or the later federal due date); extended with a federal extension to the 15th day of the eleventh month",
+      "citation": "R.C. 718.05(G)",
+      "source_ids": [
+        "orc-718-05"
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Lending or sharing an EFIN or PTIN",
+      "detail": "EFINs and PTINs belong to one firm or person. Sharing them is grounds for e-file sanctions and is how ghost-preparer schemes hide. Each preparer gets their own PTIN; each office gets its own EFIN.",
+      "source_ids": [
+        "irs-pub-3112",
+        "irs-ghost-tip-2026-27"
+      ]
+    },
+    {
+      "title": "Ticking through Form 8867 without asking questions",
+      "detail": "The form is only one of four duties. When facts look incomplete or inconsistent you must ask and write down the questions and answers at the time; a blank file costs $665 per credit for 2027 filings.",
+      "source_ids": [
+        "ecfr-1-6695-2",
+        "irs-rp-2025-32"
+      ]
+    },
+    {
+      "title": "Getting 7216 consent after the fact, or burying it in the engagement letter for 1040 clients",
+      "detail": "Consent must come before the use or disclosure, and for 1040 clients it must be its own document with the mandatory statements. Use and disclosure consents must be separate.",
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14"
+      ]
+    },
+    {
+      "title": "Routing refunds through the preparer's account",
+      "detail": "Refunds must go to accounts in the taxpayer's own name, providers cannot charge a separate direct deposit fee, and cashing a client's refund check is a per-check penalty.",
+      "source_ids": [
+        "irs-pub-1345",
+        "irs-rp-2025-32"
+      ]
+    },
+    {
+      "title": "Forgetting to update the e-file application when people change",
+      "detail": "Changes must be filed within 30 days. The IRS may inactivate an EFIN if a deceased Principal or Responsible Official is not removed within 30 days.",
+      "source_ids": [
+        "irs-pub-3112"
+      ]
+    }
+  ],
+  "pain_points": [
+    {
+      "title": "No federal minimum standard for preparers",
+      "who": "Clients, and credentialed preparers competing with untrained ones",
+      "problem": "Since Loving v. IRS (2014), anyone with an $18.75 PTIN can prepare returns for pay with no test or education. The Taxpayer Advocate reports that over 60% of returns prepared for hire in 2023 came from non-credentialed preparers, and that for tax year 2022 non-credentialed preparers did 82% of paid-preparer EITC returns but accounted for 96% of the dollars in EITC audit adjustments on prepared returns. Clients pay the back tax, interest and penalties when a return is wrong.",
+      "reform_ideas": [
+        {
+          "idea": "Give Treasury authority to set minimum competency standards for paid preparers and revoke PTINs of sanctioned preparers",
+          "example": "National Taxpayer Advocate, Purple Book (December 2024), Legislative Recommendation #4 (amend 31 U.S.C. 330 and IRC 6109)",
+          "source_ids": [
+            "tas-purple-book-2024-lr4"
+          ]
+        },
+        {
+          "idea": "Require yearly continuing education for PTIN holders and let the IRS suspend or revoke PTINs for a pattern of errors or misconduct",
+          "example": "Senate Finance Committee leaders' Taxpayer Assistance and Service (TAS) Act discussion draft, section 504, released January 30, 2025",
+          "source_ids": [
+            "tas-blog-tas-act-2025"
+          ]
+        },
+        {
+          "idea": "Authorize IRS oversight of paid preparers along with higher penalties for noncompliant preparation and e-filing",
+          "example": "Treasury's Fiscal Year 2025 revenue proposals (Greenbook), 'Expand and increase penalties for noncompliant return preparation and e-filing and authorize IRS oversight of paid preparers'",
+          "source_ids": [
+            "treasury-greenbook-fy2025"
+          ]
+        },
+        {
+          "idea": "Adopt a state license with an exam and continuing education",
+          "example": "Oregon licenses preparers (80 hours of education, a state exam, 30 hours of yearly CE as of GAO's 2008 review); GAO found Oregon paid-preparer returns had about 72% higher odds of being accurate. California registers preparers with 60 hours of education, 20 hours of CE and a $5,000 bond (as of 2008).",
+          "source_ids": [
+            "gao-08-781"
+          ]
+        }
+      ],
+      "source_ids": [
+        "tas-blog-tas-act-2025",
+        "tas-purple-book-2024-lr4"
+      ]
+    },
+    {
+      "title": "Ghost preparers and refund grabs undercut honest shops",
+      "who": "Storefront and seasonal preparers who sign their work, and their clients",
+      "problem": "Preparers who don't sign returns or use a PTIN can promise bigger refunds and disappear after filing, leaving clients with penalties and audits. Current penalties ($65 per unsigned return for 2027 filings) are small next to the fees involved, and it is unclear whether the refund-check penalty reaches debit cards issued in place of checks.",
+      "reform_ideas": [
+        {
+          "idea": "Penalize PTIN misuse and refund misappropriation directly",
+          "example": "TAS Act discussion draft (January 2025): section 502 ($250 per violation, up to $75,000, for not using your own PTIN) and section 503 (refund misappropriation penalty of the greater of $1,000 or 100% of the amount)",
+          "source_ids": [
+            "tas-blog-tas-act-2025"
+          ]
+        },
+        {
+          "idea": "Clarify that the refund-check penalty in IRC 6695(f) covers debit cards issued in place of refund checks",
+          "example": "National Taxpayer Advocate recommendation to Congress, April 2025 blog on the TAS Act",
+          "source_ids": [
+            "tas-blog-tas-act-2025"
+          ]
+        }
+      ],
+      "source_ids": [
+        "irs-ghost-tip-2026-27",
+        "irs-rp-2025-32",
+        "tas-blog-tas-act-2025"
+      ]
+    },
+    {
+      "title": "Consent paperwork written for 2009 offices",
+      "who": "Small firms and solo preparers who offer any service beyond the return",
+      "problem": "Each use or disclosure of client data outside return prep needs its own signed consent, use and disclosure on separate documents, 12-point type on paper, set mandatory statements and an e-signature method of at least 5 characters. The format rules date to Rev. Proc. 2013-14 and the 2009 regulations, and a mistake can be a misdemeanor.",
+      "reform_ideas": [
+        {
+          "idea": "Ask the IRS to modernize the consent format rules for current e-signature and client-portal practice",
+          "example": "The IRS has expanded permitted uses before: the final regulations effective December 28, 2012 allowed anonymous statistics from at least 10 returns, conflict-of-interest checks and due diligence in the sale of a practice without consent",
+          "source_ids": [
+            "irs-7216-center"
+          ]
+        }
+      ],
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14"
+      ]
+    },
+    {
+      "title": "Bank-grade security duties on one-person offices",
+      "who": "Solo and seasonal preparers",
+      "problem": "The FTC Safeguards Rule treats every tax preparer as a financial institution: a written program, a named coordinator, risk assessment, testing, multi-factor authentication, vendor contracts and FTC breach notices. A solo preparer has to build and maintain the same program a large firm does, on top of IRS e-file security duties.",
+      "reform_ideas": [
+        {
+          "idea": "Ask for free, ready-to-use templates and scaled expectations for very small practices",
+          "example": "IRS Publication 5708, a 28-page sample written information security plan designed mainly for smaller practices, produced with the Security Summit",
+          "source_ids": [
+            "irs-opr-2026-22"
+          ]
+        }
+      ],
+      "source_ids": [
+        "irs-ir-2026-92",
+        "irs-opr-2026-22"
+      ]
+    }
+  ],
+  "push_back": {
+    "rule_writer": "Treasury and the IRS write the preparer rules under the Internal Revenue Code (PTIN and penalty rules in 26 CFR, consent rules in 26 CFR 301.7216) and the Circular 230 practice rules (31 CFR part 10) under 31 U.S.C. 330. The FTC writes the Safeguards Rule (16 CFR part 314). Any federal licensing of preparers needs a new law from Congress after Loving v. IRS.",
+    "comment_url": "https://www.regulations.gov/ (search for IRS or FTC dockets; IRS proposed rules carry a REG- number)",
+    "feedback_url": "https://www.irs.gov/help/report-fraud/make-a-complaint-about-a-tax-return-preparer",
+    "lawmakers": "In Congress, the House Ways and Means Committee and the Senate Finance Committee write tax law and oversee the IRS; the Senate Finance leaders released the TAS Act draft on preparer oversight. In Ohio, the General Assembly writes the state and municipal income tax laws (R.C. chapters 5747 and 718); write your own state representative and senator.",
+    "source_ids": [
+      "tas-blog-tas-act-2025",
+      "tas-purple-book-2024-lr4",
+      "irs-complaint-preparer"
+    ]
+  },
+  "templates": [
+    {
+      "id": "tax-engagement-7216-consent",
+      "name": "Engagement and client consent (section 7216) procedure",
+      "icon": "doc",
+      "summary": "How {business} signs up each client, explains what it will and won't do, and gets valid written consent before using or sharing tax information for anything beyond preparing the return.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure covers every new and returning client of {business}, for individual (Form 1040 series) and business returns, payroll returns and bookkeeping. It sets how we agree on the work and how we get consent under IRC 7216 and 26 CFR 301.7216-3 before we use or disclose tax return information outside preparing the return. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: engagement letter",
+          "blocks": [
+            {
+              "ol": [
+                "Before any work starts, the preparer sends or hands the client the engagement letter for the service (individual return, business return, payroll filings, bookkeeping).",
+                "The letter states: the returns and years covered; what the client must provide and by when; the fee or how it is figured (never a share of the refund); who signs the return; that the client gets a complete copy of what is filed; whether {business} may represent the client before the IRS and on which matters; and how records are kept and returned.",
+                "If the preparer is not an attorney, CPA or enrolled agent, the letter says plainly what representation, if any, the preparer can offer (an Annual Filing Season Program Record of Completion allows only limited representation on returns the preparer prepared and signed).",
+                "The client signs and dates the letter. The preparer files it in the client folder before starting the return.",
+                "Returning clients sign a new letter each year or whenever the scope or fee changes."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: decide whether consent is needed",
+          "blocks": [
+            {
+              "p": "{compliance_lead} keeps a list of every way {business} uses or shares client tax information. Update it each year before the season."
+            },
+            {
+              "table": [
+                [
+                  "Use or disclosure",
+                  "Consent needed?"
+                ],
+                [
+                  "Preparing, reviewing and e-filing this client's return in our own office",
+                  "No"
+                ],
+                [
+                  "Sending data to our tax software or e-file transmitter to prepare and file the return",
+                  "Check the list of permitted disclosures in 26 CFR 301.7216-2 with {compliance_lead}; record the answer here: ____"
+                ],
+                [
+                  "Using return data to offer other services or products (loans, insurance, investments, bookkeeping, next year's marketing)",
+                  "Yes: a use consent listing each product type"
+                ],
+                [
+                  "Sending data to another company (lender, refund-transfer bank, outside bookkeeper, outsourced or offshore preparer)",
+                  "Yes: a disclosure consent naming the recipient and purpose"
+                ],
+                [
+                  "Sending data to a preparer outside the United States",
+                  "Yes, and mask or redact the SSN for 1040 clients unless IRS-approved safeguards are in place"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: getting a valid consent",
+          "blocks": [
+            {
+              "ol": [
+                "Use the {business} consent form for that exact purpose. Use consents and disclosure consents are separate documents.",
+                "For Form 1040 series clients, the form follows Rev. Proc. 2013-14: paper at 8.5 x 11 or larger with only consent text on it, at least 12-point type; the mandatory statements for that type of consent; the TIGTA contact statement; and an opt-in the client actively selects (no pre-checked boxes).",
+                "For business and other non-1040 clients, the consent may be in the engagement letter, but it still names the preparer, the client, the purpose, the recipients (or a described class) and the information covered.",
+                "Each consent names {business} and the client, states the purpose and recipients or the specific use, lists the information covered and states how long it lasts (one year if left blank).",
+                "If the consent covers the entire return, it tells the client they may ask for a more limited disclosure.",
+                "The client signs and dates the consent BEFORE any use or disclosure. Never fill in blanks after signing, and never backdate.",
+                "Electronic consents: the client types a PIN of at least 5 characters, their own name, or another 5-character identifier the software does not fill in. The screens must be printable.",
+                "Do not make preparing the return depend on signing a consent for a non-tax purpose. If the client says no, note it and do not ask again for a similar purpose.",
+                "Do not ask for consent to solicit unrelated products after you have handed the return over for signature.",
+                "Give the client a copy of the signed consent at signing (or let them print or save it).",
+                "File the consent in the client folder and log it in the consent log."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Who does what",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do"
+                ],
+                [
+                  "Preparer",
+                  "Sends the engagement letter, gets consents signed before any covered use or disclosure, files both"
+                ],
+                [
+                  "{compliance_lead}",
+                  "Keeps the use and disclosure list, approves the consent forms each year, checks the consent log monthly in season"
+                ],
+                [
+                  "{owner} ({owner_title})",
+                  "Approves any new data-sharing arrangement before it starts"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "If something goes wrong",
+          "blocks": [
+            {
+              "p": "Anyone who learns that client information was used or shared without a needed consent tells {compliance_lead} the same day. {compliance_lead} stops the use or disclosure, records what happened, and decides with {owner} whether it is also a security incident under the identity theft and security incident procedure."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "One person: keep one engagement letter per service and one consent form per purpose. If you only prepare and e-file returns and share nothing else, your consent list may be short; write that down so you can show it.",
+        "small": "Use the same forms for everyone. The owner approves any new vendor or lender before data goes to them.",
+        "mid": "Name a compliance lead, keep the consent log in the practice software, and spot-check 10 client files per preparer each month in season.",
+        "large": "Keep the use and disclosure list under a policy owner, have legal review new consent forms, and test consent capture in software before each season at every site."
+      },
+      "risk": "Clients hand preparers their most sensitive financial data. Section 7216 exists so that data isn't sold, shared or used to push loans and products without the client's knowing, voluntary agreement.",
+      "tested": "Expect an examiner or auditor to pull client files and ask for the signed, dated consent for each use or disclosure outside return preparation, check that it predates the use, and check the 1040 format and mandatory statements.",
+      "records": [
+        "Signed engagement letters: keep at least as long as the return records (3 years after the return period closes)",
+        "Signed consent forms and declined-consent notes: keep with the client file; the consent itself lasts the period it states, or one year",
+        "Consent log (date, client, type, recipient, expiry)",
+        "Use and disclosure list, by year"
+      ],
+      "citations": [
+        "IRC 7216",
+        "26 CFR 301.7216-3",
+        "Rev. Proc. 2013-14",
+        "Rev. Rul. 2010-4"
+      ],
+      "source_ids": [
+        "ecfr-301-7216-3",
+        "irs-rp-2013-14",
+        "irs-7216-center",
+        "irs-afsp"
+      ]
+    },
+    {
+      "id": "tax-due-diligence-8867",
+      "name": "Due diligence procedure for refundable credits and head of household (Form 8867)",
+      "icon": "check",
+      "summary": "The steps {business} preparers follow on every return claiming the earned income credit, child tax credit, American opportunity credit or head of household status.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure applies to every return or refund claim {business} prepares that claims the earned income credit (EIC), the child tax credit or additional child tax credit, the American opportunity tax credit (AOTC), or head of household (HOH) filing status. Each credit and the HOH decision is checked separately, because each one can bring its own penalty under IRC 6695(g) ($665 per failure for returns filed in 2027). Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: interview and documents",
+          "blocks": [
+            {
+              "ol": [
+                "The preparer gives the client the {business} intake questionnaire covering household members, each child's age, relationship and months lived with the client, who paid household costs, school enrollment and expenses, and all income including self-employment.",
+                "The preparer reviews the answers with the client in person or by phone, not just on paper.",
+                "The preparer asks follow-up questions whenever an answer looks incorrect, inconsistent or incomplete. Examples: a young client claiming a child as a son or daughter; a child who lived part of the year elsewhere; self-employment income with no records; a student with no Form 1098-T.",
+                "The preparer writes each follow-up question and the client's answer in the file at the time, with the date and the preparer's initials.",
+                "The preparer asks for documents where the rules or the answers call for them (school or medical records for residency, Form 1098-T and receipts for AOTC, a simple income and expense summary for a business), and keeps copies of what was relied on.",
+                "If the client cannot or will not answer reasonable questions, the preparer does not claim the credit or status. The preparer tells {compliance_lead} and notes the decision."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: Form 8867 and the computation",
+          "blocks": [
+            {
+              "ol": [
+                "Complete Form 8867 from what the client told you and what you reasonably know. Every question is answered; nothing is pre-filled from last year without asking again.",
+                "Complete the credit worksheet in the form instructions, or keep your software's computation record showing the method and figures used.",
+                "Signing preparer who e-files: submit Form 8867 with the return. Signing preparer filing on paper: give Form 8867 to the client to attach. Non-signing preparer: give it to the signing preparer.",
+                "Before signing, the reviewer (see the quality review procedure) checks that Form 8867, the computation and the inquiry notes are in the file."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: keep the file",
+          "blocks": [
+            {
+              "ol": [
+                "The due diligence file holds: Form 8867, the computation, the intake questionnaire, the follow-up notes showing how, when and from whom information came, and copies of documents relied on.",
+                "Keep it for 3 years from the latest of: the return due date (without extensions), the e-file date, or the date presented to the client for signature (paper), or for a non-signing preparer the date their part went to the signing preparer.",
+                "Files may be paper or electronic, but must be retrievable by client name and year."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: firm checks",
+          "blocks": [
+            {
+              "ol": [
+                "{compliance_lead} reviews a sample of covered returns from each preparer every two weeks during filing season, checking that all four duties were met.",
+                "Problems found are corrected before filing where possible and logged. Repeated misses lead to retraining, and then to a preparer not handling covered credits.",
+                "{compliance_lead} reports the results to {owner} at the end of each season. The firm keeps this procedure and the review log to show its procedures are reasonably designed and routinely followed.",
+                "Before each season every preparer completes training on the current credit rules and this procedure; {compliance_lead} keeps the attendance record."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Who does what",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do"
+                ],
+                [
+                  "Preparer",
+                  "Interviews, asks follow-ups, documents, completes Form 8867 and the computation, keeps the file"
+                ],
+                [
+                  "Reviewer",
+                  "Confirms the file is complete before the return is signed"
+                ],
+                [
+                  "{compliance_lead}",
+                  "Runs the season training, samples files, keeps the review log"
+                ],
+                [
+                  "{owner} ({owner_title})",
+                  "Reviews season results and approves changes to this procedure"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "You are preparer, reviewer and compliance lead. Use the same questionnaire every time, write notes the same day, and before signing walk through a printed four-item checklist (8867, computation, notes, documents) for each covered credit.",
+        "small": "Have a second person check each covered return's file before signing during the busiest weeks, and keep the sample log even if it is short.",
+        "mid": "Name a due diligence lead, sample at least 10% of covered returns per preparer in season, and track repeat misses by preparer.",
+        "large": "Run due diligence sampling at each site with central reporting, train every seasonal hire before they touch a covered return, and have an independent reviewer test the program each year."
+      },
+      "risk": "Refundable credits pay out cash even when no tax was owed, so errors and fraud cost the Treasury billions and leave clients owing it back. The rules make the preparer ask the questions a reasonable professional would before the money goes out.",
+      "tested": "Expect an IRS due diligence visit or audit to pull covered returns and ask for Form 8867, the computation, your contemporaneous inquiry notes and the documents you relied on, and to ask how the firm trains and checks preparers.",
+      "records": [
+        "Form 8867, credit computation, intake questionnaire, inquiry notes and copies of documents relied on: 3 years from the dates in 26 CFR 1.6695-2(b)(4)(ii)",
+        "Season training attendance records",
+        "Due diligence review log and season summary"
+      ],
+      "citations": [
+        "IRC 6695(g)",
+        "26 CFR 1.6695-2",
+        "Rev. Proc. 2025-32 sec. 4.54"
+      ],
+      "source_ids": [
+        "ecfr-1-6695-2",
+        "irs-rp-2025-32"
+      ]
+    },
+    {
+      "id": "tax-efile-efin-security",
+      "name": "E-file and EFIN procedure",
+      "icon": "lock",
+      "summary": "How {business} protects its EFIN, keeps its IRS e-file application current, and handles each e-filed return from identity check to acknowledgment.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "{business} is an Authorized IRS e-file Provider. This procedure covers our EFIN, our e-file application and every return we e-file, following IRS Publications 3112 and 1345. Effective {effective}. Responsible Official: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: the EFIN and the application",
+          "blocks": [
+            {
+              "ol": [
+                "Our EFIN belongs to {business} at {address} only. No one may share, rent, lend, sell or transfer it, or file returns under it for another business. Each office that originates e-filed returns has its own EFIN.",
+                "{compliance_lead} keeps a list of every Principal and Responsible Official and checks it monthly.",
+                "Within 30 days of any change (a Principal or Responsible Official joins or leaves, an address or phone changes), {compliance_lead} updates the e-file application in e-Services and saves the confirmation. Someone who dies or leaves is removed within 30 days.",
+                "If {business} changes its structure in a way that needs a new EIN, or buys another practice, we apply for a new EFIN; we never use the seller's EFIN.",
+                "Principals and Responsible Officials keep their own tax filings current, because the IRS runs compliance checks on them.",
+                "Only named staff have e-Services and transmission credentials. Credentials are never shared. Access is removed the day someone leaves."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: each e-filed return",
+          "blocks": [
+            {
+              "ol": [
+                "Confirm the identity and taxpayer ID of the client, spouse and dependents. For a client you don't know, ask for two forms of ID, preferably one with a photo.",
+                "Prepare and review the return under the quality review procedure.",
+                "Give the client the complete return copy. The client signs and dates Form 8879 (or 8878) before we transmit. Electronic signatures follow the software's identity verification.",
+                "Transmit within three calendar days after we have everything needed. Never hold returns to send in batches.",
+                "Check acknowledgments every business day. Fix and resend rejects promptly, and tell the client if a reject can't be fixed so they can file on paper.",
+                "Direct deposit goes only to accounts in the client's own name. We never route a refund to a {business} account and never charge a separate fee for direct deposit.",
+                "Keep the signed Form 8879 for 3 years from the return due date or the date the IRS received the return, whichever is later. Send it to the IRS only if asked."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: monitoring visits",
+          "blocks": [
+            {
+              "ol": [
+                "If the IRS schedules a monitoring visit, {compliance_lead} gathers: the e-file application printout, Forms 8879, the return list, current advertising, the security plan and the office security setup.",
+                "{compliance_lead} attends the visit, keeps notes of what was asked and what was handed over, and tracks any findings to closure.",
+                "If {business} receives a sanction letter, {owner} decides within 10 days whether to ask for administrative review, which must be in writing within 30 calendar days."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Who does what",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do"
+                ],
+                [
+                  "{owner} ({owner_title})",
+                  "Principal; approves anyone added to the application"
+                ],
+                [
+                  "{compliance_lead}",
+                  "Responsible Official; keeps the application current, checks acknowledgments, handles IRS visits"
+                ],
+                [
+                  "Preparers",
+                  "Verify identity, get Form 8879 signed before transmission, keep refunds in the client's name"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "You are the Principal and Responsible Official. Put a recurring calendar reminder to re-check your e-file application each quarter and after any move or new phone number.",
+        "small": "List a second Responsible Official so the EFIN stays usable if the owner is out, and keep both up to date.",
+        "mid": "Keep a register of EFINs by office, review credentials monthly, and have the Responsible Official sign off on the acknowledgment log weekly in season.",
+        "large": "Assign a Responsible Official per site, centralize the application register, and have internal audit test EFIN controls and 8879 retention each year."
+      },
+      "risk": "An EFIN is the key that lets returns, and refunds, flow into the IRS system. Lent or stolen EFINs are a common tool for refund fraud and ghost preparers, so the IRS ties each one to vetted, named people.",
+      "tested": "Expect IRS monitoring to review your e-file application against who actually works there, signed Forms 8879, reject and defect rates, advertising, office security, and the tax compliance of the firm and its Principals.",
+      "records": [
+        "E-file application confirmations and change history",
+        "Forms 8879 and 8878: 3 years from the return due date or IRS received date, whichever is later",
+        "Acknowledgment and reject log",
+        "Credential access list",
+        "Monitoring visit notes and findings"
+      ],
+      "citations": [
+        "IRS Publication 3112",
+        "IRS Publication 1345"
+      ],
+      "source_ids": [
+        "irs-pub-3112",
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "id": "tax-record-retention",
+      "name": "Client record retention procedure",
+      "icon": "doc",
+      "summary": "What {business} keeps for each return and client, for how long, where, and how it is returned or destroyed.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure sets how {business} keeps and disposes of client records, so we meet IRC 6107(b) and 26 CFR 1.6107-1 (return copies or list), the due diligence and e-file record rules, and our security plan. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "What we keep and for how long",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Record",
+                  "Keep for",
+                  "Rule"
+                ],
+                [
+                  "Copy of each return we prepare, or the return list (client name, TIN, tax year, type of return, signing preparer)",
+                  "3 years after the close of the return period in which the return was presented for signature",
+                  "26 CFR 1.6107-1(b)"
+                ],
+                [
+                  "Form 8867, credit computations, inquiry notes, documents relied on",
+                  "3 years from the dates in the due diligence rule",
+                  "26 CFR 1.6695-2(b)(4)"
+                ],
+                [
+                  "Forms 8879 and 8878",
+                  "3 years from the return due date or IRS received date, whichever is later",
+                  "IRS Publication 1345"
+                ],
+                [
+                  "Section 7216 consents",
+                  "With the client file for at least the same 3 years",
+                  "Good practice"
+                ],
+                [
+                  "E-file advertising copies",
+                  "Until the end of the calendar year after last use",
+                  "IRS Publication 3112"
+                ],
+                [
+                  "Direct mail and e-commerce solicitations with recipient list",
+                  "36 months from last use",
+                  "31 CFR 10.30(c)"
+                ],
+                [
+                  "Firm policy: all of the above",
+                  "{business} keeps return files for ____ years (at least the longest period above)",
+                  "Owner decision"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure",
+          "blocks": [
+            {
+              "ol": [
+                "Every return is logged in the return list when it is presented for signature: client name, TIN (masked in reports), tax year, form type, signing preparer and date.",
+                "Each client has one folder (paper or electronic) per tax year holding the return copy, engagement letter, consents, Form 8879 and the due diligence file.",
+                "Electronic files are stored only in {business}'s approved systems, encrypted, with access limited to staff who need them.",
+                "Records must be available to the IRS on request. {compliance_lead} can pull any client-year within one business day.",
+                "Client originals (W-2s, 1099s, receipts) are returned to the client when the return is done. We keep copies only of what we relied on.",
+                "Each January, {compliance_lead} runs the retention report and lists files past the firm's retention period.",
+                "Files on hold (IRS notice, audit, dispute, legal hold) are not destroyed until {owner} releases the hold in writing.",
+                "Expired paper files are cross-cut shredded; expired electronic files are deleted from systems and backups on the next backup cycle. {compliance_lead} signs the destruction log.",
+                "If {business} closes or is sold, {owner} names who will hold the records for the rest of the retention period and tells clients."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Keep the return list in your tax software and export it each year to a dated, encrypted file. One annual purge day in January is enough.",
+        "small": "Assign one person to own the retention report and destruction log; everyone else files the same way.",
+        "mid": "Write the retention schedule into the practice management system and lock deletion to the compliance lead.",
+        "large": "Use a records management system with legal holds, site-level records owners, and annual internal audit of retention and destruction."
+      },
+      "risk": "The IRS needs to trace returns back to the preparer who did them when it finds fraud or errors, and clients need their records when notices come. Keeping data too long, on the other hand, enlarges what a thief can steal.",
+      "tested": "Expect the IRS to ask for the return copy or list for a given year, the signing preparer for named returns, and Forms 8879 and due diligence files within the retention period; a security review will also ask how you destroy old records.",
+      "records": [
+        "Return list or return copies: 3 years after the close of the return period (26 CFR 1.6107-1(b)(2))",
+        "Retention report and destruction log: keep at least 3 years",
+        "Legal hold notices until released"
+      ],
+      "citations": [
+        "IRC 6107(b)",
+        "26 CFR 1.6107-1",
+        "26 CFR 1.6695-2(b)(4)",
+        "31 CFR 10.30(c)",
+        "IRS Publications 1345 and 3112"
+      ],
+      "source_ids": [
+        "ecfr-1-6107-1",
+        "ecfr-1-6695-2",
+        "irs-pub-1345",
+        "irs-pub-3112",
+        "ecfr-10-30"
+      ]
+    },
+    {
+      "id": "tax-quality-review-signing",
+      "name": "Quality review and signing procedure",
+      "icon": "check",
+      "summary": "How {business} checks each return before it goes out, who signs it, and how the client gets their copy.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure applies to every federal, state and city return {business} prepares for pay. It meets the signing, PTIN and client-copy rules (IRC 6695(a)-(c), 26 CFR 1.6107-1, 26 CFR 1.6109-2) and helps us avoid understatement penalties under IRC 6694. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: before review",
+          "blocks": [
+            {
+              "ol": [
+                "The preparer confirms they hold a current PTIN for this year and that the PTIN, and the firm EIN, print on the return.",
+                "The preparer completes the {business} return checklist: client identity confirmed, all income documents entered, prior-year carryovers checked, credits and HOH status have a complete due diligence file, bank account is in the client's name.",
+                "The preparer flags any position where the law is unclear or the amount is large, with a short note of the authority relied on."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: review",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Return type",
+                  "Review"
+                ],
+                [
+                  "Simple wage return, no flags",
+                  "Self-review against the checklist"
+                ],
+                [
+                  "Return with EIC, CTC, AOTC or HOH",
+                  "Second-person review of the due diligence file"
+                ],
+                [
+                  "Business, rental, first-year client, amended return, or any flagged position",
+                  "Second-person review of the whole return"
+                ],
+                [
+                  "Return with refund over $____ or tax due over $____ (firm sets)",
+                  "Review by {compliance_lead} or {owner}"
+                ]
+              ]
+            },
+            {
+              "ol": [
+                "The reviewer compares key figures to source documents and last year's return and writes questions in the review notes.",
+                "The preparer answers each question in writing and fixes errors. The reviewer initials and dates the sign-off.",
+                "A position the reviewer believes lacks a reasonable basis is not taken unless {owner} approves after reviewing the authority; if the rules allow disclosure to support it, the preparer discusses that with the client and notes the decision."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: signing and the client copy",
+          "blocks": [
+            {
+              "ol": [
+                "The preparer with primary responsibility for the return signs it, by hand or by the electronic method the IRS allows, with their PTIN. Never sign for another preparer and never leave the preparer section blank.",
+                "Give the client a complete copy, matching what will be filed, including schedules and the e-filed data, no later than when the return is presented for signature. Note the date and method of delivery.",
+                "Never let a client sign a blank or incomplete return or Form 8879.",
+                "Log the return in the return list with the signing preparer's name."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: after filing",
+          "blocks": [
+            {
+              "ol": [
+                "When an IRS or state notice arrives on a return we prepared, the signing preparer and reviewer look at what went wrong.",
+                "{compliance_lead} keeps an error log by cause and updates the checklist or training before next season."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "There is no second person: let each return sit overnight, then review it fresh against the checklist before signing. Consider trading reviews of complex returns with another preparer, with a disclosure consent if the regulations require one.",
+        "small": "Pair preparers so each has a regular reviewer; the owner reviews flagged positions.",
+        "mid": "Set review levels by return type in software, track reviewer sign-off rates, and report error-log trends monthly in season.",
+        "large": "Run a quality control function separate from production, with sampling across sites, error metrics by preparer and an annual independent review."
+      },
+      "risk": "A wrong return lands on the client as tax, interest and penalties, and on the preparer as IRC 6694 and 6695 penalties. Signing and giving a copy make the preparer accountable and let the client see what was filed in their name.",
+      "tested": "Expect an examiner to check that returns are signed with a valid PTIN, that clients received a complete copy, and to ask for your review notes and how you decide on uncertain positions.",
+      "records": [
+        "Return checklist and review notes, with sign-off: keep with the return file for the retention period",
+        "Client copy delivery record",
+        "Error log by season"
+      ],
+      "citations": [
+        "IRC 6694",
+        "IRC 6695(a)-(c)",
+        "26 CFR 1.6107-1(a)",
+        "26 CFR 1.6109-2(a)"
+      ],
+      "source_ids": [
+        "ecfr-1-6107-1",
+        "ecfr-1-6109-2",
+        "irs-preparer-penalties",
+        "irs-rp-2025-32",
+        "irs-ghost-tip-2026-27"
+      ]
+    },
+    {
+      "id": "tax-advertising-fees",
+      "name": "Advertising and fee procedure",
+      "icon": "target",
+      "summary": "How {business} approves ads, sets and publishes fees, and offers refund-related products honestly.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure covers every ad, sign, website, social post, flyer, email or text {business} uses to win clients, and how we set and publish fees. It follows IRS Publication 3112 (e-file advertising) and Circular 230 sections 10.27 and 10.30. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: approving ads",
+          "blocks": [
+            {
+              "ol": [
+                "No ad goes out until {compliance_lead} approves it in writing (an email is fine).",
+                "Check each claim: nothing false, misleading or deceptive; refund timing and amounts match what IRS publications say; no promise of a refund size.",
+                "Never use 'IRS', 'Internal Revenue Service', or IRS or Treasury seals in our name or ads. Use the IRS e-file logo only as the IRS design rules allow.",
+                "Credentials are stated exactly: CPAs and attorneys by license; enrolled agents as 'enrolled agent' or 'admitted to practice before the Internal Revenue Service', never 'certified'; AFSP participants as holding a Record of Completion. Never imply we work for the IRS.",
+                "Any refund-anticipation loan or similar product is labeled clearly as a loan, with its cost and who provides it.",
+                "Texts, calls and emails to people who haven't asked to hear from us follow federal and state solicitation laws, are labeled as solicitations, and stop as soon as someone says no.",
+                "Save a copy of every approved ad with the approval date and where it ran."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: fees",
+          "blocks": [
+            {
+              "ol": [
+                "{owner} sets the fee schedule each year: fixed fees by form or service, hourly rates, or ranges.",
+                "Fees are never a percentage of the refund or of tax saved. The only contingent fees allowed for Circular 230 practitioners are for services tied to an IRS exam or challenge (including amended returns filed within 120 days of the exam notice), claims solely for interest or penalties, and court cases; {owner} approves any such arrangement in writing.",
+                "If we publish fees, we do not charge more than the published rate for at least 30 calendar days after the schedule was last published, and the schedule says whether clients pay extra costs.",
+                "The client sees the fee before we start (engagement letter) and before they sign.",
+                "We never endorse, cash or deposit a client's refund check, and never take our fee out of a refund deposited to our account.",
+                "Refund-transfer or refund-loan fees are shown separately from our preparation fee, and the client chooses them in writing."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Who does what",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do"
+                ],
+                [
+                  "{owner} ({owner_title})",
+                  "Sets fees, approves contingent arrangements and refund products"
+                ],
+                [
+                  "{compliance_lead}",
+                  "Approves ads, keeps the ad file and fee schedule history"
+                ],
+                [
+                  "Staff",
+                  "Use only approved ads and the current fee schedule"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Keep a folder (paper or digital) with each ad and the date you ran it, and one fee sheet per year. Read every ad once against the checklist before it goes out.",
+        "small": "One person approves all ads, including social posts by staff.",
+        "mid": "Route ads through a simple approval form and review the website and listings each quarter.",
+        "large": "Have marketing, compliance and legal sign off on campaigns; audit franchise or site ads each season."
+      },
+      "risk": "Refund promises and hidden refund-product costs are how many clients, especially lower-income filers, get misled into bad returns and high fees. The rules keep ads truthful and keep preparers' pay from depending on the size of the refund.",
+      "tested": "Expect IRS e-file monitoring and the Office of Professional Responsibility to review your current ads, website and signs, your fee schedule and history, and how refund products are disclosed.",
+      "records": [
+        "E-file advertising copies: until the end of the calendar year after last use (Publication 3112)",
+        "Direct mail and e-commerce messages with recipient lists: 36 months (31 CFR 10.30(c))",
+        "Ad approvals",
+        "Fee schedules by date published"
+      ],
+      "citations": [
+        "31 CFR 10.27",
+        "31 CFR 10.30",
+        "IRS Publication 3112",
+        "IRC 6695(f)"
+      ],
+      "source_ids": [
+        "ecfr-10-27",
+        "ecfr-10-30",
+        "irs-pub-3112",
+        "irs-rp-2025-32",
+        "irs-pub-1345"
+      ]
+    },
+    {
+      "id": "tax-identity-theft-response",
+      "name": "Identity theft and suspicious return response procedure",
+      "icon": "shield",
+      "summary": "What {business} does when client data may be stolen, a return looks fraudulent, or a client reports identity theft or a bad prior preparer.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure covers data theft at {business}, suspicious returns or documents brought in by clients, and clients hurt by identity theft or another preparer. It works with our written information security plan (see the free Data security course for the plan itself) and IRS Publication 1345. Effective {effective}. Incident lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Warning signs to report right away",
+          "blocks": [
+            {
+              "ul": [
+                "An e-filed return rejects because a return with that SSN was already filed.",
+                "Clients get IRS letters about returns they didn't file, or refunds they didn't expect.",
+                "E-file acknowledgments for returns we didn't send, or more returns filed under our EFIN than we prepared.",
+                "Computers acting oddly, password reset emails no one asked for, or unknown remote-access software.",
+                "A new client with documents that look altered, a refund far out of line with income, or someone pushing to send a refund to another person's account.",
+                "A client who says their last preparer wouldn't sign the return, took the refund or filed without permission."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: data theft at our office",
+          "blocks": [
+            {
+              "ol": [
+                "Anyone who sees a warning sign tells {compliance_lead} at once. Do not keep working on the affected computer; disconnect it from the network but do not turn it off.",
+                "{compliance_lead} confirms whether an incident happened. Once confirmed, report it to the IRS no later than the next business day through the local IRS stakeholder liaison, and record the date and who was told.",
+                "If our website caused the incident, stop collecting taxpayer information through it until the cause is fixed.",
+                "Change passwords and turn on multi-factor authentication everywhere it was not already on; bring in a security professional if needed.",
+                "Report to the FTC if the event affects 500 or more people, generally within 30 days of discovery. Follow {state_name} breach-notice law for client notices.",
+                "Tell the state tax agency and our insurance carrier as our security plan says.",
+                "Give affected clients plain instructions, including how to file Form 14039 (Identity Theft Affidavit) if a fraudulent return is filed.",
+                "Write up what happened and what changed, and update the security plan."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: a suspicious return or client",
+          "blocks": [
+            {
+              "ol": [
+                "Do not file a return you believe is false or based on stolen identity. Tell {compliance_lead}.",
+                "Verify identity again (two forms of ID, preferably one with a photo) and ask for missing documents. Record what you asked and what you saw.",
+                "If doubts remain, decline the engagement and note why in the file.",
+                "Report suspected fraud or scams to the IRS through its tip or misconduct channels; {compliance_lead} keeps a record of reports made."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: a client hurt by another preparer",
+          "blocks": [
+            {
+              "ol": [
+                "Explain that Form 14157 reports preparer misconduct, including ghost preparers who won't sign or use a PTIN.",
+                "If the prior preparer changed the return, took the refund or filed without consent on a Form 1040, explain Form 14157-A, which asks the IRS to fix the client's account, and the documents it needs.",
+                "If someone filed using the client's identity, explain Form 14039.",
+                "Note in the client file what was explained and which forms the client chose to file. The client signs any affidavit; {business} does not sign for them."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "Write your IRS stakeholder liaison contact, your insurer and a local IT helper on one page and tape it inside your desk. You are the incident lead.",
+        "small": "Name a backup incident lead and run a 20-minute tabletop drill before each season.",
+        "mid": "Keep an incident log, contract an incident-response firm ahead of time, and test backups quarterly.",
+        "large": "Use a formal incident-response team with legal, IT, communications and site leads; report incidents to leadership or the board and test the plan yearly."
+      },
+      "risk": "Stolen preparer data is used to file fake returns that drain refunds before real clients file, and victims can wait months to get their money. Fast reporting lets the IRS stop fraudulent returns before they pay out.",
+      "tested": "Expect the IRS, FTC or an insurer to ask when you discovered an incident, when you reported it to the IRS, who you notified, your incident log, and the written security plan this procedure supports.",
+      "records": [
+        "Incident log with discovery and report dates",
+        "IRS, FTC, state and insurer notification records",
+        "Client notices sent",
+        "Declined-engagement notes and fraud reports made",
+        "Post-incident review and security plan updates"
+      ],
+      "citations": [
+        "IRS Publication 1345",
+        "16 CFR part 314",
+        "IRS Forms 14157, 14157-A, 14039"
+      ],
+      "source_ids": [
+        "irs-pub-1345",
+        "irs-ir-2026-92",
+        "irs-complaint-preparer",
+        "irs-ghost-tip-2026-27"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecfr-1-6109-2",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "26 CFR 1.6109-2, Tax return preparers furnishing identifying numbers for returns or claims for refund",
+      "url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR4c34c4c9bb48ecb/section-1.6109-2",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-ptin-faq-fee",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "PTIN FAQ: How much does it cost to obtain or renew a PTIN?",
+      "url": "https://www.irs.gov/tax-professionals/ptin-top-faq-4",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-ir-2026-130",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "IR-2026-130 (November 4, 2026): Tax professionals reminded to renew PTINs for 2027",
+      "url": "https://www.irs.gov/node/166916",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-w12-instr",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Instructions for Form W-12, IRS Paid Preparer Tax Identification Number (PTIN) Application and Renewal (Rev. 10-2026)",
+      "url": "https://www.irs.gov/pub/irs-pdf/iw12.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-preparer-penalties",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Tax preparer penalties",
+      "url": "https://www.irs.gov/payments/tax-preparer-penalties",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-rp-2025-32",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Rev. Proc. 2025-32, inflation adjustments for 2026, section 4.54 (preparer penalties for returns filed in 2027)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-rp-2026-35",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Rev. Proc. 2026-35, inflation adjustments, section 3.59 (preparer penalties for returns filed in 2028)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-1-6107-1",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "26 CFR 1.6107-1, Tax return preparer must furnish copy of return to taxpayer and must retain a copy or record",
+      "url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR4c34c4c9bb48ecb/section-1.6107-1",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-1-6695-2",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "26 CFR 1.6695-2, Tax return preparer due diligence requirements for certain income tax returns or claims",
+      "url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-F/part-1/subject-group-ECFR6ed6b0d4c2a2d4e/section-1.6695-2",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-301-7216-3",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "26 CFR 301.7216-3, Disclosure or use permitted only with the taxpayer's consent",
+      "url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-F/part-301/subpart-ECFR8d9f5d0e3fde7ba/section-301.7216-3",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-7216-center",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Section 7216 information center",
+      "url": "https://www.irs.gov/zh-hant/tax-professionals/section-7216-information-center",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-rp-2013-14",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Rev. Proc. 2013-14, guidance on section 7216 consents for Form 1040 series taxpayers",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-13-14.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-pub-1345",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Publication 1345, Handbook for Authorized IRS e-file Providers of Individual Income Tax Returns",
+      "url": "https://www.irs.gov/pub/irs-pdf/p1345.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-pub-3112",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Publication 3112, IRS e-file Application and Participation (Rev. 11-2026)",
+      "url": "https://irs.gov/pub/irs-access/p3112_accessible.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-10-27",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "31 CFR 10.27, Fees (Circular 230)",
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-A/part-10/subpart-B/section-10.27",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-10-30",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "31 CFR 10.30, Solicitation (Circular 230)",
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-A/part-10/subpart-B/section-10.30",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-afsp",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Annual Filing Season Program",
+      "url": "https://www.irs.gov/tax-professionals/annual-filing-season-program",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "tas-blog-tas-act-2025",
+      "kind": "government",
+      "publisher": "Taxpayer Advocate Service (IRS)",
+      "title": "NTA Blog: The TAS Act strikes a reasonable balance on return preparer oversight (April 2025)",
+      "url": "https://taxpayeradvocate.irs.gov/news/nta-blog/the-tas-act-strikes-a-reasonable-balance-on-return-preparer-oversight/2025/04",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "tas-purple-book-2024-lr4",
+      "kind": "government",
+      "publisher": "Taxpayer Advocate Service (IRS)",
+      "title": "Purple Book (Publication 5286, Rev. 12-2024), Legislative Recommendation #4: Authorize the IRS to establish minimum competency standards for federal tax return preparers",
+      "url": "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2024/12/ARC24_PurpleBook_02_ImproveFiling_4.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "treasury-greenbook-fy2025",
+      "kind": "government",
+      "publisher": "U.S. Department of the Treasury",
+      "title": "General Explanations of the Administration's Fiscal Year 2025 Revenue Proposals (table of contents entry, page 206)",
+      "url": "https://home.treasury.gov/system/files/131/General-Explanations-FY2025.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "gao-08-781",
+      "kind": "government",
+      "publisher": "U.S. Government Accountability Office",
+      "title": "GAO-08-781, Tax Preparers: Oregon's Regulatory Regime May Lead to Improved Federal Tax Return Accuracy and Provides a Possible Model for National Regulation (2008)",
+      "url": "https://www.gao.gov/assets/a279666.html",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-ghost-tip-2026-27",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Tax Tip 2026-27: Be informed, not fooled by ghost preparers and tax credit scams (April 1, 2026)",
+      "url": "https://www.irs.gov/newsroom/be-informed-not-fooled-by-ghost-preparers-and-tax-credit-scams",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-complaint-preparer",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "Report a tax return preparer (Forms 14157 and 14157-A)",
+      "url": "https://www.irs.gov/help/report-fraud/make-a-complaint-about-a-tax-return-preparer",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-opr-2026-22",
+      "kind": "regulator",
+      "publisher": "IRS Office of Professional Responsibility",
+      "title": "Issue Number 2026-22: How to Be a Careful WISP(er) (July 22, 2026)",
+      "url": "https://www.irs.gov/pub/opr-taxpros/issue-number-2026-22-how-to-be-a-careful-wisper.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "irs-ir-2026-92",
+      "kind": "regulator",
+      "publisher": "Internal Revenue Service",
+      "title": "IR-2026-92 (August 18, 2026): IRS, Security Summit remind tax pros they need a Written Information Security Plan",
+      "url": "https://www.irs.gov/newsroom/irs-security-summit-remind-tax-pros-they-need-a-written-information-security-plan-to-protect-client-data",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-5747-082",
+      "kind": "statute",
+      "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+      "title": "Ohio Revised Code 5747.082, Electronic filing by tax return preparers (effective March 27, 2020)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.082",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ohio-it-ef-optout",
+      "kind": "regulator",
+      "publisher": "Ohio Department of Taxation",
+      "title": "IT EF OPT OUT, Request for Exclusion from the Income Tax Return Electronic Filing Requirement",
+      "url": "https://dam.assets.ohio.gov/image/upload/v1727193127/tax.ohio.gov/forms/ohio_individual/individual/2024/itefoptout-fi.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-718-05",
+      "kind": "statute",
+      "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+      "title": "Ohio Revised Code 718.05, Municipal income tax annual return; filing (effective September 30, 2025)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-718.05",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section6695&num=0&edition=prelim",
+      "on": "2026-12-21",
+      "result": "failed to load (client error); used the IRS penalty page and Rev. Procs. instead"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.082",
+      "on": "2026-12-21",
+      "result": "shared hourly fetch limit reached at first try; read after the limit reset the same day"
+    }
+  ],
+  "gaps": [
+    "Whether Ohio has no state license for paid tax preparers: no primary Ohio source read, so the course says nothing about it.",
+    "PTIN fee: the IRS FAQ says $18.75 for 2027 but its table lists $18.75 under 2026; the Form W-12 instructions say $18.75 per year for 2026 through 2027.",
+    "Treasury and the IRS proposed updates to Circular 230 in December 2024; I could not confirm whether final rules were issued by December 2026. The 31 CFR 10.27 and 10.30 text used here is the current eCFR text.",
+    "Courts have limited 31 CFR 10.27's contingent-fee ban as applied to ordinary refund claims (Ridgely v. Lew, 2014); not read from a primary source here, so the course states the regulation's text only.",
+    "IRS Publication 1345's advertising and sanctions sections did not appear in the text I could read; advertising and sanctions are taken from Publication 3112 (Rev. 11-2026).",
+    "Treasury's FY2025 Greenbook: only the table-of-contents title of the preparer-oversight proposal could be read (page 206 was past the readable text); no details or revenue estimate are given.",
+    "GAO-08-781 figures on Oregon and California rules are from 2008 and may have changed; current state rules were not checked.",
+    "26 CFR 301.7216-2 (disclosures allowed without consent) was not read directly; the consent template tells firms to check it.",
+    "The statute text of IRC 6695 on uscode.house.gov failed to load; amounts come from the IRS penalty page and Rev. Procs. 2025-32 and 2026-35."
+  ]
+}

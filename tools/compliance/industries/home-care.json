@@ -1,0 +1,2431 @@
+{
+ "id": "home-care",
+ "name": "Home health and home care agencies",
+ "short": "Home health and home care",
+ "icon": "medical",
+ "audience": "Home health agencies, non-medical home care and personal care agencies, independent providers paid through Medicaid waivers, and family caregivers who are paid for care.",
+ "as_of": "2026-12-21",
+ "summary": "In Ohio the Department of Health licenses skilled and non-medical home health services, Medicaid and the Department of Aging certify waiver providers, and CMS sets the Medicare Conditions of Participation. The core duties are background checks before direct care, trained and supervised aides, timely assessments and plans of care, electronic visit verification for Medicaid visits, and fast reporting of abuse and incidents. Small operators most often get tripped up by EVV exceptions that block payment, missed 60-day deadlines and paperwork across three state agencies.",
+ "regulators": [
+  {
+   "name": "Centers for Medicare & Medicaid Services (CMS)",
+   "level": "federal",
+   "role": "Writes the Medicare home health Conditions of Participation (42 CFR part 484) and survey rules, the Medicaid HCBS rules and the EVV guidance; Medicare agencies are surveyed at least every 36 months",
+   "url": "https://www.cms.gov/",
+   "source_ids": [
+    "ecfr-484-50",
+    "ecfr-488-730",
+    "medicaid-evv"
+   ]
+  },
+  {
+   "name": "U.S. Department of Labor, Wage and Hour Division",
+   "level": "federal",
+   "role": "Enforces minimum wage and overtime for home care workers under the Fair Labor Standards Act and 29 CFR part 552",
+   "url": "https://www.dol.gov/agencies/whd/direct-care/",
+   "source_ids": [
+    "dol-direct-care",
+    "ecfr-552-109"
+   ]
+  },
+  {
+   "name": "Ohio Department of Health (ODH)",
+   "level": "state",
+   "role": "Licenses skilled and non-medical home health services under R.C. Chapter 3740 and writes Ohio Adm.Code Chapter 3701-60, including background check rules",
+   "url": "https://odh.ohio.gov/",
+   "source_ids": [
+    "orc-3740-02",
+    "orc-3740-03",
+    "oac-3701-60"
+   ]
+  },
+  {
+   "name": "Ohio Department of Medicaid (ODM)",
+   "level": "state",
+   "role": "Enrolls Medicaid providers, runs the Ohio Home Care waiver and EVV (Ohio Adm.Code 5160-32, 5160-44, 5160-45), and does structural reviews of waiver providers",
+   "url": "https://medicaid.ohio.gov/",
+   "source_ids": [
+    "oac-5160-32-01",
+    "oac-5160-44-31",
+    "oac-5160-45-06"
+   ]
+  },
+  {
+   "name": "Ohio Department of Aging (ODA)",
+   "level": "state",
+   "role": "Certifies providers for PASSPORT and other aging programs (Ohio Adm.Code 173-39) and sets aging-program background checks (R.C. 173.38)",
+   "url": "https://aging.ohio.gov/",
+   "source_ids": [
+    "oac-173-39-02",
+    "orc-173-38"
+   ]
+  },
+  {
+   "name": "County department of job and family services (adult protective services)",
+   "level": "local",
+   "role": "Takes reports of suspected abuse, neglect or exploitation of adults 24 hours a day",
+   "url": null,
+   "source_ids": [
+    "orc-5101-63"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Pick your services and license type",
+   "detail": "Skilled services (nursing, therapy, medical social work) need a skilled license; aide and personal care services need a non-medical or skilled license. Family caregivers and self-employed people with no more than two non-family clients are left out.",
+   "citation": "R.C. 3740.01, 3740.02",
+   "source_ids": [
+    "orc-3740-01",
+    "orc-3740-02"
+   ]
+  },
+  {
+   "step": "Apply to the Ohio Department of Health",
+   "detail": "Pay the $250 fee and send the proof required. New providers post a surety bond: $50,000 for skilled, $20,000 for non-medical. Non-medical applicants also send owner fingerprints and a criminal records check policy.",
+   "citation": "R.C. 3740.03; Ohio Adm.Code 3701-60-03",
+   "source_ids": [
+    "orc-3740-03",
+    "oac-3701-60-03"
+   ]
+  },
+  {
+   "step": "Set up background checks before you hire",
+   "detail": "Database review, BCI fingerprints (FBI if under 5 years in Ohio), a 5-business-day request window for conditional hires, a 60-day result deadline and a compliance roster.",
+   "citation": "Ohio Adm.Code 3701-60-05 to 3701-60-10",
+   "source_ids": [
+    "oac-3701-60-05",
+    "oac-3701-60-06",
+    "oac-3701-60-07",
+    "oac-3701-60-10"
+   ]
+  },
+  {
+   "step": "Enroll with Medicaid and the Department of Aging if you will bill waivers",
+   "detail": "Get an ODM provider agreement and finish ODM's new provider training within 90 days. For PASSPORT, meet ODA certification, including $1 million commercial liability insurance and an incident policy.",
+   "citation": "Ohio Adm.Code 5160-44-31; 173-39-02",
+   "source_ids": [
+    "oac-5160-44-31",
+    "oac-173-39-02"
+   ]
+  },
+  {
+   "step": "Set up EVV before the first Medicaid visit",
+   "detail": "Register in Sandata or certify an alternate system, train every worker, and line up GPS consents and live-in exemptions where they apply.",
+   "citation": "Ohio Adm.Code 5160-32-01, 5160-32-02",
+   "source_ids": [
+    "oac-5160-32-01",
+    "oac-5160-32-02",
+    "odm-evv-guide"
+   ]
+  },
+  {
+   "step": "Write your core procedures",
+   "detail": "Intake and plan of care, hiring and competency, EVV, incident and abuse reporting, infection control, emergency preparedness and client rights. The templates below cover each.",
+   "citation": "42 CFR 484.50 to 484.110",
+   "source_ids": [
+    "ecfr-484-50",
+    "ecfr-484-102",
+    "ecfr-484-70"
+   ]
+  },
+  {
+   "step": "Set pay to meet federal overtime rules",
+   "detail": "Agencies cannot use the companionship or live-in exemptions, so pay minimum wage and overtime and track hours across clients.",
+   "citation": "29 CFR 552.109",
+   "source_ids": [
+    "ecfr-552-109"
+   ]
+  },
+  {
+   "step": "Train every worker as a mandatory reporter",
+   "detail": "Home health agency employees must report suspected adult abuse, neglect or exploitation to the county job and family services agency immediately.",
+   "citation": "R.C. 5101.63",
+   "source_ids": [
+    "orc-5101-63"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "hc-licenses",
+   "title": "Which license or certification you need",
+   "plain": "Home care in Ohio has several doors, and most agencies walk through more than one. The Ohio Department of Health licenses anyone who provides skilled home health services (nursing, therapy, medical social work) or non-medical home health services (aide help with bathing, dressing, toileting, meals and personal care) through employees, or who advertises them. To bill Medicaid waivers you also need an Ohio Department of Medicaid provider agreement, and for PASSPORT and other aging programs, Ohio Department of Aging certification. To bill Medicare you must meet the federal Conditions of Participation in 42 CFR part 484 and be surveyed. Immediate family caregivers and small self-employed providers are left out of the state license.",
+   "how": [
+    "Decide which services you will offer: skilled, non-medical, or both. A skilled license also covers non-medical services.",
+    "Apply to ODH with the $250 fee and proof you qualify (for skilled: Medicare certification, national accreditation, ODA certification, or an attestation that you meet the Medicare conditions).",
+    "If you were not providing care by September 30, 2021, plan for a surety bond: $50,000 for skilled, $20,000 for non-medical.",
+    "Renew every 3 years; file the renewal at least 90 days before the license expires.",
+    "Tell ODH in writing within 10 days of any change in ownership, address or other application information.",
+    "For Medicaid waivers, enroll with ODM and finish ODM's new provider training within 90 days; for PASSPORT, meet ODA certification, including $1 million in commercial liability insurance."
+   ],
+   "qa": [
+    {
+     "q": "Do I need an ODH license to be paid for caring for my own parent?",
+     "a": "no",
+     "detail": "Immediate family members are left out of both the home health agency and the non-agency provider definitions. Medicaid waiver rules still set conditions on paid family caregivers.",
+     "citation": "R.C. 3740.01",
+     "source_ids": [
+      "orc-3740-01"
+     ]
+    },
+    {
+     "q": "Does an agency that only offers non-medical personal care need a license?",
+     "a": "yes",
+     "detail": "It needs a non-medical license (or a skilled license) if it provides those services through employees or advertises them.",
+     "citation": "R.C. 3740.02",
+     "source_ids": [
+      "orc-3740-02"
+     ]
+    },
+    {
+     "q": "Does a self-employed aide with three private clients need a license?",
+     "a": "depends",
+     "detail": "A self-employed person who serves no more than two non-family people is not a 'nonagency provider' under the law. A third client brings them into the license requirement unless another exclusion applies (for example ODA-certified self-directed providers).",
+     "citation": "R.C. 3740.01, 3740.02",
+     "source_ids": [
+      "orc-3740-01",
+      "orc-3740-02"
+     ]
+    },
+    {
+     "q": "Is the Ohio license good forever once issued?",
+     "a": "no",
+     "detail": "It lasts 3 years. Renewal is timely if filed at least 90 days before expiration with the renewal fee, which equals the $250 application fee.",
+     "citation": "Ohio Adm.Code 3701-60-03",
+     "source_ids": [
+      "oac-3701-60-03"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-3740-01",
+    "orc-3740-02",
+    "orc-3740-03",
+    "oac-3701-60-03",
+    "oac-173-39-02",
+    "oac-5160-44-31"
+   ]
+  },
+  {
+   "id": "hc-hiring",
+   "title": "Background checks and database reviews",
+   "plain": "Before someone gives direct care, you must check six databases and get a fingerprint criminal records check through Ohio BCI. If the person has not lived in Ohio for the last 5 years, an FBI check is needed too. A new hire may start conditionally once the database review is clean and fingerprints are in, but the check must be requested within 5 business days, and the job ends if results do not come within 60 days. The same basic rules show up in the ODH home health rules, the aging program law (R.C. 173.38) and the Medicaid law (R.C. 5164.34). Checks repeat at least every 5 years. Keep a roster that shows the dates for each person.",
+   "how": [
+    "Search the SAM exclusions, HHS OIG exclusions, DODD abuser registry, AG sex offender database, prisons inmate database and nurse aide registry; save dated proof.",
+    "Collect BCI fingerprints (and FBI when needed) and send them before or within 5 business days of a conditional start.",
+    "Track the 60-day result deadline and the 5-year recheck date for each worker on a roster.",
+    "Keep reports confidential with the personnel file.",
+    "Independent Medicaid providers: get your own BCI check through ODM and keep fingerprints in Rapback."
+   ],
+   "qa": [
+    {
+     "q": "Can a new aide start work before the background check comes back?",
+     "a": "yes",
+     "detail": "Only conditionally: the database review must be clean, fingerprints must be submitted, and the check must be requested within 5 business days. Conditional work ends if non-FBI results are not back within 60 days of the request.",
+     "citation": "Ohio Adm.Code 3701-60-07",
+     "source_ids": [
+      "oac-3701-60-07"
+     ]
+    },
+    {
+     "q": "Do I need an FBI check for every new hire?",
+     "a": "depends",
+     "detail": "Only if the person cannot show 5 straight years of Ohio residence right before the request (and BCI has not already asked the FBI in that time). You may request it for anyone.",
+     "citation": "Ohio Adm.Code 3701-60-06",
+     "source_ids": [
+      "oac-3701-60-06",
+      "orc-173-38"
+     ]
+    },
+    {
+     "q": "Can I make the applicant pay for the check?",
+     "a": "depends",
+     "detail": "A home health agency may charge no more than its own cost, only if it said so at application and Medicaid does not reimburse that cost. Independent Medicaid providers pay their own BCI fee.",
+     "citation": "Ohio Adm.Code 3701-60-06; 5160-45-08",
+     "source_ids": [
+      "oac-3701-60-06",
+      "oac-5160-45-08"
+     ]
+    },
+    {
+     "q": "Do I have to re-check long-time employees?",
+     "a": "yes",
+     "detail": "Within 30 days after the fifth hire anniversary and at least every 5 years after that.",
+     "citation": "Ohio Adm.Code 3701-60-06(B)",
+     "source_ids": [
+      "oac-3701-60-06"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-3701-60-05",
+    "oac-3701-60-06",
+    "oac-3701-60-07",
+    "oac-3701-60-10",
+    "orc-173-38",
+    "orc-5164-34",
+    "oac-5160-45-08"
+   ]
+  },
+  {
+   "id": "hc-aide-training",
+   "title": "Aide training, competency and supervision (Medicare)",
+   "plain": "Medicare-certified agencies may only use aides who finished a training and competency program meeting federal rules. Training is at least 75 hours, including at least 16 hours of supervised practical work after at least 16 hours of classroom. Five skills must be checked by watching the aide do them. Each aide needs at least 12 hours of in-service training every year. An RN must supervise: every 14 days when the client also gets skilled care, or every 60 days when the client gets aide services only, plus regular on-site observation of each aide.",
+   "how": [
+    "Verify each aide's training program and competency before their first solo visit.",
+    "Observe communication, vital signs, hygiene, transfers and range of motion in person.",
+    "Schedule 12 in-service hours per aide per 12 months and track them.",
+    "Put 14-day and 60-day supervisory visits on the schedule, not on memory.",
+    "Retrain and retest any aide when a supervisory visit finds a problem."
+   ],
+   "qa": [
+    {
+     "q": "Can an aide skip in-service training if they are experienced?",
+     "a": "no",
+     "detail": "Every aide needs at least 12 hours of in-service training in each 12-month period.",
+     "citation": "42 CFR 484.80(d)",
+     "source_ids": [
+      "ecfr-484-80"
+     ]
+    },
+    {
+     "q": "Does an aide who stopped working for two years need to retrain?",
+     "a": "yes",
+     "detail": "After 24 months in a row without paid aide work, the aide must complete a new training and competency program.",
+     "citation": "42 CFR 484.80",
+     "source_ids": [
+      "ecfr-484-80"
+     ]
+    },
+    {
+     "q": "Can the 14-day supervisory visit be done by video?",
+     "a": "depends",
+     "detail": "One virtual supervisory assessment is allowed per patient in each 60-day period; the rest are on site.",
+     "citation": "42 CFR 484.80(h)",
+     "source_ids": [
+      "ecfr-484-80"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-484-80"
+   ]
+  },
+  {
+   "id": "hc-care-planning",
+   "title": "Assessment, plan of care and records",
+   "plain": "For Medicare home health, an RN visits within 48 hours of referral (or on the ordered start date), completes a full assessment including OASIS within 5 calendar days, and reviews every medicine. A practitioner signs the plan of care, and staff give only what is ordered. The plan is reviewed at least every 60 days. Records are kept at least 5 years after discharge, and a client who asks gets a free copy within 4 business days or at the next visit. Medicaid waiver services must follow the person-centered services plan from the case manager, and records are kept 6 years. Privacy rules for these records are covered in the Health privacy (HIPAA) course.",
+   "how": [
+    "Log referral times and book the first visit inside 48 hours.",
+    "Complete the assessment and medicine review within 5 calendar days.",
+    "Get the plan signed and authenticate verbal orders.",
+    "Set a 60-day review reminder for each client.",
+    "Send discharge summaries within 5 business days and transfer summaries within 2."
+   ],
+   "qa": [
+    {
+     "q": "Do I have 5 days to do the first visit?",
+     "a": "no",
+     "detail": "The initial visit is within 48 hours of referral or return home, or on the ordered start date. The comprehensive assessment then has up to 5 calendar days after start of care.",
+     "citation": "42 CFR 484.55(a)-(b)",
+     "source_ids": [
+      "ecfr-484-55"
+     ]
+    },
+    {
+     "q": "Must the plan of care be reviewed every 60 days?",
+     "a": "yes",
+     "detail": "At least every 60 days from start of care, and more often when the condition changes.",
+     "citation": "42 CFR 484.60(c)",
+     "source_ids": [
+      "ecfr-484-60"
+     ]
+    },
+    {
+     "q": "Can I charge a client for a copy of their record?",
+     "a": "no",
+     "detail": "The Medicare home health rule requires a free copy at the next visit or within 4 business days, whichever comes first.",
+     "citation": "42 CFR 484.110(e)",
+     "source_ids": [
+      "ecfr-484-110"
+     ]
+    },
+    {
+     "q": "How long must Medicaid waiver service records be kept?",
+     "a": "depends",
+     "detail": "Six years after payment, or until any audit that has started ends, whichever is longer. Medicare clinical records are 5 years after discharge.",
+     "citation": "Ohio Adm.Code 5160-44-31; 42 CFR 484.110(c)",
+     "source_ids": [
+      "oac-5160-44-31",
+      "ecfr-484-110"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-484-55",
+    "ecfr-484-60",
+    "ecfr-484-110",
+    "oac-5160-44-31"
+   ]
+  },
+  {
+   "id": "hc-evv",
+   "title": "Electronic visit verification (EVV)",
+   "plain": "Federal law (the 21st Century Cures Act, section 12006) makes states use EVV for Medicaid personal care and home health visits. Ohio uses a state system run by Sandata, or a certified alternate system. Each visit must capture six things: the service, the client, the date, the location, the worker, and start and end times. Since phased rollouts that began March 1, 2025, Ohio Medicaid denies EVV-covered claims that do not match a visit. GPS may be used only with the client's signed consent each year. Manual entries are for exceptions, not routine use.",
+   "how": [
+    "Check whether your services are on the EVV list in Ohio Adm.Code 5160-32-01.",
+    "Register in Sandata (or certify an alternate system) and complete ODM's EVV training.",
+    "Choose the method for each client: ODM device, app on an owned phone, or telephony.",
+    "Get yearly GPS consent if the client agrees; otherwise record location another way.",
+    "Clear every exception before billing."
+   ],
+   "qa": [
+    {
+     "q": "Does a personal care aide on PASSPORT need EVV?",
+     "a": "yes",
+     "detail": "Personal care aide service under PASSPORT, Ohio Home Care and MyCare Ohio is on the EVV list.",
+     "citation": "Ohio Adm.Code 5160-32-01",
+     "source_ids": [
+      "oac-5160-32-01"
+     ]
+    },
+    {
+     "q": "Are live-in family caregivers exempt from EVV?",
+     "a": "depends",
+     "detail": "Visits by a caregiver who lives in the same household are exempt only after ODM approves the exemption and the EVV system shows it.",
+     "citation": "Ohio Adm.Code 5160-32-01",
+     "source_ids": [
+      "oac-5160-32-01"
+     ]
+    },
+    {
+     "q": "Can EVV track my client's location by GPS without asking?",
+     "a": "no",
+     "detail": "GPS may be used only with the client's signed consent for that year, which they can withdraw at any time. The provider keeps a copy.",
+     "citation": "Ohio Adm.Code 5160-32-02",
+     "source_ids": [
+      "oac-5160-32-02"
+     ]
+    },
+    {
+     "q": "Will Ohio Medicaid pay a claim with no matching EVV visit?",
+     "a": "no",
+     "detail": "Claims that require EVV must match an EVV visit or they are denied, and unresolved exceptions keep a claim from being supported.",
+     "citation": "Ohio Adm.Code 5160-32-02",
+     "source_ids": [
+      "oac-5160-32-02",
+      "odm-evv-guide"
+     ]
+    }
+   ],
+   "source_ids": [
+    "medicaid-evv",
+    "lii-1396b",
+    "oac-5160-32-01",
+    "oac-5160-32-02",
+    "odm-evv-guide"
+   ]
+  },
+  {
+   "id": "hc-rights-abuse",
+   "title": "Client rights, complaints and abuse reporting",
+   "plain": "Medicare-certified agencies must give written rights notices at the first visit before care, get a signature, investigate every complaint and protect clients from retaliation. In Ohio, home health agency employees and other senior service providers are mandatory reporters: if they have reasonable cause to believe an adult is abused, neglected or exploited, they must report immediately to the county job and family services agency, which takes reports around the clock. Good-faith reporters are immune, and employers may not retaliate. Medicaid waiver providers also report incidents to the case manager within one business day, and ODA providers notify ODA within one business day.",
+   "how": [
+    "Hand out and get signatures on the rights notice before the first service.",
+    "Post the county APS number for every worker.",
+    "Report incidents to the case manager within one business day.",
+    "Give at least 30 days' written notice before ending ODA-funded services, except where the rule allows.",
+    "Log complaints and incidents and look for patterns monthly."
+   ],
+   "qa": [
+    {
+     "q": "Must an aide report suspected abuse of a client themselves?",
+     "a": "yes",
+     "detail": "Home health agency employees and senior service providers must report immediately to the county department of job and family services.",
+     "citation": "R.C. 5101.63",
+     "source_ids": [
+      "orc-5101-63"
+     ]
+    },
+    {
+     "q": "Can I discipline a worker for filing a report?",
+     "a": "no",
+     "detail": "Employers may not fire, demote, cut pay or otherwise retaliate against an employee for a report.",
+     "citation": "R.C. 5101.63",
+     "source_ids": [
+      "orc-5101-63"
+     ]
+    },
+    {
+     "q": "Do I have a week to tell the case manager about a fall that sent a client to the ER?",
+     "a": "no",
+     "detail": "Report to the case management agency immediately and no later than one business day after discovery.",
+     "citation": "Ohio Adm.Code 5160-44-05",
+     "source_ids": [
+      "oac-5160-44-05"
+     ]
+    },
+    {
+     "q": "Can I stop serving a PASSPORT client next week?",
+     "a": "depends",
+     "detail": "ODA providers give at least 30 days' written notice before the last day of service, unless an exception applies such as hospitalization, death, the client's choice or a serious risk to health or safety.",
+     "citation": "Ohio Adm.Code 173-39-02",
+     "source_ids": [
+      "oac-173-39-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-484-50",
+    "orc-5101-63",
+    "oac-5160-44-05",
+    "oac-173-39-02"
+   ]
+  },
+  {
+   "id": "hc-infection-emergency",
+   "title": "Infection control, quality and emergency preparedness",
+   "plain": "Medicare-certified agencies need a written infection control program that uses standard precautions, tracks infections as part of the agency's quality program (QAPI), and teaches staff, clients and caregivers. They also need an emergency program: a risk assessment, a plan, procedures, a communication plan, and training and testing. The plan pieces are reviewed at least every 2 years, staff get refresher training every 2 years, and exercises happen every year. Using the plan in a real emergency counts for the next big exercise.",
+   "how": [
+    "Write the infection control procedure and an infection log.",
+    "Feed infection and incident data into QAPI with at least one improvement project a year.",
+    "Build a client emergency priority list at intake.",
+    "Hold a full-scale or functional exercise every other year and a tabletop or drill in between.",
+    "Write up each exercise and update the plan."
+   ],
+   "qa": [
+    {
+     "q": "Does a Medicare home health agency need a written emergency plan?",
+     "a": "yes",
+     "detail": "Plan, procedures and communication plan, each reviewed at least every 2 years.",
+     "citation": "42 CFR 484.102",
+     "source_ids": [
+      "ecfr-484-102"
+     ]
+    },
+    {
+     "q": "Is an exercise required every year?",
+     "a": "yes",
+     "detail": "Exercises are required at least yearly, alternating a full-scale or functional exercise with a second exercise, drill or tabletop.",
+     "citation": "42 CFR 484.102(d)(2)",
+     "source_ids": [
+      "ecfr-484-102"
+     ]
+    },
+    {
+     "q": "Can infection tracking be separate from QAPI?",
+     "a": "no",
+     "detail": "The infection control program must be part of the agency's QAPI program.",
+     "citation": "42 CFR 484.70(b)",
+     "source_ids": [
+      "ecfr-484-70",
+      "ecfr-484-65"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-484-70",
+    "ecfr-484-65",
+    "ecfr-484-102"
+   ]
+  },
+  {
+   "id": "hc-wages",
+   "title": "Wages, overtime and paid family caregivers",
+   "plain": "Since the U.S. Department of Labor's 2013 home care rule, agencies and other third-party employers cannot use the federal companionship or live-in exemptions. That means agencies owe minimum wage and overtime to home care workers. A family that hires a worker directly may still claim the exemptions. In July 2025 DOL proposed going back to the 1975 rules; as of December 2026 DOL's page shows only the proposal, so the 2013 rule still applies. In Ohio waivers, spouses and parents of minor children can be paid caregivers only in narrow cases, through an agency or financial management service, and up to 40 hours a week.",
+   "how": [
+    "Pay at least minimum wage and time and a half over 40 hours to agency home care workers.",
+    "Track hours across all clients a worker serves in a week.",
+    "Watch DOL's docket WHD-2025-0001 for a final rule before changing pay practices.",
+    "For paid family caregivers, check Ohio Adm.Code 5160-44-32 limits and document them in the services plan."
+   ],
+   "qa": [
+    {
+     "q": "Can my home care agency claim the companionship exemption to skip overtime?",
+     "a": "no",
+     "detail": "Third-party employers cannot claim the companionship or live-in exemptions, even when the family is a joint employer.",
+     "citation": "29 CFR 552.109",
+     "source_ids": [
+      "ecfr-552-109"
+     ]
+    },
+    {
+     "q": "Did DOL already undo the 2013 home care rule?",
+     "a": "no",
+     "detail": "DOL proposed a return to the 1975 rules on July 2, 2025 (comments closed September 2, 2025). DOL's page shows no final rule, and the eCFR shows no change to 552.109.",
+     "citation": "29 CFR 552.109; 90 Fed. Reg. 28976",
+     "source_ids": [
+      "dol-direct-care",
+      "ecfr-552-109"
+     ]
+    },
+    {
+     "q": "Can a spouse be paid to care for their husband or wife through an Ohio waiver?",
+     "a": "depends",
+     "detail": "Only if no other willing and able provider is available and health and safety can be ensured, through an agency or financial management service, for no more than 40 hours a week, and not for respite.",
+     "citation": "Ohio Adm.Code 5160-44-32",
+     "source_ids": [
+      "oac-5160-44-32"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-552-109",
+    "dol-direct-care",
+    "oac-5160-44-32"
+   ]
+  },
+  {
+   "id": "hc-medicaid-rules",
+   "title": "Medicaid waiver rules: settings, plans and the 80 percent rule",
+   "plain": "Federal Medicaid rules for home and community-based services say services must support the person's choices, privacy, dignity and freedom from coercion and restraint. A provider of a client's services may not also write that client's person-centered plan or be their case manager, except in narrow cases the state shows are needed. ODM reviews agency providers every two years and non-agency providers yearly at first, and a plan of correction is due within 45 calendar days of a findings report. The 2024 Medicaid Access Rule also says that by July 9, 2030, at least 80 percent of Medicaid payments for homemaker, home health aide and personal care services must go to direct care worker pay and benefits.",
+   "how": [
+    "Deliver services as the person-centered services plan says and respect the client's choices.",
+    "Keep your role as provider separate from case management.",
+    "Prepare for ODM structural reviews with complete service records and incident files.",
+    "Start tracking what share of Medicaid revenue goes to worker compensation, so you are ready if the 80 percent rule stays on schedule."
+   ],
+   "qa": [
+    {
+     "q": "Can my agency write the person-centered plan for a client we serve?",
+     "a": "no",
+     "detail": "Providers of a person's HCBS (and their employees) may not write that person's plan or be their case manager unless the state shows no other qualified entity is available.",
+     "citation": "42 CFR 441.301(c)(1)",
+     "source_ids": [
+      "ecfr-441-301"
+     ]
+    },
+    {
+     "q": "Is the 80 percent pass-through rule in force now?",
+     "a": "no",
+     "detail": "States must comply starting July 9, 2030. States may set a different level for small providers and give hardship exemptions.",
+     "citation": "42 CFR 441.302(k)",
+     "source_ids": [
+      "ecfr-441-302"
+     ]
+    },
+    {
+     "q": "Does ODM review Medicare-certified agencies on its own two-year schedule?",
+     "a": "depends",
+     "detail": "Medicare-certified or accredited agencies are reviewed on their certification or accreditation schedule, and ODM may exempt them from a regular structural review. ODM can review any provider at any time.",
+     "citation": "Ohio Adm.Code 5160-45-06",
+     "source_ids": [
+      "oac-5160-45-06"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-441-301",
+    "ecfr-441-302",
+    "oac-5160-45",
+    "oac-5160-45-06"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "hc-client-rights",
+   "required": "required",
+   "who": "Medicare-certified home health agencies; expected of every agency",
+   "citation": "42 CFR 484.50",
+   "must_include": [
+    "Written rights notice given at the first visit before care, with a signed receipt",
+    "Transfer and discharge policy",
+    "Administrator's contact for complaints and the state hotline",
+    "Complaint investigation, documentation and protection from retaliation",
+    "Advance written notice of reduced or ended services"
+   ],
+   "source_ids": [
+    "ecfr-484-50"
+   ]
+  },
+  {
+   "template": "hc-intake-plan-of-care",
+   "required": "required",
+   "who": "Medicare-certified home health agencies",
+   "citation": "42 CFR 484.55, 484.60, 484.110",
+   "must_include": [
+    "Initial visit within 48 hours",
+    "Comprehensive assessment with OASIS and drug review within 5 days",
+    "Practitioner-signed plan of care with the required elements",
+    "Plan review at least every 60 days",
+    "Clinical records kept 5 years after discharge"
+   ],
+   "source_ids": [
+    "ecfr-484-55",
+    "ecfr-484-60",
+    "ecfr-484-110"
+   ]
+  },
+  {
+   "template": "hc-aide-hiring",
+   "required": "required",
+   "who": "Ohio-licensed home health agencies, ODA-certified providers and Medicaid providers ODM notifies",
+   "citation": "R.C. 3740.03; Ohio Adm.Code 3701-60-05 to -10; R.C. 173.38; 42 CFR 484.80",
+   "must_include": [
+    "A criminal records check policy (non-medical license applicants send one to ODH)",
+    "Database review before hire",
+    "BCI and, when needed, FBI checks",
+    "Conditional employment limits",
+    "Confidential compliance roster",
+    "Aide training, competency, in-service and supervision for Medicare agencies"
+   ],
+   "source_ids": [
+    "orc-3740-03",
+    "oac-3701-60-05",
+    "oac-3701-60-06",
+    "oac-3701-60-07",
+    "oac-3701-60-10",
+    "orc-173-38",
+    "ecfr-484-80"
+   ]
+  },
+  {
+   "template": "hc-evv-visits",
+   "required": "required",
+   "who": "Providers billing Ohio Medicaid for EVV-covered services",
+   "citation": "Ohio Adm.Code 5160-32-01, 5160-32-02",
+   "must_include": [
+    "Capture of the six required visit items",
+    "Use of the ODM system or a certified alternate",
+    "Limits on manual entry",
+    "Annual GPS consent if GPS is used",
+    "Exception clearing before billing"
+   ],
+   "source_ids": [
+    "oac-5160-32-01",
+    "oac-5160-32-02"
+   ]
+  },
+  {
+   "template": "hc-incident-abuse",
+   "required": "required",
+   "who": "ODA-certified providers (written incident policy) and ODM waiver providers; mandatory reporting applies to home health agency employees",
+   "citation": "Ohio Adm.Code 173-39-02, 5160-44-05; R.C. 5101.63",
+   "must_include": [
+    "Immediate report to adult protective services",
+    "Report to the case management agency within one business day",
+    "ODA notice within one business day",
+    "Immediate protective action",
+    "Annual staff acknowledgment of the incident rule"
+   ],
+   "source_ids": [
+    "oac-173-39-02",
+    "oac-5160-44-05",
+    "oac-5160-44-31",
+    "orc-5101-63"
+   ]
+  },
+  {
+   "template": "hc-infection-control",
+   "required": "required",
+   "who": "Medicare-certified home health agencies",
+   "citation": "42 CFR 484.70",
+   "must_include": [
+    "Standard precautions",
+    "Agency-wide infection surveillance within QAPI",
+    "Education for staff, clients and caregivers"
+   ],
+   "source_ids": [
+    "ecfr-484-70"
+   ]
+  },
+  {
+   "template": "hc-emergency-plan",
+   "required": "required",
+   "who": "Medicare-certified home health agencies",
+   "citation": "42 CFR 484.102",
+   "must_include": [
+    "All-hazards risk assessment",
+    "Emergency plan with continuity and succession",
+    "Policies for client plans, follow-up and records",
+    "Communication plan",
+    "Training every 2 years and exercises every year",
+    "Review at least every 2 years"
+   ],
+   "source_ids": [
+    "ecfr-484-102"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Initial RN visit",
+   "when": "Within 48 hours of referral or return home, or on the ordered start date",
+   "citation": "42 CFR 484.55(a)",
+   "source_ids": [
+    "ecfr-484-55"
+   ]
+  },
+  {
+   "what": "Comprehensive assessment with OASIS",
+   "when": "No later than 5 calendar days after start of care; updated in the last 5 days of each 60-day period",
+   "citation": "42 CFR 484.55(b), (d)",
+   "source_ids": [
+    "ecfr-484-55"
+   ]
+  },
+  {
+   "what": "Plan of care review",
+   "when": "At least every 60 days",
+   "citation": "42 CFR 484.60(c)",
+   "source_ids": [
+    "ecfr-484-60"
+   ]
+  },
+  {
+   "what": "Aide supervisory visit",
+   "when": "Every 14 days for clients with skilled care; every 60 days for aide-only clients",
+   "citation": "42 CFR 484.80(h)",
+   "source_ids": [
+    "ecfr-484-80"
+   ]
+  },
+  {
+   "what": "Aide in-service training",
+   "when": "At least 12 hours in each 12 months",
+   "citation": "42 CFR 484.80(d)",
+   "source_ids": [
+    "ecfr-484-80"
+   ]
+  },
+  {
+   "what": "Discharge and transfer summaries",
+   "when": "Discharge summary within 5 business days; transfer summary within 2 business days",
+   "citation": "42 CFR 484.110(a)",
+   "source_ids": [
+    "ecfr-484-110"
+   ]
+  },
+  {
+   "what": "Client's copy of their record",
+   "when": "At the next visit or within 4 business days, free",
+   "citation": "42 CFR 484.110(e)",
+   "source_ids": [
+    "ecfr-484-110"
+   ]
+  },
+  {
+   "what": "Emergency plan review and exercises",
+   "when": "Plan reviewed every 2 years; exercises every year",
+   "citation": "42 CFR 484.102",
+   "source_ids": [
+    "ecfr-484-102"
+   ]
+  },
+  {
+   "what": "Ohio home health license renewal",
+   "when": "File at least 90 days before the 3-year license expires",
+   "citation": "Ohio Adm.Code 3701-60-03",
+   "source_ids": [
+    "oac-3701-60-03"
+   ]
+  },
+  {
+   "what": "Report changes to ODH",
+   "when": "Within 10 days of a change in ownership, address or application information",
+   "citation": "Ohio Adm.Code 3701-60-03",
+   "source_ids": [
+    "oac-3701-60-03"
+   ]
+  },
+  {
+   "what": "Criminal records check for a conditional hire",
+   "when": "Request within 5 business days of start; end conditional work if results are not back in 60 days",
+   "citation": "Ohio Adm.Code 3701-60-07",
+   "source_ids": [
+    "oac-3701-60-07"
+   ]
+  },
+  {
+   "what": "Criminal records recheck",
+   "when": "Within 30 days after the fifth hire anniversary, then every 5 years",
+   "citation": "Ohio Adm.Code 3701-60-06(B)",
+   "source_ids": [
+    "oac-3701-60-06"
+   ]
+  },
+  {
+   "what": "Incident report to the case management agency",
+   "when": "Immediately, and no later than one business day after discovery",
+   "citation": "Ohio Adm.Code 5160-44-05",
+   "source_ids": [
+    "oac-5160-44-05"
+   ]
+  },
+  {
+   "what": "Plan of correction after an ODM structural review",
+   "when": "Within 45 calendar days of the report",
+   "citation": "Ohio Adm.Code 5160-45-06",
+   "source_ids": [
+    "oac-5160-45-06"
+   ]
+  },
+  {
+   "what": "ODM new provider training",
+   "when": "Within 90 days of Medicaid enrollment",
+   "citation": "Ohio Adm.Code 5160-44-31",
+   "source_ids": [
+    "oac-5160-44-31"
+   ]
+  },
+  {
+   "what": "Medicare standard survey",
+   "when": "Within 36 months of the last standard survey",
+   "citation": "42 CFR 488.730",
+   "source_ids": [
+    "ecfr-488-730"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Letting a conditional hire work past 60 days",
+   "detail": "If non-FBI check results are not back within 60 days of the request, conditional employment must end. Track the date on the roster and pull the person from direct care on day 60.",
+   "source_ids": [
+    "oac-3701-60-07"
+   ]
+  },
+  {
+   "title": "Using manual EVV entry as the normal way to log visits",
+   "detail": "Ohio allows manual entry only when a device or telephony is unavailable or would not meet the client's immediate needs. Routine manual entries invite denials and review; fix the device problem instead.",
+   "source_ids": [
+    "oac-5160-32-02"
+   ]
+  },
+  {
+   "title": "Billing before EVV exceptions are cleared",
+   "detail": "Claims that require EVV are denied unless they match a visit, and claims are not supported until all exceptions are resolved. Clear exceptions daily and match claims to visits before each billing run.",
+   "source_ids": [
+    "oac-5160-32-02",
+    "odm-evv-guide"
+   ]
+  },
+  {
+   "title": "Turning on GPS without this year's consent",
+   "detail": "GPS needs the client's signed consent for each year, a copy on file, and must stop when consent is withdrawn.",
+   "source_ids": [
+    "oac-5160-32-02"
+   ]
+  },
+  {
+   "title": "Missing aide supervisory visits",
+   "detail": "Medicare agencies need RN supervision every 14 days for skilled clients and every 60 days for aide-only clients. Put the visits on the schedule.",
+   "source_ids": [
+    "ecfr-484-80"
+   ]
+  },
+  {
+   "title": "Dropping a client without notice",
+   "detail": "ODA providers owe at least 30 days' written notice before the last day of service except in listed cases, and Medicare agencies must give advance written notice of reduced or ended care.",
+   "source_ids": [
+    "oac-173-39-02",
+    "ecfr-484-50"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Aide pay is tied to Medicaid rates the agency does not set",
+   "who": "Home care agencies, independent providers and the aides they employ",
+   "problem": "Ohio Medicaid's own wage survey found most home health and personal care aides earned $12.00 to $12.50 an hour in 2023 and $14.75 to $15.00 in 2024, after targeted rate funding in the 2023 state budget (H.B. 33); further rate increases took effect January 1, 2025. Nationally, KFF found the 2025 median Medicaid rate paid to personal care agencies was $26 an hour and more than half of states with time-based personal care rates pay providers under $20 an hour. That rate has to cover the aide's wage, overtime, travel, training, supervision, EVV and insurance. Every responding state reported workforce shortages, and 41 states reported provider closures in the past year.",
+   "reform_ideas": [
+    {
+     "idea": "Require a set share of Medicaid home care payments to go to worker pay",
+     "example": "CMS's 2024 Medicaid Access Rule requires at least 80 percent of payments for homemaker, home health aide and personal care services to go to direct care worker compensation starting July 9, 2030, with state options for small providers and hardship exemptions.",
+     "source_ids": [
+      "ecfr-441-302",
+      "kff-rates"
+     ]
+    },
+    {
+     "idea": "Drop or block the 80 percent pass-through and leave the split to providers and states",
+     "example": "Rep. Kat Cammack introduced a bill on April 25, 2024 to bar HHS from finalizing or enforcing the 80/20 rule, and on February 3, 2025 nine House Energy and Commerce members asked the President to eliminate it.",
+     "source_ids": [
+      "cammack-8020",
+      "leadingage-access"
+     ]
+    },
+    {
+     "idea": "Fund rate increases targeted to direct care wages and measure the result",
+     "example": "Ohio H.B. 33 (2023) directed rate increases across ODM, Aging and DODD, and ODM's December 2025 wage report measured aide wages before and after; the report found agencies' difficulty retaining aides fell by nearly half.",
+     "source_ids": [
+      "odm-wage-report"
+     ]
+    }
+   ],
+   "source_ids": [
+    "odm-wage-report",
+    "kff-rates"
+   ]
+  },
+  {
+   "title": "EVV adds work to every visit and can stop payment",
+   "who": "Agencies, independent providers, live-in family caregivers and clients who dislike being tracked",
+   "problem": "Every EVV-covered visit must record six items in real time, manual entries are limited, and since the 2025 to 2026 phase-in Ohio Medicaid denies claims that do not match a visit. Workers using their own phones bear the cost, since ODM does not pay for owned devices, and GPS raises privacy concerns for clients.",
+   "reform_ideas": [
+    {
+     "idea": "Exempt caregivers who live with the client",
+     "example": "Ohio Adm.Code 5160-32-01 already exempts visits by a live-in caregiver once ODM approves the exemption.",
+     "source_ids": [
+      "oac-5160-32-01"
+     ]
+    },
+    {
+     "idea": "Make location tracking opt-in and supply free devices",
+     "example": "Ohio allows GPS only with the client's signed yearly consent and offers ODM-provided devices at no cost to providers.",
+     "source_ids": [
+      "oac-5160-32-02"
+     ]
+    },
+    {
+     "idea": "Require advance notice before claims are denied for EVV problems",
+     "example": "Ohio's rule requires ODM to notify providers at least three months before starting EVV claim denials or post-payment penalties; the federal law also lets states avoid penalties for good-faith efforts with unavoidable delays.",
+     "source_ids": [
+      "oac-5160-32-02",
+      "medicaid-evv"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-5160-32-02",
+    "odm-evv-guide"
+   ]
+  },
+  {
+   "title": "Overtime rules for agency-employed home care workers",
+   "who": "Agencies with live-in or long-shift clients, the families paying for care and the workers",
+   "problem": "Since 2013, agencies cannot use the federal companionship or live-in exemptions, so they pay overtime or cap hours, which can mean more workers rotating through one client's home. The SBA Office of Advocacy said in 2025 that undoing the 2013 rule could save affected entities $947 million or more over 10 years.",
+   "reform_ideas": [
+    {
+     "idea": "Return to the 1975 rules so agencies may claim the exemptions",
+     "example": "DOL's proposed rule of July 2, 2025 (90 Fed. Reg. 28976, docket WHD-2025-0001); the SBA Office of Advocacy filed comments supporting it on August 30, 2025.",
+     "source_ids": [
+      "dol-direct-care",
+      "sba-advocacy-companion"
+     ]
+    },
+    {
+     "idea": "Keep the 2013 rule as written",
+     "example": "The 2013 rule (29 CFR 552.109) remains in force; the eCFR shows no change since it took effect.",
+     "source_ids": [
+      "ecfr-552-109"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-552-109",
+    "sba-advocacy-companion"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "CMS writes the Medicare home health Conditions of Participation (42 CFR part 484) under the Social Security Act and the Medicaid HCBS and EVV rules (42 CFR part 441, Social Security Act 1903(l)). DOL's Wage and Hour Division writes the home care overtime rules (29 CFR part 552) under the Fair Labor Standards Act. In Ohio, ODH writes the home health license rules (Ohio Adm.Code 3701-60) under R.C. Chapter 3740, ODM writes the waiver and EVV rules (5160-32, 5160-44, 5160-45), and ODA writes the aging-program provider rules (173-39). Ohio rules are reviewed at least every five years (the rules shown here list review dates from 2028 to 2031).",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": null,
+  "lawmakers": "In Congress, the Senate Finance Committee and the House Energy and Commerce and Ways and Means committees handle Medicare and Medicaid; labor committees handle the Fair Labor Standards Act. In Ohio, the General Assembly sets Medicaid home care rates in the state budget (as in H.B. 33 in 2023) and the home health licensing law (R.C. Chapter 3740, enacted in H.B. 110 in 2021), and the legislature's Joint Committee on Agency Rule Review reviews proposed agency rules.",
+  "source_ids": [
+   "orc-3740-02",
+   "odm-wage-report",
+   "dol-direct-care",
+   "leadingage-access"
+  ]
+ },
+ "templates": [
+  {
+   "id": "hc-intake-plan-of-care",
+   "name": "Client intake, assessment and plan of care procedure",
+   "icon": "doc",
+   "summary": "Takes a new client from referral to a signed plan of care on time, and keeps the plan current every 60 days and at every change.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} accepts a new client, assesses what they need, writes the plan of care and keeps it current. It applies to every client of {business} at {address}, whatever pays for the care (Medicare, Medicaid waiver, private insurance or private pay). {owner} ({owner_title}) owns this procedure. Effective {effective}; next review {review_date}."
+      },
+      {
+       "p": "Skilled services (nursing, therapy, medical social work) follow every step. Non-medical personal care and homemaker services follow every step except the practitioner orders and OASIS, and follow the client's waiver services plan from the case manager when Medicaid pays."
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Intake coordinator",
+         "Takes the referral, checks payer and service area, books the first visit, logs the referral date and time."
+        ],
+        [
+         "Registered nurse (or therapist when therapy is the only service ordered)",
+         "Does the initial visit and the comprehensive assessment, reviews all medicines, drafts the plan of care."
+        ],
+        [
+         "Clinical manager",
+         "Reviews each new plan within one business day of the assessment, assigns staff, watches the 60-day clock."
+        ],
+        [
+         "{compliance_lead}",
+         "Audits a sample of new charts each month against the checklist below."
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Decides whether {business} can safely accept a referral it is unsure about."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: referral to start of care",
+     "blocks": [
+      {
+       "ol": [
+        "Log the referral: date, time, who referred, the ordering practitioner, payer, services asked for and the client's address.",
+        "Confirm {business} serves that area, offers the services needed and has staff to cover the schedule. If not, tell the referral source the same day so they can place the client elsewhere.",
+        "For Medicaid waiver clients, get the authorized services plan from the case manager before the first billed visit and check the units and hours authorized.",
+        "Book the initial visit within 48 hours of the referral, within 48 hours of the client's return home, or on the start-of-care date the practitioner ordered (42 CFR 484.55(a)).",
+        "At the first visit, before any care: give the written notice of rights, the transfer and discharge policy, the administrator's contact information for complaints, the OASIS privacy notice (Medicare-certified agencies) and the charges the client may owe. Get the client's or representative's signature that they received them (see the Client rights and complaints procedure).",
+        "Check the client's emergency needs and record how they would be helped in a disaster (see the Emergency preparedness plan)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: comprehensive assessment",
+     "blocks": [
+      {
+       "ol": [
+        "The RN (or the therapist when therapy is the only service) completes the comprehensive assessment no later than 5 calendar days after the start of care.",
+        "Cover health, mental and social status, function, thinking and memory, the client's goals and preferences, caregivers and supports, the client's chosen representative, and what will be needed at discharge.",
+        "Review every medicine the client takes, including over-the-counter ones. Note side effects, interactions, duplicates and missed doses, and tell the practitioner the same day about anything serious.",
+        "Medicare-certified agencies: complete the OASIS items in the current version and submit them as CMS requires.",
+        "Record the date, time and author on every entry, signed or electronically authenticated."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: writing the plan of care",
+     "blocks": [
+      {
+       "ol": [
+        "Write an individual plan that lists diagnoses, services and how often, medicines and treatments, diet, safety steps, equipment, what the client and caregivers will be taught, risk of going back to the hospital, advance directive information and measurable goals.",
+        "Skilled care: send the plan to the ordering physician or allowed practitioner to sign. Staff give only the medicines, treatments and services that are ordered.",
+        "Verbal orders: only staff allowed by Ohio law and this policy may take them. Write the order in the chart and plan, sign, date and time it, and send it to the practitioner to authenticate.",
+        "Give the client and caregiver written instructions: the visit schedule, medicine schedule, treatments and the clinical manager's name and phone number.",
+        "Medicaid waiver clients: services must match the person-centered services plan; tell the case manager within 24 hours of any change that affects the client's care."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: keeping the plan current",
+     "blocks": [
+      {
+       "ol": [
+        "Review and update the plan at least every 60 days from the start of care, and sooner when the client's condition changes.",
+        "Medicare-certified agencies: redo the comprehensive assessment in the last 5 days of each 60-day period, within 48 hours of the client's return home after a hospital stay of 24 hours or more, and at discharge.",
+        "Call the practitioner promptly when goals are not being met or the plan should change. Tell the client, representative and caregivers about every change.",
+        "At discharge, send a discharge summary to the client's next practitioner within 5 business days. For a transfer to a facility, send a transfer summary within 2 business days.",
+        "When a client asks for their record, give it free of charge at the next visit or within 4 business days, whichever comes first."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly chart check",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Item",
+         "Met (yes/no)",
+         "Fix needed"
+        ],
+        [
+         "Initial visit within 48 hours of referral or on the ordered date",
+         "",
+         ""
+        ],
+        [
+         "Rights notices signed before care",
+         "",
+         ""
+        ],
+        [
+         "Comprehensive assessment within 5 days, medicines reviewed",
+         "",
+         ""
+        ],
+        [
+         "Plan signed by practitioner; verbal orders authenticated",
+         "",
+         ""
+        ],
+        [
+         "Plan reviewed within 60 days",
+         "",
+         ""
+        ],
+        [
+         "Discharge or transfer summary sent on time",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider paid through a waiver has no orders or OASIS: keep a copy of the case manager's services plan, deliver only what it authorizes, note each visit and tell the case manager within 24 hours of any change.",
+    "small": "One RN often does intake, assessment and the plan. Use a calendar alert for each client's day 55 so the 60-day review is never missed.",
+    "mid": "Separate intake from clinical review. The clinical manager signs off each new plan and {compliance_lead} audits 10 percent of new charts each month.",
+    "large": "Each branch has a clinical manager who owns its 60-day clock. Report on-time assessment and plan review rates to the QAPI committee every quarter and audit branches against each other."
+   },
+   "risk": "Late or careless assessments lead to missed medicine problems, falls and hospital trips. The plan of care is also the order that makes each visit billable.",
+   "tested": "Expect a surveyor or ODM reviewer to pull client charts and check the dates: referral, first visit, signed rights notice, assessment within 5 days, signed plan, 60-day reviews and discharge summaries. They also visit clients at home to see whether care matches the plan.",
+   "records": [
+    "Referral log (keep with the clinical record)",
+    "Clinical record with assessments, plan of care, orders and visit notes: at least 5 years after discharge, or longer if state law requires (42 CFR 484.110(c))",
+    "Medicaid waiver service and billing records: 6 years after payment or until any audit ends, whichever is longer (Ohio Adm.Code 5160-44-31; ODA providers follow 173-39-02)",
+    "Monthly chart check results (keep 3 years)"
+   ],
+   "citations": [
+    "42 CFR 484.50",
+    "42 CFR 484.55",
+    "42 CFR 484.60",
+    "42 CFR 484.110",
+    "Ohio Adm.Code 5160-44-31"
+   ],
+   "source_ids": [
+    "ecfr-484-50",
+    "ecfr-484-55",
+    "ecfr-484-60",
+    "ecfr-484-110",
+    "oac-5160-44-31",
+    "oac-173-39-02"
+   ]
+  },
+  {
+   "id": "hc-aide-hiring",
+   "name": "Aide hiring, background check, training and competency procedure",
+   "icon": "people",
+   "summary": "Makes sure no one gives direct care until the required database and criminal record checks are done, and every aide is trained, tested and supervised on schedule.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers how {business} screens, hires, trains and supervises every person in a direct care job: aides, nurses, therapists, homemakers and anyone with in-person contact with clients or access to their property or records. {owner} ({owner_title}) is the chief administrator for background checks. {compliance_lead} keeps the records. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before the first shift",
+     "blocks": [
+      {
+       "ol": [
+        "Tell every applicant at application that fingerprints and a criminal records check are required, and whether they will pay any fee. {business} may pass on a fee no higher than its own cost only if it says so at application and Medicaid does not pay that cost.",
+        "Check the free databases before hiring, and save a dated screen print of each result: the federal System for Award Management exclusions; the HHS Inspector General exclusion list; the Ohio Department of Developmental Disabilities abuser registry; the Ohio Attorney General sex offender and child-victim database; the Ohio prisons inmate database; and the Ohio nurse aide registry (plus the registry of each state the person lived in during the past 5 years).",
+        "If any database shows a disqualifying entry, do not hire the person for direct care, and tell them what was found.",
+        "Collect the completed BCI form and fingerprints. Ask for an FBI check too if the person cannot show 5 straight years of Ohio residence.",
+        "A person may start under conditional employment only after the database review is clean and the fingerprints are submitted. {owner} must request the check within 5 business days of the start date.",
+        "Check licenses and certificates on the state license lookup (nurses, therapists) and file a dated copy.",
+        "Medicare-certified agencies: confirm the aide passed a training and competency program that meets 42 CFR 484.80 and has not gone 24 months in a row without paid aide work."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: when results come back",
+     "blocks": [
+      {
+       "ol": [
+        "Results with no disqualifying offense: record the date received on the roster and move the person off conditional status.",
+        "Results showing a disqualifying offense: end conditional employment the same day unless {owner} documents that an exclusionary period has passed, or the person has a certificate of qualification for employment, a pardon or another exception the rules allow.",
+        "No results (other than FBI) within 60 days of the request: end conditional employment until results arrive.",
+        "Keep the report confidential, sealed in or kept with the personnel file. Only the person, the chief administrator and those the rule lists may see it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: training and competency (aides)",
+     "blocks": [
+      {
+       "ol": [
+        "Aides who serve Medicare patients must have completed at least 75 hours of training, including at least 16 hours of supervised practical training after at least 16 hours of classroom training.",
+        "Before an aide works alone, an RN observes the aide doing these tasks with a client or a stand-in: communication, taking temperature, pulse and breathing, personal hygiene and grooming, safe transfers and walking, and range of motion and positioning. Other skills may be checked by written or oral test.",
+        "Each aide completes at least 12 hours of in-service training every 12 months, including infection control and abuse reporting.",
+        "ODM and ODA waiver providers also complete the department's required new provider training (ODM: within 90 days of Medicaid enrollment) and keep the certificate.",
+        "Every direct care worker signs, at hire and every year, that they read the incident reporting rule and {business}'s incident procedure."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: supervision",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Client type",
+         "Supervision required",
+         "Who"
+        ],
+        [
+         "Receiving skilled nursing or therapy (Medicare-certified agency)",
+         "Supervisory assessment at least every 14 days (one per 60-day period may be virtual), plus an on-site observation of each aide every year",
+         "RN or therapist"
+        ],
+        [
+         "Receiving aide services only",
+         "On-site RN visit at least every 60 days and an on-site observation of each aide at least every 6 months",
+         "RN"
+        ],
+        [
+         "Any client, when a problem is found",
+         "Retrain the aide and repeat the competency check for that skill",
+         "RN"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: rechecks",
+     "blocks": [
+      {
+       "ol": [
+        "Request a new criminal records check for each direct care employee at least every 5 years (within 30 days after the fifth hire anniversary, then every 5 years).",
+        "Repeat the database review before each recheck.",
+        "Independent providers enrolled with ODM keep fingerprints in Rapback; tell {business} or ODM of any new charge as the provider agreement requires."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Compliance roster",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Name",
+         "Start date",
+         "Databases checked (date)",
+         "BCI request sent",
+         "BCI result received",
+         "FBI needed (yes/no)",
+         "Disqualifying offense (yes/no)",
+         "Competency passed",
+         "In-service hours this year"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A self-employed independent provider gets their own fingerprint check through ODM (and pays the BCI fee), keeps fingerprints in Rapback, and keeps their own training certificates. Ohio's home health license does not cover a self-employed person who serves no more than two non-family clients.",
+    "small": "The owner is usually the chief administrator. Keep one roster spreadsheet with the 60-day and 5-year dates and check it every Monday.",
+    "mid": "HR runs checks and the roster; {compliance_lead} audits it monthly. Clinical managers track 14-day and 60-day supervision for their aides.",
+    "large": "Separate the person who orders checks from the hiring manager. Run a monthly roster report by branch for overdue rechecks, overdue supervision and missing in-service hours, and have internal audit test a sample each year."
+   },
+   "risk": "Home care workers are alone with frail people, their medicines and their money. Screening and supervision keep known abusers out and catch unsafe care early.",
+   "tested": "Expect ODH, ODA, ODM or a Medicare surveyor to ask for the compliance roster, then pull personnel files to match: database screen prints, BCI and FBI results within 60 days, conditional start dates, competency checklists, 12 hours of in-service and supervisory visit notes.",
+   "records": [
+    "Compliance roster of applicants and employees (Ohio Adm.Code 3701-60-10)",
+    "Criminal records reports and disqualifying database results, kept confidential with the personnel record",
+    "Training, competency and in-service records (42 CFR 484.80); ODA providers keep qualification records for the employment period plus 6 years (Ohio Adm.Code 173-39-02)",
+    "Supervisory visit notes in each client's clinical record"
+   ],
+   "citations": [
+    "Ohio Adm.Code 3701-60-05",
+    "Ohio Adm.Code 3701-60-06",
+    "Ohio Adm.Code 3701-60-07",
+    "Ohio Adm.Code 3701-60-10",
+    "R.C. 173.38",
+    "R.C. 5164.34",
+    "Ohio Adm.Code 5160-45-08",
+    "42 CFR 484.80"
+   ],
+   "source_ids": [
+    "oac-3701-60-05",
+    "oac-3701-60-06",
+    "oac-3701-60-07",
+    "oac-3701-60-10",
+    "orc-173-38",
+    "orc-5164-34",
+    "oac-5160-45-08",
+    "ecfr-484-80",
+    "oac-5160-44-31",
+    "oac-173-39-02",
+    "orc-3740-01"
+   ]
+  },
+  {
+   "id": "hc-evv-visits",
+   "name": "Electronic visit verification (EVV) and visit documentation procedure",
+   "icon": "phone",
+   "summary": "Gets every Medicaid visit recorded in EVV with all six data points, fixes exceptions before billing, and keeps GPS consent and manual entries under control.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "Ohio Medicaid pays for EVV-covered services only when the claim matches a verified EVV visit. This procedure tells {business}'s staff how to record each visit, fix problems and bill. It covers personal care aide, home care attendant, waiver nursing, home health aide, home health nursing and therapy, private duty nursing and the other services listed in Ohio Adm.Code 5160-32-01. {compliance_lead} owns EVV. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Setup",
+     "blocks": [
+      {
+       "ol": [
+        "Register in Sandata or certify an ODM-approved alternate EVV system before the first EVV-covered visit. Every worker who records visits and every office user completes ODM's EVV training; upload the certificates as ODM directs.",
+        "Give each worker a login. Workers use the ODM-provided device, the Sandata app on their own phone, or telephony (a call from the client's phone). Record which method each client uses.",
+        "If a worker lives with the client, apply for the live-in caregiver exemption through ODM and do not treat the visits as exempt until the EVV system shows ODM's approval.",
+        "Ask each client whether they consent to GPS location capture. Get a signed consent each year if they agree, keep a copy, and stop GPS the day they withdraw it. Without consent, record location by the drop-down or other method."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: each visit",
+     "blocks": [
+      {
+       "ol": [
+        "Start the visit in EVV on arrival, at the client's location.",
+        "Deliver only the services in the client's plan.",
+        "End the visit in EVV when care ends. EVV records the six required items: type of service, client, date, location, worker, and start and end times.",
+        "Write the visit note (tasks done, client's condition, anything unusual) the same day. A worker may not verify their own visit for a family member they are paid to care for.",
+        "If the phone or app fails, call the office before leaving the home. Manual entry is only for when a device or telephony is unavailable or would not meet the client's immediate needs; it is never routine."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: exceptions and billing",
+     "blocks": [
+      {
+       "ol": [
+        "The office reviews the EVV exception list every business day.",
+        "Fix missing or wrong data with a reason, and keep the worker's written explanation for every manual entry or edit.",
+        "Do not bill a visit until all its exceptions are cleared and the units match the visit times and the authorization.",
+        "Before each billing run, compare claims to EVV visits and to authorized units. Hold any claim that does not match.",
+        "Track denied claims by reason each week and retrain staff with repeat exceptions."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly EVV review",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Measure",
+         "This month",
+         "Goal",
+         "Action"
+        ],
+        [
+         "Visits captured in real time (app or phone)",
+         "",
+         "Above 90%",
+         ""
+        ],
+        [
+         "Manual entries",
+         "",
+         "Under 5%",
+         ""
+        ],
+        [
+         "Exceptions open more than 3 business days",
+         "",
+         "0",
+         ""
+        ],
+        [
+         "Claims denied for no EVV match",
+         "",
+         "0",
+         ""
+        ],
+        [
+         "GPS consents current",
+         "",
+         "100%",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider records their own visits in the Sandata app or by phone, clears their own exceptions before billing, and keeps any GPS consent the client signs.",
+    "small": "One office person clears exceptions daily. Keep a short script on each worker's badge for what to do if the app fails.",
+    "mid": "Assign a scheduler or billing lead to EVV. Report the monthly measures to {compliance_lead} and coach workers with more than two manual entries a month.",
+    "large": "Run EVV-to-claim matching automatically before submission, separate the people who edit visits from the people who bill, and have internal audit sample edited visits each quarter for support."
+   },
+   "risk": "EVV exists because Medicaid paid for in-home visits that sometimes did not happen. It also shows when a client is missing care.",
+   "tested": "Expect ODM, ODA or a Medicaid auditor to compare paid claims with EVV visit data, ask for the reason behind manual entries and edits, check GPS consent forms, and recover payment for visits that EVV does not support.",
+   "records": [
+    "EVV visit data (held in the ODM EVV system or the alternate vendor)",
+    "Written reasons for manual entries and visit edits",
+    "Signed annual GPS consents and withdrawals",
+    "EVV training certificates and the live-in exemption approval",
+    "Service and billing records: 6 years after payment or until any audit ends (Ohio Adm.Code 5160-44-31; the EVV rule itself sets no retention period)"
+   ],
+   "citations": [
+    "Social Security Act 1903(l) (42 U.S.C. 1396b(l))",
+    "Ohio Adm.Code 5160-32-01",
+    "Ohio Adm.Code 5160-32-02",
+    "Ohio Adm.Code 5160-44-32"
+   ],
+   "source_ids": [
+    "medicaid-evv",
+    "lii-1396b",
+    "oac-5160-32-01",
+    "oac-5160-32-02",
+    "odm-evv-guide",
+    "oac-5160-44-31",
+    "oac-5160-44-32"
+   ]
+  },
+  {
+   "id": "hc-incident-abuse",
+   "name": "Incident, abuse, neglect and exploitation reporting procedure",
+   "icon": "shield",
+   "summary": "Tells every worker exactly what to do and who to call when a client may be abused, neglected, exploited, hurt, missing or dies, and how {business} follows up.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "Every employee of {business} must report suspected abuse, neglect or exploitation of a client. Ohio law names home health agency employees and senior service providers as mandatory reporters, and they must report immediately. This procedure applies to all staff, contractors and volunteers. {compliance_lead} is the incident lead. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "What to report",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Type",
+         "Examples"
+        ],
+        [
+         "Critical incident",
+         "Abuse; neglect; exploitation; theft of money, property or medicines; unauthorized restraint or seclusion; accidental or unnatural death; self-harm or a suicide attempt needing emergency care; a medicine error needing poison control, urgent care or hospital care; a client who is lost or missing and at risk"
+        ],
+        [
+         "Reportable incident",
+         "Natural death; loss of a caregiver or eviction that puts the client at risk; a prescription problem with no serious result; a suicide attempt that did not need emergency care"
+        ],
+        [
+         "Complaint",
+         "Any complaint about missing, late or poor care, or about how staff treated the client or their property (see the Client rights and complaints procedure)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the worker who sees it",
+     "blocks": [
+      {
+       "ol": [
+        "Make the client safe first. Call 911 for a medical emergency or a crime in progress.",
+        "Report suspected abuse, neglect or exploitation immediately to the county department of job and family services (adult protective services), which takes reports 24 hours a day. Call the county line: ______. Say who you are, the client's name, address and approximate age, any caregiver involved, what happened and why you believe it.",
+        "Tell {compliance_lead} or the on-call supervisor right away at {phone}.",
+        "Write down what you saw and heard, in plain facts, before the end of your shift. Do not investigate or question the person suspected.",
+        "No one at {business} may fire, demote, cut pay or otherwise retaliate against a worker for making a report in good faith."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the office",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the client is safe and that APS, police or the coroner were called when needed.",
+        "If the person suspected is a worker, take them off that client's schedule (and off all client contact for abuse or theft) while the matter is reviewed.",
+        "Medicaid waiver clients: report to the client's case management agency immediately and no later than one business day after discovery, with the facts, type, date, place, people involved and actions taken.",
+        "ODA-certified providers: notify ODA or its regional designee within one business day of the APS report or any significant change.",
+        "Tell the client's practitioner and, as the client allows, the representative.",
+        "Cooperate with the case manager's or state's investigation and give records when asked.",
+        "Medicare-certified agencies: investigate the complaint or incident, document what was found and what was done, and protect the client from further harm and retaliation while it is open.",
+        "Log every incident and review the log each month for patterns (the same worker, client, shift or type)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Incident log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date and time found",
+         "Client (initials)",
+         "Type",
+         "Reported to (APS, case manager, ODA, police) and time",
+         "Immediate action",
+         "Outcome and prevention step",
+         "Closed (date)"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "ul": [
+        "Every worker reads this procedure and the incident rule at hire and every year, and signs that they did.",
+        "In-service training covers signs of abuse, neglect and money exploitation each year."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider reports straight to APS and the case manager, keeps their own notes, and keeps a copy of what they sent.",
+    "small": "The owner is the incident lead and on call. Post the county APS number and the case manager list where every worker can see it.",
+    "mid": "Name an incident lead and a backup for every shift. Review incidents in a monthly safety meeting and feed patterns into QAPI.",
+    "large": "Use one incident system for all branches, with automatic reminders for one-business-day reports. A quality committee reviews trends quarterly and reports to the board; someone outside the worker's chain of command investigates allegations against staff."
+   },
+   "risk": "Abuse and money theft in the home are hard to see because no one else is in the room. Fast reports to APS and the case manager get help to the client and stop it from happening to the next one.",
+   "tested": "Expect a surveyor or reviewer to ask for the incident log, match it against complaints and APS reports, check that reports went out within one business day, and ask workers what they would do if they suspected abuse.",
+   "records": [
+    "Incident log and each incident's file",
+    "Worker statements and the notices sent to APS, the case manager and ODA",
+    "Signed annual acknowledgments of the incident rule (Ohio Adm.Code 5160-44-31)",
+    "Complaint and resolution records (42 CFR 484.50(e)); keep with the clinical record retention period"
+   ],
+   "citations": [
+    "R.C. 5101.63",
+    "Ohio Adm.Code 5160-44-05",
+    "Ohio Adm.Code 5160-44-31",
+    "Ohio Adm.Code 173-39-02",
+    "42 CFR 484.50(e)"
+   ],
+   "source_ids": [
+    "orc-5101-63",
+    "oac-5160-44-05",
+    "oac-5160-44-31",
+    "oac-173-39-02",
+    "ecfr-484-50"
+   ]
+  },
+  {
+   "id": "hc-infection-control",
+   "name": "Infection prevention and control procedure",
+   "icon": "medical",
+   "summary": "Sets the everyday hand hygiene, protective gear, sick-worker and supply rules for care in clients' homes, and tracks infections as part of quality improvement.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure protects clients, families and staff of {business} from infections spread during home visits. It applies to every worker who enters a client's home. {compliance_lead} is the infection control lead. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Standard precautions on every visit",
+     "blocks": [
+      {
+       "ol": [
+        "Clean hands with soap and water or alcohol hand rub on arrival, before and after touching the client, after removing gloves, after contact with body fluids and before leaving.",
+        "Wear gloves for contact with blood, body fluids, broken skin or soiled items. Add a gown, mask or eye protection when splashing is possible.",
+        "Carry supplies in a bag kept off the floor; put the bag on a clean, dry surface.",
+        "Clean reusable equipment (thermometers, blood pressure cuffs) after each client with an approved disinfectant.",
+        "Put used needles in a sharps container right away; never recap by hand.",
+        "Bag soiled linens and waste as the client's plan says; teach the family how to handle them."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sick workers and exposures",
+     "blocks": [
+      {
+       "ol": [
+        "Workers with fever, vomiting, diarrhea, a new rash or other signs of a contagious illness call the office before their visit and do not go to clients.",
+        "Report any needlestick, splash or exposure to {compliance_lead} the same day for follow-up care.",
+        "If a client has a contagious infection, the RN adds the needed precautions to the plan of care and tells every worker assigned to that client before their next visit."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Tracking and improvement",
+     "blocks": [
+      {
+       "ol": [
+        "Log every client infection that staff learn of (type, date, any hospital visit) and every staff exposure.",
+        "{compliance_lead} reviews the log each month for clusters (same worker, same type, same area) and reports to the quality (QAPI) program.",
+        "Act on what the log shows: retraining, a supply change, more supervision."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Education",
+     "blocks": [
+      {
+       "ul": [
+        "Infection control training at hire and in each year's in-service hours.",
+        "Teach clients and caregivers hand hygiene, wound and catheter care and when to call {business} at {phone}."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider carries their own gloves, hand rub and disinfectant, stays home when contagious, and tells the case manager so backup care can be arranged.",
+    "small": "Keep a supply list and restock bags weekly. The RN checks hand hygiene during supervisory visits.",
+    "mid": "{compliance_lead} reviews the infection log monthly and brings one improvement project a year to QAPI.",
+    "large": "Name an infection preventionist, track infection rates by branch, audit hand hygiene during field supervision, and report trends to the quality committee quarterly."
+   },
+   "risk": "Home care workers move from home to home and can carry infections between frail clients.",
+   "tested": "Expect a surveyor to ask for the written infection control program, the infection log and how it feeds QAPI, training records, and to watch a worker's hand hygiene and bag technique during a home visit.",
+   "records": [
+    "Written infection control program (this procedure)",
+    "Client infection and staff exposure log",
+    "Training records and client education notes in the chart"
+   ],
+   "citations": [
+    "42 CFR 484.70",
+    "42 CFR 484.65"
+   ],
+   "source_ids": [
+    "ecfr-484-70",
+    "ecfr-484-65"
+   ]
+  },
+  {
+   "id": "hc-emergency-plan",
+   "name": "Emergency preparedness plan",
+   "icon": "home",
+   "summary": "Plans how {business} keeps clients cared for and accounted for through storms, power loss, outbreaks and other emergencies, with the training and yearly exercises Medicare requires.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This plan covers how {business} prepares for, responds to and recovers from emergencies that affect its clients, staff or office at {address}. {owner} ({owner_title}) leads the response; {compliance_lead} keeps the plan current. Effective {effective}. The plan, its procedures, the communication plan and the training program are reviewed at least every 2 years and after every real emergency. Next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Risk assessment",
+     "blocks": [
+      {
+       "p": "List the hazards most likely in our service area and what each would do to clients and operations. Update with local emergency management."
+      },
+      {
+       "table": [
+        [
+         "Hazard",
+         "Likely effect on clients",
+         "Our strategy"
+        ],
+        [
+         "Winter storm or ice",
+         "Visits missed; no heat",
+         ""
+        ],
+        [
+         "Tornado or severe storm",
+         "Homes damaged; roads closed",
+         ""
+        ],
+        [
+         "Long power outage",
+         "Oxygen and powered equipment fail",
+         ""
+        ],
+        [
+         "Flood",
+         "Evacuation",
+         ""
+        ],
+        [
+         "Outbreak or staff shortage",
+         "Not enough workers",
+         ""
+        ],
+        [
+         "Computer, phone or EVV outage",
+         "No schedules or records",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Client emergency plans",
+     "blocks": [
+      {
+       "ol": [
+        "At intake, record each client's emergency needs in the assessment: power-dependent equipment, oxygen, mobility, medicines, who can stay with them and where they would go.",
+        "Sort clients by priority: 1 = cannot go without care for 24 hours; 2 = can go 1 to 2 days with family help; 3 = can go longer.",
+        "Keep the priority list and client contact list printed and on a phone, updated weekly.",
+        "Tell state and local emergency officials about clients who may need help evacuating, as the law and the client allow."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: when an emergency hits",
+     "blocks": [
+      {
+       "ol": [
+        "{owner} or the backup decides to activate the plan and announces it to staff.",
+        "Call priority 1 clients first, then 2, then 3. Record each contact.",
+        "Reassign staff by priority and geography. Cancel or delay non-urgent visits.",
+        "Follow up on every on-duty worker and every client after an interruption. Report anyone who cannot be reached to local emergency officials.",
+        "Use the backup phone list, text, or the alternate communication method listed below if phones or systems fail.",
+        "Keep records safe and available: paper backup of the client list, plans of care and medication lists.",
+        "Share needed client information with hospitals and shelters for continuity of care, and tell families the client's general condition and location as HIPAA allows.",
+        "Tell the county emergency management agency what {business} needs and what help it can offer."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Communication plan",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "Primary contact",
+         "Backup contact"
+        ],
+        [
+         "All staff and contractors",
+         "",
+         ""
+        ],
+        [
+         "Clients' physicians and practitioners",
+         "",
+         ""
+        ],
+        [
+         "Volunteers",
+         "",
+         ""
+        ],
+        [
+         "County emergency management",
+         "",
+         ""
+        ],
+        [
+         "State and regional health officials",
+         "",
+         ""
+        ],
+        [
+         "Case management agencies",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Continuity and succession",
+     "blocks": [
+      {
+       "ul": [
+        "If {owner} cannot act, authority passes to: ______, then ______.",
+        "Payroll, billing and EVV can be run from: ______.",
+        "Emergency staffing: list of on-call staff, staffing agencies and volunteers, and how outside health professionals would be brought in during a surge."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training and exercises",
+     "blocks": [
+      {
+       "ol": [
+        "Train every new worker, contractor and volunteer on this plan, and give refresher training at least every 2 years, with a record that each person understood it.",
+        "Retrain staff when the plan changes in a big way.",
+        "Each year, run exercises: a community full-scale exercise when one is available (or a facility-based functional exercise) every 2 years, and in the other year a second exercise, a mock drill or a facilitated tabletop exercise.",
+        "If {business} activates this plan for a real emergency, that counts for the next required full-scale or functional exercise.",
+        "Write up every exercise and real event: what worked, what did not, and the plan changes made."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider keeps a one-page plan for each client: backup caregiver, power and oxygen needs, the case manager's number and where the client would go. Medicare's emergency preparedness rule applies to Medicare-certified agencies, not to independent waiver providers.",
+    "small": "A tabletop exercise can be a one-hour staff meeting walking through a winter storm scenario. Print the priority list every Friday.",
+    "mid": "Name an emergency coordinator, join the county healthcare coalition's exercises, and test the call tree twice a year.",
+    "large": "An agency in a health system may join the system's unified emergency program, but each certified agency must still take part and show compliance. Assign a lead per branch and report exercise findings to leadership."
+   },
+   "risk": "In storms and outages, home care clients are often the last to be found. A priority list and call tree make sure the most fragile people are reached first.",
+   "tested": "Expect a surveyor to ask for the risk assessment, the plan and procedures, the communication plan, proof of review within 2 years, training records, and the write-ups of this year's and last year's exercises.",
+   "records": [
+    "Emergency plan, procedures and communication plan with review dates",
+    "Client emergency priority list (current version)",
+    "Training records and exercise or real-event write-ups"
+   ],
+   "citations": [
+    "42 CFR 484.102",
+    "42 CFR 484.55"
+   ],
+   "source_ids": [
+    "ecfr-484-102",
+    "ecfr-484-55"
+   ]
+  },
+  {
+   "id": "hc-client-rights",
+   "name": "Client rights, notices and complaints procedure",
+   "icon": "scale",
+   "summary": "Gives every client the required notices before care starts, explains their rights in a way they understand, and handles complaints and service endings fairly and on time.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} informs clients of their rights, takes and resolves complaints, and gives notice before reducing or ending services. Questions or complaints go to {owner} ({owner_title}) at {address}, {phone}, {email}. Effective {effective}; next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Client rights",
+     "blocks": [
+      {
+       "ul": [
+        "To be treated with respect, and to have your home and property treated with respect.",
+        "To be free from verbal, mental, sexual and physical abuse, neglect, and theft of your property.",
+        "To complain without being treated differently or punished for it.",
+        "To take part in, be told about, agree to or refuse your care, including your assessment, plan of care, which staff come, how often, and expected results and risks.",
+        "To receive all the services in your plan of care.",
+        "To have your records kept private and to see or get a copy of them (see the Health privacy (HIPAA) course on this site).",
+        "To be told who pays for your care, what you may owe and when, before care starts and before changes.",
+        "To get advance written notice before {business} reduces or ends services.",
+        "To get interpreters and aids for disabilities at no cost.",
+        "Medicaid waiver clients: to choose your services and providers and to be free from coercion and restraint."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: notices before care",
+     "blocks": [
+      {
+       "ol": [
+        "At the first visit, before any care, give the client and legal representative the written rights notice, the transfer and discharge policy, the administrator's name, address and phone for complaints, the state home health hotline number (______), and contact information for advocacy agencies.",
+        "Give the notice in a language and format the client understands. Use an interpreter or large print when needed.",
+        "Get the client's or representative's signature that they received the notice. If the client chooses a representative later, give that person the notice within 4 business days.",
+        "Tell the client in writing what is covered, what is not, and what they may owe. Tell them of payment changes as soon as possible, before the next visit."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: complaints",
+     "blocks": [
+      {
+       "ol": [
+        "Any worker who receives a complaint writes it down, with the date, and gives it to {owner} or {compliance_lead} the same day.",
+        "Abuse, neglect or theft complaints also go through the Incident, abuse, neglect and exploitation reporting procedure right away.",
+        "Acknowledge the complaint to the client within 2 business days.",
+        "Investigate: talk to the client, the staff involved and others with information; review the chart and EVV records.",
+        "Protect the client while it is open, including changing staff, and make sure no one retaliates.",
+        "Tell the client what was found and what {business} will do, and record the resolution.",
+        "Review all complaints each quarter for patterns and bring them to the quality program."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: reducing or ending services",
+     "blocks": [
+      {
+       "ol": [
+        "{business} may transfer or discharge a client only when it can no longer meet the client's needs, the client or payer stops paying, goals are met, the client refuses or chooses to leave, for cause as the rules allow, the client dies, or {business} closes.",
+        "Give advance written notice of any reduction or end of services. ODA-certified providers give at least 30 days' written notice before the last day of service, except in cases the rule allows (such as hospitalization, death, the client's own choice or a serious risk to health or safety).",
+        "Medicaid waiver clients: tell the case manager at once so other care can be arranged.",
+        "Medicare clients: follow the Medicare notice rules for ending or reducing covered services.",
+        "Send the discharge or transfer summary on time (see the Client intake, assessment and plan of care procedure)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Complaint log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date received",
+         "From",
+         "Summary",
+         "Acknowledged (date)",
+         "Findings",
+         "Action taken",
+         "Client told (date)"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An independent provider gives each client the case manager's contact for complaints, keeps a simple complaint list, and gives at least the notice their provider agreement requires before stopping care.",
+    "small": "The owner handles complaints personally. Keep signed rights notices in the front of each chart.",
+    "mid": "{compliance_lead} runs the complaint log and reports trends to QAPI each quarter.",
+    "large": "Give clients a complaint line that is not answered by the branch involved. Report complaint volume, time to resolve and repeat issues to the quality committee and board."
+   },
+   "risk": "Clients in their own homes often depend on one worker and may fear losing care if they speak up. Clear notices and a real complaint process protect them.",
+   "tested": "Expect a surveyor to check signed rights notices dated before care began, ask clients during home visits whether they were told their rights, and review the complaint log for investigation and resolution.",
+   "records": [
+    "Signed rights notices in each clinical record",
+    "Complaint log and investigation notes",
+    "Copies of written notices of reductions, transfers and discharges",
+    "ODA providers: service records for 6 years after payment and until reviews and audits end (Ohio Adm.Code 173-39-02)"
+   ],
+   "citations": [
+    "42 CFR 484.50",
+    "42 CFR 441.301(c)(4)",
+    "Ohio Adm.Code 173-39-02"
+   ],
+   "source_ids": [
+    "ecfr-484-50",
+    "ecfr-441-301",
+    "oac-173-39-02"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-484-50",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.50, Condition of participation: Patient rights",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.50",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-55",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.55, Condition of participation: Comprehensive assessment of patients",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.55",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-60",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.60, Condition of participation: Care planning, coordination of services, and quality of care",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.60",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-65",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.65, Condition of participation: Quality assessment and performance improvement (QAPI)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.65",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-70",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.70, Condition of participation: Infection prevention and control",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.70",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-80",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.80, Condition of participation: Home health aide services",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.80",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-102",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.102, Condition of participation: Emergency preparedness",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.102",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-484-110",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 484.110, Condition of participation: Clinical records",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-C/section-484.110",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-488-730",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 488.730, Survey frequency and content (home health agencies)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-488/subpart-I/section-488.730",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-441-301",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 441.301, Contents of request for a waiver (person-centered planning and HCBS settings)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-441/subpart-G/section-441.301",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-441-302",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "42 CFR 441.302, State assurances (including (k) HCBS payment adequacy)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-441/subpart-G/section-441.302",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-552-109",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "29 CFR 552.109, Third party employment (companionship and live-in exemptions)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-552/subpart-B/section-552.109",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "dol-direct-care",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor, Wage and Hour Division",
+   "title": "Domestic service and home care: proposed rule (NPRM of July 2, 2025, docket WHD-2025-0001)",
+   "url": "https://www.dol.gov/agencies/whd/direct-care/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "sba-advocacy-companion",
+   "kind": "government",
+   "publisher": "SBA Office of Advocacy",
+   "title": "Advocacy Supports DOL's Rescission of Companion Care Rule (September 4, 2025)",
+   "url": "https://advocacy.sba.gov/2025/09/04/advocacy-supports-dols-rescission-of-companion-care-rule/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "medicaid-evv",
+   "kind": "regulator",
+   "publisher": "Centers for Medicare & Medicaid Services (Medicaid.gov)",
+   "title": "Electronic Visit Verification (EVV)",
+   "url": "https://www.medicaid.gov/medicaid/home-community-based-services/guidance/electronic-visit-verification-evv/index.html",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1396b",
+   "kind": "compilation",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "42 U.S. Code 1396b (subsection (l), electronic visit verification system)",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1396b",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "odm-evv-guide",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Medicaid",
+   "title": "EVV Resource Guide",
+   "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/EVV_Resource_Guide_03.19.26.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-32-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-32-01, Electronic visit verification (EVV)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-32-01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-32-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-32-02, Electronic visit verification (EVV) data collection",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-32-02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-3740-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 3740.01, Home health service providers: definitions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3740.01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-3740-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 3740.02, License required",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3740.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-3740-03",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 3740.03, License applications",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-3740.03",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code Chapter 3701-60, Home health agencies (rule list)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-60",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60-03",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 3701-60-03, Initial license application, application process, and renewal of license",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-03",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60-05",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 3701-60-05, State and national database review",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-05",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60-06",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 3701-60-06, Requirements for criminal records check",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60-07",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 3701-60-07, Conditional employment",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-60-10",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 3701-60-10, Records and reports",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-10",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-173-38",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 173.38, Criminal records check for direct-care positions (aging programs)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-173.38",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5164-34",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 5164.34, Criminal records checks of Medicaid provider personnel",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5164.34",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-173-39-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 173-39-02, ODA provider certification: requirements for every agency and non-agency provider",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-173-39-02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-44-05",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-44-05, Nursing facility-based level of care HCBS programs: incident management",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-44-05",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-44-31",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-44-31, ODM-administered waiver programs: provider conditions of participation",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-44-31",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-44-32",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-44-32, HCBS waiver program provider and direct care worker relationships",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-44-32",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-45",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code Chapter 5160-45, ODM-administered waiver program (rule list)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-5160-45",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-45-06",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-45-06, ODM-administered waiver program: structural reviews of providers and provider occurrences",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-45-06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-5160-45-08",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Adm.Code 5160-45-08, ODM-administered waiver programs: criminal records checks involving independent providers",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-45-08",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5101-63",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (LSC)",
+   "title": "Ohio Rev. Code 5101.63, Reporting abuse, neglect, or exploitation of adult",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5101.63",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "odm-wage-report",
+   "kind": "government",
+   "publisher": "Ohio Department of Medicaid",
+   "title": "Direct Service Provider Wage Report (December 2025; survey years 2023 and 2024)",
+   "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Stakeholders%2C%20Partners/ReportsandResearch/Direct_Service_Wage_Surveys.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "kff-rates",
+   "kind": "research",
+   "publisher": "KFF",
+   "title": "Payment Rates for Medicaid Home Care Ahead of the 2025 Reconciliation Law (January 5, 2026)",
+   "url": "https://www.kff.org/medicaid/issue-brief/payment-rates-for-medicaid-home-care-ahead-of-the-2025-reconciliation-law/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "leadingage-access",
+   "kind": "organization",
+   "publisher": "LeadingAge",
+   "title": "CMS' Significant Medicaid Rules Addressing Access and Quality (updated February 27, 2026)",
+   "url": "https://leadingage.org/serialpost/cms-significant-medicaid-rules-addressing-access-and-quality/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "cammack-8020",
+   "kind": "government",
+   "publisher": "Office of Rep. Kat Cammack, U.S. House",
+   "title": "Rep. Cammack introduces bill to prohibit HHS Secretary from finalizing 80/20 rule for home care (April 25, 2024)",
+   "url": "https://cammack.house.gov/media/press-releases/rep-cammack-introduces-bill-prohibit-hhs-secretary-finalizing-8020-rule-home",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1396b&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "Failed at the site (client error); used Cornell LII to confirm subsection (l) exists"
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-488/subpart-J",
+   "on": "2026-12-21",
+   "result": "Server error; home health alternative sanctions not reviewed"
+  },
+  {
+   "url": "https://www.markey.senate.gov/news/press-releases/sens-markey-and-capito-reps-cammack-and-magaziner-reintroduce-legislation-to-alleviate-administrative-burden-for-caregivers",
+   "on": "2026-12-21",
+   "result": "Shared hourly fetch limit reached; not reviewed"
+  },
+  {
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB01334I.pdf",
+   "on": "2026-12-21",
+   "result": "Shared hourly fetch limit reached; not reviewed"
+  }
+ ],
+ "gaps": [
+  "DOL's July 2, 2025 proposal to restore the companionship and live-in exemptions for agencies: DOL's direct care page and the eCFR show no final rule as of this review. Check the Federal Register before relying on either answer.",
+  "The 80 percent HCBS pass-through (42 CFR 441.302(k)) is in the eCFR with a July 9, 2030 compliance date; no CMS rescission or enacted law was found, but rule changes were being asked for in 2025. H.R. 5228 (2025) changes Social Security Act 1915(c)(11) but its effect on the 80 percent rule was not confirmed, so it is not cited.",
+  "The full text of Social Security Act 1903(l) (42 U.S.C. 1396b(l)) could not be read; the six EVV data items come from Ohio Adm.Code 5160-32-02. Medicaid.gov gives January 1, 2023 as the home health EVV deadline.",
+  "Ohio's EVV claim-denial phase dates (seven phases, March 1, 2025 to March 1, 2026) are in an image in ODM's guide that was not readable.",
+  "R.C. 3740.11 (home health agency criminal records checks in statute) and Ohio Adm.Code 3701-60-08 and -09 (disqualifying offenses and exclusionary periods) were not read; the offense list is left out.",
+  "The Ohio state home health hotline number required by 42 CFR 484.50 was not confirmed; the template leaves a blank.",
+  "R.C. 5101.60 (definition of 'adult' for adult protective services) and the penalty for failing to report (R.C. 5101.99) were not read.",
+  "Federal home health alternative sanctions (42 CFR 488 subpart J) and civil money penalty amounts were not reviewed because the page failed.",
+  "No official list of every state's home health licensing agency was found, so state_directory is null.",
+  "The Ohio budget for 2026-2027 (H.B. 96) home care rate changes were not reviewed.",
+  "Comments opposing DOL's 2025 proposal (for example the ACLU's comment letter, found in search) were not read, so the opposing view is not summarized."
+ ]
+}

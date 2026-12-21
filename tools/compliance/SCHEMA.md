@@ -34,7 +34,7 @@ Check a file: `python3 tools/compliance_check.py tools/compliance/industries/<id
   "id": "aml",                                   // file name without .json
   "name": "Money services and anti-money laundering",
   "short": "Money services and AML",             // <= 30 chars, for cards and menus
-  "icon": "bank",                                // one of: bank shield leaf store truck heart people food glass target child lock gavel check doc scale wheelchair
+  "icon": "bank",                                // one of: bank shield leaf store truck heart people food glass target child lock gavel check doc scale wheelchair home car scissors hammer calculator phone tent medical gem
   "audience": "Who this course is for, one sentence (e.g. check cashers, money transmitters, pawn shops, car dealers taking cash).",
   "as_of": "2026-12-19",
   "summary": "Two or three plain sentences: who regulates it, what the core duties are, what trips small businesses up.",
@@ -100,6 +100,8 @@ Check a file: `python3 tools/compliance_check.py tools/compliance/industries/<id
        "mid": "11 to 100 people: a named compliance lead, written sign-offs, quarterly checks.",
        "large": "Over 100 people or several sites: committee or board reporting, separation of duties, independent testing, a policy owner per site."
      },
+     "risk": "One or two plain sentences: why this rule exists, the real harm it prevents.",
+     "tested": "One or two plain sentences: what an inspector, examiner or auditor asks to see to check it (start with 'Expect ...').",
      "records": ["The logs and records this policy creates, and how long to keep each (with the rule if one sets it)"],
      "citations": ["31 CFR 1022.210"],
      "source_ids": ["ecfr-1022-210"]}

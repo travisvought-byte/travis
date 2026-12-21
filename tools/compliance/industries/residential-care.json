@@ -1,0 +1,2747 @@
+{
+  "id": "residential-care",
+  "name": "Assisted living, residential care and adult group homes",
+  "short": "Assisted living, group homes",
+  "icon": "home",
+  "audience": "Owners, administrators and staff of Ohio residential care facilities (assisted living), Class 2 residential facilities (the homes long called adult care facilities and adult family or group homes), and small homes for people with developmental disabilities, plus families choosing a home for someone they love.",
+  "as_of": "2026-12-21",
+  "summary": "In Ohio, assisted living is licensed as a residential care facility by the Ohio Department of Health under Revised Code Chapter 3721 and Administrative Code Chapter 3701-16. Small adult homes that give personal care are licensed by the Ohio Department of Behavioral Health (the renamed Department of Mental Health and Addiction Services) under R.C. 5119.34 and OAC Chapter 5122-30, and homes for people with developmental disabilities by the Department of Developmental Disabilities under R.C. 5123.19. The core duties are the same everywhere: screen staff, train them before they are alone with residents, handle medicine safely, report abuse and incidents fast, keep residents' money separate, run fire and tornado drills, and honor a long list of resident rights. What trips small homes up is paperwork timing: a background check not requested within five business days, a fire drill missed on one shift, a pill organizer filled by staff, or a rate change given with less than 30 days' notice.",
+  "regulators": [
+    {
+      "name": "Ohio Department of Health (ODH)",
+      "level": "state",
+      "role": "Licenses and inspects residential care facilities (assisted living) and nursing homes; takes abuse, neglect and misappropriation reports from administrators; investigates residents' rights complaints",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.02",
+      "source_ids": [
+        "orc-3721-02",
+        "orc-3721-22",
+        "orc-3721-17",
+        "oac-3701-16-04"
+      ]
+    },
+    {
+      "name": "Ohio State Fire Marshal",
+      "level": "state",
+      "role": "Fire inspections of each home at least every 15 months (or an approved local fire department does them); receives fire reports within 24 hours",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.02",
+      "source_ids": [
+        "orc-3721-02",
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "name": "Ohio Department of Behavioral Health (DBH)",
+      "level": "state",
+      "role": "Licenses Class 1, 2 and 3 residential facilities (adult care homes) and runs the Residential State Supplement program; the law now reads every reference to the Department of Mental Health and Addiction Services as DBH",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5119.34",
+      "source_ids": [
+        "orc-5119-34",
+        "orc-5119-011",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "name": "Ohio Department of Developmental Disabilities (DODD)",
+      "level": "state",
+      "role": "Licenses residential facilities where people with developmental disabilities live, and runs the major unusual incident system with county boards",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5123.19",
+      "source_ids": [
+        "orc-5123-19",
+        "oac-5123-17-02"
+      ]
+    },
+    {
+      "name": "Ohio Department of Aging (ODA) and Ohio Department of Medicaid (ODM)",
+      "level": "state",
+      "role": "ODA certifies assisted living providers for the Medicaid-paid Assisted Living program; ODM sets eligibility and rate rules",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-173-39-02.16",
+      "source_ids": [
+        "oac-173-39-02-16",
+        "oac-5160-33-03",
+        "oac-5160-33-07"
+      ]
+    },
+    {
+      "name": "County departments of job and family services (Adult Protective Services)",
+      "level": "local",
+      "role": "Take reports of abuse, neglect and exploitation of adults 24 hours a day, seven days a week",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5101.63",
+      "source_ids": [
+        "orc-5101-63"
+      ]
+    },
+    {
+      "name": "Centers for Medicare & Medicaid Services (CMS)",
+      "level": "federal",
+      "role": "Sets the home and community-based settings rule that every Medicaid-paid residential setting must meet",
+      "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-441/subpart-G/section-441.301",
+      "source_ids": [
+        "ecfr-441-301"
+      ]
+    },
+    {
+      "name": "OSHA",
+      "level": "federal",
+      "role": "Bloodborne pathogens standard for staff who may touch blood or body fluids (wound care, glucose checks, cleaning up injuries)",
+      "url": "https://www.law.cornell.edu/cfr/text/29/1910.1030",
+      "source_ids": [
+        "lii-1910-1030"
+      ]
+    }
+  ],
+  "state_directory": null,
+  "first_steps": [
+    {
+      "step": "Figure out which license you need",
+      "detail": "Seventeen or more unrelated residents with personal care for three or more, or three or more residents with skilled nursing for at least one, is a residential care facility licensed by ODH. Three to sixteen unrelated adults with personal care and no skilled nursing is a Class 2 residential facility licensed by DBH. A home where a person with a developmental disability lives needs a DODD license unless an exception applies.",
+      "citation": "R.C. 3721.01(A)(7); R.C. 5119.34(B); R.C. 5123.19",
+      "source_ids": [
+        "orc-3721-01",
+        "orc-5119-34",
+        "orc-5123-19"
+      ]
+    },
+    {
+      "step": "Get licensed before the first resident moves in",
+      "detail": "ODH charges $320 for each 50 beds (or part of 50) of licensed capacity at application and each year at renewal. A DBH Class 2 license runs up to three years; an interim license lasts 90 days.",
+      "citation": "R.C. 3721.02; R.C. 5119.34(F), (I)",
+      "source_ids": [
+        "orc-3721-02",
+        "orc-5119-34"
+      ]
+    },
+    {
+      "step": "Name a qualified administrator",
+      "detail": "An RCF administrator must be at least 21, hold a nursing home administrator license or meet one of the listed experience or education paths, be on site at least 20 hours a week between 8 a.m. and 6 p.m., and complete 9 hours of continuing education a year.",
+      "citation": "OAC 3701-16-05; OAC 3701-16-06",
+      "source_ids": [
+        "oac-3701-16-05",
+        "oac-3701-16-06"
+      ]
+    },
+    {
+      "step": "Set up background checks before you hire",
+      "detail": "Request a BCI check (and FBI if the person can't show five years of Ohio residence) for anyone giving direct care to someone 60 or older. A conditional hire is allowed only if you request the check within five business days.",
+      "citation": "R.C. 3721.121",
+      "source_ids": [
+        "orc-3721-121"
+      ]
+    },
+    {
+      "step": "Train staff before they are alone with residents",
+      "detail": "RCF staff finish orientation and fire and evacuation training within three working days and may not be alone with residents until they do. First aid within 60 days; 8 hours of continuing education each year.",
+      "citation": "OAC 3701-16-06; OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-06",
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "step": "Write your resident agreement and rights packet",
+      "detail": "Every charge, refund policy and service limit goes in a written agreement signed before move-in. Give the residents' rights, house rules, grievance procedure and agency contact list at admission and post them.",
+      "citation": "OAC 3701-16-07; R.C. 3721.12",
+      "source_ids": [
+        "oac-3701-16-07",
+        "orc-3721-12"
+      ]
+    },
+    {
+      "step": "Write the disaster plan and start the drill log",
+      "detail": "Twelve fire drills a year (each shift at least every three months) and two disaster drills, one a tornado drill between March and July. Keep the records three years.",
+      "citation": "OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "step": "Decide how you will handle residents' money",
+      "detail": "Only with written, independently witnessed permission. Over $1,000 goes in a separate interest-bearing account, and you need a surety bond or other assurance the state accepts.",
+      "citation": "R.C. 3721.15",
+      "source_ids": [
+        "orc-3721-15"
+      ]
+    },
+    {
+      "step": "If you will take Medicaid, check the extra rules",
+      "detail": "Assisted living waiver providers need ODA certification, single-occupancy units with a lock the resident controls, and settings that meet the federal HCBS rule.",
+      "citation": "OAC 173-39-02.16; 42 CFR 441.301(c)(4)",
+      "source_ids": [
+        "oac-173-39-02-16",
+        "ecfr-441-301"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rc-which-license",
+      "title": "Which kind of home are you?",
+      "plain": "Ohio does not have one license called assisted living. A residential care facility (RCF) is the license most assisted living buildings hold. It covers 17 or more unrelated people when at least three get personal care, or as few as three people when at least one gets limited skilled nursing. Smaller homes with no skilled nursing that give personal care to three to sixteen adults are Class 2 residential facilities licensed by the Department of Behavioral Health; many people still call them adult care facilities, adult family homes or adult group homes. Homes where people with developmental disabilities live are licensed by DODD. The licenses do not stack: the DBH law excludes homes licensed as RCFs or by DODD.",
+      "how": [
+        "Count the most unrelated residents you will ever house, and how many need help with bathing, dressing, eating or medicine.",
+        "Ask whether anyone will need skilled nursing (dressings, medicine given by a nurse, catheters). Any skilled nursing points you to the ODH RCF license.",
+        "If you serve people with developmental disabilities, start with DODD before any other agency.",
+        "Read your chapter: OAC 3701-16 (RCF), OAC 5122-30 (DBH residential facilities), or DODD's rules under R.C. 5123.19.",
+        "Check your local zoning: Ohio law makes DD homes of 6 to 8 residents a permitted use in any residential district, and 9 to 16 in multiple-family districts."
+      ],
+      "qa": [
+        {
+          "q": "Can I open a 5-bed assisted living home under an RCF license?",
+          "a": "depends",
+          "detail": "Only if you will provide skilled nursing to at least one resident; otherwise an RCF needs 17 or more residents. A small personal care home with no skilled nursing is a DBH Class 2 facility.",
+          "citation": "R.C. 3721.01(A)(7); R.C. 5119.34(B)(1)",
+          "source_ids": [
+            "orc-3721-01",
+            "orc-5119-34"
+          ]
+        },
+        {
+          "q": "Do I need a license to give room, board and personal care to just one or two adults on the Residential State Supplement?",
+          "a": "yes",
+          "detail": "A Class 2 residential facility includes a home serving one or two unrelated adults who receive Residential State Supplement payments, or one or two unrelated people with mental illness.",
+          "citation": "R.C. 5119.34(B)(1)",
+          "source_ids": [
+            "orc-5119-34"
+          ]
+        },
+        {
+          "q": "Is a relative caring for a family member at home a licensed facility?",
+          "a": "no",
+          "detail": "Both the DBH and DODD laws exclude the home of a relative or guardian.",
+          "citation": "R.C. 5119.34(B)(2); R.C. 5123.19",
+          "source_ids": [
+            "orc-5119-34",
+            "orc-5123-19"
+          ]
+        },
+        {
+          "q": "Is the Ohio Department of Mental Health and Addiction Services still the licensing agency?",
+          "a": "no",
+          "detail": "Since September 30, 2025, the law reads every reference to that department as the Department of Behavioral Health.",
+          "citation": "R.C. 5119.011",
+          "source_ids": [
+            "orc-5119-011"
+          ]
+        },
+        {
+          "q": "Is a Class 2 residential facility the same thing people call an adult care facility?",
+          "a": "yes",
+          "detail": "County mental health boards still describe the licensing path as 'Adult Care Facilities (Residential Class 2)', licensed by DBH's Bureau of Licensure and Certification under OAC 5122-30.",
+          "citation": "R.C. 5119.34; OAC 5122-30",
+          "source_ids": [
+            "hcmhrsb-path-b",
+            "orc-5119-34"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-3721-01",
+        "orc-5119-34",
+        "orc-5123-19",
+        "orc-5119-011",
+        "hcmhrsb-path-b"
+      ]
+    },
+    {
+      "id": "rc-admission",
+      "title": "Who you can admit, and the resident agreement",
+      "plain": "An RCF may only admit people whose needs it can meet within the law. It may not admit or keep someone who needs restraints, needs medical or skilled care 8 or more hours a day or 40 or more hours a week, is bedridden with limited chance to improve, has stage III or IV pressure ulcers, or has a fast-changing condition that needs constant monitoring (hospice residents are an exception). Before admission you must search the Ohio sex offender registry. The written resident agreement is signed before move-in and lists every charge and deposit, refund rules, services and who pays, and the limits on skilled nursing. The basic rate cannot change without 30 days' written notice.",
+      "how": [
+        "Do a pre-admission assessment and compare the person's needs to the admission limits in OAC 3701-16-07.",
+        "Search the Ohio sex offender registry and keep a dated printout in the admission file.",
+        "Go over the resident agreement in person, sign and date it before move-in, and give copies to the resident and anyone else who signs.",
+        "Hand over the rights packet: residents' rights, house rules, grievance procedure, smoking policy, advance directive and DNR policy, and the agency contact list. Get a signed receipt.",
+        "Give 30 days' written notice before any basic rate increase."
+      ],
+      "qa": [
+        {
+          "q": "Can I require an advance directive or DNR as a condition of moving in?",
+          "a": "no",
+          "detail": "You must give residents your advance directive and DNR policies, but you may not require either to be admitted.",
+          "citation": "OAC 3701-16-07",
+          "source_ids": [
+            "oac-3701-16-07"
+          ]
+        },
+        {
+          "q": "Can a resident sign away a right to make care easier for us?",
+          "a": "no",
+          "detail": "Any waiver of the rights in R.C. 3721.13 is void. A risk agreement can share responsibility for a resident's choice to decline a service, but only with consent, in writing, kept in the record.",
+          "citation": "R.C. 3721.13(C); OAC 3701-16-07",
+          "source_ids": [
+            "orc-3721-13",
+            "oac-3701-16-07"
+          ]
+        },
+        {
+          "q": "Can we raise the monthly rate on two weeks' notice?",
+          "a": "no",
+          "detail": "The basic rate needs 30 days' written notice to the resident, or to the sponsor if the resident can't understand it.",
+          "citation": "R.C. 3721.13(A)(25); OAC 3701-16-07",
+          "source_ids": [
+            "orc-3721-13",
+            "oac-3701-16-07"
+          ]
+        },
+        {
+          "q": "Can we keep a resident who develops a stage III pressure ulcer?",
+          "a": "depends",
+          "detail": "Not as a general rule; stage III or IV pressure ulcers are on the list of conditions an RCF can't admit or retain. Hospice residents are an exception.",
+          "citation": "OAC 3701-16-07",
+          "source_ids": [
+            "oac-3701-16-07"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oac-3701-16-07",
+        "orc-3721-13"
+      ]
+    },
+    {
+      "id": "rc-rights",
+      "title": "Residents' rights in plain words",
+      "plain": "Ohio lists 36 rights for residents of nursing homes, residential care facilities and homes for the aging. They include a safe and clean home, freedom from abuse and from restraints used for convenience or punishment, privacy, private visits and phone calls, keeping personal belongings, choosing a doctor and pharmacist, an itemized bill, 30 days' notice of a rate change, control of their own money, and protection from being moved out except for the reasons the law allows. The administrator must put these rights into written policies, review them every year, hand them to every resident and staff member, and post them. Class 2 and DODD homes have their own rights rules, but the ideas are the same.",
+      "how": [
+        "Post the 36 rights, house rules, the rights advocates list and a notice that the latest inspection report is available, somewhere residents and visitors walk past.",
+        "Give every resident, sponsor and staff member a copy and keep a signed receipt in the resident record or personnel file.",
+        "Review the rights policy with resident and family input at least once a year.",
+        "Train staff on knocking before entering, private visits, and never using restraint or isolation for convenience.",
+        "Tell the sponsor of a significant change in health, generally within 12 hours."
+      ],
+      "qa": [
+        {
+          "q": "Do the 36 rights apply to assisted living (RCFs) and not just nursing homes?",
+          "a": "yes",
+          "detail": "The rights law covers every 'home' as defined in R.C. 3721.01, and that definition expressly includes residential care facilities.",
+          "citation": "R.C. 3721.10; R.C. 3721.01",
+          "source_ids": [
+            "orc-3721-10",
+            "orc-3721-01"
+          ]
+        },
+        {
+          "q": "Can we set a strict 9 p.m. bedtime for everyone?",
+          "a": "no",
+          "detail": "Residents may choose when to sleep and wake as long as it doesn't disturb others or the meal schedule. Medicaid-paid settings must also let residents control their own schedules.",
+          "citation": "R.C. 3721.13(A)(19); 42 CFR 441.301(c)(4)(vi)(C)",
+          "source_ids": [
+            "orc-3721-13",
+            "ecfr-441-301"
+          ]
+        },
+        {
+          "q": "Can a resident drink alcohol or smoke?",
+          "a": "depends",
+          "detail": "Both are rights at the resident's own expense, subject to medical advice, your admission policies and safety rules.",
+          "citation": "R.C. 3721.13(A)(17)-(18)",
+          "source_ids": [
+            "orc-3721-13"
+          ]
+        },
+        {
+          "q": "Can we move a resident to another room without warning?",
+          "a": "no",
+          "detail": "Residents get reasonable notice before a room or roommate change, with the reason explained.",
+          "citation": "R.C. 3721.13(A)(29)",
+          "source_ids": [
+            "orc-3721-13"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-3721-13",
+        "orc-3721-12",
+        "orc-3721-10"
+      ]
+    },
+    {
+      "id": "rc-staffing-training",
+      "title": "Staffing, background checks and training",
+      "plain": "Ohio sets no staff-to-resident ratio for RCFs. Instead it requires at least one trained personal care staff member on duty at all times, someone with first aid training present at all times, enough staff to meet needs on time and to carry out the evacuation plan, and an on-call backup when only one person is on duty overnight. Residents' help never counts toward staffing. Before hiring anyone to give direct care to an older adult, you request a BCI check (plus FBI if they can't show five years in Ohio) and check the nurse aide registry. New staff need orientation and fire training within three working days, a health exam, first aid within 60 days, and 8 hours of continuing education a year. Class 2 homes have their own training rules, including in-person first aid and CPR.",
+      "how": [
+        "Build your schedule so at least one trained person is on duty every hour, with a named on-call person whenever only one is on site.",
+        "Run the background check request within five business days of a conditional hire, and end employment if results don't come back in 60 days.",
+        "Check the Ohio nurse aide registry and licensing boards for abuse, neglect or misappropriation findings.",
+        "Get a health exam dated within 30 days before or on the first day of work.",
+        "Track every training date: orientation, fire, first aid, dementia or mental illness training if you serve those residents, and annual hours."
+      ],
+      "qa": [
+        {
+          "q": "Does Ohio require a set number of aides per resident in assisted living?",
+          "a": "no",
+          "detail": "There is no ratio. The rule requires 'sufficient' staff, one trained person on duty at all times, and enough staff present to evacuate residents, including those who can't walk. Medicaid memory care providers must staff at least 20% above their basic ratio.",
+          "citation": "OAC 3701-16-05; OAC 173-39-02.16",
+          "source_ids": [
+            "oac-3701-16-05",
+            "oac-173-39-02-16"
+          ]
+        },
+        {
+          "q": "Can a new hire start before the background check comes back?",
+          "a": "depends",
+          "detail": "Yes, conditionally, if you request the check within five business days of the start. If the non-FBI results aren't back in 60 days, or they show a disqualifying offense, employment ends unless the ODH rules allow you to keep the person.",
+          "citation": "R.C. 3721.121",
+          "source_ids": [
+            "orc-3721-121"
+          ]
+        },
+        {
+          "q": "Can we make the new hire pay for their own background check?",
+          "a": "depends",
+          "detail": "Only up to the BCI fee, only if you told them at application, and only when Medicaid doesn't reimburse the fee.",
+          "citation": "R.C. 3721.121",
+          "source_ids": [
+            "orc-3721-121"
+          ]
+        },
+        {
+          "q": "Can a 16-year-old give personal care?",
+          "a": "yes",
+          "detail": "RCF personal care staff must be at least 16; anyone under 18 must be supervised on site by someone 18 or older.",
+          "citation": "OAC 3701-16-06",
+          "source_ids": [
+            "oac-3701-16-06"
+          ]
+        },
+        {
+          "q": "Is online first aid training fine in a Class 2 home?",
+          "a": "no",
+          "detail": "DBH requires in-person first aid and CPR for direct care staff in residential facilities.",
+          "citation": "OAC 5122-30-20",
+          "source_ids": [
+            "oac-ch-5122-30"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oac-3701-16-05",
+        "oac-3701-16-06",
+        "orc-3721-121",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "id": "rc-medication",
+      "title": "Medicine: helping versus giving",
+      "plain": "In an RCF, medicine may be administered only by a registered nurse, a licensed practical nurse with medication training working under an RN or physician, a physician, or someone else the law authorizes. That last group includes certified medication aides: Ohio lets them give oral, topical, eye, ear, nose, rectal and vaginal medicines in nursing homes and residential care facilities under RN supervision (or an LPN acting at an RN's direction), but not most injections, IVs, or doses that need calculating or pill-splitting. Other trained aides may only help residents take their own medicine: remind them, hand them the right container from locked storage, open it, read the label, and help a physically impaired but alert resident get it to their mouth. They may not fill a pill organizer for a resident. Prescription drugs stay locked (refrigerated ones too), every dose given is recorded, and telephone orders must be signed within 14 days. Class 2 staff who help with self-administration need training from an RN, physician or approved program and must stay on duty an hour afterward.",
+      "how": [
+        "Decide, in writing, which residents self-administer, which get help, and which need a nurse to administer.",
+        "Lock all prescription drugs, including refrigerated ones, with a key log. Keep controlled substances under a count and theft-prevention policy.",
+        "Keep a current medication list and an individual medication record showing each dose, date, time, route and the signature of who gave it.",
+        "Never repackage or relabel a resident's medicine.",
+        "At discharge, send medicine with the resident or destroy it with the resident's consent, and record which."
+      ],
+      "qa": [
+        {
+          "q": "Can our aides fill residents' weekly pill boxes?",
+          "a": "no",
+          "detail": "Staff may help a resident who can tell pills apart and takes an active part, but may not fill the organizer for the resident.",
+          "citation": "OAC 3701-16-09",
+          "source_ids": [
+            "oac-3701-16-09"
+          ]
+        },
+        {
+          "q": "Can a certified medication aide pass meds in an Ohio RCF?",
+          "a": "yes",
+          "detail": "Yes, with limits. A certified medication aide may give oral, topical, eye, ear, nose, rectal and vaginal medicines in a residential care facility under RN supervision (or an LPN acting at an RN's direction). Not allowed: injections other than insulin by pen under the employer's training rules, IV therapy, doses needing calculation, and pill-splitting. Schedule II drugs only orally or topically.",
+          "citation": "R.C. 4723.67; OAC 3701-16-09",
+          "source_ids": [
+            "orc-4723-67",
+            "oac-3701-16-09"
+          ]
+        },
+        {
+          "q": "Can a resident keep their own medicine in their apartment?",
+          "a": "yes",
+          "detail": "A resident in an individual unit who self-administers may, if you take reasonable steps to keep other residents out of it.",
+          "citation": "OAC 3701-16-09",
+          "source_ids": [
+            "oac-3701-16-09"
+          ]
+        },
+        {
+          "q": "Does a telephone order from the doctor need a signature?",
+          "a": "yes",
+          "detail": "The prescriber must sign it within 14 days.",
+          "citation": "OAC 3701-16-09",
+          "source_ids": [
+            "oac-3701-16-09"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oac-3701-16-09",
+        "orc-4723-67",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "id": "rc-reporting",
+      "title": "Reporting abuse, neglect and incidents",
+      "plain": "Ohio has several reporting lines and a home may be on more than one. In an RCF, staff report suspected abuse, neglect, exploitation or misappropriation of a resident's property to the facility, and the administrator reports to the Ohio Department of Health. Separately, employees of residential care facilities are on Ohio's list of people who must immediately report suspected abuse, neglect or exploitation of an adult to the county department of job and family services, which takes reports around the clock. Good-faith reporters are protected from lawsuits and from employer retaliation. DBH homes report listed incidents within 24 hours, and DODD homes report major unusual incidents to the county board, some within 4 hours.",
+      "how": [
+        "Protect the resident first: separate the resident from the person accused and get medical care.",
+        "Report: staff to the administrator right away; the administrator to ODH; anyone with reasonable cause to Adult Protective Services immediately.",
+        "In a DBH home, give the operator a written report within 24 hours and send reportable incidents to DBH within 24 hours (not counting weekends and holidays).",
+        "In a DODD home, call the county board within 4 hours for the listed incidents and file the written report by 3 p.m. the next working day.",
+        "Keep an incident log, review it at least monthly, and fix the causes you find."
+      ],
+      "qa": [
+        {
+          "q": "If I tell my administrator, am I done?",
+          "a": "no",
+          "detail": "Telling the facility meets your duty under R.C. 3721.22, but RCF employees are also mandatory reporters to Adult Protective Services under R.C. 5101.63, which says 'immediately.'",
+          "citation": "R.C. 3721.22; R.C. 5101.63",
+          "source_ids": [
+            "orc-3721-22",
+            "orc-5101-63"
+          ]
+        },
+        {
+          "q": "Can I be fired for reporting a co-worker?",
+          "a": "no",
+          "detail": "Employers may not retaliate against an employee who files an APS report, and good-faith reporters are immune from civil and criminal liability.",
+          "citation": "R.C. 5101.63(D)-(E); R.C. 3721.22(C)",
+          "source_ids": [
+            "orc-5101-63",
+            "orc-3721-22"
+          ]
+        },
+        {
+          "q": "Does a fire in an RCF have to be reported even if nobody is hurt?",
+          "a": "yes",
+          "detail": "Fires, fire damage, and any illness, injury or death from fire or smoke go to the State Fire Marshal and ODH within 24 hours.",
+          "citation": "OAC 3701-16-13",
+          "source_ids": [
+            "oac-3701-16-13"
+          ]
+        },
+        {
+          "q": "Does a DODD home tell the guardian about a major unusual incident?",
+          "a": "yes",
+          "detail": "The same day, including what immediate actions were taken, except when telling them could put the person at risk or they are the person involved.",
+          "citation": "OAC 5123-17-02",
+          "source_ids": [
+            "oac-5123-17-02"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-3721-22",
+        "orc-5101-63",
+        "oac-ch-5122-30",
+        "oac-5122-30-16",
+        "oac-5123-17-02",
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "id": "rc-fire-emergency",
+      "title": "Fire safety, drills and disaster plans",
+      "plain": "Every RCF needs a sprinkler system, a fire alarm, carbon monoxide detectors under the Ohio Fire Code, and a written disaster plan kept on site and electronically. The plan covers evacuating everyone (including people who can't walk) to a place that can take them all, a fire watch when alarms or sprinklers are down, finding a missing resident, tornado shelter areas, nearby hazards, and telling ODH when an emergency interrupts services. Drills are frequent: 12 fire drills a year, two disaster drills (one a tornado drill between March and July), and fire safety inspections every month, all kept for three years. The federal CMS emergency preparedness rule covers nursing homes, ICF/IIDs, hospices and home health agencies, but assisted living is not on its list.",
+      "how": [
+        "Write the disaster plan with a named relocation site and transportation arrangement that can take every resident.",
+        "Schedule fire drills so each shift has one at least every three months, transmit the alarm signal and confirm the monitoring company or fire department received it.",
+        "Actually evacuate residents who can walk out on their own in at least two drills per shift each year.",
+        "Do and log a fire safety walk-through every month.",
+        "When an alarm or sprinkler system is out, call the local fire department and State Fire Marshal and start a fire watch."
+      ],
+      "qa": [
+        {
+          "q": "Can we prop fire doors open with a wedge?",
+          "a": "no",
+          "detail": "Doors may be held open only by approved devices that release when power fails or the alarm or sprinkler activates.",
+          "citation": "OAC 3701-16-13",
+          "source_ids": [
+            "oac-3701-16-13"
+          ]
+        },
+        {
+          "q": "Does every staff member have to be in a fire drill?",
+          "a": "yes",
+          "detail": "Each staff member must take part in at least one fire drill a year and be trained in fire control and evacuation within three working days of starting.",
+          "citation": "OAC 3701-16-13",
+          "source_ids": [
+            "oac-3701-16-13"
+          ]
+        },
+        {
+          "q": "Does the CMS emergency preparedness rule apply to an Ohio assisted living building?",
+          "a": "no",
+          "detail": "CMS lists 18 provider types; assisted living and HCBS waiver providers are not among them. ICF/IIDs and nursing homes are. Ohio's own disaster plan rule still applies to every RCF.",
+          "citation": "CMS emergency preparedness provider list; OAC 3701-16-13",
+          "source_ids": [
+            "cms-ep-types",
+            "oac-3701-16-13"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oac-3701-16-13",
+        "cms-ep-types",
+        "ecfr-483-73"
+      ]
+    },
+    {
+      "id": "rc-money",
+      "title": "Residents' money and the Medicaid program",
+      "plain": "A home may manage a resident's money only with written permission from the resident (or a sponsor with power of attorney), witnessed by someone with no connection to the home. Over $1,000 goes in an interest-bearing account kept separate from the home's own accounts; smaller amounts may sit in a separate account or petty cash fund. Interest belongs to the resident, residents get a quarterly accounting, and the home must warn a resident when their savings are within $200 of the Medicaid limit. A surety bond or other assurance protects the funds. For the Medicaid Assisted Living program, residents must be 21 or older and need a nursing home level of care, and the room and board the provider may charge is capped at the federal SSI amount minus $50.",
+      "how": [
+        "Get the written authorization with an independent witness before you touch any resident money.",
+        "Open a separate resident trust account; never mix it with operating money.",
+        "Post every deposit and withdrawal with a receipt, and give each resident a quarterly statement.",
+        "Set an alert for any resident whose balance is within $200 of the Medicaid limit and send the written notice.",
+        "At discharge or death, close the account, do a final accounting, and release the money as R.C. 3721.15 directs."
+      ],
+      "qa": [
+        {
+          "q": "Can we keep resident money in our business checking account if we track it on a spreadsheet?",
+          "a": "no",
+          "detail": "Funds over $1,000 must be in an interest-bearing account separate from the home's operating accounts.",
+          "citation": "R.C. 3721.15",
+          "source_ids": [
+            "orc-3721-15"
+          ]
+        },
+        {
+          "q": "Do we have to tell residents when their savings are getting close to the Medicaid limit?",
+          "a": "yes",
+          "detail": "Promptly, once their accounts and other countable resources are $200 below the Medicaid maximum, with an explanation of the effect on eligibility.",
+          "citation": "R.C. 3721.15",
+          "source_ids": [
+            "orc-3721-15"
+          ]
+        },
+        {
+          "q": "Can an assisted living waiver provider charge a family extra room and board?",
+          "a": "no",
+          "detail": "Room and board may not exceed the SSI benefit level minus $50. If the resident's income falls short, family may pay only the shortfall, or the provider may accept less.",
+          "citation": "OAC 5160-33-03",
+          "source_ids": [
+            "oac-5160-33-03"
+          ]
+        },
+        {
+          "q": "Can a Class 2 adult care home operator manage residents' checks?",
+          "a": "depends",
+          "detail": "DBH's own small business toolkit tells Class 2 operators that they and their staff are not allowed to manage residents' money and that income goes through a payee. Check the current rules before you agree to handle any resident funds.",
+          "citation": "DBH Residential Facility Class 2 toolkit (2019)",
+          "source_ids": [
+            "dbh-rf2-toolkit"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-3721-15",
+        "orc-3721-13",
+        "oac-5160-33-03",
+        "dbh-rf2-toolkit"
+      ]
+    },
+    {
+      "id": "rc-families",
+      "title": "For families: choosing a home and speaking up",
+      "plain": "Families have real tools. Every Ohio RCF must be inspected by ODH and fire inspectors at least every 15 months (a clean RCF may go to 30 months at ODH's discretion), at least one of those ODH inspections must be unannounced, and the latest inspection report must be available for residents to see. The resident agreement must list every charge. Residents and families can use the home's grievance committee, and if a violation isn't fixed in 10 days the committee must send it to ODH. Anyone can complain straight to ODH or report abuse to Adult Protective Services. If Medicaid pays, the federal settings rule promises a lockable door, visitors at any time, food at any time, and eviction protections like a lease.",
+      "how": [
+        "Ask to see the most recent inspection report and the full resident agreement before you sign.",
+        "Ask what happens when needs grow: the RCF must tell you its skilled nursing limits and when it would discharge.",
+        "Ask about staffing on nights and weekends, since Ohio sets no ratio.",
+        "Ask whether the home is certified for the Medicaid Assisted Living program and is accepting new enrollees; certified providers must show this on their website.",
+        "If something goes wrong, write it down with dates and file a grievance. If it isn't fixed, file a complaint with ODH (its online form lets you stay anonymous), call the Ohio Long-Term Care Ombudsman at 1-800-282-1206, or report abuse to Adult Protective Services."
+      ],
+      "qa": [
+        {
+          "q": "Can a home ban visitors after 8 p.m.?",
+          "a": "depends",
+          "detail": "Ohio residents have a right to private visits. In a Medicaid-paid setting, residents may have visitors of their choice at any time unless a specific, documented need in the person-centered plan limits it.",
+          "citation": "R.C. 3721.13(A)(21); 42 CFR 441.301(c)(4)(vi)(D), (F)",
+          "source_ids": [
+            "orc-3721-13",
+            "ecfr-441-301"
+          ]
+        },
+        {
+          "q": "Can the home evict my mother because she complained?",
+          "a": "no",
+          "detail": "Homes may not retaliate against anyone who exercises their rights, and discharge is allowed only for the reasons listed in R.C. 3721.13(A)(30).",
+          "citation": "R.C. 3721.17; R.C. 3721.13(A)(30), (A)(34)",
+          "source_ids": [
+            "orc-3721-17",
+            "orc-3721-13"
+          ]
+        },
+        {
+          "q": "Can families sue if rights are violated?",
+          "a": "yes",
+          "detail": "A resident, guardian or representative (or listed relatives if none can act) may sue for an injunction and damages.",
+          "citation": "R.C. 3721.17",
+          "source_ids": [
+            "orc-3721-17"
+          ]
+        },
+        {
+          "q": "Can I complain to the state without giving my name?",
+          "a": "yes",
+          "detail": "ODH's online complaint form, run by its Bureau of Survey and Certification, says you may file anonymously by leaving out your name and address.",
+          "citation": "ODH public complaint form",
+          "source_ids": [
+            "odh-complaint-form"
+          ]
+        }
+      ],
+      "source_ids": [
+        "orc-3721-02",
+        "orc-3721-12",
+        "orc-3721-17",
+        "ecfr-441-301",
+        "oac-173-39-02-16",
+        "oac-3701-16-04",
+        "odh-complaint-form",
+        "ltc-ombudsman-2024"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "template": "rc-admission-rights",
+      "required": "required",
+      "who": "Every residential care facility (and every Ohio 'home' under R.C. 3721.01)",
+      "citation": "OAC 3701-16-07; R.C. 3721.12",
+      "must_include": [
+        "A written resident agreement signed and dated before residency begins, listing every charge and deposit, refund policies, services and who pays, and skilled nursing limits",
+        "30 days' written notice before a basic rate change",
+        "Search of the Ohio sex offender registry before admission",
+        "Written residents' rights policies and procedures, reviewed at least yearly with resident and sponsor input",
+        "Copies of rights, rules, policies and the agency contact list to each resident, sponsor and staff member, with written acknowledgment kept on file",
+        "Posted rights, rules, advocates list and notice that the latest inspection report is available"
+      ],
+      "source_ids": [
+        "oac-3701-16-07",
+        "orc-3721-12"
+      ]
+    },
+    {
+      "template": "rc-medication",
+      "required": "required",
+      "who": "Every RCF that stores, administers or helps residents take medicine; DBH residential facilities that help with self-administration",
+      "citation": "OAC 3701-16-09; OAC 5122-30-20",
+      "must_include": [
+        "Who may administer medicine and who may only help with self-administration",
+        "Locked storage for prescription medicine, including refrigerated medicine",
+        "Controlled substance policies to prevent theft or misuse",
+        "A current medication list and an individual medication record for each resident receiving medicine, with every dose recorded and signed",
+        "Prescriber signature on telephone orders within 14 days",
+        "Handling of medicine at permanent discharge or transfer",
+        "Training for staff who help with self-administration"
+      ],
+      "source_ids": [
+        "oac-3701-16-09",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "template": "rc-incident-abuse",
+      "required": "expected",
+      "who": "Every RCF, DBH residential facility and DODD-licensed home",
+      "citation": "R.C. 3721.22; R.C. 5101.63; OAC 5122-30-16; OAC 5123-17-02; OAC 3701-16-13",
+      "must_include": [
+        "Staff report suspected abuse, neglect, exploitation or misappropriation to the facility; the administrator reports to ODH",
+        "Every employee's duty to report immediately to Adult Protective Services",
+        "Fire reports to the State Fire Marshal and ODH within 24 hours",
+        "DBH homes: written incident report within 24 hours, reportable incidents to DBH within 24 hours, guardian notice within 24 hours, an ongoing log and periodic risk review",
+        "DODD homes: 4-hour county board notice for listed incidents, written report by 3 p.m. the next working day, same-day guardian notice, a log reviewed at least monthly",
+        "No retaliation against reporters"
+      ],
+      "source_ids": [
+        "orc-3721-22",
+        "orc-5101-63",
+        "oac-5122-30-16",
+        "oac-5123-17-02",
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "template": "rc-staff-screening-training",
+      "required": "required",
+      "who": "Every home hiring for direct care of residents 60 or older; every RCF and DBH residential facility for training",
+      "citation": "R.C. 3721.121; OAC 3701-16-06; OAC 5122-30-20",
+      "must_include": [
+        "BCI check (and FBI where required) for each direct care applicant, requested within five business days of a conditional hire",
+        "End of employment if results aren't back in 60 days or show a disqualifying offense (unless the ODH character rule allows hiring)",
+        "Nurse aide registry and licensing board checks",
+        "Health exam within 30 days before or on the first day",
+        "Orientation and fire training within 3 working days, first aid within 60 days, specialized-population training within 14 days, 8 hours of continuing education a year",
+        "Confidential handling of check reports"
+      ],
+      "source_ids": [
+        "orc-3721-121",
+        "oac-3701-16-06",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "template": "rc-staff-screening-training",
+      "required": "required",
+      "who": "Employers whose staff can reasonably expect contact with blood or other potentially infectious materials",
+      "citation": "29 CFR 1910.1030",
+      "must_include": [
+        "A written exposure control plan reviewed and updated at least yearly",
+        "A list of jobs and tasks with exposure",
+        "Hepatitis B vaccine offered within 10 working days of assignment",
+        "Training at assignment and at least yearly",
+        "A sharps injury log for employers that keep OSHA injury logs",
+        "Training records for 3 years and medical records for employment plus 30 years"
+      ],
+      "source_ids": [
+        "lii-1910-1030"
+      ]
+    },
+    {
+      "template": "rc-emergency-evacuation",
+      "required": "required",
+      "who": "Every residential care facility",
+      "citation": "OAC 3701-16-13",
+      "must_include": [
+        "Evacuation of all residents, including those with impaired mobility, and transport to a predetermined place that can take them all",
+        "Fire protection, fire control, evacuation, and a fire watch when alarm or sprinkler systems are impaired",
+        "Finding a missing resident, including calling local law enforcement",
+        "Severe weather protection with tornado shelter areas",
+        "Known nearby hazards",
+        "Notifying ODH when an emergency interrupts normal services",
+        "Kept on site and electronically for off-site access"
+      ],
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "template": "rc-resident-funds",
+      "required": "required",
+      "who": "Any home that manages a resident's money at the resident's request",
+      "citation": "R.C. 3721.15; R.C. 3721.13(A)(27)",
+      "must_include": [
+        "Written authorization from the resident or a sponsor with power of attorney, witnessed by someone unconnected to the home",
+        "Funds over $1,000 in an interest-bearing account separate from operating accounts; interest credited to residents",
+        "Quarterly accounting to the resident",
+        "Notice when resources come within $200 of the Medicaid limit",
+        "A surety bond or other assurance satisfactory to the state",
+        "Final accounting and release of funds at transfer, discharge or death"
+      ],
+      "source_ids": [
+        "orc-3721-15",
+        "orc-3721-13"
+      ]
+    },
+    {
+      "template": "rc-grievance",
+      "required": "required",
+      "who": "Every Ohio 'home' including RCFs; DBH Class 1 residential facilities under their own rule",
+      "citation": "R.C. 3721.12; R.C. 3721.17; OAC 5122-30-22",
+      "must_include": [
+        "A written grievance procedure that is part of the residents' rights policies",
+        "A grievance committee with no more than one staff member for every two non-staff members",
+        "Referral to ODH if a found violation isn't corrected within 10 days",
+        "No retaliation against residents who complain",
+        "A posted list of residents' rights advocates"
+      ],
+      "source_ids": [
+        "orc-3721-12",
+        "orc-3721-17",
+        "oac-ch-5122-30"
+      ]
+    },
+    {
+      "template": "speak-up",
+      "required": "good-practice",
+      "who": "Every home, so staff know they can report problems inside and outside the company without retaliation",
+      "citation": "R.C. 5101.63(E); R.C. 3721.22(C)",
+      "must_include": [
+        "How to report a concern internally and to outside agencies",
+        "A clear statement that good-faith reporters will not be punished"
+      ],
+      "source_ids": [
+        "orc-5101-63",
+        "orc-3721-22"
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Request a criminal records check after a conditional hire",
+      "when": "Within 5 business days of the start of conditional employment",
+      "citation": "R.C. 3721.121",
+      "source_ids": [
+        "orc-3721-121"
+      ]
+    },
+    {
+      "what": "End conditional employment if non-FBI check results haven't arrived",
+      "when": "60 days after the request",
+      "citation": "R.C. 3721.121",
+      "source_ids": [
+        "orc-3721-121"
+      ]
+    },
+    {
+      "what": "New staff orientation and fire and evacuation training (RCF)",
+      "when": "Within 3 working days of starting; not alone with residents until done",
+      "citation": "OAC 3701-16-06; OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-06",
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "what": "First aid training for personal care staff (RCF)",
+      "when": "Within 60 days of hire",
+      "citation": "OAC 3701-16-06",
+      "source_ids": [
+        "oac-3701-16-06"
+      ]
+    },
+    {
+      "what": "Dementia or serious mental illness training (RCF serving those residents)",
+      "when": "2 hours within 14 days of starting, then 4 hours each year",
+      "citation": "OAC 3701-16-06",
+      "source_ids": [
+        "oac-3701-16-06"
+      ]
+    },
+    {
+      "what": "Staff continuing education (RCF)",
+      "when": "At least 8 hours each calendar year (administrators: 9 hours)",
+      "citation": "OAC 3701-16-06",
+      "source_ids": [
+        "oac-3701-16-06"
+      ]
+    },
+    {
+      "what": "Fire exit drills (RCF)",
+      "when": "12 a year, each shift at least every 3 months",
+      "citation": "OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "what": "Tornado drill (RCF)",
+      "when": "Once a year between March and July (one of two disaster drills a year)",
+      "citation": "OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "what": "Fire safety inspection walk-through (RCF)",
+      "when": "Monthly; keep records 3 years",
+      "citation": "OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "what": "Report a fire or fire injury to the State Fire Marshal and ODH (RCF)",
+      "when": "Within 24 hours",
+      "citation": "OAC 3701-16-13",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "what": "Written notice of a basic rate change",
+      "when": "At least 30 days before it takes effect",
+      "citation": "R.C. 3721.13(A)(25); OAC 3701-16-07",
+      "source_ids": [
+        "orc-3721-13",
+        "oac-3701-16-07"
+      ]
+    },
+    {
+      "what": "Quarterly accounting of resident funds held by the home",
+      "when": "Every quarter",
+      "citation": "R.C. 3721.13(A)(27)",
+      "source_ids": [
+        "orc-3721-13"
+      ]
+    },
+    {
+      "what": "Prescriber signs a telephone medication order (RCF)",
+      "when": "Within 14 days",
+      "citation": "OAC 3701-16-09",
+      "source_ids": [
+        "oac-3701-16-09"
+      ]
+    },
+    {
+      "what": "Grievance committee refers an uncorrected rights violation to ODH",
+      "when": "When it isn't corrected within 10 days",
+      "citation": "R.C. 3721.17",
+      "source_ids": [
+        "orc-3721-17"
+      ]
+    },
+    {
+      "what": "Residents' rights policy review",
+      "when": "At least once a year",
+      "citation": "R.C. 3721.12",
+      "source_ids": [
+        "orc-3721-12"
+      ]
+    },
+    {
+      "what": "RCF license renewal fee",
+      "when": "Every year: $320 for each 50 beds or part of 50",
+      "citation": "R.C. 3721.02",
+      "source_ids": [
+        "orc-3721-02"
+      ]
+    },
+    {
+      "what": "DBH residential facility: reportable incident to the department",
+      "when": "Within 24 hours of discovery, not counting weekends and holidays",
+      "citation": "OAC 5122-30-16",
+      "source_ids": [
+        "oac-5122-30-16"
+      ]
+    },
+    {
+      "what": "DBH residential facility: fire inspection (and water and sewage inspection if not on public systems)",
+      "when": "Within 12 months of the last one",
+      "citation": "OAC 5122-30-11",
+      "source_ids": [
+        "oac-5122-30-11"
+      ]
+    },
+    {
+      "what": "DODD home: written major unusual incident report to the county board",
+      "when": "By 3 p.m. the first working day after you learn of it (4-hour call first for listed incidents)",
+      "citation": "OAC 5123-17-02",
+      "source_ids": [
+        "oac-5123-17-02"
+      ]
+    },
+    {
+      "what": "DODD agency provider: annual incident trend report to each county board",
+      "when": "By February 28 each year",
+      "citation": "OAC 5123-17-02",
+      "source_ids": [
+        "oac-5123-17-02"
+      ]
+    },
+    {
+      "what": "Bloodborne pathogens: exposure control plan review and staff refresher training",
+      "when": "At least once a year",
+      "citation": "29 CFR 1910.1030(c)(1)(iv), (g)(2)",
+      "source_ids": [
+        "lii-1910-1030"
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Background check requested late",
+      "detail": "A conditional hire is lawful only if the BCI request goes in within five business days, and the job must end if results don't come back in 60 days. Put the request date on the hiring checklist and don't schedule the person until it is done.",
+      "source_ids": [
+        "orc-3721-121"
+      ]
+    },
+    {
+      "title": "Aides filling pill organizers or handing out another resident's medicine",
+      "detail": "Unlicensed staff may help a resident fill their own organizer only when the resident can tell pills apart and takes part; they may never fill it for the resident or give one resident's prescription to another. Train on this line and check it during med pass observations.",
+      "source_ids": [
+        "oac-3701-16-09"
+      ]
+    },
+    {
+      "title": "A shift goes three months without a fire drill",
+      "detail": "Twelve drills a year is not enough by itself; each shift needs one at least every three months, the alarm signal has to be sent and confirmed, and records kept three years. Rotate drill times on a calendar.",
+      "source_ids": [
+        "oac-3701-16-13"
+      ]
+    },
+    {
+      "title": "Resident money mixed with business money",
+      "detail": "Balances over $1,000 belong in a separate interest-bearing account, residents get quarterly statements, and the home needs a surety bond. A spreadsheet inside the operating account does not meet the rule.",
+      "source_ids": [
+        "orc-3721-15"
+      ]
+    },
+    {
+      "title": "Keeping residents whose needs have outgrown the license",
+      "detail": "An RCF may not keep a non-hospice resident who needs restraints, 8 or more hours a day of skilled care, or who develops a stage III or IV pressure ulcer. Reassess after every hospital stay and plan transfers early.",
+      "source_ids": [
+        "oac-3701-16-07"
+      ]
+    },
+    {
+      "title": "Thinking an internal report ends the duty",
+      "detail": "Employees of residential care facilities are mandatory reporters to Adult Protective Services, which must be told immediately, on top of the facility's report to ODH.",
+      "source_ids": [
+        "orc-5101-63",
+        "orc-3721-22"
+      ]
+    }
+  ],
+  "pain_points": [
+    {
+      "title": "Not enough direct care workers",
+      "who": "Assisted living operators, their staff, and residents waiting for a bed",
+      "problem": "A 2024 Scripps Gerontology Center study for the Ohio Department of Aging found that in 2021 only 66% of full-time and 55% of part-time direct care workers in Ohio residential care facilities were still there a year later. Administrators rated recruiting at 7.5 and keeping staff at 7.1 on a 10-point difficulty scale. To cover gaps, 53.8% of facilities used agency or pool staff and 13.0% limited admissions. Ohio sets no staffing ratio, so the burden shows up as overtime, agency bills and closed beds.",
+      "reform_ideas": [
+        {
+          "idea": "Create a standing state commission to study and recommend fixes for the long-term care workforce",
+          "example": "Ohio H.B. 530 (136th General Assembly, sponsors Reps. Darnell Brewer and Jodi Salvo) would establish a Long-term Care Workforce Study Commission; it has passed the House and is in Senate committee.",
+          "source_ids": [
+            "hb530"
+          ]
+        },
+        {
+          "idea": "One common provider certification application across state agencies, plain-language rule guidance with a central contact, and paid training time",
+          "example": "Recommendations 1, 3 and 6 of the Ohio Direct Care Expansion Working Group's 2022 final report, written by 11 state departments and community partners.",
+          "source_ids": [
+            "odjfs-direct-care-2022"
+          ]
+        },
+        {
+          "idea": "Let trained medication aides take routine med passes so nurses can focus on nursing",
+          "example": "Ohio already allows certified medication aides in nursing homes and residential care facilities under nurse supervision (R.C. 4723.67, current version effective March 20, 2025); operators can ask that certification and training costs be supported.",
+          "source_ids": [
+            "orc-4723-67"
+          ]
+        }
+      ],
+      "source_ids": [
+        "scripps-hcbs-2024",
+        "oac-3701-16-05"
+      ]
+    },
+    {
+      "title": "Few assisted living buildings take Medicaid",
+      "who": "Lower-income older Ohioans and their families, and RCFs that want to serve them",
+      "problem": "In 2021 the Medicaid Assisted Living program served 4,388 people and only 43.4% of Ohio RCFs took part, while the average private-pay rate was $4,803 a month and memory care added $2,144 a month in private pay with no added Medicaid payment, per the Scripps study. Providers in the program may charge no more than the SSI benefit minus $50 for room and board, and the units must be single-occupancy with a private bathroom unless the resident chooses to share with someone they know.",
+      "reform_ideas": [
+        {
+          "idea": "Allow two residents to share an accessible bathroom with locks on both doors and written consent, without losing Medicaid certification",
+          "example": "The General Assembly put this in H.B. 33 (135th General Assembly, 2023), with a required CMS waiver request; the Governor vetoed it.",
+          "source_ids": [
+            "lsc-hb33-age"
+          ]
+        },
+        {
+          "idea": "Pay more to buildings that serve mostly Medicaid residents",
+          "example": "Ohio's current rule pays a critical access rate to providers averaging at least 50% Medicaid residents (OAC 173-39-02.16, effective July 1, 2024).",
+          "source_ids": [
+            "oac-173-39-02-16"
+          ]
+        },
+        {
+          "idea": "Pay for memory care in Medicaid assisted living, with matching staffing standards",
+          "example": "OAC 173-39-02.16 (2024) created a separate memory care certification with a 10-minute in-person call response and staffing at least 20% above the basic ratio; residents and providers can comment on the rate attached to it.",
+          "source_ids": [
+            "oac-173-39-02-16",
+            "scripps-hcbs-2024"
+          ]
+        }
+      ],
+      "source_ids": [
+        "scripps-hcbs-2024",
+        "oac-5160-33-03",
+        "oac-173-39-02-16"
+      ]
+    },
+    {
+      "title": "Small adult care homes run on thin margins and heavy paperwork",
+      "who": "Operators of Class 2 residential facilities (small adult care and group homes), many of them one- or two-person businesses, and residents on the Residential State Supplement",
+      "problem": "DBH's own small business toolkit (revised 2019) used an example home with three residents at $1,100 a month each in Residential State Supplement income, $3,300 in all, before staff and costs, and put startup costs at roughly $4,300 to $7,000 before renovation. The same small home must meet in-person first aid and CPR, incident reporting within 24 hours, annual fire inspections and continuing education rules written for larger providers.",
+      "reform_ideas": [
+        {
+          "idea": "Plain-language guidance and one central help contact for small providers",
+          "example": "Recommendation 3 of the Ohio Direct Care Expansion Working Group's 2022 report.",
+          "source_ids": [
+            "odjfs-direct-care-2022"
+          ]
+        },
+        {
+          "idea": "Review licensing and training rules for small settings, including temporary licensure and remote training options",
+          "example": "Recommendation 2 of the same 2022 working group report; DBH's rule chapter 5122-30 has not been changed since January 1, 2018.",
+          "source_ids": [
+            "odjfs-direct-care-2022",
+            "oac-ch-5122-30"
+          ]
+        }
+      ],
+      "source_ids": [
+        "dbh-rf2-toolkit",
+        "oac-ch-5122-30"
+      ]
+    }
+  ],
+  "push_back": {
+    "rule_writer": "The Ohio Department of Health writes the residential care facility rules (OAC Chapter 3701-16, last updated July 12, 2024) under Revised Code Chapter 3721. The Department of Behavioral Health writes the residential facility rules (OAC Chapter 5122-30) under R.C. 5119.34. The Department of Aging and the Department of Medicaid write the Assisted Living program rules (OAC 173-39-02.16 and Chapter 5160-33). DODD writes developmental disabilities rules under R.C. Chapter 5123. Federally, CMS writes the home and community-based settings rule (42 CFR 441.301(c)(4), last changed in May 2024). Ohio agencies post proposed rules and public hearing dates in the Register of Ohio, the legislature's Joint Committee on Agency Rule Review (JCARR) reviews them, and a small business advisory council in the Governor's office advises the Common Sense Initiative office on how rules affect small businesses.",
+    "comment_url": "https://www.registerofohio.state.oh.us/",
+    "feedback_url": null,
+    "lawmakers": "The Ohio General Assembly writes the licensing laws (R.C. Chapters 3721, 5119 and 5123) and sets Medicaid assisted living policy and money in the two-year state budget, as it tried to do with the shared-bathroom provision in H.B. 33 (2023). H.B. 530, the long-term care workforce commission bill, is in the Ohio Senate. In Congress, the committees that handle Medicaid oversee the HCBS settings rule and waiver funding.",
+    "source_ids": [
+      "oac-ch-3701-16",
+      "oac-ch-5122-30",
+      "oac-173-39-02-16",
+      "ecfr-441-301",
+      "register-ohio",
+      "orc-107-63",
+      "lsc-hb33-age",
+      "hb530"
+    ]
+  },
+  "templates": [
+    {
+      "id": "rc-admission-rights",
+      "name": "Resident admission and rights procedure",
+      "icon": "doc",
+      "summary": "Walks every new resident from first inquiry to move-in: screening against admission limits, the sex offender registry search, the signed resident agreement, and the rights packet with signed receipts.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how {business} at {address} decides whether we can meet a person's needs, signs them up, and makes sure every resident and family knows their rights. It applies to every admission, readmission after a hospital stay, and move between levels of care. {owner} ({owner_title}) owns this procedure. It takes effect {effective} and will be reviewed by {review_date}, and every year with input from residents and families."
+            }
+          ]
+        },
+        {
+          "h": "Roles",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do"
+                ],
+                [
+                  "{owner} ({owner_title}) or acting administrator",
+                  "Approves or declines each admission; signs the resident agreement; explains the agreement in person."
+                ],
+                [
+                  "{compliance_lead}",
+                  "Keeps the admission checklist, the rights packet and the posted notices current; audits files each quarter."
+                ],
+                [
+                  "Nurse or health assessor",
+                  "Completes the pre-admission health assessment and flags any need beyond what {business} may provide."
+                ],
+                [
+                  "Front office",
+                  "Runs the sex offender registry search, collects signatures, files the admission packet."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: before move-in",
+          "blocks": [
+            {
+              "ol": [
+                "Take the inquiry and give the family our rates sheet, services list, skilled nursing limits, smoking policy and accessibility information.",
+                "Do the pre-admission assessment. Compare the person's needs to our admission limits. We do not admit or keep anyone (other than a hospice resident) who needs restraints, needs medical or skilled care 8 or more hours a day or 40 or more a week, is bedridden with limited potential to improve, has a stage III or IV pressure ulcer, or has a rapidly changing condition needing constant monitoring.",
+                "Search the Ohio sex offender registry for the applicant. Print or save the dated result to the admission file.",
+                "If we can't meet the person's needs, tell the family in writing and suggest other levels of care.",
+                "Prepare the resident agreement. It must list every charge and deposit, a statement that all charges, fines and penalties are listed, the refund rules for absence, discharge, transfer and deposits, the services offered and who pays for them, the kinds and limits of skilled nursing we provide, and that the resident will be discharged or transferred if skilled needs exceed those limits.",
+                "Meet with the resident (and sponsor). Explain the agreement in plain words. The resident or designee and the administrator sign and date it before move-in. Give copies to everyone who signs.",
+                "Hand over the rights packet: the residents' rights list, our rights policy and grievance procedure, house rules, the written explanation of transfer and discharge rights, the advance directive and DNR policy (never a condition of admission), and the agency contact list. Get a signed and dated receipt.",
+                "If the resident uses a risk agreement (choosing to decline a service), write it, list the risks, get consent and signatures, and file it."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: after move-in",
+          "blocks": [
+            {
+              "ol": [
+                "Within the time our health assessment rules require, complete the full assessment and care plan.",
+                "Give a copy of the agreement to the resident's health care decision-maker when a health care power of attorney takes effect or a physician finds the resident can no longer make reasoned decisions.",
+                "Give 30 days' written notice to the resident (or sponsor) before any basic rate change.",
+                "Give an itemized monthly bill for charges outside the basic rate.",
+                "Give reasonable notice and the reason before any room or roommate change.",
+                "Tell the sponsor of any significant change in health, generally within 12 hours."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Posted notices (checked monthly)",
+          "blocks": [
+            {
+              "ul": [
+                "The residents' rights list.",
+                "House rules and our policies on residents' rights and responsibilities.",
+                "The list of residents' rights advocates and agency contacts.",
+                "Notice that the rights law, health department rules and our most recent licensure inspection report are available to read, and where."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Admission file checklist",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Item",
+                  "Done (date and initials)"
+                ],
+                [
+                  "Pre-admission assessment",
+                  ""
+                ],
+                [
+                  "Sex offender registry search result",
+                  ""
+                ],
+                [
+                  "Signed resident agreement",
+                  ""
+                ],
+                [
+                  "Signed rights packet receipt",
+                  ""
+                ],
+                [
+                  "Advance directive and DNR policy given",
+                  ""
+                ],
+                [
+                  "Risk agreement (if any)",
+                  ""
+                ],
+                [
+                  "Copies given to resident and signers",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "In a small home the owner usually does every step. Use the checklist table as the cover sheet of each resident's file so nothing is missed.",
+        "small": "One person (often the administrator) signs agreements; a second person checks the file is complete within a week of move-in.",
+        "mid": "The compliance lead audits a sample of admission files each quarter against the checklist and reports gaps to the administrator.",
+        "large": "Use one agreement template across sites, controlled by a policy owner. Track rate-change notices centrally so every site gives 30 days. Report admission-file audit results to leadership quarterly."
+      },
+      "risk": "Admitting someone whose needs a home can't meet leads to falls, pressure injuries and emergency transfers, and unclear agreements lead to surprise bills and disputes. Written rights and agreements protect residents who often can't easily move out.",
+      "tested": "Expect an ODH surveyor to pull resident files and look for the signed agreement dated before move-in, the registry search, the rights receipt, notice of any rate change, and posted rights; they will also ask residents whether they know how to complain.",
+      "records": [
+        "Resident agreement and any changes, kept in the resident record for the length of residency and after discharge as your retention policy sets.",
+        "Signed receipt for the rights packet (R.C. 3721.12 requires written acknowledgment in the resident record).",
+        "Sex offender registry search result.",
+        "Rate change notices and itemized monthly bills.",
+        "Risk agreements and the signed acknowledgment of the risk agreement policy."
+      ],
+      "citations": [
+        "OAC 3701-16-07",
+        "R.C. 3721.12",
+        "R.C. 3721.13"
+      ],
+      "source_ids": [
+        "oac-3701-16-07",
+        "orc-3721-12",
+        "orc-3721-13"
+      ]
+    },
+    {
+      "id": "rc-medication",
+      "name": "Medication administration and storage procedure",
+      "icon": "medical",
+      "summary": "Sets out who may give medicine, how trained aides help residents take their own, how medicine is stored, counted and recorded, and what happens at discharge.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how {business} keeps residents' medicine safe and correct. It covers every prescription and over-the-counter medicine kept for a resident. {owner} ({owner_title}) owns it; {compliance_lead} runs the monthly checks. Effective {effective}; reviewed by {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Who may do what",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Task",
+                  "Who may do it"
+                ],
+                [
+                  "Administer medicine (give it, including injections or crushing into food on an order)",
+                  "A registered nurse; a licensed practical nurse with approved medication training acting at the direction of an RN or physician; a physician; anyone else authorized by law."
+                ],
+                [
+                  "Give routine oral, topical, eye, ear, nose, rectal or vaginal medicine",
+                  "A certified medication aide with a current Ohio certificate, supervised by an RN (or an LPN acting at an RN's direction). No injections except insulin by pen under our training and competency rules; no IV therapy, dose calculations or pill-splitting; Schedule II drugs only orally or topically."
+                ],
+                [
+                  "Help a resident take their own medicine",
+                  "Staff who have completed our medication assistance training."
+                ],
+                [
+                  "Take telephone orders",
+                  "A licensed nurse. The prescriber signs the order within 14 days."
+                ],
+                [
+                  "Stock or dispense prescription drugs from a house supply",
+                  "Only under the control of a registered pharmacist."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: helping a resident take their own medicine",
+          "blocks": [
+            {
+              "ol": [
+                "Check the resident's care plan to confirm the resident self-administers with help.",
+                "Remind the resident it is time. Take the resident's container from locked storage.",
+                "Check that the label name matches the resident. If it doesn't, stop and call the nurse.",
+                "Open the container if the resident can't. Read the label aloud if asked.",
+                "For a resident who is physically impaired but mentally alert, place the dose in a cup and hold it to the resident's mouth if they can't do it without spilling.",
+                "Watch the resident take it, and record the help on the medication record.",
+                "Pill organizers: you may help a resident who can tell their pills apart and takes an active part in filling their weekly organizer. You may not fill it for them.",
+                "Never give one resident's prescription to another resident."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: storage",
+          "blocks": [
+            {
+              "ol": [
+                "All prescription medicine stays locked, including refrigerated medicine (locked box in a dedicated refrigerator).",
+                "Only staff on the key list hold keys. Keys are signed out and in each shift.",
+                "Residents in their own units who self-administer may keep their medicine there in a lockable drawer or box so other residents can't reach it.",
+                "Controlled substances are counted by two staff at each shift change and the count is signed. Any discrepancy is reported to {owner} at once and investigated.",
+                "We never repackage or relabel a resident's medicine.",
+                "Expired or discontinued medicine is separated, logged and destroyed under state and federal law."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Records",
+          "blocks": [
+            {
+              "ul": [
+                "A written list of each resident's current prescribed medicines, updated whenever orders change.",
+                "An individual medication record for each resident who receives medicine, with prescriber-signed orders and every dose: medicine name, date and time, route, and the signature of the person who gave or helped.",
+                "Controlled substance count sheets.",
+                "Medication error reports, which also go into the incident log."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Discharge and transfer",
+          "blocks": [
+            {
+              "p": "When a resident moves out for good, we send their medicine with them, or, with the resident's consent, destroy or dispose of it under applicable law. Staff record which was done, the date, and two signatures."
+            }
+          ]
+        },
+        {
+          "h": "Monthly check",
+          "blocks": [
+            {
+              "ol": [
+                "{compliance_lead} compares five medication records against the orders and the containers.",
+                "Checks the refrigerator temperature log and the key log.",
+                "Reviews controlled substance counts and any errors.",
+                "Writes up findings and fixes within one week."
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "If you run a small home with no nurse, you can only help residents take their own medicine. Anyone who needs medicine administered needs a nurse (staff or contract) or a different level of care.",
+        "small": "Contract with an RN for oversight and training. Keep one medication cart or cabinet with one key holder per shift.",
+        "mid": "Name a nurse as medication lead. Have a consultant pharmacist review records on a set schedule even though the rule doesn't require one.",
+        "large": "Use an electronic medication record with barcode checks, separate who orders, who stores and who counts controlled drugs, and report error trends to a quality committee."
+      },
+      "risk": "Medication errors and diverted pain medicine are among the most common ways residents get hurt in assisted living. The rule draws a bright line between helping and giving so untrained staff don't make nursing judgments.",
+      "tested": "Expect a surveyor to watch a med pass, compare records to orders and labels, check that storage is locked, look at controlled substance counts, and ask aides what they are and aren't allowed to do.",
+      "records": [
+        "Medication list and individual medication records, kept in the resident record.",
+        "Telephone orders signed by the prescriber within 14 days (OAC 3701-16-09).",
+        "Controlled substance count sheets and destruction logs, kept as long as state and federal drug law requires.",
+        "Medication assistance training records in each personnel file."
+      ],
+      "citations": [
+        "OAC 3701-16-09",
+        "OAC 3701-16-05",
+        "OAC 5122-30-20",
+        "OAC 5122-30-21",
+        "R.C. 4723.67"
+      ],
+      "source_ids": [
+        "oac-3701-16-09",
+        "oac-3701-16-05",
+        "oac-ch-5122-30",
+        "orc-4723-67"
+      ]
+    },
+    {
+      "id": "rc-incident-abuse",
+      "name": "Incident, fall and abuse reporting procedure",
+      "icon": "shield",
+      "summary": "Tells every staff member what to do after a fall, injury, missing resident, fire or suspected abuse: protect the resident, report to the right agencies on time, investigate and fix the cause.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how {business} responds to incidents and suspected abuse, neglect, exploitation or theft of a resident's property. It applies to every employee, contractor and volunteer, every shift. {owner} ({owner_title}) owns it. Effective {effective}; reviewed by {review_date} and after any serious incident."
+            }
+          ]
+        },
+        {
+          "h": "What counts",
+          "blocks": [
+            {
+              "ul": [
+                "Falls, with or without injury, and any injury of unknown cause.",
+                "Medication errors.",
+                "A missing resident.",
+                "Fire, fire damage or smoke injury.",
+                "Suspected abuse (physical, sexual, emotional), neglect, exploitation, or misappropriation of a resident's money or belongings, by anyone.",
+                "Any other event that endangers residents, staff or visitors and is outside routine care."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: first hour",
+          "blocks": [
+            {
+              "ol": [
+                "Make the resident safe. Give first aid and call 911 if needed.",
+                "If abuse is suspected, separate the resident from the person accused. An accused employee is removed from resident contact until {owner} decides otherwise.",
+                "Tell the person in charge right away. Do not wait until the end of the shift.",
+                "Preserve evidence: don't clean up, throw away or change anything that may matter.",
+                "Missing resident: search the building and grounds using the disaster plan, then call local law enforcement."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Who reports to whom, and when",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Event",
+                  "Report to",
+                  "Deadline",
+                  "Who does it"
+                ],
+                [
+                  "Suspected abuse, neglect, exploitation or misappropriation (RCF)",
+                  "The facility (administrator), then the Ohio Department of Health",
+                  "Right away; the law sets no hour limit, so don't wait",
+                  "Any staff to administrator; administrator to ODH"
+                ],
+                [
+                  "Reasonable cause to believe an adult is abused, neglected or exploited",
+                  "County department of job and family services (Adult Protective Services), which takes reports 24/7",
+                  "Immediately",
+                  "Any employee who sees or suspects it"
+                ],
+                [
+                  "Crime",
+                  "Local police",
+                  "Right away",
+                  "{owner} or person in charge"
+                ],
+                [
+                  "Fire, fire damage, or illness, injury or death from fire or smoke (RCF)",
+                  "State Fire Marshal and ODH, on their forms",
+                  "Within 24 hours",
+                  "{owner}"
+                ],
+                [
+                  "Emergency that interrupts normal services (RCF)",
+                  "ODH, by email or phone",
+                  "As soon as possible",
+                  "{owner}"
+                ],
+                [
+                  "Reportable incident in a DBH residential facility",
+                  "Written report to operator; then DBH (and listed boards and providers)",
+                  "Both within 24 hours of discovery (DBH deadline excludes weekends and holidays)",
+                  "Staff to operator; operator to DBH"
+                ],
+                [
+                  "Major unusual incident in a DODD home (listed Category A or B incidents)",
+                  "County board of DD",
+                  "Within 4 hours of discovery; written report by 3 p.m. the next working day",
+                  "Agency provider's designated person"
+                ],
+                [
+                  "Significant change in a resident's health",
+                  "Sponsor or family",
+                  "Generally within 12 hours",
+                  "Nurse or person in charge"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: write it up",
+          "blocks": [
+            {
+              "ol": [
+                "The staff member who found or saw the incident completes the incident report before leaving the shift: who, what, when, where, injuries, what was done, who was told and when.",
+                "The person in charge reviews it, adds any notifications, and signs.",
+                "Tell the resident's guardian or sponsor and document how and when (DBH and DODD homes: within 24 hours or the same day, as their rules set).",
+                "Enter the incident in the incident log."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Investigation and prevention",
+          "blocks": [
+            {
+              "ol": [
+                "{owner} or {compliance_lead} starts an internal review within one business day: interview witnesses, look at the care plan, the schedule and the scene.",
+                "Cooperate fully with ODH, APS, DBH, the county board or police. Do not ask staff to stay quiet.",
+                "Decide on causes and fixes (for falls: footwear, lighting, toileting schedule, medication review, call light response).",
+                "Update the resident's care plan.",
+                "Review the incident log at least monthly for patterns (same resident, same shift, same staff, same location), and record that the review was done even in months with no incidents."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "No retaliation",
+          "blocks": [
+            {
+              "p": "No one at {business} will be disciplined, threatened or treated worse for making a good-faith report, inside or outside the company. Ohio law protects good-faith reporters and bars employers from retaliating against employees who report to Adult Protective Services."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "If you are the only person on duty, you are the person in charge. Keep the APS county number, ODH complaint line and your licensing contact on one card by the phone.",
+        "small": "Name one backup person to make agency reports when the owner can't be reached. Review the log together monthly.",
+        "mid": "The compliance lead tracks every report deadline on a shared calendar and closes each incident with a written finding and fix.",
+        "large": "Use an incident system with time stamps that alert when a deadline is near. Report trends by site to leadership quarterly, and have someone outside the site's chain of command investigate abuse allegations."
+      },
+      "risk": "Abuse and neglect of older and disabled adults often goes unseen because residents may not be able to speak up. Fast reporting gets the resident protected and lets outside investigators find patterns one home can't see.",
+      "tested": "Expect a surveyor or investigator to ask for the incident log, a sample of incident reports, proof of agency notice and its timing, staff training on abuse reporting, and what changed after recent falls. They will interview staff about who they would call.",
+      "records": [
+        "Incident reports and the incident log (DBH requires an ongoing log of reportable incidents; DODD requires a log reviewed at least monthly).",
+        "Copies or confirmation of every agency report.",
+        "Investigation notes and findings.",
+        "Fire reports to the State Fire Marshal and ODH.",
+        "Monthly log reviews."
+      ],
+      "citations": [
+        "R.C. 3721.22",
+        "R.C. 5101.63",
+        "OAC 3701-16-13",
+        "OAC 5122-30-16",
+        "OAC 5123-17-02",
+        "R.C. 3721.13(A)(35)"
+      ],
+      "source_ids": [
+        "orc-3721-22",
+        "orc-5101-63",
+        "oac-3701-16-13",
+        "oac-5122-30-16",
+        "oac-5123-17-02",
+        "orc-3721-13"
+      ]
+    },
+    {
+      "id": "rc-staff-screening-training",
+      "name": "Staff background check, health and training procedure",
+      "icon": "people",
+      "summary": "A hiring and training tracker: background checks on time, registry checks, health exams, and every training deadline from day one to the annual hours.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how {business} screens and trains everyone who works with residents, including part-time, temporary and agency staff. {owner} ({owner_title}) owns it; {compliance_lead} keeps the tracker. Effective {effective}; reviewed by {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Procedure: hiring",
+          "blocks": [
+            {
+              "ol": [
+                "Tell each applicant at the first application whether they will pay any part of the background check fee (only allowed up to the BCI fee and only if Medicaid doesn't reimburse it).",
+                "For a direct care job with residents 60 or older, have the applicant complete the BCI form and fingerprints. If they can't show five years of Ohio residence, also request FBI results.",
+                "Check the Ohio nurse aide registry and any other state registry where they worked, and the licensing board for licensed staff. Do not hire for direct care anyone listed for abuse, neglect or misappropriation.",
+                "If you hire conditionally, request the check within five business days of the start date. The person works only under supervision until results arrive.",
+                "If non-FBI results aren't back within 60 days of the request, end the conditional employment.",
+                "If results show a disqualifying offense, end employment unless the ODH rule on personal character standards allows you to keep the person, and document that decision.",
+                "Get a health exam from a physician or other qualified professional dated within 30 days before the start or on the first day.",
+                "Keep the background check report confidential. Share it only with the people the law allows."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Training deadlines (RCF)",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Training",
+                  "When",
+                  "Rule"
+                ],
+                [
+                  "Orientation and job training",
+                  "Within 3 working days of starting; no one is alone with residents until done",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "Fire control and evacuation",
+                  "Within 3 working days; annual fire prevention training after that",
+                  "OAC 3701-16-13"
+                ],
+                [
+                  "Personal care skills (RN or LPN training, state-approved program, or Medicare home health aide training)",
+                  "Before working unsupervised",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "First aid",
+                  "Within 60 days of hire",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "Dementia or serious mental illness (if served)",
+                  "2 hours within 14 days, then 4 hours a year (4 and 8 if both populations)",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "Continuing education, all staff",
+                  "At least 8 hours each calendar year",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "Administrator continuing education",
+                  "At least 9 hours each year",
+                  "OAC 3701-16-06"
+                ],
+                [
+                  "Bloodborne pathogens (staff with exposure)",
+                  "At assignment, then within a year of the last session",
+                  "29 CFR 1910.1030(g)(2)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Training deadlines (DBH residential facility)",
+          "blocks": [
+            {
+              "ul": [
+                "Life-safety training including in-person first aid and CPR, fire and disaster procedures: prior training documented or completed within 30 days; untrained staff work alongside trained staff.",
+                "Resident rights and grievances, and abuse and neglect reporting.",
+                "Medication assistance training from an RN, physician or approved entity before helping with self-administration.",
+                "At least 6 hours of continuing education each licensure period."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Bloodborne pathogens",
+          "blocks": [
+            {
+              "ol": [
+                "{compliance_lead} lists the jobs with possible contact with blood or body fluids (wound care, glucose checks, cleaning up after injuries).",
+                "Keep a written exposure control plan and review it at least once a year.",
+                "Offer the hepatitis B vaccine free within 10 working days of assignment, after training. Keep signed declinations.",
+                "Keep a sharps injury log if you must keep an OSHA injury log."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Tracker",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Name",
+                  "Start date",
+                  "BCI/FBI requested (date)",
+                  "Results back",
+                  "Registry check",
+                  "Health exam",
+                  "Orientation",
+                  "Fire",
+                  "First aid",
+                  "Annual hours this year"
+                ],
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "If you work alone you still need your own first aid, fire training and continuing education documented, and a check on anyone who fills in for you.",
+        "small": "Keep one paper or spreadsheet tracker and look at it every payday.",
+        "mid": "The compliance lead runs a monthly report of anyone within 30 days of a training deadline and anyone working conditionally.",
+        "large": "Use HR software that blocks scheduling a person alone with residents until orientation and fire training are marked complete. Audit a sample of files at each site each quarter."
+      },
+      "risk": "Most harm to residents comes from people who should never have been hired or who were left alone before they knew what to do. Checks and timed training close both gaps.",
+      "tested": "Expect a surveyor to pick personnel files and compare the hire date to the check request date (five business days), the results, the registry check, the health exam and each training date.",
+      "records": [
+        "Background check request and results, kept confidential (R.C. 3721.121).",
+        "Registry and license check printouts.",
+        "Health exam verification, including for agency or temporary staff.",
+        "Training certificates and sign-in sheets.",
+        "Bloodborne pathogen training records for 3 years, and exposure medical records for the length of employment plus 30 years (29 CFR 1910.1030(h))."
+      ],
+      "citations": [
+        "R.C. 3721.121",
+        "OAC 3701-16-06",
+        "OAC 3701-16-13",
+        "OAC 5122-30-20",
+        "29 CFR 1910.1030"
+      ],
+      "source_ids": [
+        "orc-3721-121",
+        "oac-3701-16-06",
+        "oac-3701-16-13",
+        "oac-ch-5122-30",
+        "lii-1910-1030"
+      ]
+    },
+    {
+      "id": "rc-emergency-evacuation",
+      "name": "Disaster preparedness and evacuation plan, with drill log",
+      "icon": "shield",
+      "summary": "The written disaster plan an RCF must keep on site and electronically: fire, tornado, missing resident, utility loss, nearby hazards, relocation, and the drill schedule.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This plan explains how {business} at {address} protects residents and staff in a fire, storm, missing-resident event, utility failure or other emergency. A paper copy is kept at ______ and an electronic copy can be reached off site at ______. {owner} ({owner_title}) owns this plan. Effective {effective}; reviewed by {review_date}, every year, and after any real emergency."
+            }
+          ]
+        },
+        {
+          "h": "Key contacts (posted at each station)",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "Number"
+                ],
+                [
+                  "911",
+                  "911"
+                ],
+                [
+                  "{business} main line",
+                  "{phone}"
+                ],
+                [
+                  "Local fire department (non-emergency)",
+                  ""
+                ],
+                [
+                  "Fire alarm monitoring company",
+                  ""
+                ],
+                [
+                  "Relocation site",
+                  ""
+                ],
+                [
+                  "Transportation provider",
+                  ""
+                ],
+                [
+                  "{regulator} or licensing agency",
+                  ""
+                ],
+                [
+                  "Utility companies (power, gas, water)",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Fire",
+          "blocks": [
+            {
+              "ol": [
+                "Rescue anyone in immediate danger. Pull the alarm. Call 911.",
+                "Confine the fire: close doors.",
+                "Use an extinguisher only if trained and the fire is small.",
+                "Evacuate residents nearest the fire first, then others, using the evacuation routes. Staff assigned to residents who can't walk move them using the method in each resident's evacuation note.",
+                "Count every resident and staff member at the meeting point and report to the person in charge.",
+                "If the building can't be re-entered, move to the relocation site using the transport arrangement below.",
+                "{owner} reports the fire to the State Fire Marshal and ODH within 24 hours."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Alarm or sprinkler system out of service",
+          "blocks": [
+            {
+              "ol": [
+                "Call the local fire department and the State Fire Marshal's office right away.",
+                "Start a fire watch: a staff member walks every area on a set schedule and logs each round until the system is restored.",
+                "Call the service company and record the repair."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Tornado and severe weather",
+          "blocks": [
+            {
+              "ol": [
+                "When a warning is issued, move residents to the tornado shelter areas: ______.",
+                "Bring residents' emergency medicines and the census list.",
+                "Stay until the warning ends; count residents before returning."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Missing resident",
+          "blocks": [
+            {
+              "ol": [
+                "Any staff member who can't find a resident tells the person in charge at once.",
+                "Search the building room by room and the grounds, using the resident's recent photo kept in the census binder.",
+                "If not found within ______ minutes, call local law enforcement and give the photo and description.",
+                "Notify the sponsor or guardian and complete an incident report."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Evacuation and relocation",
+          "blocks": [
+            {
+              "ul": [
+                "Relocation site (must be able to take all residents): ______. Written agreement on file dated ______.",
+                "Transportation: ______ (vehicles, wheelchair-accessible capacity, contact).",
+                "What goes with residents: medicines and medication records, census and contact list, face sheets, mobility aids, oxygen.",
+                "Nearby hazards to plan for (airport, chemical plant, railroad, flood area): ______."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Utility loss and service interruption",
+          "blocks": [
+            {
+              "p": "If power, heat, water or another essential service fails and the building can't stay safe, {owner} decides whether to shelter in place or relocate, and notifies ODH by email or phone that normal services are interrupted."
+            }
+          ]
+        },
+        {
+          "h": "Drills and inspections",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "What",
+                  "How often",
+                  "Notes"
+                ],
+                [
+                  "Fire exit drill",
+                  "12 a year; each shift at least once every 3 months",
+                  "Transmit the alarm signal and confirm receipt with the fire department or monitoring station"
+                ],
+                [
+                  "Resident evacuation in a drill",
+                  "At least 2 drills a year on each shift",
+                  "Residents who can self-evacuate actually go out"
+                ],
+                [
+                  "Staff drill participation",
+                  "Each staff member at least once a year",
+                  ""
+                ],
+                [
+                  "Disaster drills",
+                  "At least 2 a year",
+                  "One must be a tornado drill, March through July"
+                ],
+                [
+                  "Fire safety inspection walk-through",
+                  "Monthly",
+                  "Record findings and fixes"
+                ],
+                [
+                  "Plan review",
+                  "Yearly",
+                  "Sign and date"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Drill log",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Date",
+                  "Time",
+                  "Shift",
+                  "Type",
+                  "Alarm received by",
+                  "Residents evacuated",
+                  "Time to complete",
+                  "Problems and fixes",
+                  "Lead staff"
+                ],
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "A small DBH home has a different drill rule set; use this plan as the base and keep a signed log of every drill you do and your annual fire inspection.",
+        "small": "Rotate the drill time through each shift on a printed calendar so no shift goes three months without one.",
+        "mid": "The compliance lead signs off each month that drills and walk-throughs are logged, and meets yearly with the relocation site and transport provider.",
+        "large": "Use a common plan with a site annex for each building's routes, shelter areas and relocation site. Run a tabletop exercise with leadership each year; the federal long-term care exercise rules (42 CFR 483.73) are a useful model even though they don't bind assisted living."
+      },
+      "risk": "Residents who move slowly or need help are the people most likely to die in a fire or storm. Practiced drills and a real relocation plan are what get everyone out.",
+      "tested": "Expect the fire inspector and ODH surveyor to ask for the written plan, three years of drill records showing every shift, proof the alarm signal was received, monthly inspection records, and sprinkler and alarm testing records.",
+      "records": [
+        "Fire drill records, kept 3 years (OAC 3701-16-13).",
+        "Monthly fire safety inspection records, kept 3 years (OAC 3701-16-13).",
+        "Alarm and sprinkler installation, testing and maintenance records, kept at the facility.",
+        "Staff fire training records, kept on site.",
+        "Relocation and transport agreements.",
+        "Fire reports to the State Fire Marshal and ODH."
+      ],
+      "citations": [
+        "OAC 3701-16-13",
+        "R.C. 3721.02"
+      ],
+      "source_ids": [
+        "oac-3701-16-13",
+        "orc-3721-02",
+        "ecfr-483-73"
+      ]
+    },
+    {
+      "id": "rc-resident-funds",
+      "name": "Resident funds handling procedure",
+      "icon": "bank",
+      "summary": "How the home holds and accounts for residents' personal money when a resident asks it to: written authorization, a separate trust account, receipts, quarterly statements, the Medicaid warning and final accounting.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how {business} handles residents' personal money when, and only when, a resident or their sponsor asks us to in writing. Residents have the right to manage their own money, and we encourage it. {owner} ({owner_title}) owns this procedure; {compliance_lead} reconciles the accounts. Effective {effective}; reviewed by {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "Separation of duties",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "Who",
+                  "What they do",
+                  "What they may not do"
+                ],
+                [
+                  "Business office",
+                  "Records deposits and withdrawals, gives receipts",
+                  "Reconcile the account they post to"
+                ],
+                [
+                  "{compliance_lead}",
+                  "Reconciles the trust account to the bank each month; prepares quarterly statements",
+                  "Handle cash or sign withdrawals"
+                ],
+                [
+                  "{owner} ({owner_title})",
+                  "Approves withdrawals over ______; reviews reconciliations",
+                  "Borrow, lend or move resident money for the business"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: starting",
+          "blocks": [
+            {
+              "ol": [
+                "Get written authorization from the resident, or from a sponsor holding a power of attorney.",
+                "Have it witnessed by someone with no connection to {business} or its administrator.",
+                "Open, or add the resident to, a resident trust account at a bank, kept separate from every operating account.",
+                "Put any balance over $1,000 in an interest-bearing account. Balances of $1,000 or less may be in an interest-bearing or non-interest-bearing account or a petty cash fund. Interest is credited to the residents.",
+                "Keep a surety bond, or other assurance the state accepts, covering all resident funds. Check the bond amount against total balances each quarter."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: day to day",
+          "blocks": [
+            {
+              "ol": [
+                "Every deposit and withdrawal gets a two-part receipt signed by the resident (or sponsor) and the staff member.",
+                "Residents may get their money at reasonable hours without having to explain why.",
+                "Never charge a resident's account for something without the resident's or sponsor's written OK, and never for items the basic rate already covers.",
+                "Petty cash is counted by two people at a set time each week and matched to the ledger."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: statements and Medicaid warning",
+          "blocks": [
+            {
+              "ol": [
+                "Give each resident (or sponsor) a written accounting at least every quarter.",
+                "Each month, flag any resident whose trust balance plus other countable resources is within $200 of the Medicaid resource limit, and promptly send a written notice explaining how it could affect eligibility.",
+                "{compliance_lead} reconciles the trust account to the bank statement every month; {owner} signs the reconciliation."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure: discharge or death",
+          "blocks": [
+            {
+              "ol": [
+                "Close the resident's account and prepare a final accounting.",
+                "Give the remaining money to the resident or sponsor.",
+                "If the resident died, transfer or use the money as R.C. 5162.22 directs, and keep the record.",
+                "Do this promptly; set your internal target here: ______ days."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "If something goes wrong",
+          "blocks": [
+            {
+              "p": "Any missing money, unexplained difference or suspected theft is an incident. Report it under the incident and abuse reporting procedure: misappropriation of a resident's property is reportable to ODH, and exploitation is reportable to Adult Protective Services."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "In a small Class 2 home, DBH's own toolkit tells operators they and their staff are not allowed to manage residents' money; use a representative payee instead and keep only a receipt log for small purchases a resident asks you to make.",
+        "small": "Use a bank trust account with online statements and have someone other than the bookkeeper look at each month's reconciliation.",
+        "mid": "The compliance lead tests a sample of receipts against the ledger each quarter and compares the bond to the total balance.",
+        "large": "Use a resident trust module in your accounting system, a central reconciler, and an annual review by someone independent of the business office."
+      },
+      "risk": "Residents' money is easy to take and hard for frail residents to track. Separate accounts, receipts and independent reconciliation are what stop slow, quiet theft.",
+      "tested": "Expect a surveyor or auditor to ask for the written authorizations, bank statements, monthly reconciliations, quarterly statements, the surety bond, receipts for a sample of withdrawals, and Medicaid-limit notices.",
+      "records": [
+        "Written, witnessed authorizations.",
+        "Trust account bank statements and monthly reconciliations.",
+        "Deposit and withdrawal receipts and the ledger.",
+        "Quarterly statements to residents (R.C. 3721.13(A)(27)).",
+        "Medicaid resource-limit notices.",
+        "Surety bond or other assurance.",
+        "Final accountings at discharge or death."
+      ],
+      "citations": [
+        "R.C. 3721.15",
+        "R.C. 3721.13(A)(27)-(28)"
+      ],
+      "source_ids": [
+        "orc-3721-15",
+        "orc-3721-13",
+        "dbh-rf2-toolkit",
+        "orc-3721-22",
+        "orc-5101-63"
+      ]
+    },
+    {
+      "id": "rc-grievance",
+      "name": "Complaint and grievance procedure",
+      "icon": "scale",
+      "summary": "Gives residents and families a clear way to complain, sets up the grievance committee Ohio requires, and sends unfixed violations to ODH on time.",
+      "sections": [
+        {
+          "h": "Purpose and scope",
+          "blocks": [
+            {
+              "p": "This procedure explains how anyone at {business} (a resident, family member, sponsor, visitor or staff member) can raise a complaint, and how we answer it. No one will be punished, threatened or treated worse for complaining. You can always go straight to the Ohio Department of Health, the long-term care ombudsman or Adult Protective Services instead of, or as well as, using this procedure. {owner} ({owner_title}) owns it. Effective {effective}; reviewed by {review_date}."
+            }
+          ]
+        },
+        {
+          "h": "How to complain",
+          "blocks": [
+            {
+              "ul": [
+                "Tell any staff member, who writes it on a complaint form the same day.",
+                "Use the complaint box at ______ (forms and pens are there).",
+                "Call or email {owner} at {phone} or {email}.",
+                "Ask a residents' rights advocate (list posted at ______) to help."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Grievance committee",
+          "blocks": [
+            {
+              "p": "{business} has a grievance committee that reviews residents' complaints. It has at least ______ members. No more than one member out of every three is a staff member; the rest are residents, sponsors or outside representatives. Names are posted at ______."
+            },
+            {
+              "table": [
+                [
+                  "Member",
+                  "Resident, sponsor, outside rep or staff",
+                  "Term ends"
+                ],
+                [
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Procedure",
+          "blocks": [
+            {
+              "ol": [
+                "Log every complaint in the complaint log the day it is received, with a number.",
+                "Acknowledge it to the person within ______ business days.",
+                "If it involves possible abuse, neglect, exploitation or theft, follow the incident and abuse reporting procedure first.",
+                "The administrator or designee looks into it, talks to the person, and tries to resolve it. Write down what was found and done.",
+                "If the person isn't satisfied, or the complaint is about a resident's rights, it goes to the grievance committee at its next meeting or sooner.",
+                "If the committee finds a rights violation, it tells the administrator in writing.",
+                "If the violation isn't corrected within 10 days, the committee refers it to the Ohio Department of Health and the log shows the date sent.",
+                "Tell the person the outcome in writing, and how to take it further."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Outside contacts (posted)",
+          "blocks": [
+            {
+              "ul": [
+                "Ohio Department of Health online complaint form (you may file anonymously): https://complainttracking.odh.ohio.gov/publiccomplaint/publiccomplaintform",
+                "Ohio Long-Term Care Ombudsman: 1-800-282-1206",
+                "County Adult Protective Services: ______",
+                "{regulator}: ______"
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Complaint log",
+          "blocks": [
+            {
+              "table": [
+                [
+                  "No.",
+                  "Date in",
+                  "From (resident, family, staff)",
+                  "Topic",
+                  "Acknowledged",
+                  "Outcome",
+                  "Committee?",
+                  "Sent to ODH (date)",
+                  "Closed"
+                ],
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Annual review",
+          "blocks": [
+            {
+              "p": "Each year {owner} reviews the complaint log for patterns and reviews the residents' rights policy and this procedure with input from residents and sponsors, as R.C. 3721.12 requires."
+            }
+          ]
+        }
+      ],
+      "by_size": {
+        "solo": "In a very small home, the 'committee' can be one staff member and two outside people (a family member and a friend of the home). Hold a short meeting whenever a rights complaint comes in.",
+        "small": "Meet quarterly and whenever a rights complaint is open. Post the minutes.",
+        "mid": "The compliance lead reports complaint counts, topics and time-to-close to the administrator monthly.",
+        "large": "Each site has its own committee; a corporate policy owner reviews trends across sites and reports to the board."
+      },
+      "risk": "Residents often depend on the people they would complain about. A committee with outside members, a hard 10-day clock and a route to ODH keeps complaints from being buried.",
+      "tested": "Expect a surveyor to ask who is on the grievance committee and how it is balanced, to see the complaint log and posted contacts, to check that rights violations not fixed in 10 days went to ODH, and to ask residents whether they feel safe complaining.",
+      "records": [
+        "Complaint log and complaint forms.",
+        "Grievance committee membership, minutes and findings.",
+        "Referrals to ODH.",
+        "Annual policy review sign-off.",
+        "DBH Class 1 residential facilities: keep grievance records at least three years after resolution (OAC 5122-30-22)."
+      ],
+      "citations": [
+        "R.C. 3721.12",
+        "R.C. 3721.17",
+        "R.C. 3721.13(A)(34)",
+        "OAC 5122-30-22"
+      ],
+      "source_ids": [
+        "orc-3721-12",
+        "orc-3721-17",
+        "orc-3721-13",
+        "oac-ch-5122-30",
+        "odh-complaint-form",
+        "ltc-ombudsman-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "orc-3721-01",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.01, Definitions (home, residential care facility)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.01",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-02",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.02, Licensing, fees and inspections of homes",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.02",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-10",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.10, Definitions for residents' rights sections",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.10",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-12",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.12, Residents' rights policies, grievance committee and postings",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.12",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-13",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.13, Rights of residents",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.13",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-15",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.15, Management of residents' funds",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.15",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-17",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.17, Grievances, complaints, retaliation and civil actions",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.17",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-22",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.22, Reporting abuse, neglect, exploitation or misappropriation",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.22",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-3721-121",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 3721.121, Criminal records checks for direct care applicants",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3721.121",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-4723-67",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 4723.67, Medication administration by certified medication aides",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-ch-3701-16",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC Chapter 3701-16, Residential care facilities (rule list and 3701-16-01 definitions)",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-16",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-04",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-04, Inspections and investigations; correction",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-04",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-05",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-05, Personnel requirements",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-05",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-06",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-06, Qualifications and health of personnel",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-06",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-07",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-07, Resident agreement; information at admission; risk agreements",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-07",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-09",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-09, Personal care services; medication administration; resident medications",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-09",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-3701-16-13",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 3701-16-13, Building, plumbing, fire and carbon monoxide safety requirements",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-16-13",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-5119-34",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 5119.34, Residential facilities (Class one, two and three)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5119.34",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-5119-011",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 5119.011, References to the department of behavioral health",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5119.011",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-ch-5122-30",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC Chapter 5122-30, Residential facilities (including 5122-30-20 staff qualifications, 5122-30-21 staffing, 5122-30-22 resident rights)",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-5122-30",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-5122-30-11",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 5122-30-11, Inspections (residential facilities)",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5122-30-11",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-5122-30-16",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 5122-30-16, Incident notification and risk management",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5122-30-16",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-5123-19",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 5123.19, Licensing of residential facilities for people with developmental disabilities",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5123.19",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-5123-17-02",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 5123-17-02, Incidents adversely affecting health and safety",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5123-17-02",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-5101-63",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 5101.63, Reporting abuse, neglect or exploitation of an adult",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5101.63",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-173-39-02-16",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 173-39-02.16, ODA provider certification: assisted living service",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-173-39-02.16",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-5160-33-03",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 5160-33-03, Eligibility for the Medicaid-funded component of the assisted living program",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-33-03",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "oac-5160-33-07",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "OAC 5160-33-07, Assisted living HCBS waiver rate setting",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-33-07",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "orc-107-63",
+      "kind": "statute",
+      "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov, Legislative Service Commission)",
+      "title": "R.C. 107.63, Small business advisory council (Common Sense Initiative)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-107.63",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-441-301",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "42 CFR 441.301, Contents of request for a waiver (HCBS settings, paragraph (c)(4))",
+      "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-441/subpart-G/section-441.301",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ecfr-483-73",
+      "kind": "statute",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "title": "42 CFR 483.73, Emergency preparedness (long-term care facilities)",
+      "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-B/section-483.73",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "lii-1910-1030",
+      "kind": "statute",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "title": "29 CFR 1910.1030, Bloodborne pathogens",
+      "url": "https://www.law.cornell.edu/cfr/text/29/1910.1030",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "cms-ep-types",
+      "kind": "regulator",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "title": "Emergency preparedness rule: 18 provider and supplier types impacted",
+      "url": "https://www.cms.gov/medicare/provider-enrollment-and-certification/surveycertemergprep/downloads/18-facility-provider-supplier-types-impacted.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "dbh-rf2-toolkit",
+      "kind": "regulator",
+      "publisher": "Ohio Department of Mental Health and Addiction Services (now Behavioral Health), with Communities Unlimited",
+      "title": "Starting Your Residential Facility Class 2 Small Business Toolkit (2017, revised May 2019)",
+      "url": "https://dam.assets.ohio.gov/image/upload/mha.ohio.gov/SupportingProviders/HousingProviders/Training-Learning-Series/RF2-Manual-Final.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "hcmhrsb-path-b",
+      "kind": "government",
+      "publisher": "Hamilton County Mental Health and Recovery Services Board",
+      "title": "Path B: Adult Care Facilities (Residential Class 2)",
+      "url": "https://www.hcmhrsb.org/resources-tools/residential-providers/residential-provider-process/state-approval-licensure-or-certification-path-b/",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "scripps-hcbs-2024",
+      "kind": "research",
+      "publisher": "Scripps Gerontology Center, Miami University (funded by the Ohio Department of Aging)",
+      "title": "A Profile of Home and Community Based Services in Ohio (March 2024)",
+      "url": "https://sc.lib.miamioh.edu/bitstream/handle/2374.MIA/6959/Profile-of-Home-and-Community-Based-Services-in-Ohio.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "odjfs-direct-care-2022",
+      "kind": "government",
+      "publisher": "Ohio Direct Care Expansion Working Group (published by Ohio Department of Job and Family Services)",
+      "title": "Ohio Direct Care Expansion Working Group Final Report (2022)",
+      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/owd/WIOA/docs/DirectCareReport2022.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "hb530",
+      "kind": "government",
+      "publisher": "Ohio General Assembly",
+      "title": "House Bill 530 (136th General Assembly), Establish the Long-term Care Workforce Study Commission",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb530",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "lsc-hb33-age",
+      "kind": "government",
+      "publisher": "Ohio Legislative Service Commission",
+      "title": "H.B. 33 (135th General Assembly) Department of Aging bill analysis, as enacted",
+      "url": "https://www.lsc.ohio.gov/assets/legislation/135/hb33/en0/files/hb33-age-bill-analysis-as-enacted-135th-general-assembly.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "ltc-ombudsman-2024",
+      "kind": "regulator",
+      "publisher": "Ohio Department of Aging, Office of the State Long-Term Care Ombudsman",
+      "title": "Ohio Long-Term Care Ombudsman Annual Report, Federal Fiscal Year 2024",
+      "url": "https://dam.assets.ohio.gov/image/upload/aging.ohio.gov/Ombudsman/2024_FFY_OMB_Annual_Report_vFINAL.pdf",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "odh-complaint-form",
+      "kind": "regulator",
+      "publisher": "Ohio Department of Health, Bureau of Survey and Certification",
+      "title": "ODH public complaint form",
+      "url": "https://complainttracking.odh.ohio.gov/publiccomplaint/publiccomplaintform",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "id": "register-ohio",
+      "kind": "government",
+      "publisher": "Register of Ohio",
+      "title": "Register of Ohio: public notice of state agency rule-making",
+      "url": "https://www.registerofohio.state.oh.us/",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-17-50",
+      "on": "2026-12-21",
+      "result": "Number not found: no rule with that number exists (RCF rules are now Chapter 3701-16)"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1030",
+      "on": "2026-12-21",
+      "result": "client error; read on Cornell LII instead"
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/aging.ohio.gov/FINAL_26-02-13_Home-_and_Community-_Based_Services_in_Ohio_1993-2023_508.pdf",
+      "on": "2026-12-21",
+      "result": "client error at the site, nothing retrieved"
+    },
+    {
+      "url": "https://www.lsc.ohio.gov/assets/legislation/135/hb33/en0/files/hb33-age-bill-analysis-as-enacted-135th-general-assembly.pdf",
+      "on": "2026-12-21",
+      "result": "first try rate-limited (shared fetch budget); read successfully on a later try the same day"
+    }
+  ],
+  "gaps": [
+    "The residential care facility rules are OAC Chapter 3701-16 (rules 3701-16-01 to -18, effective July 12, 2024), not 3701-17-50 to -68; that numbering no longer exists. Rules 3701-16-08 (health assessments), -10 to -12 and -14 to -18 (dietary, records, activities and others) were not read for this course.",
+    "OAC Chapter 5122-33 (adult care facilities) was not found or confirmed; the current DBH rules are Chapter 5122-30, effective January 1, 2018. The current statute and rules do not use the names 'adult care facility', 'adult family home' or 'adult group home'; the date those categories were folded into Class 2 residential facilities was not confirmed.",
+    "DBH's list of reportable incidents for Class 2 and 3 homes is in Appendix C to OAC 5122-30-16, which was not read.",
+    "Whether a DBH residential facility rule (rather than the 2019 toolkit) bars operators from managing residents' money was not confirmed.",
+    "R.C. 5101.63 does not itself set the age of an 'adult' for Adult Protective Services; the definition section (likely R.C. 5101.60) and the statewide APS hotline number were not read.",
+    "R.C. 3721.21's full list of people who must report to the facility under R.C. 3721.22(A)(1) was not read. R.C. 3721.22 sets no hour deadline.",
+    "The dollar amounts of the Medicaid assisted living rates (appendix to OAC 5160-1-06.5) and the current SSI amount used for the room and board cap were not read.",
+    "ODH counts of RCF inspection findings or most-cited deficiencies were not found; the 'mistakes' list is drawn from the rule text, not enforcement data. The 2024 ombudsman annual report breaks complaints out by setting only in a chart whose values weren't readable (it reports improper discharge as the most common complaint overall at 9.3%).",
+    "Workforce figures are 2021 survey data (Scripps, 2024). The newer ODA report on HCBS in Ohio 1993-2023 failed to load.",
+    "DODD's licensed residential facility operating rules (beyond the incident rule 5123-17-02) were not read; that part of the course is kept short.",
+    "No official national list of every state's assisted living regulator was found and read, so state_directory is null.",
+    "H.B. 530's last action date was not shown on the legislature's page; its status (passed House, in Senate committee) was read December 21, 2026.",
+    "Ohio law sets no deadline in R.C. 3721.15 for returning a resident's money after discharge or death, and OAC 3701-16-07 sets no refund deadline."
+  ]
+}

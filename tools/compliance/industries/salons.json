@@ -1,0 +1,2258 @@
+{
+ "id": "salons",
+ "name": "Salons, barbershops, nail, tattoo and body art studios",
+ "short": "Salons, barbers and tattoo",
+ "icon": "scissors",
+ "audience": "Owners and managers of beauty salons, barbershops, nail salons, esthetics and spa businesses, booth and suite renters, and tattoo and body piercing studios.",
+ "as_of": "2026-12-21",
+ "summary": "In Ohio, the State Cosmetology and Barber Board licenses the people, the shops and booth renters, writes the infection control rules and inspects without notice. Tattoo and piercing studios are approved yearly by the local health department under state body art rules, and OSHA's bloodborne pathogens and chemical rules apply to employers. Small shops most often get tripped up by reused porous tools, stale or wrong disinfectant, unlicensed booth renters and missing paperwork for tattoos on minors.",
+ "regulators": [
+  {
+   "name": "State Cosmetology and Barber Board (Ohio)",
+   "level": "state",
+   "role": "Licenses cosmetologists, barbers, estheticians, manicurists, salons, barber shops and independent contractors (booth renters); writes the infection control rules; inspects shops",
+   "url": "https://cos.ohio.gov/",
+   "source_ids": [
+    "orc-4713-02",
+    "oac-4713-1-10"
+   ]
+  },
+  {
+   "name": "Local boards of health (Ohio city and general health districts)",
+   "level": "local",
+   "role": "Approve, inspect and renew each tattoo and body piercing business every year",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3730",
+   "source_ids": [
+    "orc-3730"
+   ]
+  },
+  {
+   "name": "Ohio Department of Health",
+   "level": "state",
+   "role": "Writes the statewide body art rules (Ohio Adm.Code Chapter 3701-9) that local health districts enforce",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-9",
+   "source_ids": [
+    "oac-3701-9",
+    "orc-3730"
+   ]
+  },
+  {
+   "name": "OSHA",
+   "level": "federal",
+   "role": "Bloodborne pathogens and hazard communication (chemical safety) rules for employers",
+   "url": "https://www.osha.gov/nail-salons/chemical-hazards",
+   "source_ids": [
+    "osha-1910-1030",
+    "osha-nail-chem"
+   ]
+  },
+  {
+   "name": "U.S. Food and Drug Administration",
+   "level": "federal",
+   "role": "Cosmetics law, including the 2022 Modernization of Cosmetics Regulation Act (MoCRA); matters to salons that make or private-label products",
+   "url": "https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products",
+   "source_ids": [
+    "fda-reg-listing",
+    "usc-21-364"
+   ]
+  },
+  {
+   "name": "IRS and U.S. Department of Labor",
+   "level": "federal",
+   "role": "Decide whether a stylist or artist is an employee or a booth renter for taxes (IRS) and for minimum wage and overtime (DOL)",
+   "url": "https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking/faqs",
+   "source_ids": [
+    "irs-p4902",
+    "dol-ic-2026"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Get the right individual license for every service you do",
+   "detail": "Cosmetologist 1,500 hours of school, hair designer 1,000, esthetician 600, manicurist 200, natural hair stylist 450, barber 1,800 (or 1,000 if already a cosmetologist or hair designer). Applicants must be at least 16.",
+   "citation": "R.C. 4713.28; R.C. 4709.07",
+   "source_ids": [
+    "orc-4713-28",
+    "orc-4709-07"
+   ]
+  },
+  {
+   "step": "License the shop before you open",
+   "detail": "A salon needs a salon license that lists the branches it may offer, and a licensed person in charge whenever it is open. A barber shop needs a barber shop license, a licensed barber in immediate charge, and an initial inspection. Shop licenses do not move to a new owner or address.",
+   "citation": "R.C. 4713.41; R.C. 4709.09; R.C. 4713.55",
+   "source_ids": [
+    "orc-4713-41",
+    "orc-4709-09",
+    "orc-4713-55"
+   ]
+  },
+  {
+   "step": "Make every booth renter get an independent contractor license",
+   "detail": "Anyone renting a chair or suite and working on their own needs an independent contractor license on top of their practice license ($75 to get, $70 to renew under the current rule). They may only work inside a licensed salon or shop.",
+   "citation": "R.C. 4713.39; R.C. 4709.09; Ohio Adm.Code 4713-13-02",
+   "source_ids": [
+    "orc-4713-39",
+    "orc-4709-09",
+    "oac-4713-13"
+   ]
+  },
+  {
+   "step": "Buy the right disinfectant and set up the disinfection station",
+   "detail": "Use an EPA-registered disinfectant that kills bacteria, fungi and viruses, or a 1-to-9 bleach solution. For anything that touched blood, use an EPA-registered hospital disinfectant labeled for TB, HIV-1 and hepatitis B. Mix fresh at least daily.",
+   "citation": "Ohio Adm.Code 4713-1-01(E); 4713-15-03",
+   "source_ids": [
+    "oac-4713-1-01",
+    "oac-4713-15"
+   ]
+  },
+  {
+   "step": "Post the required notices",
+   "detail": "A salon posts a notice with the board's toll-free number and online process for reporting violations in a customer area. A barber shop posts its license and the infection control standards. Shops also post a board-approved notice telling customers how to get inspection reports.",
+   "citation": "R.C. 4713.41; R.C. 4709.09; Ohio Adm.Code 4713-1-10",
+   "source_ids": [
+    "orc-4713-41",
+    "orc-4709-09",
+    "oac-4713-1-10"
+   ]
+  },
+  {
+   "step": "Tattoo or piercing: get local health department approval first",
+   "detail": "Apply to the board of health for your city or county health district. It inspects at least once before approving. Approval lasts one year and cannot be transferred.",
+   "citation": "R.C. 3730.02, 3730.03, 3730.04",
+   "source_ids": [
+    "orc-3730"
+   ]
+  },
+  {
+   "step": "If employees can touch blood, write a bloodborne pathogens plan",
+   "detail": "Tattoo and piercing studios with employees, and any salon whose employees clean up blood or handle sharps, need a written exposure control plan, free gloves and other protection, hepatitis B vaccine offered within 10 working days, and yearly training.",
+   "citation": "29 CFR 1910.1030(c), (d), (f), (g)",
+   "source_ids": [
+    "osha-1910-1030"
+   ]
+  },
+  {
+   "step": "Collect safety data sheets and label every container",
+   "detail": "Keep a safety data sheet for each hazardous product where staff can reach it, keep labels on every bottle you refill, and train staff on the hazards. Employers update labels, the program and training for OSHA's 2024 changes by November 20, 2026 for substances and May 19, 2028 for mixtures.",
+   "citation": "29 CFR 1910.1200",
+   "source_ids": [
+    "osha-nail-chem",
+    "fr-hazcom-2026"
+   ]
+  },
+  {
+   "step": "Plan continuing education for each renewal",
+   "detail": "The board may require up to 8 hours every two-year renewal period. At least 2 hours are safety and infection control and at least 1 hour is law and rule updates.",
+   "citation": "R.C. 4713.09",
+   "source_ids": [
+    "orc-4713-09"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sal-licenses",
+   "title": "Which licenses you need",
+   "plain": "Ohio has one board for both beauty and barbering: the State Cosmetology and Barber Board. The old barber board and cosmetology board were merged in 2017 law that took effect January 21, 2018. Every person who does the work needs a license for their branch, and every place where the work is done needs a shop license. Booth renters need a third license, the independent contractor license. Doing the work without a license, hiring someone who has none, or working outside a licensed shop are all violations.",
+   "how": [
+    "List every service you offer and match it to a branch: cosmetology, hair design, esthetics, manicuring, natural hair styling, barbering or boutique services.",
+    "Check each worker's license online before they start and keep a copy in their file.",
+    "Apply for the salon or barber shop license before opening; a barber shop must pass an initial inspection.",
+    "Apply again if you change owners or move: shop licenses do not transfer.",
+    "Make sure a licensed person is in charge every hour the shop is open.",
+    "Track every renewal date and continuing education hours on one calendar."
+   ],
+   "qa": [
+    {
+     "q": "Can I cut hair at clients' homes without a shop?",
+     "a": "depends",
+     "detail": "Ohio bars practicing anywhere other than a licensed facility unless one of the exemptions in R.C. 4713.16, 4713.17 or 4713.351 applies. Check those exemptions before offering mobile or in-home service.",
+     "citation": "R.C. 4713.14(Q)",
+     "source_ids": [
+      "orc-4713-14"
+     ]
+    },
+    {
+     "q": "Does a licensed cosmetologist need to go back to school to become a barber?",
+     "a": "yes",
+     "detail": "Yes, but for less time: 1,000 hours of barber training instead of 1,800 for someone who already holds a cosmetology or hair designer license. A barber going the other way needs 1,000 hours for a cosmetology license.",
+     "citation": "R.C. 4709.07; R.C. 4713.28",
+     "source_ids": [
+      "orc-4709-07",
+      "orc-4713-28"
+     ]
+    },
+    {
+     "q": "Can my shop offer massage or cosmetic therapy?",
+     "a": "depends",
+     "detail": "Only with the proper authorization for that profession. Offering massage or other regulated professional services in a salon without it is a prohibited act.",
+     "citation": "R.C. 4713.14(J)",
+     "source_ids": [
+      "orc-4713-14"
+     ]
+    },
+    {
+     "q": "Can someone sleep in the back room of the salon?",
+     "a": "no",
+     "detail": "Ohio bars letting anyone sleep in or live in a room used for the salon or school.",
+     "citation": "R.C. 4713.14(N), (O)",
+     "source_ids": [
+      "orc-4713-14"
+     ]
+    },
+    {
+     "q": "If I'm licensed in another state, do I start from zero in Ohio?",
+     "a": "no",
+     "detail": "R.C. 4713.28(C) points out-of-state license holders to Ohio's universal recognition law, Chapter 4796, and Ohio law also includes the Cosmetology Licensure Compact (R.C. 4713.33) for multistate licenses.",
+     "citation": "R.C. 4713.28(C); R.C. 4713.33",
+     "source_ids": [
+      "orc-4713-28",
+      "orc-4713-ch"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4713-02",
+    "lsc-cos-2020",
+    "orc-4713-14",
+    "orc-4713-28",
+    "orc-4709-07",
+    "orc-4713-41",
+    "orc-4709-09"
+   ]
+  },
+  {
+   "id": "sal-disinfection",
+   "title": "Cleaning and disinfecting tools",
+   "plain": "Ohio's infection control rules come down to three things: clean first, then disinfect, then store covered. Disinfectant does not work on a dirty tool, so tools are washed with soap or detergent before they go in. Anything porous, like a nail file, buffer or natural-bristle brush, is used once and thrown away. Hard tools are fully soaked in an approved disinfectant for the label's contact time (at least 10 minutes for bleach) and then kept in a closed, dustproof drawer or container.",
+   "how": [
+    "Buy an EPA-registered disinfectant that kills bacteria, fungi and viruses, plus an EPA-registered hospital disinfectant labeled for TB, HIV-1 and hepatitis B for anything that touches blood.",
+    "Mix disinfectant fresh at least once a day, and sooner if it gets cloudy or diluted. Use a clean covered container labeled with what is in it.",
+    "Clean each tool with soap or detergent and water, then fully submerge it for the manufacturer's contact time.",
+    "Throw away porous items after one client.",
+    "Clean and disinfect every station and chair at least once a day.",
+    "Keep the manufacturer's manual for every piece of equipment and follow its cleaning steps.",
+    "Treat blood spills with gloves, a hospital disinfectant and double bags."
+   ],
+   "qa": [
+    {
+     "q": "Can I disinfect and reuse a nail file or buffer?",
+     "a": "no",
+     "detail": "Porous items, including natural-bristle brushes, are discarded after each use.",
+     "citation": "Ohio Adm.Code 4713-1-01(EE); 4713-15-03",
+     "source_ids": [
+      "oac-4713-1-01",
+      "oac-4713-15"
+     ]
+    },
+    {
+     "q": "Is household bleach good enough?",
+     "a": "depends",
+     "detail": "Yes if it is an unexpired EPA-registered product with at least 5.25 percent sodium hypochlorite, mixed one part bleach to nine parts cool water, with at least 10 minutes contact time.",
+     "citation": "Ohio Adm.Code 4713-1-01(C), (E)",
+     "source_ids": [
+      "oac-4713-1-01"
+     ]
+    },
+    {
+     "q": "Can I make one batch of disinfectant last all week?",
+     "a": "no",
+     "detail": "Solutions are prepared fresh at least daily, and more often if diluted or soiled.",
+     "citation": "Ohio Adm.Code 4713-15-03",
+     "source_ids": [
+      "oac-4713-15"
+     ]
+    },
+    {
+     "q": "Do clippers need to be disinfected between clients?",
+     "a": "yes",
+     "detail": "Trimmers, clippers and attachments are cleaned and disinfected after each use, and so are the tools used to clean them.",
+     "citation": "Ohio Adm.Code 4713-15-15",
+     "source_ids": [
+      "oac-4713-15"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4713-1-01",
+    "oac-4713-15"
+   ]
+  },
+  {
+   "id": "sal-pedicure",
+   "title": "Pedicure tubs and foot spas",
+   "plain": "Pedicure units are a known infection risk because water, skin and hair sit in pipes and jets. In Ohio, every pedicure unit, including whirlpool, circulating and vacuum types, and every removable part like filters and screens, is cleaned and disinfected after each client. Units are flushed and maintained the way the manufacturer says, and the salon keeps the manual. Clients who take off shoes and socks get single-use socks or sandals unless they bring their own. Ohio's rules do not require a written cleaning log, but a log is the easiest way to prove you did it.",
+   "how": [
+    "Keep the manufacturer's manual at the unit and follow its cleaning and flushing steps.",
+    "After every client: drain, remove and scrub the filter and screen, clean, then circulate or soak with disinfectant for the label's contact time, rinse and dry.",
+    "Flush and do any deeper cleaning the manufacturer calls for on its schedule.",
+    "Keep nonabsorbent flooring at least three feet from the center of every pedicure unit.",
+    "Offer disposable sandals or socks.",
+    "Log each cleaning with the time and initials."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to clean the foot spa after every client, even if it looks clean?",
+     "a": "yes",
+     "detail": "Each pedicure unit and its removable parts are cleaned and disinfected after each use.",
+     "citation": "Ohio Adm.Code 4713-15-15",
+     "source_ids": [
+      "oac-4713-15"
+     ]
+    },
+    {
+     "q": "Does Ohio require a foot spa cleaning log?",
+     "a": "no",
+     "detail": "The Ohio infection control rules do not require a log. It is still good practice because it shows an inspector the cleaning happened.",
+     "citation": "Ohio Adm.Code Chapter 4713-15",
+     "source_ids": [
+      "oac-4713-15"
+     ]
+    },
+    {
+     "q": "Can I put carpet near the pedicure chairs?",
+     "a": "no",
+     "detail": "Nonabsorbent flooring must extend at least three feet from the center of each pedicure unit.",
+     "citation": "Ohio Adm.Code 4713-15-10",
+     "source_ids": [
+      "oac-4713-15"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "id": "sal-inspections",
+   "title": "Board inspections",
+   "plain": "Board inspectors can walk in without notice during business hours. Every salon, barber shop, school and tanning facility is inspected at least once every two years, picked at random, and complaints trigger investigations. If the shop is open or has no posted hours, the inspector may inspect whether the doors are locked or not. The inspector writes a report that the owner or manager signs, and a follow-up visit comes if there were violations. Shops must make reports available and post a notice telling customers how to get them.",
+   "how": [
+    "Keep licenses, the posted notices and equipment manuals where you can find them in a minute.",
+    "Name who signs inspection reports when the owner is out.",
+    "Fix any violation right away and keep proof (receipt, photo, log).",
+    "If renters have locked rooms, make sure someone can unlock each one within an hour of an inspector arriving.",
+    "Keep the last inspection reports on file to show customers who ask."
+   ],
+   "qa": [
+    {
+     "q": "Will the inspector call first?",
+     "a": "no",
+     "detail": "Inspections happen without prior notice during normal business hours.",
+     "citation": "Ohio Adm.Code 4713-1-10",
+     "source_ids": [
+      "oac-4713-1-10"
+     ]
+    },
+    {
+     "q": "If a booth renter's suite is locked, is that the renter's problem alone?",
+     "a": "no",
+     "detail": "The board holds both the facility owner and the independent contractor responsible. Each renter with a locked area must be available, or have someone available, to unlock it within one hour after an inspector arrives.",
+     "citation": "Ohio Adm.Code 4713-13-02(B)",
+     "source_ids": [
+      "oac-4713-13"
+     ]
+    },
+    {
+     "q": "Can a customer see my inspection report?",
+     "a": "yes",
+     "detail": "Facilities must make reports available on request and post a board-approved notice on how to get them.",
+     "citation": "Ohio Adm.Code 4713-1-10",
+     "source_ids": [
+      "oac-4713-1-10"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4713-1-10",
+    "oac-4713-13"
+   ]
+  },
+  {
+   "id": "sal-booth-rental",
+   "title": "Booth renters and employees",
+   "plain": "Many salons rent chairs or suites instead of hiring. Ohio requires every booth renter to hold an independent contractor license and to work only inside a licensed salon or shop. The owner is still responsible for shared areas, and renters share that duty when they are there. Separately, the IRS and the U.S. Department of Labor look at how the work really happens, not what the contract calls it. If the owner sets the hours, prices and appointments and supplies the products, the IRS says the stylist is likely an employee. See the Employers course for payroll and tax duties if your people turn out to be employees.",
+   "how": [
+    "Check that every renter has a current independent contractor license plus a practice license for their branch.",
+    "Put the deal in a written booth rental agreement: rent, term, space, keys, who supplies what, who sets prices and hours.",
+    "Let renters actually run their own business: their own hours, prices, products, booking and payments.",
+    "Do not treat renters like staff (no assigned shifts, no required uniforms or quotas) unless you are ready to put them on payroll.",
+    "Agree in writing who cleans and disinfects shared areas and who keeps which logs.",
+    "Review each arrangement once a year against the IRS and DOL factors."
+   ],
+   "qa": [
+    {
+     "q": "Does a booth renter need any license beyond their cosmetology license?",
+     "a": "yes",
+     "detail": "An independent contractor license is required to work as an independent contractor at a salon ($75 initial, $70 renewal under the current rule). Barbers renting space need the barber independent contractor license.",
+     "citation": "R.C. 4713.14(H); R.C. 4709.09; Ohio Adm.Code 4713-13-02(A)",
+     "source_ids": [
+      "orc-4713-14",
+      "orc-4709-09",
+      "oac-4713-13"
+     ]
+    },
+    {
+     "q": "If I call my stylists booth renters, does that settle it?",
+     "a": "no",
+     "detail": "Status depends on the facts. The DOL's 2026 final rule (effective January 22, 2027) uses an economic reality test where control over the work and opportunity for profit or loss carry the most weight.",
+     "citation": "DOL 2026 independent contractor final rule",
+     "source_ids": [
+      "dol-ic-2026"
+     ]
+    },
+    {
+     "q": "Do booth renters report their tips?",
+     "a": "yes",
+     "detail": "All tips are taxable. Booth renters report tips as part of gross receipts on their own return; employees report tips to the employer by the 10th of the next month.",
+     "citation": "IRS Publication 4902",
+     "source_ids": [
+      "irs-p4902"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4713-39",
+    "oac-4713-13",
+    "irs-p4902",
+    "dol-ic-2026"
+   ]
+  },
+  {
+   "id": "sal-chemicals",
+   "title": "Chemicals, ventilation and the products you sell",
+   "plain": "Salon products can contain toluene, formaldehyde, dibutyl phthalate, acetone and methacrylates, which OSHA links to headaches, asthma, skin problems and worse. Employers must keep a safety data sheet for each hazardous product, keep labels on containers and train staff. Ohio bans keeping or using any liquid nail monomer with any trace of methyl methacrylate (MMA), and any product with an FDA-banned ingredient. If you only use and resell other companies' products, the 2022 federal cosmetics law (MoCRA) mostly does not treat your salon as a facility. If you make products or sell your own label, you take on duties like reporting serious reactions.",
+   "how": [
+    "Make a list of every chemical product in the shop and get its safety data sheet from the supplier.",
+    "Keep the safety data sheets in a binder or tablet near where products are used.",
+    "Label every bottle you refill or mix with what is in it.",
+    "Train staff when hired and whenever a new product comes in.",
+    "Check acrylic liquids for MMA before buying; ask the supplier for the safety data sheet.",
+    "Use ventilated nail tables, keep containers closed and store chemicals away from break areas.",
+    "If you sell your own-label products, set up a way to receive and report serious adverse events."
+   ],
+   "qa": [
+    {
+     "q": "Can I use a cheaper acrylic liquid that contains a little MMA?",
+     "a": "no",
+     "detail": "Ohio bars using or keeping liquid nail monomer containing any trace of methyl methacrylate in a salon or school.",
+     "citation": "R.C. 4713.14(M)",
+     "source_ids": [
+      "orc-4713-14"
+     ]
+    },
+    {
+     "q": "Do I need safety data sheets for polish and remover?",
+     "a": "yes",
+     "detail": "An employer needs a safety data sheet for each product with a hazardous chemical at 1 percent or more (0.1 percent for carcinogens), kept where workers can reach it.",
+     "citation": "29 CFR 1910.1200",
+     "source_ids": [
+      "osha-nail-chem"
+     ]
+    },
+    {
+     "q": "Does my salon have to register with FDA under MoCRA?",
+     "a": "depends",
+     "detail": "No if you only use and sell products made by others: salons and beauty shops are excluded from 'facility' unless they manufacture or process cosmetics on site. A salon that makes products may have to register.",
+     "citation": "21 U.S.C. 364(3)(B)",
+     "source_ids": [
+      "usc-21-364",
+      "fda-reg-listing"
+     ]
+    },
+    {
+     "q": "If I sell shampoo with my salon's name on the label, do I have extra duties?",
+     "a": "depends",
+     "detail": "If your name is on the label as manufacturer, packer or distributor, you are the 'responsible person' and must report serious adverse events to FDA within 15 business days and keep records (6 years, or 3 for qualifying small businesses).",
+     "citation": "21 U.S.C. 364(4); 21 U.S.C. 364a",
+     "source_ids": [
+      "usc-21-364",
+      "usc-21-364a"
+     ]
+    }
+   ],
+   "source_ids": [
+    "osha-nail-chem",
+    "fr-hazcom-2026",
+    "orc-4713-14",
+    "usc-21-364",
+    "usc-21-364a",
+    "niosh-hhe-2019"
+   ]
+  },
+  {
+   "id": "sal-body-art",
+   "title": "Tattoo and body piercing studios",
+   "plain": "In Ohio, the business, not the artist, is approved: the local board of health inspects and approves each tattoo or piercing studio, and the approval lasts one year. State rules set the floor: a sink near each artist, single-use needles, sterilized jewelry from approved metals, written and verbal aftercare, and records kept two years. Reusable tools go through a set cleaning sequence, are sealed in dated pouches and run through a steam sterilizer that is spore-tested by an outside lab every week. Minors need a parent, guardian or custodian present who signs the business's consent document.",
+   "how": [
+    "Apply to your city or county health district before opening and pass the pre-opening inspection.",
+    "Document each artist's training, including sterilization, first aid and standard precautions.",
+    "Run every reusable tool through pre-clean, scrub, disinfect, ultrasonic, rinse, dry, pouch with date, and steam sterilize.",
+    "Send a spore test to a lab every week and keep the lab reports and load records for two years.",
+    "Keep a record for each client for two years: name, address, date, ink colors and makers, jewelry, placement.",
+    "Give every client written and verbal aftercare.",
+    "Follow the minors procedure: ID check, parent present, signed consent, no nipple, areola or genital work."
+   ],
+   "qa": [
+    {
+     "q": "Can a 17-year-old get a tattoo with a signed note from a parent?",
+     "a": "no",
+     "detail": "A parent, guardian or custodian must appear in person when the work is done and sign the business's document describing the procedure and aftercare.",
+     "citation": "R.C. 3730.06",
+     "source_ids": [
+      "orc-3730"
+     ]
+    },
+    {
+     "q": "Can a minor get a nipple piercing with parent consent?",
+     "a": "no",
+     "detail": "Nipple, areola and genital procedures are banned for minors.",
+     "citation": "Ohio Adm.Code 3701-9-04(P)",
+     "source_ids": [
+      "oac-3701-9"
+     ]
+    },
+    {
+     "q": "Do ear piercings with a gun follow the minors rules?",
+     "a": "yes",
+     "detail": "Ear piercing with a gun is outside the definition of body piercing, but the consent rules in R.C. 3730.06 expressly cover it.",
+     "citation": "R.C. 3730.01; 3730.06",
+     "source_ids": [
+      "orc-3730"
+     ]
+    },
+    {
+     "q": "Does the autoclave need a lab spore test every week?",
+     "a": "yes",
+     "detail": "Weekly, with a biological indicator sent to a lab. Keep the test date, who ran it and the lab report for at least two years.",
+     "citation": "R.C. 3730.09; Ohio Adm.Code 3701-9-08",
+     "source_ids": [
+      "orc-3730",
+      "oac-3701-9"
+     ]
+    },
+    {
+     "q": "If a customer lied about their age with a fake ID, is the studio automatically in violation?",
+     "a": "no",
+     "detail": "It is a defense if the customer showed a driver's license or state ID showing 18 or older, the studio made a bona fide check, and had reason to believe the customer was 18 or older.",
+     "citation": "R.C. 3730.08",
+     "source_ids": [
+      "orc-3730"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-3730",
+    "oac-3701-9"
+   ]
+  },
+  {
+   "id": "sal-bloodborne",
+   "title": "Bloodborne pathogens (OSHA)",
+   "plain": "OSHA's bloodborne pathogens standard covers any employer whose employees can reasonably be expected to contact blood on the job. That clearly includes tattoo and piercing studios with employees, and can include salons where staff clean up cuts, shave with razors or handle sharps. The employer writes an exposure control plan, reviews it every year, provides gloves and other protection free, offers the hepatitis B vaccine free within 10 working days, trains at hire and every year, and handles exposures with a confidential medical evaluation. A shop run only by self-employed booth renters with no employees is outside OSHA's employer rule, but Ohio's spill and sterilization rules still apply.",
+   "how": [
+    "Decide which jobs and tasks can involve blood (the exposure determination).",
+    "Write the exposure control plan and let employees see it.",
+    "Supply gloves, sharps containers and handwashing; ban recapping needles.",
+    "Offer the hepatitis B vaccine free within 10 working days of starting; keep signed declinations.",
+    "Train at hire and within a year of the last training; keep training records 3 years.",
+    "After an exposure: wash, report, send for a medical evaluation, get the written opinion within 15 days.",
+    "Review the plan every year and when tasks change."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to pay for the hepatitis B shots?",
+     "a": "yes",
+     "detail": "The vaccine is offered at no cost within 10 working days of initial assignment, after training. Employees who decline sign the Appendix A statement and can change their mind later.",
+     "citation": "29 CFR 1910.1030(f)(1)-(2)",
+     "source_ids": [
+      "osha-1910-1030"
+     ]
+    },
+    {
+     "q": "Is one training at hire enough?",
+     "a": "no",
+     "detail": "Training is at initial assignment and at least every year, within one year of the last session, plus extra training when tasks change.",
+     "citation": "29 CFR 1910.1030(g)(2)",
+     "source_ids": [
+      "osha-1910-1030"
+     ]
+    },
+    {
+     "q": "Do I keep exposure medical records for 30 years after the employee leaves?",
+     "a": "yes",
+     "detail": "For the length of employment plus 30 years, kept confidential.",
+     "citation": "29 CFR 1910.1030(h)(1)",
+     "source_ids": [
+      "osha-1910-1030"
+     ]
+    }
+   ],
+   "source_ids": [
+    "osha-1910-1030",
+    "oac-3701-9"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "sal-bbp-ecp",
+   "required": "required",
+   "who": "Every employer whose employees can reasonably be expected to contact blood: tattoo and piercing studios with employees, and salons where staff handle sharps or blood",
+   "citation": "29 CFR 1910.1030(c)",
+   "must_include": [
+    "Exposure determination: the jobs and tasks with exposure",
+    "Schedule and methods for the standard's controls (work practices, PPE, housekeeping, HBV, training, records)",
+    "Procedure for evaluating exposure incidents",
+    "Annual review and update, with documented consideration of safer devices",
+    "Input from frontline employees, documented",
+    "Employee access to the plan"
+   ],
+   "source_ids": [
+    "osha-1910-1030"
+   ]
+  },
+  {
+   "template": "sal-chem-sds",
+   "required": "required",
+   "who": "Every employer whose staff use hazardous products (polish, remover, acrylics, color, relaxers, disinfectants)",
+   "citation": "29 CFR 1910.1200",
+   "must_include": [
+    "List of hazardous products in the shop",
+    "Safety data sheet for each, kept where staff can reach them",
+    "Labels on every container, including refills",
+    "Training on hazards and safe use",
+    "Updates for OSHA's 2024 changes by Nov. 20, 2026 (substances) and May 19, 2028 (mixtures)"
+   ],
+   "source_ids": [
+    "osha-nail-chem",
+    "fr-hazcom-2026"
+   ]
+  },
+  {
+   "template": "sal-body-art-consent",
+   "required": "required",
+   "who": "Every tattoo and body piercing business, and anyone ear-piercing a minor with a gun",
+   "citation": "R.C. 3730.06; Ohio Adm.Code 3701-9-04",
+   "must_include": [
+    "A document describing the procedure and aftercare that a parent, guardian or custodian signs in person for any minor",
+    "Written and verbal aftercare for every client",
+    "Client record kept two years"
+   ],
+   "source_ids": [
+    "orc-3730",
+    "oac-3701-9"
+   ]
+  },
+  {
+   "template": "sal-disinfection",
+   "required": "good-practice",
+   "who": "Every salon, barber shop and booth renter. The rules require the practices; writing them down is how you train staff and show an inspector",
+   "citation": "Ohio Adm.Code 4713-15-03",
+   "must_include": [
+    "Approved disinfectants and how to mix them",
+    "Clean-then-disinfect steps and contact times",
+    "Single-use items",
+    "Covered storage",
+    "Daily station cleaning",
+    "Blood spill steps"
+   ],
+   "source_ids": [
+    "oac-4713-15",
+    "oac-4713-1-01"
+   ]
+  },
+  {
+   "template": "sal-foot-spa",
+   "required": "good-practice",
+   "who": "Salons with pedicure units",
+   "citation": "Ohio Adm.Code 4713-15-15",
+   "must_include": [
+    "After-each-client cleaning of the unit and removable parts",
+    "Manufacturer's flushing and maintenance",
+    "A cleaning log"
+   ],
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "template": "sal-booth-rental",
+   "required": "good-practice",
+   "who": "Salons and shops that rent chairs or suites",
+   "citation": "R.C. 4713.39; Ohio Adm.Code 4713-13-02",
+   "must_include": [
+    "License checks for each renter",
+    "Who is responsible for shared areas",
+    "Access to locked areas within one hour",
+    "Terms that match real independence"
+   ],
+   "source_ids": [
+    "orc-4713-39",
+    "oac-4713-13",
+    "irs-p4902",
+    "dol-ic-2026"
+   ]
+  },
+  {
+   "template": "sal-inspection-ready",
+   "required": "good-practice",
+   "who": "Every licensed salon, barber shop and body art studio",
+   "citation": "Ohio Adm.Code 4713-1-10; R.C. 3730.04",
+   "must_include": [
+    "What to have ready",
+    "Who greets the inspector and signs",
+    "How violations are fixed and documented"
+   ],
+   "source_ids": [
+    "oac-4713-1-10",
+    "orc-3730"
+   ]
+  },
+  {
+   "template": "regulator-inspection",
+   "required": "good-practice",
+   "who": "Any business that wants the general inspection-day playbook from the Compliance Basics course",
+   "citation": "Ohio Adm.Code 4713-1-10",
+   "must_include": [
+    "Who handles visits",
+    "What records to produce"
+   ],
+   "source_ids": [
+    "oac-4713-1-10"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Mix fresh disinfectant",
+   "when": "At least once a day, and sooner if it is diluted or soiled",
+   "citation": "Ohio Adm.Code 4713-15-03",
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "what": "Clean and disinfect stations and chairs",
+   "when": "At least once a day",
+   "citation": "Ohio Adm.Code 4713-15-03",
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "what": "Clean and disinfect pedicure units, filters and screens",
+   "when": "After every client",
+   "citation": "Ohio Adm.Code 4713-15-15",
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "what": "Continuing education for practicing, advanced, instructor and boutique renewals",
+   "when": "Up to 8 hours each two-year renewal period (2 safety and infection control, 1 law and rules)",
+   "citation": "R.C. 4713.09",
+   "source_ids": [
+    "orc-4713-09"
+   ]
+  },
+  {
+   "what": "Board inspection",
+   "when": "At least once every two years, unannounced, chosen at random",
+   "citation": "Ohio Adm.Code 4713-1-10",
+   "source_ids": [
+    "oac-4713-1-10"
+   ]
+  },
+  {
+   "what": "Renew tattoo or body piercing approval with the local board of health",
+   "when": "Every year (approval lasts one year)",
+   "citation": "R.C. 3730.03",
+   "source_ids": [
+    "orc-3730"
+   ]
+  },
+  {
+   "what": "Spore-test each steam sterilizer through a lab",
+   "when": "Every week; keep results 2 years",
+   "citation": "R.C. 3730.09; Ohio Adm.Code 3701-9-08",
+   "source_ids": [
+    "orc-3730",
+    "oac-3701-9"
+   ]
+  },
+  {
+   "what": "Offer the hepatitis B vaccine to new exposed employees",
+   "when": "Within 10 working days of starting the job",
+   "citation": "29 CFR 1910.1030(f)(2)",
+   "source_ids": [
+    "osha-1910-1030"
+   ]
+  },
+  {
+   "what": "Bloodborne pathogens training and plan review",
+   "when": "Training within one year of the last session; plan reviewed at least once a year",
+   "citation": "29 CFR 1910.1030(c)(1)(iv), (g)(2)",
+   "source_ids": [
+    "osha-1910-1030"
+   ]
+  },
+  {
+   "what": "Update chemical labels, hazard communication program and training for OSHA's 2024 changes",
+   "when": "By November 20, 2026 (substances) and May 19, 2028 (mixtures)",
+   "citation": "29 CFR 1910.1200; 91 FR (Jan. 15, 2026)",
+   "source_ids": [
+    "fr-hazcom-2026"
+   ]
+  },
+  {
+   "what": "Report a serious adverse event for your own-label cosmetic",
+   "when": "Within 15 business days of receiving the report",
+   "citation": "21 U.S.C. 364a",
+   "source_ids": [
+    "usc-21-364a"
+   ]
+  },
+  {
+   "what": "DOL employee-or-contractor rule takes effect",
+   "when": "January 22, 2027",
+   "citation": "DOL 2026 independent contractor final rule",
+   "source_ids": [
+    "dol-ic-2026"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Reusing files, buffers and other porous items",
+   "detail": "Porous items can't be disinfected, so Ohio requires them to be thrown away after one client. Buy them in bulk and give each client a new set, or sell the client their own.",
+   "source_ids": [
+    "oac-4713-1-01",
+    "oac-4713-15"
+   ]
+  },
+  {
+   "title": "Disinfectant that is old, unlabeled or the wrong kind",
+   "detail": "Solution has to be mixed fresh every day, kept in a labeled covered container, and be EPA-registered (hospital level for anything that touched blood). Tools must be cleaned before they go in, or the disinfectant won't work.",
+   "source_ids": [
+    "oac-4713-15",
+    "oac-4713-1-01"
+   ]
+  },
+  {
+   "title": "Booth renters without the independent contractor license",
+   "detail": "Working as an independent contractor at a salon without the license is a prohibited act, and the owner shares responsibility for shared areas. Check licenses before move-in and at each renewal.",
+   "source_ids": [
+    "orc-4713-14",
+    "oac-4713-13"
+   ]
+  },
+  {
+   "title": "MMA acrylic liquid on the shelf",
+   "detail": "Ohio bars even keeping liquid nail monomer with any trace of methyl methacrylate. Ask suppliers for safety data sheets before you buy.",
+   "source_ids": [
+    "orc-4713-14",
+    "osha-nail-chem"
+   ]
+  },
+  {
+   "title": "Chemicals in unlabeled bottles and in the break room",
+   "detail": "NIOSH found chemicals stored in unlabeled containers and break areas, and only 10 of 24 nail salon employees reported chemical hazard training. Label refills, store chemicals away from food, and train everyone.",
+   "source_ids": [
+    "niosh-hhe-2019"
+   ]
+  },
+  {
+   "title": "Tattooing a minor with only a signed note",
+   "detail": "The parent, guardian or custodian must be there in person and sign the studio's document. Doing it without consent is a misdemeanor.",
+   "source_ids": [
+    "orc-3730"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Long, costly training before you can work",
+   "who": "New stylists, career changers and salon owners trying to hire",
+   "problem": "Ohio requires 1,500 hours of school for a cosmetology license and 1,800 for a barber license. The Institute for Justice reports the average Ohio cosmetology program costs $16,592 and half of cosmetologists earn under $22,250 a year. Nationally it found cosmetologists need an average 342 days of education and experience, compared with 36 days for an EMT (research, not an agency finding).",
+   "reform_ideas": [
+    {
+     "idea": "Lower the cosmetology hour requirement",
+     "example": "Texas requires 1,000 hours for a cosmetology operator license, according to the Texas Department of Licensing and Regulation.",
+     "source_ids": [
+      "tdlr-cosmo"
+     ]
+    },
+    {
+     "idea": "Move more simple services into quick registration instead of full licensing",
+     "example": "Ohio HB 238 (135th General Assembly), signed January 7, 2025, let boutique registrants like shampoo artists and braiders start after registering and dropped the competitor-affidavit requirement, according to the Institute for Justice.",
+     "source_ids": [
+      "ij-hb238"
+     ]
+    },
+    {
+     "idea": "Make it easy to bring a license from another state",
+     "example": "Ohio law already points out-of-state license holders to universal recognition (R.C. Chapter 4796) and includes the Cosmetology Licensure Compact (R.C. 4713.33).",
+     "source_ids": [
+      "orc-4713-28",
+      "orc-4713-ch",
+      "ij-ohio"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4713-28",
+    "orc-4709-07",
+    "ij-ohio",
+    "ij-ltw3-burdens",
+    "ij-ltw3-cosmo"
+   ]
+  },
+  {
+   "title": "Two separate training tracks under one board",
+   "who": "Barbers and cosmetologists who want to offer both kinds of work, and shops that want to hire both",
+   "problem": "Ohio merged its barber and cosmetology boards (effective January 21, 2018), but the licenses stayed separate. A licensed cosmetologist still needs 1,000 more hours of barber school to become a barber, and a barber needs 1,000 more hours for a cosmetology license, even though both cover hair cutting and infection control.",
+   "reform_ideas": [
+    {
+     "idea": "Combine the barber and cosmetology laws into one set of license types with shared core hours",
+     "example": "Texas HB 1560 (87th Legislature, signed June 15, 2021) moved barbering and cosmetology into one combined chapter (Occupations Code Chapter 1603) and eliminated some license types.",
+     "source_ids": [
+      "tdlr-hb1560"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lsc-cos-2020",
+    "orc-4709-07",
+    "orc-4713-28"
+   ]
+  },
+  {
+   "title": "Chemical exposure in nail salons",
+   "who": "Nail technicians, many of them working long shifts at one table",
+   "problem": "In NIOSH's study of four nail salons, none had local exhaust at the nail stations, one had no mechanical ventilation and another had its ventilation off. Only 10 of 24 employees reported chemical hazard training. OSHA says exhaust ventilation can cut exposure by at least half, but ventilated tables and filters cost money that small shops may not have.",
+   "reform_ideas": [
+    {
+     "idea": "Ban methyl methacrylate (MMA) nail monomer where it isn't already banned",
+     "example": "Ohio already bars using or keeping any liquid nail monomer with any trace of MMA in salons and schools (R.C. 4713.14(M)).",
+     "source_ids": [
+      "orc-4713-14"
+     ]
+    },
+    {
+     "idea": "Name ventilation and chemical safety as a required continuing education topic",
+     "example": "Ohio law already names required CE topics: at least 2 hours of safety and infection control and 1 hour of law, and lets hours include human trafficking training (R.C. 4713.09). Lawmakers could add chemical safety the same way.",
+     "source_ids": [
+      "orc-4713-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "niosh-hhe-2019",
+    "osha-nail-chem"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "The State Cosmetology and Barber Board writes the salon, barber and infection control rules (Ohio Adm.Code Title 4713) under R.C. 4713.08 and Chapter 4709. The Ohio Department of Health writes the body art rules (Ohio Adm.Code Chapter 3701-9) under R.C. 3730.10. Federally, OSHA writes the bloodborne pathogens and chemical rules, and FDA writes cosmetics rules under MoCRA.",
+  "comment_url": "Ohio proposed rules and public hearing notices are posted on the Register of Ohio (https://www.registerofohio.state.oh.us/). Federal rules from OSHA, FDA and DOL take comments at https://www.regulations.gov/ and are published in the Federal Register.",
+  "feedback_url": null,
+  "lawmakers": "In Ohio, the General Assembly writes the licensing hours and the body art law (R.C. Chapters 4709, 4713 and 3730); write your own state representative and senator, and watch for the board's regular sunset review. In Congress, the committees that oversee labor and health (OSHA, FDA) handle the federal rules.",
+  "source_ids": [
+   "orc-4713-ch",
+   "orc-3730",
+   "ij-ohio",
+   "fr-hazcom-2026"
+  ]
+ },
+ "templates": [
+  {
+   "id": "sal-disinfection",
+   "name": "Cleaning and disinfection procedure with daily log",
+   "icon": "check",
+   "summary": "Tells every stylist, barber, tech and renter at {business} exactly how tools, stations and spills are cleaned, disinfected and stored, and how it is logged.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every service area at {business}, {address}, including rented chairs and suites. It follows the infection control rules of the {regulator} for {state_name}. Effective {effective}. Owner: {compliance_lead}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Approved products",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Use",
+         "Product",
+         "How to mix"
+        ],
+        [
+         "General tools and surfaces",
+         "EPA-registered disinfectant that kills bacteria, fungi and viruses: ____",
+         "Per label. Contact time: ____ minutes"
+        ],
+        [
+         "Anything that touched blood or body fluid",
+         "EPA-registered hospital disinfectant labeled for TB, HIV-1 and hepatitis B: ____",
+         "Per label. Contact time: ____ minutes"
+        ],
+        [
+         "Bleach (if used)",
+         "Unexpired EPA-registered bleach, at least 5.25% sodium hypochlorite",
+         "1 part bleach to 9 parts cool water; at least 10 minutes"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: opening",
+     "blocks": [
+      {
+       "ol": [
+        "The opener mixes fresh disinfectant in a clean, covered container labeled with the product name and date.",
+        "Wipe each station, chair and headrest with disinfectant (stations and chairs must be cleaned and disinfected at least once daily).",
+        "Check that each station has a closed, dustproof drawer or container for clean tools and a separate, marked container for used tools.",
+        "Initial the daily log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: between every client",
+     "blocks": [
+      {
+       "ol": [
+        "Put used tools in the 'used' container. Never put a used tool back in a drawer.",
+        "Throw away every porous item used on the client: files, buffers, sanding bands, natural-bristle brushes, cotton, wax sticks, neck strips that cannot be disinfected.",
+        "Wash hard tools with soap or detergent and water until no hair, product or debris is visible.",
+        "Fully submerge the clean tools in disinfectant for the full contact time. Set a timer.",
+        "Rinse if the label says to, dry with a clean towel, and store in the closed, clean drawer or container.",
+        "Clean and disinfect clippers, trimmers and attachments, and the brushes used to clean them.",
+        "Use a fresh neck strip or towel. Launder towels before reuse; disinfect reusable neck strips.",
+        "Take creams out of jars with a disposable or disinfected spatula; use single-use applicators for powder and styptic."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: blood or body fluid",
+     "blocks": [
+      {
+       "ol": [
+        "Stop the service. Put on new single-use gloves.",
+        "Give the client a single-use item to apply pressure, or liquid or powder styptic on a single-use applicator.",
+        "Clean the spill, then apply the hospital disinfectant for its full contact time.",
+        "Put gloves, towels and cotton in double bags or a biohazard container.",
+        "Clean and disinfect every tool that touched blood with the hospital disinfectant.",
+        "Change any clothing that got blood on it before going back to work.",
+        "Write the event in the incident section of the log and tell {compliance_lead}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: closing",
+     "blocks": [
+      {
+       "ol": [
+        "Empty, clean and dry disinfectant containers; do not top off old solution.",
+        "Sweep hair and empty trash.",
+        "Launder or bag used towels for laundry.",
+        "Initial the log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Each licensee and renter",
+         "Follows this procedure at their own station and logs it"
+        ],
+        [
+         "Opener and closer",
+         "Mixes solution, cleans shared areas, initials the log"
+        ],
+        [
+         "{compliance_lead}",
+         "Checks the log weekly, restocks products, trains new staff, fixes gaps"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves products and this procedure; reviews it each year"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Daily log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Solution mixed (time, initials)",
+         "Stations and chairs done (initials)",
+         "Blood event? (Y/N, note)",
+         "Closing done (initials)"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You are opener, closer and checker. Keep the log on a clipboard at your station; one line a day is enough.",
+    "small": "Rotate opener and closer duties on the schedule. The owner checks the log every Friday.",
+    "mid": "Name a compliance lead per shift. Do a monthly walk-through with a checklist and retrain anyone who misses steps.",
+    "large": "Each location has its own lead and log. Do surprise internal checks each quarter and report results to management; standardize products across sites."
+   },
+   "risk": "Unclean tools spread fungal, bacterial and viral infections, including skin and nail infections and bloodborne disease after a nick. Cleaning first and disinfecting for the full time is what actually kills germs.",
+   "tested": "Expect an inspector to look at your disinfectant (label, EPA registration, mix date), check that porous items aren't reused, open drawers to see covered clean storage, and ask a licensee to explain the steps.",
+   "records": [
+    "Daily disinfection log: keep at least 2 years (business policy; Ohio's salon rules set no period)",
+    "Product labels or spec sheets for each disinfectant",
+    "Training sign-off sheet for each staff member and renter"
+   ],
+   "citations": [
+    "Ohio Adm.Code 4713-1-01",
+    "Ohio Adm.Code 4713-15-01 to 4713-15-15"
+   ],
+   "source_ids": [
+    "oac-4713-1-01",
+    "oac-4713-15"
+   ]
+  },
+  {
+   "id": "sal-foot-spa",
+   "name": "Foot spa and pedicure unit cleaning procedure and log",
+   "icon": "check",
+   "summary": "Step-by-step cleaning for every pedicure tub at {business}, after each client and on the manufacturer's schedule, with a log that proves it.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every pedicure unit at {business}: whirlpool, circulating, pipeless, vacuum or plain basin. Each unit and every removable part is cleaned and disinfected after each client. Effective {effective}. Owner: {compliance_lead}."
+      }
+     ]
+    },
+    {
+     "h": "Before you start",
+     "blocks": [
+      {
+       "ul": [
+        "Keep each unit's manufacturer or owner's manual in the binder at the pedicure area. Follow it when it says more than this procedure.",
+        "Disinfectant for this area: ____ (EPA-registered). Contact time: ____ minutes.",
+        "Give every client who removes shoes and socks single-use socks or sandals unless they brought their own.",
+        "Floors within three feet of the center of each unit must be nonabsorbent."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: after every client",
+     "blocks": [
+      {
+       "ol": [
+        "Drain the water.",
+        "Remove the filter screen, jets cover or impeller parts the manual says are removable. Scrub them and the area behind them with a brush and soap or detergent until no debris is visible.",
+        "Scrub the inside of the basin, rinse and drain.",
+        "Refill with clean water and the measured disinfectant. For units with jets, run them so disinfectant circulates. Leave it for the full contact time. Set a timer.",
+        "Drain, rinse with clean water and wipe dry.",
+        "Put the clean parts back. Throw away any liner, file, buffer or pumice used on the client.",
+        "Log the time and your initials before the next client sits down."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: end of day and scheduled maintenance",
+     "blocks": [
+      {
+       "ol": [
+        "At closing, repeat the after-client steps and leave the unit dry.",
+        "Flush the unit as the manual directs (frequency from the manual: ____).",
+        "Check for cracks, buildup or bad smells. If found, take the unit out of service and tell {compliance_lead}.",
+        "{compliance_lead} reviews the log each week and signs it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Log",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Unit #",
+         "Time cleaned",
+         "Initials",
+         "Filter/parts removed and scrubbed (Y/N)",
+         "Weekly review"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep one log sheet per unit taped inside the supply cabinet. Clean while the polish dries on the last client.",
+    "small": "Each tech logs their own units. The owner checks the log weekly against the appointment book.",
+    "mid": "Assign units to techs by shift. Do a monthly spot check: pull a filter and look.",
+    "large": "Use the same log format at every site, collect logs monthly, and include foot spa checks in internal audits."
+   },
+   "risk": "Water, skin and hair trapped in pedicure jets and filters can grow bacteria that cause serious leg and foot infections. Cleaning behind the screen after every client removes what disinfectant alone can't reach.",
+   "tested": "Expect an inspector to look behind a filter screen, ask for the manufacturer's manual, check the disinfectant label and ask how the unit is cleaned between clients. A log lets you show it was done.",
+   "records": [
+    "Foot spa cleaning log: keep at least 2 years (business policy; Ohio's rules do not require a log)",
+    "Manufacturer's manual for each unit (required to keep while the unit is in service)"
+   ],
+   "citations": [
+    "Ohio Adm.Code 4713-15-10",
+    "Ohio Adm.Code 4713-15-15"
+   ],
+   "source_ids": [
+    "oac-4713-15"
+   ]
+  },
+  {
+   "id": "sal-bbp-ecp",
+   "name": "Bloodborne pathogens exposure control plan",
+   "icon": "shield",
+   "summary": "The written plan OSHA requires for employees who can contact blood, written for a tattoo, piercing or salon setting at {business}.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "{business} protects employees from blood and other potentially infectious materials under OSHA's bloodborne pathogens standard. This plan covers all employees at {address}. Plan owner: {compliance_lead}. Effective {effective}. Reviewed at least once a year and whenever tasks change; next review {review_date}. Any employee can read this plan; ask {compliance_lead} or find it at ____."
+      }
+     ]
+    },
+    {
+     "h": "Exposure determination",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Job title",
+         "Tasks that can involve blood (judged without regard to gloves or other PPE)"
+        ],
+        [
+         "Tattoo artist",
+         "Tattooing, needle setup and breakdown, wiping, aftercare bandaging"
+        ],
+        [
+         "Body piercer",
+         "Piercing, handling needles and jewelry, cleaning up bleeding"
+        ],
+        [
+         "Instrument processor / counter staff",
+         "Cleaning, ultrasonic and autoclave processing of used tools; emptying sharps containers"
+        ],
+        [
+         "Barber / esthetician / nail tech (if used)",
+         "Razor shaves, extractions, nail work that causes bleeding, blood spill cleanup"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Controls and work practices",
+     "blocks": [
+      {
+       "ol": [
+        "Wash hands after removing gloves and after any contact with blood. A handwashing sink is at ____.",
+        "Use single-use needles only. Never bend, break, shear or recap a contaminated needle; if recapping can't be avoided, use a one-handed scoop or mechanical device.",
+        "Drop used sharps right away into a closable, puncture-resistant, leakproof, labeled sharps container kept upright and within reach at each station. Replace it before it is full.",
+        "Put reusable contaminated tools in a puncture-resistant, labeled, leakproof container until processed.",
+        "No eating, drinking, smoking, applying cosmetics or lip balm, or handling contact lenses in work areas.",
+        "Check engineering controls (sharps containers, sterilizer, sinks) every ____ and fix problems right away.",
+        "Each year, review safer needle and sharps devices and write down which ones were considered and why chosen or not. Ask the artists and piercers who use sharps for input and record it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Protective equipment",
+     "blocks": [
+      {
+       "ul": [
+        "{business} provides gloves (including non-latex and powder-free options), aprons, face and eye protection as needed, at no cost to employees, and cleans, repairs or replaces them at no cost.",
+        "New gloves for each client; change gloves when torn or contaminated; never wash disposable gloves for reuse.",
+        "Take off protective gear before leaving the work area."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Housekeeping and waste",
+     "blocks": [
+      {
+       "ol": [
+        "Clean and disinfect work surfaces between clients and after any spill, following the written cleaning schedule at ____.",
+        "Pick up broken glass with tongs or a brush and pan, never by hand.",
+        "Dispose of sharps and infectious waste through ____ (licensed hauler or approved method) as Ohio's waste rules require.",
+        "Bag contaminated laundry where it is used and handle it with gloves."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Hepatitis B vaccination",
+     "blocks": [
+      {
+       "ol": [
+        "After training and within 10 working days of starting an exposed job, {compliance_lead} offers the hepatitis B vaccine series free.",
+        "The vaccine is given by ____ (clinic or provider).",
+        "An employee who declines signs the OSHA declination statement. They can change their mind later and still get it free."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "After an exposure (needlestick, cut or splash)",
+     "blocks": [
+      {
+       "ol": [
+        "Wash the area with soap and water right away; flush eyes or mouth with water.",
+        "Tell {compliance_lead} at once.",
+        "{compliance_lead} sends the employee for a confidential medical evaluation at ____ the same day.",
+        "Write down how, when and with what the exposure happened, and who the source client was if known. Ask the client for consent to test.",
+        "Give the provider a copy of this standard, the employee's job description, the incident report and vaccine records.",
+        "Get the provider's written opinion and give it to the employee within 15 days of the evaluation.",
+        "Review what went wrong and update this plan."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "p": "Every exposed employee is trained, free and on paid time, at hire and within one year of their last training, and again when tasks change. Training covers: the standard and where to get it; bloodborne diseases and how they spread; this plan; which tasks carry risk; controls and PPE; the hepatitis B vaccine; what to do in an emergency or exposure; follow-up; signs and labels; and time for questions with a knowledgeable trainer."
+      }
+     ]
+    },
+    {
+     "h": "Records",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Record",
+         "Kept by",
+         "How long"
+        ],
+        [
+         "Training records (date, content, trainer, attendees and job titles)",
+         "{compliance_lead}",
+         "3 years from training"
+        ],
+        [
+         "Medical records (vaccine status, exposure evaluations, opinions)",
+         "{compliance_lead}, confidential",
+         "Length of employment plus 30 years"
+        ],
+        [
+         "Sharps injury log (if {business} must keep an OSHA 300 log)",
+         "{compliance_lead}",
+         "Same period as the OSHA 300 log"
+        ],
+        [
+         "Annual plan review and safer-device notes",
+         "{compliance_lead}",
+         "Business policy: 5 years"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you work alone with no employees, OSHA's employer rule does not cover you, but Ohio's body art rules still require sterilization, standard-precautions training and safe sharps disposal. Keep this plan anyway so you're ready the day you hire.",
+    "small": "The owner is usually the plan owner. Train everyone together once a year and log it the same day.",
+    "mid": "Name a trained compliance lead, keep a sharps injury log, and run a short safety huddle after any exposure.",
+    "large": "Each studio has a plan owner. Track training and vaccine status in one system, review the plan yearly with management, and audit sites against it."
+   },
+   "risk": "A single needlestick can transmit hepatitis B, hepatitis C or HIV. The plan, vaccine and fast follow-up are what keep a workplace injury from becoming a lifelong illness.",
+   "tested": "Expect OSHA to ask for the written plan with its annual review, hepatitis B vaccination or signed declination for each exposed employee, training records, sharps containers at each station and how you handled any exposure.",
+   "records": [
+    "Training records: 3 years (29 CFR 1910.1030(h)(2))",
+    "Employee medical records: employment plus 30 years (29 CFR 1910.1030(h)(1))",
+    "Sharps injury log for employers that keep an OSHA 300 log (29 CFR 1910.1030(h)(5))",
+    "Hepatitis B declination statements"
+   ],
+   "citations": [
+    "29 CFR 1910.1030",
+    "Ohio Adm.Code 3701-9-04"
+   ],
+   "source_ids": [
+    "osha-1910-1030",
+    "oac-3701-9"
+   ]
+  },
+  {
+   "id": "sal-body-art-consent",
+   "name": "Client consent, ID and minors procedure (tattoo and piercing)",
+   "icon": "check",
+   "summary": "How {business} checks age, gets consent, gives aftercare and keeps client records for every tattoo and piercing, with the extra steps for anyone under 18.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every tattoo, body piercing and ear piercing done at {business}, approved by the {regulator} (approval number {license}). Effective {effective}. Owner: {compliance_lead}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: every client",
+     "blocks": [
+      {
+       "ol": [
+        "Ask for a current driver's license or state ID. Look at the photo, birth date and expiration. Make a bona fide check and write the ID type and last four digits in the client record.",
+        "If the client looks impaired, or the ID doesn't match, do not start.",
+        "Ask the health questions on the release form. If the client has a condition that affects healing, the artist gets a physician's written note before the procedure.",
+        "Explain the procedure, placement and risks. The client reads and signs the release.",
+        "Do the procedure following the sterilization procedure.",
+        "Give aftercare both out loud and in writing: how to care for it, what to avoid, signs of infection and when to see a doctor.",
+        "Complete the client record before the client leaves."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: clients under 18",
+     "blocks": [
+      {
+       "ol": [
+        "A parent, guardian or custodian must be there in person for the whole procedure. A signed note, phone call or video call is not enough.",
+        "Check the adult's photo ID. {business} policy also asks for proof of the relationship: ____ (for example a birth certificate or court papers). If anything doesn't add up, do not proceed.",
+        "The adult signs {business}'s minor consent document, which describes the procedure and aftercare.",
+        "No nipple, areola or genital procedures on anyone under 18, even with consent.",
+        "{business} policy on other placements or ages for minors: ____ (for example, no tattoos under 16).",
+        "These steps also apply to ear piercing with a piercing gun."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Client record (keep at least 2 years)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Field",
+         "Entry"
+        ],
+        [
+         "Client name and address",
+         ""
+        ],
+        [
+         "Date of service",
+         ""
+        ],
+        [
+         "Procedure and placement",
+         ""
+        ],
+        [
+         "Ink or pigment colors, manufacturer and lot number (tattoo)",
+         ""
+        ],
+        [
+         "Jewelry type, material and size (piercing)",
+         ""
+        ],
+        [
+         "ID checked (type, last 4) and by whom",
+         ""
+        ],
+        [
+         "Minor? Parent/guardian name, ID checked, signature",
+         ""
+        ],
+        [
+         "Aftercare given (verbal and written)",
+         ""
+        ],
+        [
+         "Artist",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Counter staff",
+         "Checks ID, collects signed forms, starts the client record"
+        ],
+        [
+         "Artist or piercer",
+         "Confirms consent, does the procedure, gives aftercare, finishes the record"
+        ],
+        [
+         "{compliance_lead}",
+         "Audits 10 records a month, keeps records for 2 years, makes them available to the board of health, including if {business} closes"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use one paper or digital form that combines release, record and aftercare. Scan and back up weekly.",
+    "small": "Counter staff check ID; the artist double-checks before starting. Owner audits records monthly.",
+    "mid": "Use booking software that won't let a procedure start until ID and consent fields are filled. Train every new hire on the minors rules.",
+    "large": "Same forms at every studio, monthly record audits per site, and a central archive that survives a studio closing."
+   },
+   "risk": "The consent and ID rules protect minors from permanent body modification without a parent's involvement, and the records let the health department trace infections or bad ink lots back to the source.",
+   "tested": "Expect the health department to pull client records, check that each minor's file has an in-person parent signature, look at your aftercare handout and ask how you check ID.",
+   "records": [
+    "Client procedure records: at least 2 years (Ohio Adm.Code 3701-9-04)",
+    "Signed releases and minor consent documents: with the client record, at least 2 years",
+    "Pigment color, manufacturer and lot number for each tattoo (R.C. 3730.09)"
+   ],
+   "citations": [
+    "R.C. 3730.06",
+    "R.C. 3730.07",
+    "R.C. 3730.08",
+    "R.C. 3730.09",
+    "Ohio Adm.Code 3701-9-04"
+   ],
+   "source_ids": [
+    "orc-3730",
+    "oac-3701-9"
+   ]
+  },
+  {
+   "id": "sal-chem-sds",
+   "name": "Chemical safety and safety data sheet procedure",
+   "icon": "shield",
+   "summary": "The written hazard communication program for {business}: which products are hazardous, where the safety data sheets are, how containers are labeled and how staff are trained.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "{business} keeps staff informed about the chemicals they use: polish, removers, acrylic liquids and powders, gels, hair color, developers, relaxers, keratin treatments, disinfectants and cleaners. Program owner: {compliance_lead}. Effective {effective}. Next review {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Chemical list and safety data sheets",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps a list of every chemical product in the shop (name as on the label, supplier, where it is used).",
+        "Get a safety data sheet (SDS) for each one from the supplier before it goes on the shelf. No SDS, no product.",
+        "Keep the SDS binder (or tablet) at ____, where every staff member can reach it during every shift.",
+        "When a supplier sends an updated SDS, swap it in and tell staff what changed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Labels",
+     "blocks": [
+      {
+       "ol": [
+        "Keep the manufacturer's label on every original container.",
+        "Any bottle you refill, decant or mix (for example acetone in a pump, disinfectant in a jar) gets a label with the product name and main hazard.",
+        "Never use food or drink containers for chemicals."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Safe use and storage",
+     "blocks": [
+      {
+       "ol": [
+        "Check each acrylic liquid's SDS before buying. {business} does not buy, keep or use any liquid nail monomer containing methyl methacrylate (MMA).",
+        "Do not use any product with an FDA-banned ingredient or against an FDA restriction.",
+        "Use pumps and closed containers; close lids right after use; don't heat or leave out acetone.",
+        "Run ventilated nail tables and the shop ventilation during all open hours. Replace table charcoal filters at least monthly and clean the catch basin at least weekly. Have HVAC filters changed at least once a year.",
+        "Wear nitrile gloves (butyl for heavy acetone work) and eye protection when pouring or mixing.",
+        "Store chemicals away from the break room and food. Empty trash cans at the end of each day.",
+        "Anyone who chooses to wear an N95 gets fit and use instructions first; surgical masks do not protect against vapors."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training",
+     "blocks": [
+      {
+       "p": "Every employee is trained when hired and whenever a new hazardous product comes in: how to read a label and SDS, the hazards of the products they use, how to protect themselves, and what to do in a spill, splash or exposure. Training is in the language the employee understands best. {compliance_lead} records each session."
+      }
+     ]
+    },
+    {
+     "h": "Spills and exposures",
+     "blocks": [
+      {
+       "ol": [
+        "Splash in eyes: flush with water for the time the SDS says and call for help.",
+        "Skin: wash with soap and water.",
+        "Large spill: ventilate, use gloves and the absorbent at ____, follow the SDS cleanup section.",
+        "Report every exposure to {compliance_lead}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "OSHA 2024 update",
+     "blocks": [
+      {
+       "p": "OSHA updated its hazard communication rule in 2024. Employers update workplace labels, this program and training by November 20, 2026 for single substances and May 19, 2028 for mixtures. {compliance_lead} checks new SDS and labels from suppliers and retrains staff on any new format."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "With no employees, OSHA's rule doesn't apply to you, but keep SDS for your own safety and for booth renters who share the air. Ohio's MMA ban applies to everyone.",
+    "small": "One binder at the dispensary. Train at the staff meeting when a new product arrives.",
+    "mid": "Use a digital SDS library with a QR code at each station. Track training in payroll or HR software.",
+    "large": "Approve products centrally, push SDS to every location, and audit labeling and ventilation in quarterly site checks."
+   },
+   "risk": "Salon chemicals can cause asthma, skin disease, headaches and in some cases cancer or harm to unborn children. Knowing what is in each product and how to use it safely cuts exposure.",
+   "tested": "Expect OSHA to ask for the written program and chemical list, pick a product and ask to see its SDS, check refill bottles for labels, and ask staff what they were trained on. A board inspector may check acrylic liquids for MMA.",
+   "records": [
+    "Chemical list and SDS binder: current at all times",
+    "Training log: business policy 3 years",
+    "Ventilation filter change log: business policy 2 years"
+   ],
+   "citations": [
+    "29 CFR 1910.1200",
+    "R.C. 4713.14(M)"
+   ],
+   "source_ids": [
+    "osha-nail-chem",
+    "fr-hazcom-2026",
+    "orc-4713-14",
+    "niosh-hhe-2019"
+   ]
+  },
+  {
+   "id": "sal-booth-rental",
+   "name": "Booth renter agreement checklist",
+   "icon": "doc",
+   "summary": "What {business} checks and puts in writing before anyone rents a chair or suite, so licenses, cleaning duties and real independence are clear.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Use this checklist before signing any booth or suite rental at {business}. It is a checklist to build the agreement, not the agreement itself; have the final agreement reviewed. Owner: {owner} ({owner_title}). Effective {effective}."
+      }
+     ]
+    },
+    {
+     "h": "Before move-in: licenses",
+     "blocks": [
+      {
+       "ol": [
+        "Copy the renter's practice license for each branch they will offer and check it online.",
+        "Copy their current independent contractor license (cosmetology branches) or barber independent contractor license. No license, no move-in.",
+        "Confirm the branch they practice is one {business}'s salon or shop license covers.",
+        "Put each renewal date on the shop calendar and recheck at renewal."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Terms to write down",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Term",
+         "Agreed"
+        ],
+        [
+         "Space rented (chair #, suite #) and shared areas they may use",
+         ""
+        ],
+        [
+         "Rent amount, due date, late fee, deposit",
+         ""
+        ],
+        [
+         "Term and how either side ends it, with notice period",
+         ""
+        ],
+        [
+         "Keys and after-hours access",
+         ""
+        ],
+        [
+         "Who supplies tools, products and disinfectant for the renter's station",
+         ""
+        ],
+        [
+         "Renter sets own hours, prices and services (yes/no)",
+         ""
+        ],
+        [
+         "Renter books own clients and takes own payments (yes/no)",
+         ""
+        ],
+        [
+         "Renter's own business name, phone and booking link",
+         ""
+        ],
+        [
+         "Renter's own liability insurance (amount and proof)",
+         ""
+        ],
+        [
+         "Retail: may renter sell products? Whose?",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Cleaning and inspection duties",
+     "blocks": [
+      {
+       "ol": [
+        "Renter cleans and disinfects their own station and tools under {business}'s disinfection procedure and keeps their own log.",
+        "Owner cleans shared areas (shampoo bowls, restrooms, break room, floors) on this schedule: ____. When the renter uses shared areas, they share responsibility for leaving them clean.",
+        "If the renter has a locked suite, they (or someone they name) must be reachable to unlock it within one hour of a board inspector arriving. Contact: ____.",
+        "Renter shows their license and ID to an inspector on request.",
+        "Both sides tell each other about any inspection report or violation within one business day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Independence check (review once a year)",
+     "blocks": [
+      {
+       "ul": [
+        "Does the renter set their own schedule? (Owner-set shifts point toward employee.)",
+        "Does the renter set their own prices and keep their own profit or loss?",
+        "Does the renter buy their own products and tools?",
+        "Does the renter have their own phone, business name and client list?",
+        "Is the renter free from owner training requirements, quotas and dress codes?",
+        "If several answers are no, talk to a tax professional about putting the person on payroll. See the Employers course."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Taxes",
+     "blocks": [
+      {
+       "p": "Booth renters report their own income and tips and pay their own self-employment tax and estimated taxes. If {business} pays a renter for anything (for example a commission on retail), check current IRS information-return rules with a tax professional."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "An owner-operator renting one chair: use the checklist once, keep copies of the license, and calendar the renewal.",
+    "small": "Use the same written terms for every renter so no one is treated differently. Recheck licenses each renewal.",
+    "mid": "Keep a renter roster with license numbers and expiration dates, reviewed monthly by the manager.",
+    "large": "Suite or chain operators: standard agreement reviewed by counsel, a license-tracking system, and an annual classification review by a tax professional."
+   },
+   "risk": "An unlicensed renter is a violation for both the renter and the salon, and calling a worker a renter when the shop really controls the work can mean back wages, back taxes and penalties.",
+   "tested": "Expect a board inspector to ask each renter for their independent contractor license and ID and to check shared areas. In a wage or tax audit, expect questions about who sets hours, prices and schedules and who supplies products.",
+   "records": [
+    "Copies of each renter's licenses and renewal dates: term of the rental plus 4 years (business policy)",
+    "Signed rental agreement",
+    "Annual independence review notes"
+   ],
+   "citations": [
+    "R.C. 4713.39",
+    "R.C. 4709.09",
+    "Ohio Adm.Code 4713-13-02",
+    "IRS Publication 4902",
+    "DOL 2026 independent contractor rule"
+   ],
+   "source_ids": [
+    "orc-4713-39",
+    "orc-4709-09",
+    "oac-4713-13",
+    "irs-p4902",
+    "dol-ic-2026"
+   ]
+  },
+  {
+   "id": "sal-inspection-ready",
+   "name": "Inspection readiness checklist",
+   "icon": "check",
+   "summary": "A one-page, walk-in-ready checklist so {business} can pass an unannounced board or health department inspection on any day.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "Inspectors can arrive unannounced during business hours. Run this checklist every ____ (monthly suggested) and keep the signed copies. Owner: {compliance_lead}. Effective {effective}."
+      }
+     ]
+    },
+    {
+     "h": "Licenses and postings",
+     "blocks": [
+      {
+       "ul": [
+        "Salon or barber shop license current and covering every branch offered (number {license})",
+        "A licensed person in charge right now",
+        "Each person's license current; each renter's independent contractor license current",
+        "Notice with the board's toll-free number and online complaint process posted in a customer area",
+        "Barber shop: license and infection control standards posted in public view",
+        "Notice telling customers how to get inspection reports posted",
+        "Body art: current board of health approval"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Infection control walk-through",
+     "blocks": [
+      {
+       "ul": [
+        "Disinfectant mixed today, labeled, EPA-registered; hospital disinfectant on hand for blood",
+        "Clean tools in closed, dustproof storage; used tools separate",
+        "No reused files, buffers or other porous items",
+        "Stations and chairs disinfected today; daily log initialed",
+        "Pedicure units clean behind filters; log current; manuals on site",
+        "Single-use socks or sandals available",
+        "Nonabsorbent floor three feet around each pedicure unit; walls and floors clean",
+        "Clean towels covered; dirty towels in a closed container",
+        "Creams taken out with spatulas; styptic liquid or powder only",
+        "No one living or sleeping in the shop; no unapproved food prep in service areas",
+        "No MMA nail liquid anywhere on site"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Body art studio add-ons",
+     "blocks": [
+      {
+       "ul": [
+        "Weekly spore test lab reports for the last 2 years, and load records",
+        "Sterilized tools in dated pouches, stored closed and dry, under one year old",
+        "Sharps containers at each station, not overfilled",
+        "Client records with consent and aftercare for the last 2 years",
+        "Artist training records (sterilization, first aid, standard precautions)",
+        "Handsink with hot and cold water near each artist",
+        "Jewelry mill certificates on site"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "On inspection day",
+     "blocks": [
+      {
+       "ol": [
+        "Greet the inspector, ask for ID, and call {compliance_lead} or the manager on duty.",
+        "Cooperate. Show what they ask for.",
+        "If renters have locked suites, call the renter to unlock it within one hour.",
+        "Read the report before signing. Signing means you received it.",
+        "Fix any violation the same day if you can; photograph the fix and keep receipts.",
+        "File the report and corrective notes in the inspection binder. Expect a follow-up visit if violations were found."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sign-off",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Date",
+         "Checked by",
+         "Problems found",
+         "Fixed (date)"
+        ],
+        [
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do the walk-through on your slowest day each month. Keep the binder at the front desk.",
+    "small": "Rotate who does the monthly check so everyone learns it.",
+    "mid": "Monthly checks by the manager; quarterly check by someone from outside the location.",
+    "large": "Standard checklist in an app, results rolled up to management, and repeat findings tracked to closure."
+   },
+   "risk": "Inspections exist to catch infection risks before customers get hurt. A shop that checks itself monthly finds the dirty filter or expired license before the inspector or a customer does.",
+   "tested": "Expect the inspector to check licenses and postings, open drawers and disinfectant containers, look at pedicure units, ask licensees about procedures, and, at a body art studio, ask for spore test results and client records.",
+   "records": [
+    "Signed monthly checklists: business policy 2 years",
+    "Inspection reports and corrective actions: business policy 5 years",
+    "Body art sterilizer and client records: at least 2 years (Ohio Adm.Code 3701-9-04, 3701-9-08)"
+   ],
+   "citations": [
+    "Ohio Adm.Code 4713-1-10",
+    "R.C. 4713.41",
+    "R.C. 4709.09",
+    "R.C. 3730.04",
+    "Ohio Adm.Code 3701-9-04"
+   ],
+   "source_ids": [
+    "oac-4713-1-10",
+    "orc-4713-41",
+    "orc-4709-09",
+    "oac-4713-15",
+    "orc-4713-14",
+    "orc-3730",
+    "oac-3701-9"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "orc-4713-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.02, State cosmetology and barber board (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-ch",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. Chapter 4713, Cosmetologists (section list, including 4713.33 Cosmetology licensure compact)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-09",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.09, Continuing education (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.09",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-14",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.14, Prohibited acts (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.14",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-28",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.28, License qualifications (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.28",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-39",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.39, Independent contractor license (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.39",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-41",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.41, Salon license (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.41",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4713-55",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4713.55, License contents (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4713.55/10-24-2024",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4709-07",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4709.07, Barber license qualifications (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4709-09",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. 4709.09, Barber shop license and barber independent contractor license (effective Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4709.09",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4713-1-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code 4713-1-01, Definitions (appropriate disinfectant, bleach solution, porous) (effective Jan. 2, 2025)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4713-1-10",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code 4713-1-10, Inspection and investigation (effective July 5, 2020)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-10",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4713-13",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code Chapter 4713-13, Beauty and nail salon licensing (including 4713-13-02 Independent contractor, effective Jan. 2, 2025)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-13",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4713-15",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code Chapter 4713-15, Infection control (rules 4713-15-01 to 4713-15-17; 4713-15-03 effective Jan. 1, 2026)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-3730",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "R.C. Chapter 3730, Tattooing or body piercing services (3730.01 to 3730.99)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3730",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-3701-9",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code Chapter 3701-9, Body art (rules 3701-9-01 to 3701-9-09, effective Sept. 1, 2014)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-9",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "osha-1910-1030",
+   "kind": "statute",
+   "publisher": "U.S. Occupational Safety and Health Administration",
+   "title": "29 CFR 1910.1030, Bloodborne pathogens",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "osha-nail-chem",
+   "kind": "regulator",
+   "publisher": "U.S. Occupational Safety and Health Administration",
+   "title": "Health Hazards in Nail Salons: Chemical Hazards",
+   "url": "https://www.osha.gov/nail-salons/chemical-hazards",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fr-hazcom-2026",
+   "kind": "statute",
+   "publisher": "Federal Register (OSHA)",
+   "title": "Hazard Communication Standard, final rule extending compliance dates (Jan. 15, 2026, FR Doc. 2026-00653)",
+   "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00653/hazard-communication-standard",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "niosh-hhe-2019",
+   "kind": "government",
+   "publisher": "National Institute for Occupational Safety and Health (CDC)",
+   "title": "Health Hazard Evaluation Report HETA-2015-0139-3338: Ergonomics, chemical exposures and ventilation at four nail salons (March 2019)",
+   "url": "https://stacks.cdc.gov/view/cdc/77120/cdc_77120_DS1.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-21-364",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "21 U.S.C. 364, Definitions (cosmetics, MoCRA)",
+   "url": "https://www.law.cornell.edu/uscode/text/21/364",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-21-364a",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "21 U.S.C. 364a, Adverse events (cosmetics, MoCRA)",
+   "url": "https://www.law.cornell.edu/uscode/text/21/364a",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fda-reg-listing",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "Registration and Listing of Cosmetic Product Facilities and Products",
+   "url": "https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "irs-p4902",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Publication 4902, Tax Tips for the Cosmetology and Barber Industry (Rev. 2-2011)",
+   "url": "https://www.irs.gov/pub/irs-pdf/p4902.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "dol-ic-2026",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Labor, Wage and Hour Division",
+   "title": "Frequently Asked Questions for the 2026 Employee or Independent Contractor Final Rule",
+   "url": "https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking/faqs",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lsc-cos-2020",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "Occupational Regulation Report, 133rd General Assembly: State Cosmetology and Barber Board",
+   "url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/occupational-regulation-133rd-general-assembly-cos-state-cosmetology-and-barber-board.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ij-ltw3-cosmo",
+   "kind": "research",
+   "publisher": "Institute for Justice",
+   "title": "License to Work 3 (2022): Cosmetologist licensing profile",
+   "url": "https://ij.org/report/license-to-work-3/ltw-occupation-profile/cosmetologist",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ij-ltw3-burdens",
+   "kind": "research",
+   "publisher": "Institute for Justice",
+   "title": "License to Work 3 (2022): Questionable burdens",
+   "url": "https://ij.org/report/license-to-work-3/report/do-licensings-burdens-make-sense/questionable-burdens/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ij-ohio",
+   "kind": "research",
+   "publisher": "Institute for Justice",
+   "title": "Occupational Licensing in Ohio",
+   "url": "https://ij.org/issues/economic-liberty/occupational-licensing/ohio/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ij-hb238",
+   "kind": "organization",
+   "publisher": "Institute for Justice",
+   "title": "Press release: Gov. DeWine signs bill removing barriers for beauty professionals (Jan. 8, 2025)",
+   "url": "https://ij.org/press-release/gov-dewine-signs-bill-removing-barriers-for-beauty-professionals/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "tdlr-cosmo",
+   "kind": "government",
+   "publisher": "Texas Department of Licensing and Regulation",
+   "title": "Apply for a Cosmetology Operator license",
+   "url": "https://tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-cosmetologist.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "tdlr-hb1560",
+   "kind": "government",
+   "publisher": "Texas Department of Licensing and Regulation",
+   "title": "Update on House Bill 1560 (July 30, 2021)",
+   "url": "https://www.tdlr.texas.gov/news/2021/07/30/update-on-house-bill-1560",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1030",
+   "on": "2026-12-21",
+   "result": "client error; read the same standard on osha.gov instead"
+  },
+  {
+   "url": "https://www.dol.gov/newsroom/releases/whd/whd20261119",
+   "on": "2026-12-21",
+   "result": "client error; read DOL's FAQ page for the final rule instead"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-9-03",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-9-02",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/annual_report/FY_25_Annual_Report_10292025.pdf",
+   "on": "2026-12-21",
+   "result": "not fetched: hourly fetch limit reached"
+  }
+ ],
+ "gaps": [
+  "The board's own home page (cos.ohio.gov) was not read this session; its address comes from the board's annual report link. The regulator entry cites the statute instead.",
+  "Body art approval fees are set by each local board of health under Ohio Adm.Code 3701-9-03; that rule was not read (fetch budget ran out), so no fee amounts are given.",
+  "Ohio Adm.Code 3701-9-02 (what a body art approval application must contain, temporary or event approvals) was not read.",
+  "Current Ohio salon, barber shop and individual license fees and renewal cycles were not confirmed from a current rule; only the independent contractor fee ($75, renewal $70, Ohio Adm.Code 4713-13-02) is given. The 2020 LSC report's fee figures are internally inconsistent and old.",
+  "No official list of every state's cosmetology and barber boards was read, so state_directory is null.",
+  "The 2024 OSHA hazard communication text (29 CFR 1910.1200) itself was not read; the program requirements come from OSHA's nail salon page and the January 15, 2026 compliance-date rule.",
+  "IRS Publication 4902 is dated February 2011; its 1099 form and dollar figures are out of date, so the course does not repeat them.",
+  "Ohio's own unemployment and workers' compensation tests for booth renters were not researched; the Employers course covers worker classification.",
+  "The Institute for Justice press release names Ohio HB 238 (135th General Assembly); the bill text on legislature.ohio.gov was not read."
+ ]
+}

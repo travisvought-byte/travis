@@ -1,0 +1,2209 @@
+{
+ "id": "pawn-metals",
+ "name": "Pawn shops, gold buyers and precious metals dealers",
+ "short": "Pawn and precious metals",
+ "icon": "gem",
+ "audience": "Pawnbrokers, \"we buy gold\" shops, coin and bullion dealers, jewelers who buy from the public, and secondhand dealers who buy jewelry or metal.",
+ "as_of": "2026-12-21",
+ "summary": "In Ohio, the Division of Financial Institutions licenses both pawnbrokers (R.C. Chapter 4727) and precious metals dealers (R.C. Chapter 4728); both must record every item and seller, report to local police every day, and hold items before reselling. Federal rules add an anti-money laundering program for larger gold and jewelry dealers, Truth in Lending disclosures on pawn loans, the Military Lending Act's 36% cap for active-duty borrowers, and FTC rules on how you describe gold, silver and stones when you sell. Small shops trip most often on lending to servicemembers at the normal state rate, selling before a hold ends, and gaps in numbered tickets.",
+ "regulators": [
+  {
+   "name": "Ohio Division of Financial Institutions (Ohio Department of Commerce)",
+   "level": "state",
+   "role": "Licenses each pawnshop location and each precious metals dealer, approves record forms, and inspects books; the state is the sole regulator of pawnbrokers",
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/financial-institutions",
+   "source_ids": [
+    "orc-4727-02",
+    "orc-4728-02",
+    "orc-4727-21"
+   ]
+  },
+  {
+   "name": "Local police chief or county sheriff",
+   "level": "local",
+   "role": "Receives the daily report of items taken in, can inspect records, can order a 30-day hold on suspected stolen items, and can name known thieves in writing",
+   "url": null,
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4727-12",
+    "orc-4728-07",
+    "orc-4728-09"
+   ]
+  },
+  {
+   "name": "FinCEN (U.S. Treasury)",
+   "level": "federal",
+   "role": "Writes the Bank Secrecy Act rules, including the AML program rule for dealers in precious metals, stones and jewels",
+   "url": "https://www.fincen.gov/",
+   "source_ids": [
+    "ecfr-1027-210"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service",
+   "level": "federal",
+   "role": "Receives Form 8300 for cash over $10,000 and examines dealers for Bank Secrecy Act compliance",
+   "url": "https://www.irs.gov/",
+   "source_ids": [
+    "irs-8300"
+   ]
+  },
+  {
+   "name": "Consumer Financial Protection Bureau",
+   "level": "federal",
+   "role": "Writes Regulation Z (Truth in Lending) and has enforced the Military Lending Act against pawn lenders",
+   "url": "https://www.consumerfinance.gov/",
+   "source_ids": [
+    "cfpb-interp-17",
+    "cfpb-firstcash"
+   ]
+  },
+  {
+   "name": "U.S. Department of Defense",
+   "level": "federal",
+   "role": "Writes the Military Lending Act rule (32 CFR part 232) and runs the MLA database used to check whether a borrower is covered",
+   "url": "https://mla.dmdc.osd.mil/",
+   "source_ids": [
+    "ecfr-232-5",
+    "occc-b16-6"
+   ]
+  },
+  {
+   "name": "Federal Trade Commission",
+   "level": "federal",
+   "role": "Publishes the Jewelry Guides on how gold, silver, platinum, diamonds, pearls and gemstones may be described in sales",
+   "url": "https://www.ftc.gov/",
+   "source_ids": [
+    "ecfr-16-23"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Decide which Ohio license you need",
+   "detail": "Lending on goods takes a pawnbroker license for each location. Buying gold, silver, platinum or jewels from the public takes a precious metals dealer license, unless you are a licensed pawnbroker or fit an exclusion such as a jeweler whose buying is incidental to retail sales.",
+   "citation": "R.C. 4727.02; 4728.02; 4728.11",
+   "source_ids": [
+    "orc-4727-02",
+    "orc-4728-02",
+    "orc-4728-11"
+   ]
+  },
+  {
+   "step": "Line up the money test",
+   "detail": "A pawnbroker needs $125,000 in liquid assets at first licensing and must keep at least $75,000 (or a $50,000 surety bond) per license. A precious metals dealer needs $10,000 net worth or a $10,000 bond.",
+   "citation": "R.C. 4727.03; 4727.20; 4728.03",
+   "source_ids": [
+    "orc-4727-03",
+    "orc-4727-20",
+    "orc-4728-03"
+   ]
+  },
+  {
+   "step": "Apply to the Division of Financial Institutions",
+   "detail": "Both licenses carry a $200 nonrefundable investigation fee. Pawnbroker applicants, owners, officers and employees need a police record check. Post the license and your hours once issued.",
+   "citation": "R.C. 4727.03; 4727.04; 4728.03",
+   "source_ids": [
+    "orc-4727-03",
+    "orc-4727-04",
+    "orc-4728-03"
+   ]
+  },
+  {
+   "step": "Set up numbered tickets or an approved system",
+   "detail": "Use multi-part, numbered pawn and purchase forms (or an electronic system with printouts in a form the superintendent approved) that capture every field the law lists.",
+   "citation": "R.C. 4727.07; 4727.08; 4728.06",
+   "source_ids": [
+    "orc-4727-07",
+    "orc-4727-08",
+    "orc-4728-06"
+   ]
+  },
+  {
+   "step": "Call your local police department about daily reporting",
+   "detail": "Ask which form or electronic system they want for the daily report of everything you take in, and get it running before your first day.",
+   "citation": "R.C. 4727.09; 4728.07",
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4728-07"
+   ]
+  },
+  {
+   "step": "Build MLA screening and Truth in Lending disclosures into every pawn loan",
+   "detail": "Check each borrower against the Defense Department's MLA database and give Regulation Z disclosures before the loan is made. Ohio's top rates are far above the MLA's 36% cap.",
+   "citation": "32 CFR 232.4-232.6; 12 CFR 1026.17",
+   "source_ids": [
+    "lii-232-4",
+    "ecfr-232-5",
+    "ecfr-1026-17"
+   ]
+  },
+  {
+   "step": "Add up last year's gold and jewelry buying and selling",
+   "detail": "Over $50,000 bought and over $50,000 sold in covered goods (outside pawn transactions) makes you a federal 'dealer' that needs a written AML program within six months.",
+   "citation": "31 CFR 1027.100; 1027.210",
+   "source_ids": [
+    "ecfr-1027-100",
+    "ecfr-1027-210"
+   ]
+  },
+  {
+   "step": "Name the person who completes continuing education",
+   "detail": "Each pawnshop needs at least one employee at that location who completes eight approved hours every two years.",
+   "citation": "R.C. 4727.19",
+   "source_ids": [
+    "orc-4727-19"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "pawn-ohio-license",
+   "title": "Licensing a pawnshop in Ohio",
+   "plain": "Anyone who lends on goods as a pawnbroker in Ohio, or advertises as one, needs a license from the Superintendent of Financial Institutions, and each shop location needs its own. You must show pawnshop experience or working knowledge of the law, pass police record checks for owners, officers and employees, and show $125,000 in liquid assets at the start. After that you must keep $75,000 in liquid assets per license, or a $50,000 surety bond. Licenses run two years and expire June 30 of even-numbered years. The state is the only regulator of pawnbrokers, so the rules below are the same in every Ohio city.",
+   "how": [
+    "Apply for each location; post the license and your business hours at the main door.",
+    "Keep a monthly record that shows liquid assets of at least $75,000 per license, or keep the $50,000 bond in force and on file with the Division.",
+    "Give the Division at least 30 days' notice before you move; moving out of your city or county costs another license fee.",
+    "Renew in June of each even-numbered year. The Division's 2024 renewal checklist listed $600 per location.",
+    "If a customer sues you or wins a judgment under the pawn law, tell the Division by certified mail within 10 days.",
+    "Make sure one employee at each shop finishes eight hours of approved continuing education every two years."
+   ],
+   "qa": [
+    {
+     "q": "Do I need a separate Ohio pawnbroker license for my second store?",
+     "a": "yes",
+     "detail": "Each place of business needs its own license, and the liquid-asset minimum applies separately to each license.",
+     "citation": "R.C. 4727.02; 4727.03",
+     "source_ids": [
+      "orc-4727-02",
+      "orc-4727-03"
+     ]
+    },
+    {
+     "q": "Can I keep operating if I miss the June 30 renewal?",
+     "a": "depends",
+     "detail": "If you pay the renewal fee plus a $100 late penalty by August 31, the license is renewed. After that you must reapply and may not act as a pawnbroker until relicensed.",
+     "citation": "R.C. 4727.03",
+     "source_ids": [
+      "orc-4727-03"
+     ]
+    },
+    {
+     "q": "Can my city add its own pawnshop rules on top of the state's?",
+     "a": "no",
+     "detail": "The statute makes the state, through the superintendent and Chapter 4727, the sole regulator of pawnbrokers. It does not name cities, so the effect on a specific local ordinance is a legal question.",
+     "citation": "R.C. 4727.21",
+     "source_ids": [
+      "orc-4727-21"
+     ]
+    },
+    {
+     "q": "Is there a continuing education requirement for Ohio pawnshops?",
+     "a": "yes",
+     "detail": "At least one employee at each licensed location must complete eight hours of approved courses in each two-year period.",
+     "citation": "R.C. 4727.19",
+     "source_ids": [
+      "orc-4727-19",
+      "dfi-pb-renewal"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4727-02",
+    "orc-4727-03",
+    "orc-4727-04",
+    "orc-4727-19",
+    "orc-4727-20",
+    "orc-4727-21",
+    "dfi-pb-renewal"
+   ]
+  },
+  {
+   "id": "pawn-ohio-tickets",
+   "title": "Pawn tickets, rates and fees in Ohio",
+   "plain": "Ohio caps pawn interest at 6% per month on the unpaid principal, figured monthly and never compounded. On top of interest you may charge up to $6 a month for storage (agreed in writing when the loan is made), $4 plus actual postage to ship an item, $5 for the mailed forfeiture notice, and pass-through background check fees for guns plus up to $10. Every loan or purchase gets a numbered, multi-part ticket. The customer's copy must show your name and address, the amount, the rate, date and time, the due date, a full description with serial and model numbers, all storage charges, and a printed copy of the rate law on the back. You keep your copy, in number order, for at least two years after the last entry.",
+   "how": [
+    "Program your ticket system so it cannot charge more than 6% per month or the listed fees.",
+    "Get the customer's written agreement to any storage charge on the ticket.",
+    "Record the customer's name, age, address, physical description and ID number on every ticket.",
+    "Accept partial payments of principal at any time, and let the customer redeem at any time.",
+    "Never collect interest or storage in advance when the loan is made.",
+    "Account for every ticket number, including voids.",
+    "Taking guns in pawn brings in federal firearms licensing, Form 4473 and background checks; see the school's Firearms dealers course. Ohio lets you pass on the background check cost plus up to $10."
+   ],
+   "qa": [
+    {
+     "q": "Can I charge a $10 ticket or setup fee on an Ohio pawn loan?",
+     "a": "no",
+     "detail": "The law lists the only charges allowed beyond 6% monthly interest: storage up to $6 a month, shipping at $4 plus actual cost, a $5 forfeiture notice, and firearm background check costs plus up to $10.",
+     "citation": "R.C. 4727.06",
+     "source_ids": [
+      "orc-4727-06"
+     ]
+    },
+    {
+     "q": "Can a customer pay off a pawn loan early?",
+     "a": "yes",
+     "detail": "A pledgor may redeem at any time after the pledge, and you may take partial payments of principal at any time. Interest and storage may not be prepaid beyond the current month except at redemption.",
+     "citation": "R.C. 4727.06(D)",
+     "source_ids": [
+      "orc-4727-06"
+     ]
+    },
+    {
+     "q": "Can I keep pawn records on a computer instead of paper tickets?",
+     "a": "yes",
+     "detail": "Electronic records are allowed if written printouts are readily available in a form the superintendent approved in advance.",
+     "citation": "R.C. 4727.08(J)",
+     "source_ids": [
+      "orc-4727-08"
+     ]
+    },
+    {
+     "q": "How long do I keep pawn and purchase records?",
+     "a": "depends",
+     "detail": "At least two years after the final entry on the transaction, at the licensed location, open to the Division and local police.",
+     "citation": "R.C. 4727.07; 4727.08(D), (H)",
+     "source_ids": [
+      "orc-4727-07",
+      "orc-4727-08"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4727-06",
+    "orc-4727-07",
+    "orc-4727-08"
+   ]
+  },
+  {
+   "id": "pawn-ohio-hold",
+   "title": "Holds, forfeiture, police reports and stolen property",
+   "plain": "Pawnshops report to the local police chief (or the county sheriff where there is no chief) every day: a description of everything pledged or bought and the ticket number, on the form or system police give you. Goods a pawnshop buys outright must stay in the shop 15 days unless police agree in writing to an earlier release. If police notify you in writing that they have probable cause an item is stolen, hold it 30 days. A pawn loan goes into default after three months with no interest or fee payment; you then mail a notice with proof of mailing, and if the customer does not pay or redeem within 30 days, the item becomes yours. You may not take items from minors or people who are drunk or high, from known thieves, or from anyone police have named to you in writing as a suspected thief.",
+   "how": [
+    "Send the daily report every day, even on slow days, and save proof that it went.",
+    "Tag bought items with the purchase date and the earliest release date (15 days later).",
+    "Keep a written list of anyone police name as a suspected thief and check it before each deal.",
+    "When police flag an item, pull it, tag it 'police hold', and log the written notice.",
+    "Mail forfeiture notices by U.S. mail with proof of mailing and wait the full 30 days.",
+    "When a third party redeems, check and record their ID and get their signature."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to report to police in Ohio if no one pawned anything today?",
+     "a": "depends",
+     "detail": "The law requires a daily report of what was pledged or purchased. Ask your department how it wants zero days handled and keep a record of what you sent.",
+     "citation": "R.C. 4727.09",
+     "source_ids": [
+      "orc-4727-09"
+     ]
+    },
+    {
+     "q": "Can I sell gold I bought outright as a pawnshop after 10 days?",
+     "a": "no",
+     "detail": "Purchased goods must be held 15 days after the purchase unless the police chief or sheriff gives written permission to release them earlier.",
+     "citation": "R.C. 4727.12",
+     "source_ids": [
+      "orc-4727-12"
+     ]
+    },
+    {
+     "q": "If a pawn customer stops paying, can I sell the item after the due date?",
+     "a": "no",
+     "detail": "Default comes after three months without interest and fee payments. You must mail a notice and wait 30 days from the mailing date before you own the item.",
+     "citation": "R.C. 4727.11",
+     "source_ids": [
+      "orc-4727-11"
+     ]
+    },
+    {
+     "q": "Is it a defense that I didn't know the person on the police list was the seller?",
+     "a": "no",
+     "detail": "Buying from or lending to someone police, the sheriff or the Highway Patrol named to you in writing as a known or suspected thief is a strict liability offense.",
+     "citation": "R.C. 4727.10",
+     "source_ids": [
+      "orc-4727-10"
+     ]
+    },
+    {
+     "q": "If an item turns out to be stolen, can I recover what I paid?",
+     "a": "yes",
+     "detail": "After returning it to the owner police identify, you may charge the seller or pledgor (and anyone working with them) the amount paid or loaned plus allowed interest and storage.",
+     "citation": "R.C. 4727.12",
+     "source_ids": [
+      "orc-4727-12"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4727-10",
+    "orc-4727-11",
+    "orc-4727-12"
+   ]
+  },
+  {
+   "id": "pawn-ohio-metals",
+   "title": "Buying gold, silver and jewelry: Ohio precious metals dealers",
+   "plain": "If you buy items containing gold, silver, platinum, other precious metals or jewels and tell the public you will buy them, Ohio calls you a precious metals dealer and you need a license from the Division of Financial Institutions. Licensed pawnbrokers don't need a second license but must follow the dealer rules for metal and jewelry they buy. For each purchase you record the item and its marks, the maker, the seller's name, age, address, ID number and a short physical description, in books the Division approves. Every business day you report the prior day's items to local police, and you keep bought items in Ohio for five days (30 days if police flag one). Some buyers are excluded from the license, including dealer-to-dealer trades, banks, scrap processors, coin buyers paying for collectible value, and jewelers whose buying is incidental to retail; those jewelers and coin buyers still keep a 12-month record of public purchases.",
+   "how": [
+    "Check the exclusions in R.C. 4728.11 before deciding you don't need a license.",
+    "Renew the dealer license every year by the last day of June; the fee is set by the superintendent and capped at $300.",
+    "Keep $10,000 net worth or a $10,000 surety bond the whole time you're licensed.",
+    "For a coin show or buying event, get a temporary exhibition permit, display it, and notify the superintendent or local police at least two weeks ahead (seven days per event at most).",
+    "Do not melt, part out or ship bought items during the five-day hold.",
+    "If you are an exempt jeweler or coin buyer, tell local police in writing within 60 days of opening where your purchase records are kept."
+   ],
+   "qa": [
+    {
+     "q": "I own a jewelry store and sometimes buy old gold from customers. Do I need a precious metals dealer license?",
+     "a": "depends",
+     "detail": "A retail jeweler with an Ohio vendor's license and fixed location is excluded if it can show those purchases are incidental to its retail business. It must still keep a 12-month purchase record and not buy from anyone under 18.",
+     "citation": "R.C. 4728.11(E); 4728.12",
+     "source_ids": [
+      "orc-4728-11",
+      "orc-4728-12"
+     ]
+    },
+    {
+     "q": "Does trading in a customer's old ring toward a new one count as a purchase?",
+     "a": "no",
+     "detail": "For exempt retailers, a trade-in toward a retail sale of equal or greater value is not a purchase for the record rule.",
+     "citation": "R.C. 4728.12",
+     "source_ids": [
+      "orc-4728-12"
+     ]
+    },
+    {
+     "q": "Do coin dealers need the Ohio precious metals license?",
+     "a": "depends",
+     "detail": "Buying numismatic items (coins, hallmark bars, registered ingots) for their collectible value is excluded. Buying coins or bullion for melt value is not excluded.",
+     "citation": "R.C. 4728.11(F)",
+     "source_ids": [
+      "orc-4728-11"
+     ]
+    },
+    {
+     "q": "How long must an Ohio precious metals dealer hold what it buys?",
+     "a": "depends",
+     "detail": "Five days after purchase, in Ohio. If police notify you in writing that they have probable cause an item is stolen, hold it 30 days unless they release it in writing.",
+     "citation": "R.C. 4728.09",
+     "source_ids": [
+      "orc-4728-09"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4728-01",
+    "orc-4728-02",
+    "orc-4728-03",
+    "orc-4728-04",
+    "orc-4728-06",
+    "orc-4728-07",
+    "orc-4728-09",
+    "orc-4728-11",
+    "orc-4728-12",
+    "orc-ch4728"
+   ]
+  },
+  {
+   "id": "pawn-aml",
+   "title": "Running an AML program in a gold or jewelry shop",
+   "plain": "A business that bought more than $50,000 and sold more than $50,000 of jewels, precious metals, precious stones, or finished goods that get at least half their value from them (in the prior year) is a federal 'dealer' and needs a written anti-money laundering program within six months. Pawn transactions, including selling forfeited collateral, don't count toward the test, but outright gold buying does. A jewelry retailer is covered only if it bought more than $50,000 from people other than dealers and retailers, and then only for those purchases. The program rests on a written risk assessment and has four parts: policies and controls, a named compliance officer, training, and independent testing. The school's AML course covers the federal basics; this lesson is about running it at a counter. Cash over $10,000 also triggers IRS Form 8300 (see the AML course and the cash template below).",
+   "how": [
+    "At year end, total covered-goods purchases and sales outside pawn transactions and file the math.",
+    "Write a risk assessment: what you buy, from whom, how they pay, where goods go.",
+    "Teach counter staff the red flags: large cash, sequential money orders, third-party payers, sellers who won't give contact details, requests not to keep records, deals that don't fit the customer.",
+    "Give staff authority to ask questions and to refuse or stop a deal.",
+    "Have senior management approve the program in writing.",
+    "Have someone other than the compliance officer test it on a schedule that fits your risk."
+   ],
+   "qa": [
+    {
+     "q": "Does a pawnshop need a federal precious metals AML program?",
+     "a": "depends",
+     "detail": "Pawn transactions are left out of the dealer test, and pawnbrokers are temporarily exempt from the general AML program rule. But outright buying and selling of gold and jewelry counts, so a shop that crosses both $50,000 tests on that activity needs a dealer program.",
+     "citation": "31 CFR 1027.100(b)(2)(ii); 1010.205(b)(1)(i), (c)",
+     "source_ids": [
+      "ecfr-1027-100",
+      "ecfr-1010-205"
+     ]
+    },
+    {
+     "q": "Can my compliance officer do the independent test of our AML program?",
+     "a": "no",
+     "detail": "The tester may be an employee, but not the compliance officer or anyone involved in running the program.",
+     "citation": "31 CFR 1027.210(b)(4)",
+     "source_ids": [
+      "ecfr-1027-210"
+     ]
+    },
+    {
+     "q": "Do I have to report a customer who pays $12,000 cash for gold coins?",
+     "a": "yes",
+     "detail": "Any business that receives more than $10,000 in cash in one deal or related deals files IRS Form 8300 within 15 days.",
+     "citation": "31 CFR 1010.330; IRS Form 8300 guidance",
+     "source_ids": [
+      "lii-1010-330",
+      "irs-8300"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-1027-100",
+    "ecfr-1027-210",
+    "ecfr-1010-205",
+    "irs-8300",
+    "lii-1010-330"
+   ]
+  },
+  {
+   "id": "pawn-tila",
+   "title": "Truth in Lending disclosures on pawn loans",
+   "plain": "A pawn loan to a consumer is closed-end credit under federal Truth in Lending (Regulation Z). Before the loan is made you give a written disclosure the customer can keep, with the finance charge and APR shown more prominently than the rest. For pawn, the CFPB's official commentary says the amount financed is the cash paid to the customer, the finance charge is the difference between that cash and the redemption price plus any other finance charges, and the APR is figured over the term you and the customer agree on, not counting any grace period. The disclosure also covers the creditor's name, payment schedule, total of payments, late charges, prepayment and your security interest in the item.",
+   "how": [
+    "Put the Regulation Z box on the pawn ticket itself or on a page handed over with it, before the customer signs.",
+    "Make 'finance charge' and 'annual percentage rate' larger or bolder than the other terms.",
+    "Compute the APR over the agreed loan term; check it against your software for a few sample loans.",
+    "Include storage charges in the finance charge where they are a condition of the loan.",
+    "Give a new disclosure for a new loan or a renewal that is a new loan."
+   ],
+   "qa": [
+    {
+     "q": "Does Truth in Lending apply to pawn loans?",
+     "a": "yes",
+     "detail": "The CFPB's official interpretation of Regulation Z treats a pawn where the consumer can redeem for a higher price as credit and explains how to compute the disclosures.",
+     "citation": "12 CFR 1026.17, comment 17(c)(1)-18",
+     "source_ids": [
+      "cfpb-interp-17"
+     ]
+    },
+    {
+     "q": "Can I give the Truth in Lending disclosure after the customer takes the cash?",
+     "a": "no",
+     "detail": "Closed-end disclosures must be given before consummation, in writing, in a form the customer can keep.",
+     "citation": "12 CFR 1026.17(a), (b)",
+     "source_ids": [
+      "ecfr-1026-17"
+     ]
+    },
+    {
+     "q": "Do I need to itemize the amount financed on a pawn ticket?",
+     "a": "no",
+     "detail": "If the whole amount goes to the customer, no separate itemization is needed; wording like 'the amount of cash given directly to you' works.",
+     "citation": "Comment 17(c)(1)-18",
+     "source_ids": [
+      "cfpb-interp-17",
+      "ecfr-1026-18"
+     ]
+    }
+   ],
+   "source_ids": [
+    "cfpb-interp-17",
+    "ecfr-1026-17",
+    "ecfr-1026-18"
+   ]
+  },
+  {
+   "id": "pawn-mla",
+   "title": "The Military Lending Act and pawn loans",
+   "plain": "Since October 3, 2016, the Military Lending Act rule covers pawn loans to active-duty servicemembers (on orders longer than 30 days or in Active Guard and Reserve) and their dependents. The all-in cost, the military APR, may not exceed 36%. Ohio's legal pawn rate is far higher: 6% a month is 72% a year before storage, so a standard Ohio pawn ticket to a covered borrower breaks the cap. Covered loans also may not require arbitration, waive legal rights, block or penalize prepayment, or use a car title as security, and you must give the military APR statement both in writing and out loud. A loan that breaks the law is void, and borrowers can sue for at least $500 per violation. In July 2025 pawn chain FirstCash agreed to pay $5 million in redress and a $4 million fine to settle CFPB claims that it made pawn loans to covered borrowers above 36%, required arbitration and skipped disclosures.",
+   "how": [
+    "Check every pawn borrower in the DoD MLA database (last name, date of birth, Social Security number) when the loan starts or up to 30 days before, and save the result.",
+    "Check again for each new loan and each renewal that is a new loan; a status check is not one-and-done.",
+    "For covered borrowers, either decline the loan or use an MLA ticket: 36% or less all-in, no arbitration, written and oral disclosures.",
+    "Never use the database to look back at a past loan.",
+    "Keep the check result with the ticket."
+   ],
+   "qa": [
+    {
+     "q": "Can I make a pawn loan to an active-duty soldier at the normal Ohio rate?",
+     "a": "no",
+     "detail": "The Ohio maximum (6% a month plus storage) is well over the 36% military APR cap that applies to covered borrowers.",
+     "citation": "10 U.S.C. 987(b); 32 CFR 232.4(b); R.C. 4727.06",
+     "source_ids": [
+      "lii-usc-987",
+      "lii-232-4",
+      "orc-4727-06"
+     ]
+    },
+    {
+     "q": "Is a customer's signed statement that they are not in the military enough?",
+     "a": "no",
+     "detail": "Only an MLA database check or a nationwide consumer report gives the safe harbor. The Texas consumer credit regulator warns that other methods leave the pawnshop liable.",
+     "citation": "32 CFR 232.5; Texas OCCC Bulletin B16-6",
+     "source_ids": [
+      "ecfr-232-5",
+      "occc-b16-6"
+     ]
+    },
+    {
+     "q": "Can my pawn ticket's arbitration clause apply to a covered servicemember?",
+     "a": "no",
+     "detail": "Creditors may not require arbitration of covered consumer credit, and such clauses are unenforceable against covered members and dependents.",
+     "citation": "32 CFR 232.8(c); 10 U.S.C. 987(f)(4)",
+     "source_ids": [
+      "lii-232-8",
+      "lii-usc-987"
+     ]
+    },
+    {
+     "q": "Do veterans count as covered borrowers?",
+     "a": "no",
+     "detail": "Coverage is for active-duty members on orders longer than 30 days, Active Guard and Reserve members, and their dependents. A person stops being covered when they leave that status.",
+     "citation": "32 CFR 232.3(g)",
+     "source_ids": [
+      "ecfr-232-3"
+     ]
+    },
+    {
+     "q": "Has anyone been penalized for pawn loans that broke the MLA?",
+     "a": "yes",
+     "detail": "The CFPB settled with FirstCash in July 2025: $5 million set aside for redress and a $4 million penalty, plus a requirement to offer an MLA-compliant product or screen borrowers under the safe harbor.",
+     "citation": "CFPB, July 11, 2025",
+     "source_ids": [
+      "cfpb-firstcash"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-232-3",
+    "lii-232-4",
+    "ecfr-232-5",
+    "ecfr-232-6",
+    "lii-232-8",
+    "lii-usc-987",
+    "cfpb-firstcash",
+    "occc-b16-6"
+   ]
+  },
+  {
+   "id": "pawn-selling",
+   "title": "Selling jewelry honestly: the FTC Jewelry Guides",
+   "plain": "When you sell gold, silver, platinum, diamonds, pearls or gems, the FTC's Jewelry Guides say how to describe them so customers aren't misled. Gold below 24 karat must carry its karat next to the word gold (for example, 14 Karat Gold). Gold filled means at least 1/20 of the metal weight is gold of 10 karat or more; gold plate means 1/40. Sterling means at least 925 parts per thousand silver; plain 'platinum' means at least 950. Lab-grown and imitation stones need a clear word such as laboratory-grown, laboratory-created, imitation or simulated right before the stone name, and 'faux' is not enough. Diamond treatments must be disclosed. Anyone who stamps a gold or silver quality mark must also stamp their name or registered trademark.",
+   "how": [
+    "Test and describe each item you resell; don't rely on the seller's word.",
+    "Write karat, fineness and any plating on the tag and the receipt.",
+    "Say laboratory-grown or simulated on tags, ads and receipts for those stones.",
+    "Disclose known treatments to diamonds and gemstones.",
+    "If you re-stamp an item, add your name or trademark next to the quality mark."
+   ],
+   "qa": [
+    {
+     "q": "Can I tag a 14 karat chain as just 'gold'?",
+     "a": "no",
+     "detail": "The guides treat unqualified 'gold' as fine (24 karat) gold; lower karat needs the karat mark of equal conspicuousness.",
+     "citation": "16 CFR 23.3",
+     "source_ids": [
+      "ecfr-16-23"
+     ]
+    },
+    {
+     "q": "Is 'faux diamond' an adequate way to describe a simulant?",
+     "a": "no",
+     "detail": "The guides say 'faux' is not an adequate disclosure; use words like imitation or simulated.",
+     "citation": "16 CFR 23.25",
+     "source_ids": [
+      "ecfr-16-23"
+     ]
+    },
+    {
+     "q": "Can I call a lab-grown diamond a diamond?",
+     "a": "yes",
+     "detail": "Yes, if it is immediately preceded by a clear term such as laboratory-grown or laboratory-created; 'cultured' may be used only with such a disclosure.",
+     "citation": "16 CFR 23.12",
+     "source_ids": [
+      "ecfr-16-23"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-16-23"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "pawn-aml-dpms",
+   "required": "required",
+   "who": "Gold, jewelry, coin and bullion businesses that bought over $50,000 and sold over $50,000 of covered goods last year (pawn transactions don't count); retailers only for over $50,000 bought from the public",
+   "citation": "31 CFR 1027.210",
+   "must_include": [
+    "A written risk assessment of products, customers, suppliers, channels and places",
+    "Policies, procedures and controls to spot suspicious deals, ask questions, and refuse or end them",
+    "A named compliance officer who keeps the program current and sees staff are trained",
+    "Ongoing training for the people who handle covered goods",
+    "Independent testing by someone other than the compliance officer",
+    "Written approval by senior management, available to FinCEN on request"
+   ],
+   "source_ids": [
+    "ecfr-1027-210",
+    "ecfr-1027-100"
+   ]
+  },
+  {
+   "template": "pawn-mla-screening",
+   "required": "expected",
+   "who": "Every pawnshop and any lender making consumer credit with a finance charge",
+   "citation": "32 CFR 232.4-232.8; 10 U.S.C. 987",
+   "must_include": [
+    "How and when each borrower is checked (database or consumer report, at the loan or up to 30 days before)",
+    "Keeping the check result for each loan",
+    "What the shop does for covered borrowers: decline, or a ticket at 36% MAPR or less",
+    "Written and oral military APR disclosures",
+    "No arbitration, waivers, prepayment penalties or vehicle titles on covered loans"
+   ],
+   "source_ids": [
+    "ecfr-232-5",
+    "ecfr-232-6",
+    "lii-232-8",
+    "occc-b16-6"
+   ]
+  },
+  {
+   "template": "pawn-ticket-procedure",
+   "required": "good-practice",
+   "who": "Every Ohio pawnshop",
+   "citation": "R.C. 4727.06-4727.11; 12 CFR 1026.17",
+   "must_include": [
+    "Every field the pawn and purchase form must record",
+    "Charges limited to those R.C. 4727.06 allows",
+    "Truth in Lending disclosure before the loan",
+    "Numbered tickets with every number accounted for",
+    "Forfeiture notice by mail with proof of mailing, then 30 days"
+   ],
+   "source_ids": [
+    "orc-4727-06",
+    "orc-4727-07",
+    "orc-4727-08",
+    "orc-4727-11",
+    "ecfr-1026-17"
+   ]
+  },
+  {
+   "template": "pawn-metals-purchase",
+   "required": "good-practice",
+   "who": "Ohio precious metals dealers, and pawnshops buying metal or jewelry outright",
+   "citation": "R.C. 4728.06; 4728.07; 4728.09; 4727.12",
+   "must_include": [
+    "Seller ID and description fields",
+    "Item description with marks and maker",
+    "Daily report to police",
+    "Five-day dealer hold (15 days for pawnshop purchases), 30 days on police notice"
+   ],
+   "source_ids": [
+    "orc-4728-06",
+    "orc-4728-07",
+    "orc-4728-09",
+    "orc-4727-12"
+   ]
+  },
+  {
+   "template": "pawn-police-stolen",
+   "required": "good-practice",
+   "who": "Every pawnshop and precious metals dealer",
+   "citation": "R.C. 4727.09; 4727.10; 4727.12; 4728.07; 4728.09",
+   "must_include": [
+    "Daily reporting to the local police chief or sheriff",
+    "Handling written hold notices",
+    "Checking the written list of suspected thieves",
+    "Returning property to the true owner and recovering from the seller"
+   ],
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4727-10",
+    "orc-4727-12",
+    "orc-4728-07",
+    "orc-4728-09"
+   ]
+  },
+  {
+   "template": "pawn-cash-8300",
+   "required": "good-practice",
+   "who": "Any shop that takes or pays out large amounts of cash",
+   "citation": "31 CFR 1010.330",
+   "must_include": [
+    "Adding up related cash payments",
+    "Filing Form 8300 within 15 days",
+    "Year-end statements to named customers",
+    "Five-year retention"
+   ],
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300"
+   ]
+  },
+  {
+   "template": "pawn-storage-inventory",
+   "required": "good-practice",
+   "who": "Every pawnshop and precious metals dealer",
+   "citation": "R.C. 4727.11; 4727.12; 4728.09",
+   "must_include": [
+    "Safe storage of pledged goods so they can be returned in the same condition",
+    "Hold tags and release dates",
+    "Regular counts reconciled to open tickets"
+   ],
+   "source_ids": [
+    "orc-4727-11",
+    "orc-4727-12",
+    "orc-4728-09"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Daily report of everything pawned or bought (pawnshops)",
+   "when": "Every day, to the local police chief, or the county sheriff where there is no chief",
+   "citation": "R.C. 4727.09",
+   "source_ids": [
+    "orc-4727-09"
+   ]
+  },
+  {
+   "what": "Daily report of articles received (precious metals dealers)",
+   "when": "Every business day, covering the previous business day",
+   "citation": "R.C. 4728.07",
+   "source_ids": [
+    "orc-4728-07"
+   ]
+  },
+  {
+   "what": "Hold goods a pawnshop buys outright",
+   "when": "15 days after the purchase (30 days after police give written notice of a suspected stolen item)",
+   "citation": "R.C. 4727.12",
+   "source_ids": [
+    "orc-4727-12"
+   ]
+  },
+  {
+   "what": "Hold articles a precious metals dealer buys",
+   "when": "5 days after the purchase, in Ohio (30 days after police give written notice)",
+   "citation": "R.C. 4728.09",
+   "source_ids": [
+    "orc-4728-09"
+   ]
+  },
+  {
+   "what": "Forfeiture notice on a defaulted pawn",
+   "when": "After three months without interest and fee payments; the item is forfeited 30 days after the notice is mailed",
+   "citation": "R.C. 4727.11",
+   "source_ids": [
+    "orc-4727-11"
+   ]
+  },
+  {
+   "what": "Renew the Ohio pawnbroker license",
+   "when": "By June 30 of each even-numbered year; late renewal through August 31 with a $100 penalty",
+   "citation": "R.C. 4727.03",
+   "source_ids": [
+    "orc-4727-03",
+    "dfi-pb-renewal"
+   ]
+  },
+  {
+   "what": "Renew the Ohio precious metals dealer license",
+   "when": "Every year by the last day of June (or another date the superintendent sets)",
+   "citation": "R.C. 4728.03",
+   "source_ids": [
+    "orc-4728-03"
+   ]
+  },
+  {
+   "what": "Pawnbroker continuing education",
+   "when": "Eight hours for at least one employee per location in each two-year period",
+   "citation": "R.C. 4727.19",
+   "source_ids": [
+    "orc-4727-19"
+   ]
+  },
+  {
+   "what": "Tell the Division about a lawsuit or judgment under the pawn law",
+   "when": "Within 10 days, by certified mail",
+   "citation": "R.C. 4727.20",
+   "source_ids": [
+    "orc-4727-20"
+   ]
+  },
+  {
+   "what": "Notice before buying at a show on a temporary exhibition permit",
+   "when": "At least two weeks before the event opens",
+   "citation": "R.C. 4728.04",
+   "source_ids": [
+    "orc-4728-04"
+   ]
+  },
+  {
+   "what": "MLA database check",
+   "when": "When the pawn loan starts, or up to 30 days before",
+   "citation": "32 CFR 232.5",
+   "source_ids": [
+    "ecfr-232-5"
+   ]
+  },
+  {
+   "what": "Put an AML program in place after becoming a federal 'dealer'",
+   "when": "Within six months of meeting the $50,000 tests",
+   "citation": "31 CFR 1027.210",
+   "source_ids": [
+    "ecfr-1027-210"
+   ]
+  },
+  {
+   "what": "File Form 8300 for cash over $10,000",
+   "when": "Within 15 days of the payment; customer statement by January 31 of the next year",
+   "citation": "31 CFR 1010.330",
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Standard-rate pawn loans to servicemembers",
+   "detail": "The CFPB said FirstCash made thousands of pawn loans to covered servicemembers and dependents above 36% from October 2016 on; it paid $5 million in redress and a $4 million fine in 2025. Screen every borrower and use an MLA-compliant ticket or decline.",
+   "source_ids": [
+    "cfpb-firstcash",
+    "lii-232-4"
+   ]
+  },
+  {
+   "title": "Arbitration clauses on every ticket",
+   "detail": "A standard ticket with an arbitration clause can't be used for a covered borrower; requiring arbitration was one of the FirstCash claims. Keep a separate MLA ticket without it.",
+   "source_ids": [
+    "cfpb-firstcash",
+    "lii-232-8"
+   ]
+  },
+  {
+   "title": "Relying on the customer's word about military status",
+   "detail": "A signed 'I am not in the military' form gives no safe harbor. Check the database or a consumer report for each new loan and renewal and keep the result.",
+   "source_ids": [
+    "occc-b16-6",
+    "ecfr-232-5"
+   ]
+  },
+  {
+   "title": "Selling or melting before the hold ends",
+   "detail": "Pawnshop purchases have a 15-day hold and dealer purchases five days; a police notice makes it 30. Tag items with a release date and keep scrap separate until then.",
+   "source_ids": [
+    "orc-4727-12",
+    "orc-4728-09"
+   ]
+  },
+  {
+   "title": "Missing ticket numbers",
+   "detail": "Ohio requires forms in number order with every number accounted for. Void tickets must be kept, not thrown away.",
+   "source_ids": [
+    "orc-4727-08",
+    "orc-4727-07"
+   ]
+  },
+  {
+   "title": "Tags that just say 'gold' or 'faux'",
+   "detail": "Lower-karat gold needs its karat mark, and imitation stones need a word like simulated or imitation; 'faux' is not enough under the FTC guides.",
+   "source_ids": [
+    "ecfr-16-23"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Hold periods differ widely, and inventory sits idle",
+   "who": "Gold buyers and pawnshops, especially those working near state lines or buying at shows",
+   "problem": "An Ohio precious metals dealer holds purchases 5 days, but an Ohio pawnshop buying the same ring holds it 15. Minnesota requires 14 days; Maryland requires 18 days after the record is submitted, and 30 days in Prince George's County. While metal sits, its price can move and the cash is tied up. Ohio's only early-release path is written permission from local police.",
+   "reform_ideas": [
+    {
+     "idea": "Ask for one hold period for all Ohio buyers of the same goods, whether licensed as a pawnbroker or a dealer",
+     "example": "Ohio law itself sets 5 days for dealers (R.C. 4728.09) and 15 days for pawnbroker purchases (R.C. 4727.12)",
+     "source_ids": [
+      "orc-4728-09",
+      "orc-4727-12"
+     ]
+    },
+    {
+     "idea": "Add a fast, written early-release request with a deadline for police to answer",
+     "example": "Maryland lets a dealer ask for a shorter hold; law enforcement must approve or deny within 48 hours and give written reasons for a denial (Md. Bus. Reg. 12-305(b))",
+     "source_ids": [
+      "md-12-305"
+     ]
+    },
+    {
+     "idea": "Allow approved off-site storage during the hold",
+     "example": "Maryland allows off-site storage during the hold with written approval of local law enforcement",
+     "source_ids": [
+      "md-12-305"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4728-09",
+    "orc-4727-12",
+    "mn-325f-736",
+    "md-12-305"
+   ]
+  },
+  {
+   "title": "Every police department can pick its own reporting form or system",
+   "who": "Shops with locations in more than one city or county, and small shops without IT help",
+   "problem": "Ohio law says the daily report goes on the form the local police officer provides, sent electronically if they allow it. A shop with three stores can face three different systems. Florida's 2026 House analysis found no single statewide database there; local agencies keep separate systems or pay outside vendors.",
+   "reform_ideas": [
+    {
+     "idea": "One statewide reporting system run by the state, free to dealers",
+     "example": "California's Department of Justice runs CAPSS, a statewide web system for pawnbroker and secondhand dealer reports created under AB 391 (2012); dealers may still face equipment costs",
+     "source_ids": [
+      "ca-capss"
+     ]
+    },
+    {
+     "idea": "Have dealers' existing local reports shared statewide instead of filed twice",
+     "example": "Florida CS/HB 1345 (2026) would have sent pawn and secondhand reports to the state law enforcement agency for statewide sharing; it died in a House subcommittee on March 13, 2026",
+     "source_ids": [
+      "fl-hb1345-analysis",
+      "fl-hb1345-status"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4728-07",
+    "fl-hb1345-analysis"
+   ]
+  },
+  {
+   "title": "Ohio pawn pricing and the Military Lending Act don't fit together",
+   "who": "Pawnshops near bases, Guard and Reserve armories, and active-duty families who need small short-term loans",
+   "problem": "Ohio allows 6% a month plus $6 a month storage. On a $100 one-month pawn that is $12 in charges; a 36% military APR allows about $3. Shops must either price covered loans differently or turn those customers away, and each loan needs a database check using a Social Security number. A pawnbroker suit said the check could take 5 to 10 minutes per loan; the court refused to block the rule in October 2016.",
+   "reform_ideas": [
+    {
+     "idea": "Bring back a signed self-certification safe harbor for small loans",
+     "example": "Huntco Pawn Holdings and the National Pawnbrokers Association challenged DoD's 2015 rule for dropping the self-certification safe harbor; the court denied a preliminary injunction on October 3, 2016",
+     "source_ids": [
+      "huntco-case",
+      "chn-huntco"
+     ]
+    },
+    {
+     "idea": "Extend the 36% all-in cap to every consumer, not only active-duty families",
+     "example": "The Veterans and Consumers Fair Credit Act would apply the MLA's 36% cap, using DoD's all-in rules, to all Americans, including veterans; its summary does not mention pawn",
+     "source_ids": [
+      "garcia-vcfca"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4727-06",
+    "lii-232-4",
+    "chn-huntco",
+    "huntco-case"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "The Ohio General Assembly writes the pawnbroker and precious metals dealer laws (R.C. Chapters 4727 and 4728); the Superintendent of Financial Institutions adopts rules under R.C. 4727.13 and approves forms. Federally, FinCEN writes the dealer AML rule (31 CFR part 1027), the CFPB writes Regulation Z, the Defense Department writes the MLA rule (32 CFR part 232) under 10 U.S.C. 987, and the FTC publishes the Jewelry Guides (16 CFR part 23).",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": null,
+  "lawmakers": "In Congress, the Armed Services Committees oversee the Military Lending Act; House Financial Services and Senate Banking oversee Truth in Lending and the Bank Secrecy Act. In Ohio, write your state representative and senator about hold periods, reporting systems and pawn charges; the committees that handle financial institutions hear these bills.",
+  "source_ids": [
+   "orc-ch4727",
+   "orc-ch4728",
+   "ecfr-1027-210",
+   "lii-usc-987",
+   "ecfr-16-23"
+  ]
+ },
+ "templates": [
+  {
+   "id": "pawn-ticket-procedure",
+   "name": "Pawn transaction and ticket procedure",
+   "icon": "doc",
+   "summary": "Step-by-step rules {business} staff follow for every pawn loan, from ID check to redemption or forfeiture.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every pawn loan and outright purchase made by {business} at {address} under pawnbroker license {license}, issued by {regulator}. It applies to every employee who writes, renews, redeems or forfeits a ticket. Owner: {compliance_lead}. Effective {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before writing the ticket",
+     "blocks": [
+      {
+       "ol": [
+        "Ask for a current photo ID. Compare the photo and the person. Record the driver's license, military ID or other ID number.",
+        "Refuse the deal if the customer is under 18, appears drunk or high, or is on the shop's written police list of known or suspected thieves (see the police reporting procedure). Tell {compliance_lead}.",
+        "Run the Military Lending Act check for every pawn loan (see the MLA screening procedure). If the customer is a covered borrower, use only the MLA ticket or decline.",
+        "Inspect the item. Record maker, model, serial number, metal and karat marks, stones, engravings and damage. Take at least two photos (front and any marks or serial number) and attach them to the ticket number.",
+        "If the item is a firearm, stop and follow the firearms transfer procedure; only staff trained on it may take a gun in pawn."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: writing the ticket",
+     "blocks": [
+      {
+       "ol": [
+        "Use the next numbered ticket. Never skip or reuse a number. Mark mistakes VOID and keep every part.",
+        "Fill in date and time, loan amount, interest rate, storage charge, due date, and the customer's name, age, address, physical description and ID number.",
+        "Charge only what the law allows: interest up to 6% per month on unpaid principal, not compounded; storage up to $6 a month only if the customer agrees in writing on the ticket; no other fees at the start.",
+        "Give the Truth in Lending disclosure on or with the ticket before the customer signs: amount financed (cash to the customer), finance charge, annual percentage rate, payment due, total of payments, and the shop's security interest in the item. Finance charge and APR must stand out.",
+        "Have the customer sign. Hand over the customer copy, with the Ohio rate law printed on the back. File the shop copy in number order.",
+        "Tag the item with the ticket number and put it in storage the same day (see the storage procedure)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: payments, renewals and redemption",
+     "blocks": [
+      {
+       "ol": [
+        "Accept partial payments of principal at any time and recompute interest on the unpaid principal.",
+        "Do not collect interest or storage for future months, except when the customer redeems.",
+        "On redemption by the customer: check ID against the ticket, collect the balance, return the item right away, and record the date and amount paid.",
+        "On redemption by someone else: get the customer's signed copy of the ticket, check and record the redeemer's name and ID number, and get the redeemer's signature on the shop record.",
+        "If an item was lost or damaged by shop negligence, replace it with an identical item, or a like item if identical is not available. Tell {owner}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: default and forfeiture",
+     "blocks": [
+      {
+       "ol": [
+        "Each week, {compliance_lead} runs a list of tickets with no interest and fee payment for three months.",
+        "Mail a notice by U.S. mail with proof of mailing to the last address on file. It says the item will be forfeited unless the customer redeems or pays all interest and fees within 30 days of mailing. The notice fee is $5.",
+        "Put a 'do not sell' date 30 days after mailing on the item tag.",
+        "After that date, if nothing was paid, move the item to shop inventory and record the forfeiture on the ticket."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Role",
+         "Duty"
+        ],
+        [
+         "Counter staff",
+         "ID check, MLA check, ticket, disclosure, photos, tagging"
+        ],
+        [
+         "{compliance_lead}",
+         "Weekly default list, forfeiture notices, monthly ticket-number audit"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves loans over the shop limit, handles complaints and losses, signs this procedure"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly check",
+     "blocks": [
+      {
+       "ul": [
+        "Pull 10 tickets (or all, if fewer) and check every required field, the charges and the disclosure.",
+        "Confirm every ticket number for the month is accounted for, including voids.",
+        "Record the results and any fixes in the compliance log."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner does every step. Use ticket software that blocks charges above the Ohio limits and prints the Truth in Lending box automatically; do the monthly check on the first business day.",
+    "small": "Name one {compliance_lead}. Loans over a set amount need a second person's initials.",
+    "mid": "Written sign-off on this procedure by each employee. Quarterly ticket audits with results reported to {owner}.",
+    "large": "One procedure owner per store, a central audit team that samples each store quarterly, and system controls that stop a ticket missing a required field."
+   },
+   "risk": "Numbered tickets with full descriptions let police trace stolen goods and let customers prove what they pledged. Rate and fee limits and the forfeiture notice protect people who borrow small amounts against their belongings.",
+   "tested": "Expect the Division or police to pull tickets in number order, ask where missing numbers went, compare charges to R.C. 4727.06, look for the Truth in Lending box, and ask for proof of mailing on forfeitures.",
+   "records": [
+    "Pawn and purchase tickets, shop copy, in number order: at least 2 years after the final entry (R.C. 4727.07, 4727.08)",
+    "Item photos linked to ticket number: same as the ticket",
+    "Forfeiture notices and proof of mailing: same as the ticket",
+    "Redemption records with redeemer ID and signature: same as the ticket",
+    "Monthly audit log: 2 years"
+   ],
+   "citations": [
+    "R.C. 4727.06",
+    "R.C. 4727.07",
+    "R.C. 4727.08",
+    "R.C. 4727.10",
+    "R.C. 4727.11",
+    "12 CFR 1026.17",
+    "12 CFR 1026.18"
+   ],
+   "source_ids": [
+    "orc-4727-06",
+    "orc-4727-07",
+    "orc-4727-08",
+    "orc-4727-10",
+    "orc-4727-11",
+    "ecfr-1026-17",
+    "ecfr-1026-18",
+    "cfpb-interp-17"
+   ]
+  },
+  {
+   "id": "pawn-metals-purchase",
+   "name": "Precious metals purchase and hold procedure",
+   "icon": "gem",
+   "summary": "How {business} buys gold, silver, platinum, coins and jewelry from the public, records each buy, reports it and holds it before resale or melt.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every purchase of articles containing gold, silver, platinum or other precious metals or jewels by {business} at {address}, including purchases at shows under a temporary exhibition permit. License: {license}. Owner: {compliance_lead}. Effective {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the buy",
+     "blocks": [
+      {
+       "ol": [
+        "Check a current photo ID. Record the seller's name, age, home address, ID number and a short physical description (height, build, hair).",
+        "Do not buy from anyone under 18, anyone who appears drunk or high, or anyone on the shop's written police list.",
+        "Test the item (acid, electronic tester or XRF). Record metal, karat or fineness, weight, maker, and every letter, number or mark.",
+        "Photograph the item and any marks. Link the photos to the receipt number.",
+        "Write the price and how it was paid on the numbered receipt. Pay by check or electronic transfer when the price is over the shop's cash limit of $____.",
+        "Watch for red flags: large amounts of new or broken jewelry, many identical items, a seller who won't give an address, a seller who asks you not to keep a record. Ask questions; refuse if answers don't add up, and tell {compliance_lead}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: report and hold",
+     "blocks": [
+      {
+       "ol": [
+        "Include every item in the daily police report the next business day.",
+        "Tag the item with the receipt number, purchase date and release date: 5 days after purchase for dealer buys, 15 days for items bought outright under a pawnbroker license.",
+        "Keep held items in Ohio, whole and unaltered. No melting, stone removal, cleaning or shipping to a refiner during the hold.",
+        "If police give written notice that an item may be stolen, change the tag to POLICE HOLD and keep it 30 days unless police release it in writing.",
+        "After the release date, {compliance_lead} or a second staff member signs the release log before the item goes to sale or scrap."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Shows and buying events",
+     "blocks": [
+      {
+       "ol": [
+        "Get a temporary exhibition permit for the event; an event may run no more than seven days.",
+        "Notify the superintendent or the local police chief in writing at least two weeks before the event opens.",
+        "Display the permit at the booth and use the same receipts, ID checks and photos as in the shop."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "If {business} is an exempt jeweler or coin buyer",
+     "blocks": [
+      {
+       "ul": [
+        "Keep a record of each public purchase for at least 12 months: date and time, seller name, home address, how ID was checked, physical description, item description, price and payment method.",
+        "Do not buy from anyone known or believed to be under 18.",
+        "Within 60 days of opening a new location, tell the local police chief in writing where the records are kept.",
+        "Trade-ins toward a retail sale of equal or greater value are not purchases."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use a phone camera and a bound, numbered receipt book or simple app; a locked bin labeled with release dates works as the hold area.",
+    "small": "Name one person to sign releases. Keep scrap and held items in separate locked containers.",
+    "mid": "Point-of-sale system that will not release an item before its date. Monthly reconciliation of held items to receipts.",
+    "large": "Central reporting to each local police system, refiner shipments only from a released-inventory report, and quarterly independent sampling."
+   },
+   "risk": "Gold and jewelry are easy to steal and quick to melt. The record, daily report and hold give police a short window to find stolen property before it disappears.",
+   "tested": "Expect police or the Division to ask for the purchase book in number order, check that seller ID and descriptions are complete, ask to see a listed item on demand, and compare purchase dates with refiner shipments.",
+   "records": [
+    "Purchase receipts and books, in number order (R.C. 4728.06 sets no period; keep at least 2 years, matching the pawn rule)",
+    "Item photos linked to receipt",
+    "Daily police reports and proof sent",
+    "Hold and release log",
+    "Exempt retailers: public purchase record, at least 12 months (R.C. 4728.12)"
+   ],
+   "citations": [
+    "R.C. 4728.04",
+    "R.C. 4728.06",
+    "R.C. 4728.07",
+    "R.C. 4728.09",
+    "R.C. 4728.12",
+    "R.C. 4727.12"
+   ],
+   "source_ids": [
+    "orc-4728-04",
+    "orc-4728-06",
+    "orc-4728-07",
+    "orc-4728-09",
+    "orc-4728-12",
+    "orc-4727-12",
+    "ecfr-1027-210"
+   ]
+  },
+  {
+   "id": "pawn-police-stolen",
+   "name": "Police reporting and stolen-property response",
+   "icon": "shield",
+   "summary": "How {business} sends the daily police report, handles police holds and lists, and returns stolen property.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "{business} reports what it takes in every day to the local police chief (or the county sheriff where there is no chief) and cooperates with stolen-property investigations. Contact for police: {compliance_lead}, {phone}, {email}. Effective {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the daily report",
+     "blocks": [
+      {
+       "ol": [
+        "Each morning, {compliance_lead} sends the prior day's report on the form or electronic system the police department provides.",
+        "The report lists a description of every item pledged or purchased and its ticket or receipt number.",
+        "Save the confirmation or a copy of what was sent, dated.",
+        "If the system is down, call the department, send the report another way they accept, and log it.",
+        "Check weekly that every ticket number appears in a sent report."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: police lists and inspections",
+     "blocks": [
+      {
+       "ol": [
+        "Keep every written notice from police, the sheriff or the State Highway Patrol naming a known or suspected thief in a binder or system flag at the counter.",
+        "Staff check the list before every deal. A match means no deal; tell {compliance_lead}.",
+        "When police or the Division ask to inspect records, show the requested records and items. {compliance_lead} logs who came, what they saw and what they took (get a receipt for anything taken)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: police hold notice",
+     "blocks": [
+      {
+       "ol": [
+        "Read the written notice. Pull the item, tag it POLICE HOLD with the date and the notice number.",
+        "Hold it 30 days from the day its information first had to be reported, unless police release it in writing.",
+        "Do not tell the seller about an active investigation unless police say you may."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: returning stolen property",
+     "blocks": [
+      {
+       "ol": [
+        "When police identify the true owner in writing, {owner} decides whether to return the item directly or wait for a court order. Record the decision.",
+        "Get the owner's signed receipt and police case number when returning the item.",
+        "Seek repayment from the seller or pledgor of the amount paid or loaned (plus allowed interest and storage for pawns). Keep copies of demands sent."
+       ]
+      },
+      {
+       "table": [
+        [
+         "Event",
+         "Who acts",
+         "Record"
+        ],
+        [
+         "Daily report",
+         "{compliance_lead}",
+         "Copy or confirmation"
+        ],
+        [
+         "Police list match",
+         "Counter staff",
+         "Refusal log"
+        ],
+        [
+         "Hold notice",
+         "{compliance_lead}",
+         "Hold log"
+        ],
+        [
+         "Return to owner",
+         "{owner}",
+         "Owner receipt and case number"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner sends the report at opening each day; set a phone reminder. A simple notebook works as the hold and refusal log.",
+    "small": "Back-up person trained to send the report when {compliance_lead} is out.",
+    "mid": "Integrate the ticket system with the police reporting system; weekly reconciliation of tickets to reports, signed off.",
+    "large": "A list of each store's police agency and system, central monitoring that every store reported every day, and quarterly review of holds and returns."
+   },
+   "risk": "Daily reports and holds are how police match stolen goods to theft reports before they are sold or melted. Fast cooperation also limits the shop's losses and legal exposure.",
+   "tested": "Expect police to compare their report records with your ticket numbers, ask to see the written suspect list at the counter, and check that held items were not sold.",
+   "records": [
+    "Daily reports and confirmations: 2 years",
+    "Police suspect-list notices: while in effect, then 2 years",
+    "Hold notices and hold log: 2 years after release",
+    "Return-to-owner receipts: 2 years",
+    "Inspection log: 2 years"
+   ],
+   "citations": [
+    "R.C. 4727.09",
+    "R.C. 4727.10",
+    "R.C. 4727.12",
+    "R.C. 4728.06",
+    "R.C. 4728.07",
+    "R.C. 4728.09"
+   ],
+   "source_ids": [
+    "orc-4727-09",
+    "orc-4727-10",
+    "orc-4727-12",
+    "orc-4728-06",
+    "orc-4728-07",
+    "orc-4728-09"
+   ]
+  },
+  {
+   "id": "pawn-aml-dpms",
+   "name": "AML program for a precious metals dealer (shop version)",
+   "icon": "bank",
+   "summary": "The written anti-money laundering program {business} keeps as a dealer in precious metals, stones or jewels, sized for a shop counter.",
+   "sections": [
+    {
+     "h": "Purpose and who it covers",
+     "blocks": [
+      {
+       "p": "{business} buys and sells covered goods: jewels, precious metals, precious stones, and finished goods that get at least half their value from them. This program meets 31 CFR 1027.210. It covers all buying and selling except pawn loans and sales of forfeited pawn collateral. Compliance officer: {compliance_lead}. Approved by {owner} ({owner_title}) on {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Step 1: Are we a dealer this year?",
+     "blocks": [
+      {
+       "ol": [
+        "Every January, {compliance_lead} totals last year's purchases and sales of covered goods, leaving out pawn transactions.",
+        "If both purchases and sales were over $50,000, {business} is a dealer and this program applies. A retailer counts only purchases from people other than dealers and retailers (for example, the public).",
+        "File the math with this program. If {business} just crossed the line, the program must be in place within six months."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 2: Risk assessment",
+     "blocks": [
+      {
+       "p": "{compliance_lead} writes a one-page risk assessment each year and when the business changes. Rate each row low, medium or high and say why."
+      },
+      {
+       "table": [
+        [
+         "Risk factor",
+         "Our situation",
+         "Rating"
+        ],
+        [
+         "Products (scrap gold, bullion, loose stones, watches)",
+         "",
+         ""
+        ],
+        [
+         "Customers and suppliers (public sellers, other dealers, foreign suppliers)",
+         "",
+         ""
+        ],
+        [
+         "How we pay and get paid (cash, wires, third-party payments)",
+         "",
+         ""
+        ],
+        [
+         "Channels (counter, shows, online, mail-in)",
+         "",
+         ""
+        ],
+        [
+         "Places (sellers or payments tied to high-risk countries or Treasury special measures)",
+         "",
+         ""
+        ],
+        [
+         "How often we deal with people who are not established customers",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 3: Counter controls",
+     "blocks": [
+      {
+       "ol": [
+        "Identify every seller and buyer over $____ with a photo ID and record it.",
+        "Red flags staff must notice: large cash or many money orders or cashier's checks in sequence; payment from a third party; reluctance to give contact or business details; a request not to keep records; a deal that does not fit the customer; terms unlike normal industry practice.",
+        "When a red flag appears, staff pause the deal and ask reasonable questions (where did this come from, why this payment method).",
+        "If the answers are not satisfactory, staff may refuse, withdraw from or end the deal. {compliance_lead} decides; staff never warn the customer about a report.",
+        "Log every red flag, the questions asked, the answers and the decision.",
+        "Cash over $10,000 in one deal or related deals: follow the cash handling and Form 8300 procedure.",
+        "Screen new suppliers and large buyers against the OFAC sanctions list; see the school's AML course."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 4: Compliance officer, training and testing",
+     "blocks": [
+      {
+       "ul": [
+        "{compliance_lead} keeps this program current, updates it when risks or rules change, and makes sure staff are trained.",
+        "Training: at hire and every year for anyone who buys, sells or handles covered goods; keep a sign-in sheet and the materials.",
+        "Independent test: every ____ months (at least yearly for medium or high risk) by someone who is not {compliance_lead} and does not run the program. The tester samples logs and deals and writes up findings; {owner} signs off on fixes.",
+        "Give this program to FinCEN or its designee (usually the IRS) on request."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner is the compliance officer. The independent test can be an outside bookkeeper, CPA or a trusted dealer colleague who is not involved in running the program.",
+    "small": "One employee as compliance officer with the owner's written approval of the program; a short annual training at a staff meeting.",
+    "mid": "Named compliance officer with time set aside, quarterly red-flag log review, independent test yearly by an outside firm or internal auditor.",
+    "large": "Board or owner committee approval, compliance staff separate from buying, transaction monitoring software, risk assessment per location, independent testing by an outside reviewer."
+   },
+   "risk": "Gold, gems and jewelry hold a lot of value in a small package and are easy to sell, which makes them useful for moving or hiding criminal money. The program makes the shop notice and refuse deals that look like that.",
+   "tested": "Expect an IRS Bank Secrecy Act examiner to ask for the written program and senior management approval, the risk assessment, the dealer-threshold math, training records, the red-flag log and the last independent test report.",
+   "records": [
+    "Dealer threshold calculation: each year, keep 5 years",
+    "Risk assessment: each version, 5 years",
+    "Red-flag and refusal log: 5 years",
+    "Training records: 5 years",
+    "Independent test reports and fixes: 5 years",
+    "Five years is this school's suggested period for all of the above, matching Form 8300 retention; we did not confirm a Part 1027-specific retention rule"
+   ],
+   "citations": [
+    "31 CFR 1027.100",
+    "31 CFR 1027.210",
+    "31 CFR 1010.330"
+   ],
+   "source_ids": [
+    "ecfr-1027-100",
+    "ecfr-1027-210",
+    "ecfr-1010-205",
+    "lii-1010-330"
+   ]
+  },
+  {
+   "id": "pawn-mla-screening",
+   "name": "Military Lending Act screening procedure",
+   "icon": "shield",
+   "summary": "How {business} finds out whether a pawn borrower is protected by the Military Lending Act and what it does when they are.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure applies to every pawn loan and renewal by {business}. A covered borrower is an active-duty servicemember on orders longer than 30 days or in Active Guard and Reserve duty, or their dependent, at the time the loan is made. For covered borrowers the all-in military APR may not exceed 36%. Owner: {compliance_lead}. Effective {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the check",
+     "blocks": [
+      {
+       "ol": [
+        "For every new pawn loan and every renewal written as a new loan, check the customer in the Defense Department's MLA database using last name, date of birth and Social Security number. A nationwide consumer report with a military status indicator also qualifies.",
+        "Run the check when the customer starts the loan or no more than 30 days before.",
+        "Save the result (PDF or screen record) under the ticket number.",
+        "Do not use the database to look back at whether someone was covered on a past loan.",
+        "A customer's signed statement is not a substitute for the check."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: if the customer is covered",
+     "blocks": [
+      {
+       "ol": [
+        "{business} policy (choose one and record it here): (a) {business} does not make pawn loans to covered borrowers, or (b) {business} uses its MLA ticket.",
+        "Under (a): explain politely that the shop cannot make this loan; an outright sale is a separate transaction and not credit.",
+        "Under (b): use the MLA ticket. The finance charge, storage and any other fees together must keep the military APR at or below 36%. Example: on a one-month $100 loan, total charges may be about $3.",
+        "Give the military APR statement and a description of the payment obligation in writing and orally (in person, or through the toll-free number printed on the ticket). Also give the Truth in Lending disclosure.",
+        "The MLA ticket has no arbitration clause, no waiver of legal rights, no unreasonable notice requirement, no prepayment penalty, and never uses a vehicle title as security.",
+        "{compliance_lead} reviews every MLA ticket the same day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly check",
+     "blocks": [
+      {
+       "ul": [
+        "Match every pawn ticket for the month to a saved MLA check result.",
+        "Recalculate the military APR on every MLA ticket.",
+        "Record exceptions and fixes in the compliance log; tell {owner} of any covered loan above 36%."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do the database check on the shop computer or tablet at the counter before writing every ticket; keep the printout stapled to the shop copy.",
+    "small": "Ticket software that will not print a ticket until a check result is attached.",
+    "mid": "Monthly 100% match of tickets to checks, sign-off by {compliance_lead}, and annual staff training on covered status.",
+    "large": "Automated database or consumer-report checks built into the loan system, a centrally approved MLA ticket, independent quarterly testing, and reporting to leadership."
+   },
+   "risk": "Congress capped credit costs for active-duty families because high-cost loans were hurting readiness and finances. A loan that breaks the rule is void, and borrowers can sue for at least $500 per violation.",
+   "tested": "Expect an examiner to match pawn tickets to saved MLA check results dated at or within 30 days before each loan, recalculate the military APR on covered loans, and read the ticket for arbitration clauses.",
+   "records": [
+    "MLA check result for each loan: keep with the ticket, at least 2 years (the Texas regulator recommends 2 years after the last event; civil suits can be filed up to 5 years after a violation)",
+    "MLA tickets and disclosures: same as the ticket",
+    "Monthly match report: 5 years"
+   ],
+   "citations": [
+    "10 U.S.C. 987",
+    "32 CFR 232.3",
+    "32 CFR 232.4",
+    "32 CFR 232.5",
+    "32 CFR 232.6",
+    "32 CFR 232.8"
+   ],
+   "source_ids": [
+    "lii-usc-987",
+    "ecfr-232-3",
+    "lii-232-4",
+    "ecfr-232-5",
+    "ecfr-232-6",
+    "lii-232-8",
+    "occc-b16-6",
+    "cfpb-firstcash"
+   ]
+  },
+  {
+   "id": "pawn-cash-8300",
+   "name": "Cash handling and Form 8300 procedure for a shop",
+   "icon": "calculator",
+   "summary": "How {business} counts, limits, logs and reports large cash payments and payouts.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers cash {business} receives (bullion and jewelry sales, loan repayments, layaways) and cash it pays out (gold buys, pawn loans). Owner: {compliance_lead}. Effective {effective}. Next review: {review_date}. The school's AML course explains Form 8300 in full."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: taking in cash",
+     "blocks": [
+      {
+       "ol": [
+        "Count large cash twice, in front of the customer, with a second staff member when one is present.",
+        "Log every cash receipt over $____ with the customer's name and ticket or invoice number.",
+        "Add up cash from the same customer within 24 hours, and related payments over the year (layaways and installments).",
+        "When the total passes $10,000, verify the customer's ID and fill in Form 8300 (U.S. and foreign currency; for retail sales of jewelry and collectibles, cashier's checks, money orders, bank drafts and traveler's checks of $10,000 or less also count as cash).",
+        "{compliance_lead} files Form 8300 within 15 days, electronically if {business} files 10 or more other information returns a year, and saves a copy of the filed form.",
+        "By January 31 of the next year, send each person named on a Form 8300 a written statement.",
+        "Never suggest a customer split payments to avoid a report. If a customer tries, treat it as a red flag under the AML program; you may file a voluntary Form 8300."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: paying out cash",
+     "blocks": [
+      {
+       "ol": [
+        "Set a cash payout limit of $____ per customer per day; pay above it by check or electronic transfer.",
+        "Two people sign for payouts over $____.",
+        "Keep cash drawers at a set float; move extra to the safe every ____ hours."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: end of day",
+     "blocks": [
+      {
+       "ol": [
+        "Balance each drawer against tickets and receipts; two people sign the count.",
+        "Investigate any shortage over $____ the same day and log it.",
+        "Make bank deposits on varied schedules and routes."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep a simple cash log and do Form 8300s yourself on the BSA E-Filing System; use the January calendar reminder for statements.",
+    "small": "Second-person counts for large cash; one trained Form 8300 filer and a backup.",
+    "mid": "Point-of-sale aggregation report for each customer, weekly review by {compliance_lead}, and dual control of the safe.",
+    "large": "Automated aggregation across stores, central 8300 filing team, armored deposits, and annual independent testing."
+   },
+   "risk": "Large cash deals can hide money from crime or tax evasion, and cash invites theft. Reports to the IRS and tight cash controls reduce both risks.",
+   "tested": "Expect an IRS examiner to compare large cash sales in your records with your filed Forms 8300, check filing dates against the 15-day rule, and ask for customer statements and five years of copies.",
+   "records": [
+    "Filed Forms 8300: 5 years from filing",
+    "Customer statements sent: 5 years",
+    "Cash logs and aggregation reports: 5 years",
+    "Daily drawer counts: 2 years"
+   ],
+   "citations": [
+    "31 CFR 1010.330",
+    "26 U.S.C. 6050I (Form 8300)"
+   ],
+   "source_ids": [
+    "lii-1010-330",
+    "irs-8300"
+   ]
+  },
+  {
+   "id": "pawn-storage-inventory",
+   "name": "Secure storage and inventory procedure",
+   "icon": "lock",
+   "summary": "How {business} stores pledged and purchased goods so they come back in the same condition and every item matches a ticket.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "{business} must return pledged goods when a loan is paid and must replace items lost or ruined by its own negligence. This procedure covers storage, holds and counts at {address}. Owner: {compliance_lead}. Effective {effective}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: storage",
+     "blocks": [
+      {
+       "ol": [
+        "Bag or box each item with its ticket number, the date, and the release or due date on a tag.",
+        "Keep jewelry, coins and bullion in a locked safe or vault; electronics and tools in a locked storage room; firearms as the firearms security policy requires.",
+        "Keep pawned items, held purchases, police holds and sale inventory in separate, labeled areas.",
+        "Only named staff have safe or vault access; log who opens it.",
+        "Keep alarm and camera systems on; keep video for ____ days.",
+        "Check that insurance covers goods in storage; review the policy each year."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: counts",
+     "blocks": [
+      {
+       "ol": [
+        "Each week, count the safe and match a sample of 20 items to open tickets.",
+        "Each month (or quarter for slow shops), do a full count of pawned goods against the open-ticket list.",
+        "A missing item is reported to {owner} the same day, checked against video and records, and reported to police if stolen.",
+        "If an item is lost or damaged by shop negligence, offer an identical replacement or, if none is reasonably available, a like item; record the outcome."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: release",
+     "blocks": [
+      {
+       "ul": [
+        "Nothing leaves storage for sale or scrap before its tag date.",
+        "A second person checks the tag and the ticket and initials the release log."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "One safe and a locked back room; do the weekly count every Monday and keep the count sheet in the safe.",
+    "small": "Two-person access to the safe for items over $____ and a monthly full count.",
+    "mid": "Barcode tags, inventory system tied to tickets, monthly count by someone outside the counter staff.",
+    "large": "Central vault standards, surprise counts by internal audit, separation of buying, storage and sales duties, and loss reporting to leadership."
+   },
+   "risk": "Customers are trusting the shop with their property, and Ohio makes the shop replace what it loses through negligence. Good storage and counts also stop staff theft and show police that held items were kept.",
+   "tested": "Expect the Division or police to ask to see a listed item on demand, look at how held items are separated, and compare open tickets with what is on the shelf.",
+   "records": [
+    "Count sheets and exception reports: 2 years",
+    "Safe access log: 2 years",
+    "Release log: 2 years",
+    "Loss and replacement records: 2 years"
+   ],
+   "citations": [
+    "R.C. 4727.11",
+    "R.C. 4727.12",
+    "R.C. 4728.06",
+    "R.C. 4728.09"
+   ],
+   "source_ids": [
+    "orc-4727-11",
+    "orc-4727-12",
+    "orc-4728-06",
+    "orc-4728-09"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "orc-ch4727",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code Chapter 4727, Pawnbrokers (table of sections)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4727",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-02",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.02, License required",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-03",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.03, Experience and fitness; fees, liquid assets, renewal (version effective December 29, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.03/12-29-2023",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-04",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.04, Application for license; posting license",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-06",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.06, Interest charges",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-07",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.07, Statement to seller or pledgor",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-08",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.08, Maintenance and use of pawn and purchase forms",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.08",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-09",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.09, Furnishing information to police chief or sheriff",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.09",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-10",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.10, Prohibited transactions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.10",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-11",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.11, Redemption, forfeiture of pawned property",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.11",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-12",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.12, Required retention period",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.12",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-19",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.19, Continuing education",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.19",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-20",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.20, Maintaining liquid assets or surety bond; notice of action against licensee",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.20",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4727-21",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4727.21, State is exclusive regulator of pawnbroker",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4727.21",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-ch4728",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code Chapter 4728, Precious Metals Dealers (table of sections)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4728",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-01",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.01, Precious metals dealer definitions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-02",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.02, License requirements",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-03",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.03, License qualifications and fees (version effective December 29, 2023)",
+   "url": "https://codes.ohio.gov/orc/section-4728.03",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-04",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.04, License application; temporary exhibition permit",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-06",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.06, Records",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-07",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.07, Daily report of items received to police department",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-09",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.09, Retention period; stolen property",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.09",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-11",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.11, Chapter not applicable",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.11",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4728-12",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4728.12, Person exempt from license requirement",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4728.12",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "dfi-pb-renewal",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Commerce, Division of Financial Institutions",
+   "title": "2024 Pawnbroker Renewal Checklist and Application",
+   "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/FIIN/CF/fiin_2024PBRenewalChecklistApplication.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-1027-100",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1027.100, Definitions (dealers in precious metals, precious stones, or jewels)",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1027/subpart-A/section-1027.100",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-1027-210",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1027.210, Anti-money laundering programs for dealers in precious metals, precious stones, or jewels",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1027/subpart-B/section-1027.210",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-1010-205",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "31 CFR 1010.205, Exempted anti-money laundering programs for certain financial institutions",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-B/section-1010.205",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "irs-8300",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Form 8300 and reporting cash payments of over $10,000 (reviewed for the school's AML course)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-8300-and-reporting-cash-payments-of-over-10000",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "lii-1010-330",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "31 CFR 1010.330, Reports relating to currency in excess of $10,000 received in a trade or business (reviewed for the school's AML course)",
+   "url": "https://www.law.cornell.edu/cfr/text/31/1010.330",
+   "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "cfpb-interp-17",
+   "kind": "regulator",
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "Regulation Z official interpretation, Section 1026.17, comment 17(c)(1)-18 (pawn transactions)",
+   "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-17/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-1026-17",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "12 CFR 1026.17, General disclosure requirements (closed-end credit)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.17",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-1026-18",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "12 CFR 1026.18, Content of disclosures (closed-end credit)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.18",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-232-3",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "32 CFR 232.3, Definitions (Military Lending Act rule)",
+   "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-II/subchapter-O/part-232/section-232.3",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-232-4",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "32 CFR 232.4, Terms of consumer credit extended to covered borrowers (36 percent MAPR)",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.4",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-232-5",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "32 CFR 232.5, Optional identification of covered borrower (safe harbor)",
+   "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-II/subchapter-O/part-232/section-232.5",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-232-6",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "32 CFR 232.6, Mandatory loan disclosures",
+   "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-II/subchapter-O/part-232/section-232.6",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-232-8",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "32 CFR 232.8, Limitations",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.8",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-usc-987",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "10 U.S.C. 987, Terms of consumer credit extended to members and dependents: limitations (Military Lending Act)",
+   "url": "https://www.law.cornell.edu/uscode/text/10/987",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "cfpb-firstcash",
+   "kind": "regulator",
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "CFPB reaches settlement with FirstCash, Inc. and its subsidiaries for Military Lending Act violations (July 11, 2025)",
+   "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-reaches-settlement-with-firstcash-inc-and-its-subsidiaries-for-military-lending-act-violations/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "occc-b16-6",
+   "kind": "regulator",
+   "publisher": "Texas Office of Consumer Credit Commissioner",
+   "title": "Advisory Bulletin B16-6, Military Lending Act rule and pawn transactions (revised January 5, 2017)",
+   "url": "https://occc.texas.gov/sites/default/files/uploads/disclosures/b16-6-pawn-mla-rule-1-5-17.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "huntco-case",
+   "kind": "compilation",
+   "publisher": "Midpage (case summary)",
+   "title": "Huntco Pawn Holdings, LLC v. U.S. Department of Defense, 240 F. Supp. 3d 206 (D.D.C. Oct. 3, 2016), summary",
+   "url": "https://app.midpage.ai/case/huntco-pawn-holdings-llc-v-7242512",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "chn-huntco",
+   "kind": "news",
+   "publisher": "Courthouse News Service",
+   "title": "Pawnbrokers say new lending law is ruinous (July 13, 2016)",
+   "url": "https://courthousenews.com/pawnbrokers-say-new-lending-law-is-ruinous/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "garcia-vcfca",
+   "kind": "government",
+   "publisher": "Office of U.S. Representative Jesus 'Chuy' Garcia",
+   "title": "Veterans and Consumers Fair Credit Act, one-page summary",
+   "url": "https://chuygarcia.house.gov/sites/evo-subsites/chuygarcia-evo.house.gov/files/Veterans%20and%20Consumers%20Fair%20Credit%20Act--General%20One%20Pager%20%283%29%20%28002%29.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-16-23",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "16 CFR Part 23, Guides for the jewelry, precious metals, and pewter industries (FTC Jewelry Guides)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "mn-325f-736",
+   "kind": "statute",
+   "publisher": "Minnesota Office of the Revisor of Statutes",
+   "title": "Minnesota Statutes 325F.736, Precious metal dealers: holding period",
+   "url": "https://www.revisor.mn.gov/statutes/cite/325F.736/pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "md-12-305",
+   "kind": "statute",
+   "publisher": "Maryland General Assembly",
+   "title": "Maryland Business Regulation Article 12-305, Precious metal object dealers: holding period",
+   "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gbr/12-305.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ca-capss",
+   "kind": "government",
+   "publisher": "California Department of Justice",
+   "title": "California Pawn and Secondhand Dealer System (CAPSS) frequently asked questions",
+   "url": "https://www.oag.ca.gov/system/files/media/capss-faqs.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fl-hb1345-analysis",
+   "kind": "government",
+   "publisher": "Florida House of Representatives",
+   "title": "Bill analysis, CS/HB 1345 (2026), Statewide Data Sharing of Secondhand Dealer, Secondary Metals Recycler, and Pawnbroker Transactions (Feb. 5, 2026)",
+   "url": "https://flsenate.gov/Session/Bill/2026/1345/Analyses/h1345.CRM.PDF",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fl-hb1345-status",
+   "kind": "government",
+   "publisher": "The Florida Senate",
+   "title": "CS/HB 1345 (2026) bill history",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1345",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-II/subchapter-O/part-232/section-232.8",
+   "on": "2026-12-21",
+   "result": "client error; read the same section on Cornell LII instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section987&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "client error; read 10 U.S.C. 987 on Cornell LII instead"
+  },
+  {
+   "url": "https://www.law.cornell.edu/uscode/text/18/923",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://www.law.cornell.edu/cfr/text/27/478.124",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/applications-and-forms/pawnbroker-renewal-2026",
+   "on": "2026-12-21",
+   "result": "not fetched: hourly fetch limit reached"
+  }
+ ],
+ "gaps": [
+  "Several codes.ohio.gov, eCFR and Cornell pages were served from the research tool's stored copies dated October to December 2026; no newer amendments were seen, but a same-day check of each page was not possible.",
+  "Ohio pawnbroker license fee: R.C. 4727.03 leaves it to the superintendent; the $600 per location figure is from the Division's 2024 renewal checklist. The 2026 renewal page was found but not read, so the 2026 fee was not confirmed.",
+  "Ohio precious metals dealer license fee: the statute caps it at $300 and lets the superintendent set it; the actual fee and the temporary exhibition permit fee were not found.",
+  "R.C. 4728.06 sets no retention period for dealer purchase books; the templates suggest keeping them at least two years to match the pawn rule. R.C. 4728.08 (purchases from intoxicated persons) was known only from the chapter's table of sections; its text was not read.",
+  "Ohio Administrative Code rules for pawnbrokers and precious metals dealers (adopted under R.C. 4727.13) were not read, so any rule-level form or record details are not included.",
+  "R.C. 4727.21 makes the state the sole regulator of pawnbrokers but does not name cities; whether it preempts a specific city ordinance (for example, an electronic reporting vendor requirement) is not settled here. Chapter 4728 has no matching preemption section in the table of sections read.",
+  "Military Lending Act: no Defense Department interpretation specific to pawn beyond its 2016 interpretive rule (cited by the Texas OCCC bulletin, not read directly) was found. Whether a pawn renewal or extension is a new transaction needing a new check is stated here only as Texas OCCC's view.",
+  "The 2015 MLA final rule's preamble discussion of pawn (80 FR 43560) was not read; the Huntco case summary used is a third-party compilation, not the opinion itself. The case's final outcome after the October 3, 2016 injunction ruling was not checked.",
+  "Veterans and Consumers Fair Credit Act: the summary read gives no bill number or Congress, and the bill's current status was not checked.",
+  "31 CFR 1027.210 shows a last-amended date of August 3, 2026 on eCFR; what changed was not identified. FinCEN's April 2026 AML program proposal (see the AML course) was not checked for dealer-specific changes.",
+  "Federal firearms licensing for pawnbrokers (18 U.S.C. 923) and redemption background checks (27 CFR 478.124) could not be read because the shared fetch budget ran out; the course points to the Firearms dealers course instead of stating those rules.",
+  "Form 8300 facts (15 days, January 31 statements, e-filing at 10 or more returns, five-year retention) come from the IRS page and 31 CFR 1010.330 as reviewed for the school's AML course on December 19, 2026; they were not re-read for this course.",
+  "state_directory is null: no official list of every state's pawn or precious metals regulator was found and read. Hold periods quoted for other states are limited to Minnesota and Maryland.",
+  "California CAPSS's reporting deadline and whether it replaced local paper forms were not stated on the FAQ read.",
+  "No Ohio Division of Financial Institutions small business, ombudsman or feedback page was read, so push_back.feedback_url is null; Ohio committee names were not verified, so they are described in plain words."
+ ]
+}

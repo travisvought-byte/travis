@@ -20,8 +20,10 @@ REEFER_BUILDER = "https://the-reefer.com/cannabis-compliance-templates.html"
 REEFER_AOV = "https://the-reefer.com/ohio-anything-of-value-policy.html"  # OAC 1301:18-9-07, effective January 1, 2027 (read December 20, 2026)
 
 # Course order on the home page: the foundation first, then by how many businesses each reaches.
-ORDER = ["basics", "employers", "data-security", "accessibility", "nonprofits", "food", "aml",
-         "health-privacy", "alcohol", "tobacco-vape", "trucking", "childcare", "charitable-gaming", "firearms"]
+ORDER = ["basics", "employers", "data-security", "accessibility", "nonprofits", "food", "contractors",
+         "landlords", "events", "salons", "auto-dealers", "tax-preparers", "aml", "pawn-metals",
+         "collections-lending", "health-privacy", "home-care", "residential-care", "alcohol", "tobacco-vape",
+         "hemp", "trucking", "childcare", "charitable-gaming", "firearms"]
 
 # Free sister guides that fit a course, shown as "Related free guides".
 RELATED = {
@@ -35,6 +37,15 @@ RELATED = {
     "aml": [("Cannabis banking under FinCEN's 2026 guidance", "https://travisvought.com/banking/", "For cannabis businesses and their banks"), ("Ohio cannabis anything-of-value policy", REEFER_AOV, "Required of Ohio licensees from January 1, 2027")],
     "tobacco-vape": [("The Reefer: cannabis compliance", REEFER, "Licensed cannabis rules for 40 state programs")],
     "data-security": [("Earth Rules: AI guide", "https://earthrules.org/ai/", "What AI is good for, with pros and cons")],
+    "hemp": [("The Reefer: cannabis compliance", REEFER, "Licensed cannabis rules for 40 state programs"),
+             ("OhioWeed", "https://ohioweed.org/", "Ohio cannabis and hemp directory")],
+    "home-care": [("Mobility Talk", "https://mobilitytalk.org/", "Disability and mobility resources and advocacy"),
+                  ("Veteran resource guide", "https://guide.vethomeguard.org/", "Care and benefits for veterans and families")],
+    "residential-care": [("Veteran resource guide", "https://guide.vethomeguard.org/", "Care and benefits for veterans and families"),
+                         ("Mobility Talk", "https://mobilitytalk.org/", "Disability and mobility resources and advocacy")],
+    "events": [("Find Bingo", "https://www.findbingo.org/", "Bingo halls and charity games in every state")],
+    "landlords": [("Mobility Talk: know your rights", "https://mobilitytalk.org/know-your-rights.html", "Disability rights in housing and public places")],
+    "pawn-metals": [("Cannabis banking under FinCEN's 2026 guidance", "https://travisvought.com/banking/", "How banks treat cash businesses now")],
 }
 
 SIZES = [("solo", "Just me", "A one-person business"),

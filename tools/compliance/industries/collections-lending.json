@@ -1,0 +1,2061 @@
+{
+ "id": "collections-lending",
+ "name": "Debt collection and small consumer lending",
+ "short": "Collections and lending",
+ "icon": "phone",
+ "audience": "Small collection agencies and law-firm collectors, businesses collecting their own accounts, small-dollar and installment lenders, and buy-now-pay-later and rent-to-own operators.",
+ "as_of": "2026-12-21",
+ "summary": "The CFPB writes the federal rules for collectors (FDCPA and Regulation F) and lenders (Truth in Lending, ECOA, FCRA), the FTC enforces against most collectors, the Defense Department sets the Military Lending Act rule, and in Ohio the Division of Financial Institutions licenses small and short-term lenders while the Attorney General polices collectors. The core duties are a correct validation notice, limits on calls and messages, no suits on old debt, accurate credit reporting, clear loan disclosures and adverse action notices, and military borrower checks. Small shops get tripped up by bad account data from creditors, dialer settings that do not match the 7-in-7 rule, and missing written procedures that would support a bona fide error defense.",
+ "regulators": [
+  {
+   "name": "Consumer Financial Protection Bureau (CFPB)",
+   "level": "federal",
+   "role": "Writes Regulation F (FDCPA), Regulation Z (Truth in Lending), Regulation B (ECOA) and Regulation V (FCRA) and the payday rule (12 CFR 1041). Supervises larger nonbank collectors (over $10 million a year in consumer collection receipts) and takes consumer complaints.",
+   "url": "https://www.consumerfinance.gov/",
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "cfpb-payday"
+   ]
+  },
+  {
+   "name": "Federal Trade Commission (FTC)",
+   "level": "federal",
+   "role": "Enforces the FDCPA against most nonbank collectors; it was the only agency to announce public FDCPA enforcement actions in 2024.",
+   "url": "https://www.ftc.gov/",
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "ohag-complaint"
+   ]
+  },
+  {
+   "name": "U.S. Department of Defense (Military Lending Act rule)",
+   "level": "federal",
+   "role": "Writes the Military Lending Act rule (32 CFR part 232) and runs the database lenders use to check covered-borrower status.",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.5",
+   "source_ids": [
+    "lii-232-5",
+    "lii-232-4"
+   ]
+  },
+  {
+   "name": "Federal Communications Commission (FCC)",
+   "level": "federal",
+   "role": "Writes the Telephone Consumer Protection Act rules (47 CFR 64.1200) on autodialed and prerecorded calls and texts, consent and opt-outs.",
+   "url": "https://www.fcc.gov/",
+   "source_ids": [
+    "lii-64-1200"
+   ]
+  },
+  {
+   "name": "Ohio Division of Financial Institutions (Department of Commerce)",
+   "level": "state",
+   "role": "Licenses and examines Ohio small loan and short-term lenders under R.C. Chapter 1321 and takes complaints about them.",
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/guides-and-resources/references-and-resources",
+   "source_ids": [
+    "oh-dfi-refs",
+    "orc-1321",
+    "orc-1321-39"
+   ]
+  },
+  {
+   "name": "Ohio Attorney General, Consumer Protection Section",
+   "level": "state",
+   "role": "Takes complaints about debt collectors and sues collectors under the Ohio Consumer Sales Practices Act.",
+   "url": "https://www.ohioattorneygeneral.gov/FAQ/Debt-collection-FAQs/Where-can-I-file-a-complaint-about-a-debt-collecto",
+   "source_ids": [
+    "ohag-complaint",
+    "ohag-myriad-2023"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Work out which rules reach you",
+   "detail": "You are an FDCPA debt collector if your main business is collecting, or you regularly collect consumer debts owed to someone else. A creditor collecting its own accounts in its own name usually is not, but it becomes one if it uses another name that suggests a third party. Lenders face Truth in Lending, ECOA, the Military Lending Act and state lending law instead.",
+   "citation": "15 U.S.C. 1692a(6)",
+   "source_ids": [
+    "lii-1692a"
+   ]
+  },
+  {
+   "step": "Get the right state license before you lend",
+   "detail": "In Ohio, short-term loans (up to $1,000) need a short-term loan license and small loans need a small loan license from the Division of Financial Institutions. Ohio has no statewide license for collection agencies, but other states may, so check each state where your debtors live.",
+   "citation": "R.C. 1321.02; R.C. 1321.36; R.C. 1321.39",
+   "source_ids": [
+    "orc-1321",
+    "orc-1321-39",
+    "ohsbdc-collections"
+   ]
+  },
+  {
+   "step": "Set up your validation notice",
+   "detail": "Build your first letter on the CFPB's Model Form B-1 so it has every required item and the safe harbor. Send it with or within 5 days of your first contact.",
+   "citation": "12 CFR 1006.34",
+   "source_ids": [
+    "lii-1006-34"
+   ]
+  },
+  {
+   "step": "Program your phone and texting limits",
+   "detail": "Set your dialer to no more than 7 calls in 7 days per debt, no calls for 7 days after a conversation, and no contact before 8 a.m. or after 9 p.m. local time. Put an opt-out in every email and text.",
+   "citation": "12 CFR 1006.14(b); 12 CFR 1006.6(b), (e)",
+   "source_ids": [
+    "lii-1006-14",
+    "lii-1006-6"
+   ]
+  },
+  {
+   "step": "Write furnishing and dispute procedures before you report to credit bureaus",
+   "detail": "Every furnisher needs written accuracy and integrity procedures. A collector also may not report a debt until it has spoken to the consumer or sent a letter and waited for bounce-backs.",
+   "citation": "12 CFR 1022.42; 12 CFR 1006.30(a)",
+   "source_ids": [
+    "lii-1022-42",
+    "lii-1006-30"
+   ]
+  },
+  {
+   "step": "Check every borrower for military status",
+   "detail": "Lenders check the Defense Department's MLA database or a credit report flag at application, and keep the record, so a covered borrower's loan stays at or under 36% MAPR.",
+   "citation": "32 CFR 232.5; 32 CFR 232.4",
+   "source_ids": [
+    "lii-232-5",
+    "lii-232-4"
+   ]
+  },
+  {
+   "step": "Set up records and a complaint log",
+   "detail": "Keep Regulation F records for 3 years after your last collection activity on a debt and call recordings for 3 years from each call. Lenders keep credit applications and adverse action notices for 25 months.",
+   "citation": "12 CFR 1006.100; 12 CFR 1002.12",
+   "source_ids": [
+    "lii-1006-100",
+    "lii-1002-12"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "col-who",
+   "title": "Who these rules reach",
+   "plain": "The Fair Debt Collection Practices Act (FDCPA) and the CFPB's Regulation F cover debt collectors: businesses whose main purpose is collecting, and anyone who regularly collects consumer debts owed to someone else. That includes collection agencies, most debt buyers and law firms that regularly collect. A business collecting its own customers' bills in its own name is usually outside the FDCPA, unless it uses a different name that makes it look like a third party. Debts bought before they were in default are also outside. Lenders have their own set of rules: Truth in Lending disclosures, ECOA adverse action notices, the Military Lending Act and state licensing. In Ohio there is no statewide collection agency license, but collectors still answer to the Ohio Attorney General under the Consumer Sales Practices Act.",
+   "how": [
+    "List every kind of account you collect and whose it is (yours, a client's, bought).",
+    "For each, note whether it was in default when you got it and whether it is a consumer (personal, family or household) debt.",
+    "If you collect your own accounts, collect in your own name only. Never use a made-up agency name.",
+    "If you lend, list each state where you lend and the license each one needs.",
+    "Keep this list with your compliance file and update it when you add a client or product."
+   ],
+   "qa": [
+    {
+     "q": "If I send my own customers' overdue invoices, am I a debt collector under the FDCPA?",
+     "a": "no",
+     "detail": "Not if you collect in your own name. If you use a name other than your own that suggests a third party is collecting, the FDCPA treats you as a debt collector.",
+     "citation": "15 U.S.C. 1692a(6)",
+     "source_ids": [
+      "lii-1692a"
+     ]
+    },
+    {
+     "q": "Does the FDCPA cover business-to-business debts?",
+     "a": "no",
+     "detail": "The FDCPA's 'debt' is a consumer's obligation from a transaction mainly for personal, family or household purposes.",
+     "citation": "15 U.S.C. 1692a(5)",
+     "source_ids": [
+      "lii-1692a"
+     ]
+    },
+    {
+     "q": "Do I need an Ohio license to run a collection agency?",
+     "a": "no",
+     "detail": "Ohio has no statewide collection agency license, but collectors are still covered by R.C. 1319.12 and the Consumer Sales Practices Act. Other states may require a license for collecting from their residents.",
+     "citation": "R.C. 1319.12",
+     "source_ids": [
+      "ohsbdc-collections",
+      "orc-1319-12"
+     ]
+    },
+    {
+     "q": "Can my Ohio collection agency sue on a client's account in its own name?",
+     "a": "depends",
+     "detail": "Only with a voluntary written assignment that meets R.C. 1319.12's conditions, filed in the county where the debtor lives, through an Ohio-licensed attorney.",
+     "citation": "R.C. 1319.12(B)-(E)",
+     "source_ids": [
+      "orc-1319-12"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1692a",
+    "ohsbdc-collections",
+    "orc-1319-12"
+   ]
+  },
+  {
+   "id": "col-validation",
+   "title": "The validation notice and disputes",
+   "plain": "Every debt collector must give the consumer 'validation information' about the debt. You can say it in the first call or put it in a letter sent with or within 5 days of first contact. The notice shows who you are, who the creditor is, the amount on an 'itemization date', every interest charge, fee, payment and credit since then, and the date the validation period ends. The validation period runs 30 days after the consumer gets the notice, and you may assume they got it 5 business days after you sent it. If the consumer disputes in writing or asks for the original creditor by that date, you stop collecting until you send the answer. The CFPB's Model Form B-1 is a safe harbor.",
+   "how": [
+    "Use Model Form B-1 and fill it from the client's data file, not by hand.",
+    "Pick one itemization date (last statement, charge-off, last payment, transaction or judgment date) and use it the same way on every account from that client.",
+    "Compute the validation end date: send date plus 5 business days (skip weekends and federal holidays) plus 30 days.",
+    "Log every dispute and original-creditor request with the date received.",
+    "Put the account on hold the same day a timely written dispute arrives; release it only after you mail verification or a judgment copy.",
+    "Do not send letters or make calls during the validation period that push the consumer to pay in a way that hides their dispute rights."
+   ],
+   "qa": [
+    {
+     "q": "Must I send the validation notice if the consumer pays in full within 5 days of my first contact?",
+     "a": "no",
+     "detail": "The rule does not require the notice if the consumer pays the debt before the 5-day deadline.",
+     "citation": "12 CFR 1006.34(a)",
+     "source_ids": [
+      "lii-1006-34"
+     ]
+    },
+    {
+     "q": "Can I keep calling after a written dispute arrives inside the validation period?",
+     "a": "no",
+     "detail": "You must stop collecting the debt (or the disputed part) until you mail verification or a copy of a judgment.",
+     "citation": "12 CFR 1006.38(d)",
+     "source_ids": [
+      "lii-1006-38"
+     ]
+    },
+    {
+     "q": "Do I have to re-verify the same dispute every time the consumer sends it?",
+     "a": "depends",
+     "detail": "For a duplicative dispute (substantially the same as one you already answered, with no new and material information), you may instead tell the consumer in writing it is duplicative, briefly why, and refer them to your earlier answer.",
+     "citation": "12 CFR 1006.38(d)(2)",
+     "source_ids": [
+      "lii-1006-38"
+     ]
+    },
+    {
+     "q": "If I offer a Spanish version of the notice, must I send one when asked?",
+     "a": "yes",
+     "detail": "If you include the optional Spanish disclosure and the consumer asks, you must send a complete and accurate Spanish translation.",
+     "citation": "12 CFR 1006.34(e)",
+     "source_ids": [
+      "lii-1006-34"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1006-34",
+    "lii-1006-38"
+   ]
+  },
+  {
+   "id": "col-contact",
+   "title": "Calls, texts, emails and when to stop",
+   "plain": "Regulation F presumes you are not harassing someone if, for each debt, you call no more than 7 times in 7 days and you do not call again within 7 days after a phone conversation about that debt. Go over either line and the presumption flips against you. Times before 8 a.m. or after 9 p.m. where the consumer is are presumed inconvenient. You may not call someone at work if you know the employer bans it, and you must deal with their lawyer if they have one. Every email and text needs a simple way to opt out. A written 'stop contacting me' ends contact except for a few narrow notices. If you use an autodialer or prerecorded voice to call or text a cell phone, the FCC's TCPA rule also needs the person's prior express consent, and you must honor a revocation within 10 business days.",
+   "how": [
+    "Set dialer caps per debt: 7 attempts in 7 days, and a 7-day block after any live conversation (day of the call is day 1).",
+    "Block call windows by the consumer's local time zone, not yours.",
+    "Flag 'no work calls', 'attorney' and 'cease' on the account so every collector and system sees them.",
+    "Put an opt-out line in every email and text, and process opt-outs the same day.",
+    "Before texting, confirm the number came from the consumer or with consent, and check it against a reassigned-numbers database within the last 60 days.",
+    "Write every TCPA consent and revocation into the account notes with date and channel."
+   ],
+   "qa": [
+    {
+     "q": "Does a call that never connects count toward the 7-in-7 limit?",
+     "a": "no",
+     "detail": "Calls that do not connect to the dialed number are excluded, as are calls made within 7 days after the consumer gives direct consent to call.",
+     "citation": "12 CFR 1006.14(b)(3)",
+     "source_ids": [
+      "lii-1006-14"
+     ]
+    },
+    {
+     "q": "Is the 7-in-7 limit per consumer or per debt?",
+     "a": "depends",
+     "detail": "It is per 'particular debt'. Each debt in collection counts separately, except student loans serviced under one account number.",
+     "citation": "12 CFR 1006.14(b)(4)",
+     "source_ids": [
+      "lii-1006-14"
+     ]
+    },
+    {
+     "q": "May I email someone at their work email address?",
+     "a": "depends",
+     "detail": "The creditor-based email path excludes an address you know the employer provides; use one the consumer used with you or consented to.",
+     "citation": "12 CFR 1006.6(d)(4)",
+     "source_ids": [
+      "lii-1006-6"
+     ]
+    },
+    {
+     "q": "Can I charge a fee or ask for extra details to process an opt-out?",
+     "a": "no",
+     "detail": "You may require only the opt-out preference and the address or number being opted out.",
+     "citation": "12 CFR 1006.6(e)",
+     "source_ids": [
+      "lii-1006-6"
+     ]
+    },
+    {
+     "q": "Must I honor a 'stop' text within a set time under the TCPA?",
+     "a": "yes",
+     "detail": "Revocations must be honored within a reasonable time, no more than 10 business days. A single confirmation text with no marketing is allowed.",
+     "citation": "47 CFR 64.1200(a)(10), (a)(12)",
+     "source_ids": [
+      "lii-64-1200"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1006-14",
+    "lii-1006-6",
+    "lii-64-1200"
+   ]
+  },
+  {
+   "id": "col-old-debt",
+   "title": "Old debt, lawsuits and credit reporting",
+   "plain": "A debt is time-barred when the time to sue has run out. Regulation F flatly bans suing or threatening to sue on a time-barred debt (bankruptcy proofs of claim are not covered). In Ohio, the limit is generally 6 years for a written contract and 4 years for an oral one, with a 6-year rule for consumer transactions and account stated claims that starts 30 days after the last charge or payment. Before you report a debt to a credit bureau you must first talk to the consumer, or send a letter or electronic message and wait a reasonable time for a bounce-back. Anyone who reports to credit bureaus needs written accuracy procedures and must investigate direct disputes. You also may not sell or place a debt you know was paid, settled or discharged in bankruptcy.",
+   "how": [
+    "Record each account's state, contract type, last payment date and charge-off date when you receive it.",
+    "Compute the limitations date and block legal referral and any 'we may sue' language once it passes.",
+    "Do not report to a credit bureau until a letter has gone out and a reasonable wait has passed without a bounce-back, or you have spoken with the consumer.",
+    "Send credit bureau corrections promptly when an investigation finds an error.",
+    "Before selling or placing accounts, scrub out paid, settled and bankruptcy-discharged accounts."
+   ],
+   "qa": [
+    {
+     "q": "Can I still ask for payment on a time-barred debt?",
+     "a": "depends",
+     "detail": "Regulation F bans suing or threatening suit; it does not itself ban asking for voluntary payment. Any statement that implies you can sue, or misstates the debt's status, creates risk.",
+     "citation": "12 CFR 1006.26(b)",
+     "source_ids": [
+      "lii-1006-26"
+     ]
+    },
+    {
+     "q": "Can I report a new collection account to the credit bureaus before contacting the consumer?",
+     "a": "no",
+     "detail": "You must first speak to the consumer or send a letter or electronic message and wait a reasonable time for an undeliverable notice. Check-writing specialty bureaus are the exception.",
+     "citation": "12 CFR 1006.30(a)",
+     "source_ids": [
+      "lii-1006-30"
+     ]
+    },
+    {
+     "q": "Must I investigate every dispute a consumer sends straight to me?",
+     "a": "depends",
+     "detail": "Disputes about liability, terms or payment history must be investigated. You may skip disputes about identifying data, employers, inquiries, or ones you reasonably believe a credit repair company prepared; frivolous disputes get a notice within 5 business days.",
+     "citation": "12 CFR 1022.43(b), (f)",
+     "source_ids": [
+      "lii-1022-43"
+     ]
+    },
+    {
+     "q": "Is 6 years the Ohio limit on a credit card debt?",
+     "a": "depends",
+     "detail": "R.C. 2305.06 sets 6 years for written contracts and R.C. 2305.07 sets 6 years for consumer transactions and account stated, accruing 30 days after the last charge or payment. Debts from other states may have shorter limits.",
+     "citation": "R.C. 2305.06; R.C. 2305.07",
+     "source_ids": [
+      "orc-2305-06",
+      "orc-2305-07"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1006-26",
+    "lii-1006-30",
+    "lii-1022-42",
+    "lii-1022-43",
+    "orc-2305-06",
+    "orc-2305-07"
+   ]
+  },
+  {
+   "id": "col-lending",
+   "title": "Loan disclosures and adverse action notices",
+   "plain": "Closed-end consumer loans need Truth in Lending (Regulation Z) disclosures: the creditor, amount financed and its itemization, finance charge, APR, payment schedule, total of payments, prepayment, late charges and any security interest. When you turn down an application, offer worse terms that the applicant does not take, or close or cut an existing account, ECOA's Regulation B requires a written notice within 30 days of a completed application. It must give the specific main reasons, or tell the applicant they can ask for reasons within 60 days. 'You did not meet our standards' is not a reason. Keep applications and notices for 25 months.",
+   "how": [
+    "Generate TILA disclosures from your loan system and check each field against the note before signing.",
+    "Give the borrower a copy to keep.",
+    "Track every application from received to decision; set a 30-day alert.",
+    "Use specific reasons (for example 'income insufficient for amount requested', 'delinquent past or present credit obligations').",
+    "Name your federal regulator and include the ECOA notice text in every adverse action letter.",
+    "File applications and notices so they can be pulled for 25 months."
+   ],
+   "qa": [
+    {
+     "q": "Can I tell a denied applicant only that they 'did not meet our credit standards'?",
+     "a": "no",
+     "detail": "Reasons must be specific and state the principal reasons; internal standards or failing to reach a score is not enough.",
+     "citation": "12 CFR 1002.9(b)(2)",
+     "source_ids": [
+      "lii-1002-9"
+     ]
+    },
+    {
+     "q": "Can a very small lender give adverse action notices orally?",
+     "a": "yes",
+     "detail": "A creditor that received no more than 150 applications in the prior calendar year may give the notice, including reasons, orally.",
+     "citation": "12 CFR 1002.9(d)",
+     "source_ids": [
+      "lii-1002-9"
+     ]
+    },
+    {
+     "q": "Must a single-payment loan disclose a 'total of payments'?",
+     "a": "no",
+     "detail": "The total of payments disclosure is not required for single-payment transactions; the other items still apply.",
+     "citation": "12 CFR 1026.18(h)",
+     "source_ids": [
+      "lii-1026-18"
+     ]
+    },
+    {
+     "q": "Must I keep consumer credit applications for 25 months?",
+     "a": "yes",
+     "detail": "Keep them, and adverse action notices, for 25 months after you notify the applicant (12 months for business credit).",
+     "citation": "12 CFR 1002.12(b)",
+     "source_ids": [
+      "lii-1002-12"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1026-18",
+    "lii-1002-9",
+    "lii-1002-12"
+   ]
+  },
+  {
+   "id": "col-mla",
+   "title": "Military borrowers (Military Lending Act)",
+   "plain": "The Military Lending Act caps the 'military annual percentage rate' (MAPR) at 36% for consumer credit to covered borrowers: service members on active duty and their dependents. The MAPR counts more than the Reg Z APR: credit insurance, debt cancellation fees, add-on product fees and application fees all go in. Covered loans also cannot require arbitration, a waiver of rights such as the Servicemembers Civil Relief Act, a mandatory allotment, a vehicle title as security (for non-bank lenders), or a prepayment penalty, and payday lenders cannot roll over their own loans. You get a safe harbor if you check the Defense Department's MLA database or a nationwide credit report flag at the right time and keep the record.",
+   "how": [
+    "Run the MLA check at application, or within 30 days before it, using last name, date of birth and Social Security number.",
+    "Save the result (date, time, method, outcome) to the loan file.",
+    "For a covered borrower, compute the MAPR with every included charge and stop the loan if it tops 36%.",
+    "Strip arbitration, waiver, allotment and prepayment penalty terms from covered-borrower contracts.",
+    "For firm offers, recheck if the response comes more than 60 days after the offer."
+   ],
+   "qa": [
+    {
+     "q": "Can I check the MLA database after the loan closes to see if the borrower was covered?",
+     "a": "no",
+     "detail": "Looking back after a transaction or account is set up to learn past covered status is prohibited.",
+     "citation": "32 CFR 232.5(b)(2)",
+     "source_ids": [
+      "lii-232-5"
+     ]
+    },
+    {
+     "q": "Do add-on product fees count toward the 36% cap?",
+     "a": "yes",
+     "detail": "Credit insurance, debt cancellation and suspension fees, and fees for credit-related ancillary products count, even if Reg Z leaves them out of the finance charge.",
+     "citation": "32 CFR 232.4(c)",
+     "source_ids": [
+      "lii-232-4"
+     ]
+    },
+    {
+     "q": "Can a covered borrower's loan include an arbitration clause?",
+     "a": "no",
+     "detail": "A creditor may not require a covered borrower to agree to arbitration.",
+     "citation": "32 CFR 232.8(c)",
+     "source_ids": [
+      "lii-232-8"
+     ]
+    },
+    {
+     "q": "May an Ohio short-term lender charge a monthly maintenance fee to an active-duty borrower?",
+     "a": "no",
+     "detail": "Ohio bars the monthly maintenance fee for a borrower on active duty or their dependent.",
+     "citation": "R.C. 1321.40",
+     "source_ids": [
+      "orc-1321-40"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-232-4",
+    "lii-232-5",
+    "lii-232-8",
+    "orc-1321-40"
+   ]
+  },
+  {
+   "id": "col-ohio-stl",
+   "title": "Ohio short-term loans and bank-account payments",
+   "plain": "Ohio's 2018 short-term loan reform (House Bill 123) sets the rules for loans of $1,000 or less. Terms run 91 days to one year, unless the monthly payment is no more than 6% of verified gross or 7% of verified net monthly income. Interest is capped at 28% a year, the monthly maintenance fee at the lesser of 10% of the loan or $30, and the origination fee at 2% for loans of $500 or more. Total fees and charges cannot exceed 60% of the original loan amount. Borrowers can cancel by 5 p.m. on the third business day, and total short-term loan principal across lenders cannot top $2,500. After two failed account debits in a row, the lender must get new written permission before trying again. A similar two-failed-attempts limit is in the CFPB's payday rule, which reached its compliance date March 30, 2025, but the CFPB said it would not enforce it and its 2026 agenda planned a proposal to reconsider it.",
+   "how": [
+    "Verify income and compute the payment-to-income test before offering any term under 91 days.",
+    "Have the borrower sign the eligibility declaration on outstanding short-term loans and make a real effort to verify it.",
+    "Build the fee calculator so the 60% total cap stops the loan or the fees.",
+    "Put the boldface cost warning, complaint notice, rescission right and optional-electronic-payment notice in the contract.",
+    "Count failed debits per loan; lock further debits after the second in a row until new written authorization is on file.",
+    "Keep loan records 2 years after the final entry and file the annual report the superintendent requires."
+   ],
+   "qa": [
+    {
+     "q": "Can an Ohio short-term lender take a car title as collateral?",
+     "a": "no",
+     "detail": "Short-term lenders may not take vehicle, real property or other collateral titles.",
+     "citation": "R.C. 1321.41(H)",
+     "source_ids": [
+      "orc-1321-41"
+     ]
+    },
+    {
+     "q": "Can an Ohio short-term lender charge a prepayment fee?",
+     "a": "no",
+     "detail": "Prepayment fees are prohibited.",
+     "citation": "R.C. 1321.41(J)",
+     "source_ids": [
+      "orc-1321-41"
+     ]
+    },
+    {
+     "q": "After two bounced debits, can I try a third time?",
+     "a": "no",
+     "detail": "Not without new written authorization from the borrower to debit the account.",
+     "citation": "R.C. 1321.411",
+     "source_ids": [
+      "orc-1321-411"
+     ]
+    },
+    {
+     "q": "Is the CFPB actively enforcing the payday rule's payment provisions?",
+     "a": "depends",
+     "detail": "The compliance date was March 30, 2025. On March 28, 2025 the CFPB said it would not enforce or supervise under the rule, and its 2026 agenda listed a proposal to reconsider the remaining provisions. Ohio's own two-attempt limit applies regardless.",
+     "citation": "12 CFR 1041; R.C. 1321.411",
+     "source_ids": [
+      "ab-payday-2025",
+      "sheppard-payday-2026",
+      "orc-1321-411"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-1321-39",
+    "orc-1321-40",
+    "orc-1321-403",
+    "orc-1321-41",
+    "orc-1321-411",
+    "orc-1321-422",
+    "ab-payday-2025",
+    "sheppard-payday-2026",
+    "cfpb-payday"
+   ]
+  },
+  {
+   "id": "col-records",
+   "title": "Records, complaints and what a mistake costs",
+   "plain": "Regulation F requires you to keep records that show whether you followed the rules, from the day you start collecting a debt until 3 years after your last collection activity on it. If you record calls, keep each recording 3 years from the call date. A consumer can sue within one year of a violation for actual damages plus up to $1,000; a class can get up to the lesser of $500,000 or 1% of the collector's net worth, plus lawyer fees. Your best defense is a 'bona fide error': showing the mistake was unintentional despite procedures reasonably designed to prevent it. That is why written procedures, logs and testing matter. Consumers complain to the CFPB, the FTC and the Ohio Attorney General; the CFPB got about 207,800 debt collection complaints in 2024.",
+   "how": [
+    "Keep letters, call logs, recordings, dispute files and account notes in one system searchable by account.",
+    "Set retention to 3 years after last activity (recordings: 3 years from call).",
+    "Log every complaint, including CFPB portal and Attorney General complaints, and answer within the portal's deadline.",
+    "Review complaints monthly for patterns and fix the cause.",
+    "Keep your written procedures and training records; they are your bona fide error defense."
+   ],
+   "qa": [
+    {
+     "q": "Must I record collection calls?",
+     "a": "no",
+     "detail": "Recording is not required, but if you record, keep each recording 3 years from the call date.",
+     "citation": "12 CFR 1006.100",
+     "source_ids": [
+      "lii-1006-100"
+     ]
+    },
+    {
+     "q": "Can good procedures protect me from liability for an honest mistake?",
+     "a": "yes",
+     "detail": "Not liable if you prove the violation was unintentional and resulted from a bona fide error despite procedures reasonably designed to avoid it.",
+     "citation": "15 U.S.C. 1692k(c)",
+     "source_ids": [
+      "lii-1692k"
+     ]
+    },
+    {
+     "q": "Can Ohio consumers complain about a collector to the state?",
+     "a": "yes",
+     "detail": "They can file with the Ohio Attorney General online or by phone, and with the FTC.",
+     "citation": "Ohio Attorney General debt collection FAQ",
+     "source_ids": [
+      "ohag-complaint"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1006-100",
+    "lii-1692k",
+    "cfpb-fdcpa-2025",
+    "ohag-complaint"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "col-time-barred-reporting",
+   "required": "required",
+   "who": "Any collector, debt buyer or lender that reports accounts to a credit bureau",
+   "citation": "12 CFR 1022.42",
+   "must_include": [
+    "Written policies and procedures for the accuracy and integrity of information you furnish",
+    "Procedures that fit your size and the nature of your operations",
+    "The Appendix E guidelines you adopted",
+    "A regular review and update of the procedures"
+   ],
+   "source_ids": [
+    "lii-1022-42"
+   ]
+  },
+  {
+   "template": "col-validation-disputes",
+   "required": "expected",
+   "who": "Every FDCPA debt collector",
+   "citation": "12 CFR 1006.34; 12 CFR 1006.38; 15 U.S.C. 1692k(c)",
+   "must_include": [
+    "How validation information is produced and sent within 5 days of first contact",
+    "How the validation end date is computed",
+    "Logging and holding accounts on timely written disputes and original-creditor requests",
+    "How verification is mailed and collection resumes",
+    "Handling duplicative disputes"
+   ],
+   "source_ids": [
+    "lii-1006-34",
+    "lii-1006-38",
+    "lii-1692k"
+   ]
+  },
+  {
+   "template": "col-contact-frequency",
+   "required": "expected",
+   "who": "Every FDCPA debt collector that calls, texts or emails consumers",
+   "citation": "12 CFR 1006.14(b); 12 CFR 1006.6",
+   "must_include": [
+    "Per-debt call caps (7 in 7, and 7 days after a conversation)",
+    "Inconvenient times and places",
+    "Attorney, workplace and cease-communication flags",
+    "Email and text address checks and opt-out in every message"
+   ],
+   "source_ids": [
+    "lii-1006-14",
+    "lii-1006-6"
+   ]
+  },
+  {
+   "template": "col-mla-check",
+   "required": "expected",
+   "who": "Lenders, BNPL and rent-to-own operators extending consumer credit",
+   "citation": "32 CFR 232.5",
+   "must_include": [
+    "When and how covered-borrower status is checked",
+    "The record kept of each check",
+    "MAPR calculation and the 36% limit",
+    "Contract terms barred for covered borrowers"
+   ],
+   "source_ids": [
+    "lii-232-5",
+    "lii-232-4",
+    "lii-232-8"
+   ]
+  },
+  {
+   "template": "col-loan-disclosure-adverse",
+   "required": "expected",
+   "who": "Lenders making closed-end consumer loans",
+   "citation": "12 CFR 1026.18; 12 CFR 1002.9",
+   "must_include": [
+    "Required TILA disclosures",
+    "Adverse action notice timing and content",
+    "Specific reasons",
+    "25-month record retention"
+   ],
+   "source_ids": [
+    "lii-1026-18",
+    "lii-1002-9",
+    "lii-1002-12"
+   ]
+  },
+  {
+   "template": "col-complaints",
+   "required": "good-practice",
+   "who": "Every collector and lender",
+   "citation": "15 U.S.C. 1692k(c)",
+   "must_include": [
+    "Intake from every channel",
+    "Response deadlines",
+    "Root-cause review"
+   ],
+   "source_ids": [
+    "lii-1692k",
+    "cfpb-fdcpa-2025"
+   ]
+  },
+  {
+   "template": "col-vendor-oversight",
+   "required": "good-practice",
+   "who": "Creditors placing accounts with agencies or law firms; debt buyers; agencies using dialers, letter vendors or other collectors",
+   "citation": "12 CFR 1006.30(b)",
+   "must_include": [
+    "Account data passed at placement or sale",
+    "Scrubbing paid, settled and bankruptcy-discharged accounts",
+    "Oversight of vendors' compliance"
+   ],
+   "source_ids": [
+    "lii-1006-30",
+    "cfpb-fdcpa-2025"
+   ]
+  },
+  {
+   "template": "record-retention",
+   "required": "required",
+   "who": "Every FDCPA debt collector; every lender",
+   "citation": "12 CFR 1006.100; 12 CFR 1002.12",
+   "must_include": [
+    "Reg F records 3 years after last collection activity",
+    "Call recordings 3 years from each call",
+    "Credit applications and adverse action notices 25 months"
+   ],
+   "source_ids": [
+    "lii-1006-100",
+    "lii-1002-12"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Send the validation notice (if not given in the first call)",
+   "when": "In the initial communication or within 5 days after it",
+   "citation": "12 CFR 1006.34(a)",
+   "source_ids": [
+    "lii-1006-34"
+   ]
+  },
+  {
+   "what": "Validation period ends",
+   "when": "30 days after the consumer receives validation information; you may assume receipt 5 days (excluding weekends and federal holidays) after sending",
+   "citation": "12 CFR 1006.34(b)(5)",
+   "source_ids": [
+    "lii-1006-34"
+   ]
+  },
+  {
+   "what": "Tell a consumer their direct credit dispute is frivolous",
+   "when": "Within 5 business days after you decide it is frivolous",
+   "citation": "12 CFR 1022.43(f)(2)",
+   "source_ids": [
+    "lii-1022-43"
+   ]
+  },
+  {
+   "what": "Honor a TCPA revocation of consent",
+   "when": "Within a reasonable time, no more than 10 business days",
+   "citation": "47 CFR 64.1200(a)(10)",
+   "source_ids": [
+    "lii-64-1200"
+   ]
+  },
+  {
+   "what": "Send an ECOA notice of action on a completed application",
+   "when": "Within 30 days (90 days after a counteroffer the applicant does not accept)",
+   "citation": "12 CFR 1002.9(a)(1)",
+   "source_ids": [
+    "lii-1002-9"
+   ]
+  },
+  {
+   "what": "Give reasons for adverse action when asked",
+   "when": "Within 30 days of a request made within 60 days of the notice",
+   "citation": "12 CFR 1002.9(a)(2)(ii)",
+   "source_ids": [
+    "lii-1002-9"
+   ]
+  },
+  {
+   "what": "MLA covered-borrower check",
+   "when": "At application or transaction start, or up to 30 days before; for firm offers, the consumer must respond within 60 days",
+   "citation": "32 CFR 232.5(b)(3)",
+   "source_ids": [
+    "lii-232-5"
+   ]
+  },
+  {
+   "what": "Ohio short-term loan rescission window",
+   "when": "Until 5 p.m. on the third business day after the loan",
+   "citation": "R.C. 1321.39",
+   "source_ids": [
+    "orc-1321-39"
+   ]
+  },
+  {
+   "what": "Keep Regulation F records",
+   "when": "Until 3 years after the last collection activity on the debt (recordings: 3 years from the call)",
+   "citation": "12 CFR 1006.100",
+   "source_ids": [
+    "lii-1006-100"
+   ]
+  },
+  {
+   "what": "Keep Ohio short-term loan records; file annual report",
+   "when": "At least 2 years after final entry; annual report on the superintendent's schedule",
+   "citation": "R.C. 1321.422",
+   "source_ids": [
+    "orc-1321-422"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Collecting debts people do not owe, or the wrong amount",
+   "detail": "The top debt collection complaint to the CFPB in 2024 was attempts to collect debt not owed: 60% said the debt was not theirs and 28% tied it to identity theft. Of false-statement complaints, 91% were about the wrong amount. Demand full account data and an itemization from the creditor, and stop to investigate when a consumer says it is not theirs.",
+   "source_ids": [
+    "cfpb-fdcpa-2025"
+   ]
+  },
+  {
+   "title": "Validation notices that leave things out",
+   "detail": "The second most common complaint was written notices: 47% said the notice did not say it was a collection attempt, 29% lacked enough to verify the debt and 24% never got their dispute rights. Using Model Form B-1 avoids most of this.",
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "lii-1006-34"
+   ]
+  },
+  {
+   "title": "Calling too often or after a stop request",
+   "detail": "Of phone-contact complaints, 51% were about repeated calls, 34% about calls after a request to stop and 5% about calls outside 8 a.m. to 9 p.m. Program the 7-in-7 cap and stop flags into the dialer rather than relying on staff memory.",
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "lii-1006-14"
+   ]
+  },
+  {
+   "title": "Threatening suit on old debt or damage to credit",
+   "detail": "Among negative-action complaints, 59% were threats to damage credit and 14% threats to sue on old debt. Suing or threatening to sue on time-barred debt is banned, and CFPB examiners found card issuers misstating limitations periods (10 years instead of 5) when selling debt.",
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "lii-1006-26"
+   ]
+  },
+  {
+   "title": "Fake law-firm names and arrest threats",
+   "detail": "In October 2023 the Ohio Attorney General sued a Florida collector alleged to have used several law-firm-sounding names, threatened arrest and garnishment it could not carry out, and ignored written verification requests, seeking $25,000 per violation under the Consumer Sales Practices Act.",
+   "source_ids": [
+    "ohag-myriad-2023"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Bad data passed along with sold and placed debt",
+   "who": "Small collection agencies, law-firm collectors and debt buyers working the accounts; consumers who get the calls",
+   "problem": "Collectors work from whatever file the creditor sends. In 2024 the CFPB got about 207,800 debt collection complaints; the most common was debt not owed, and 28% of those cited identity theft. CFPB examiners found card issuers misstating state limitations periods when selling debt. The collector carries the FDCPA liability for data it did not create.",
+   "reform_ideas": [
+    {
+     "idea": "Ask the CFPB to set minimum account data (itemization, limitations date, dispute history) that must travel with a sold or placed debt",
+     "example": "The CFPB's FDCPA Annual Report 2025 reported its own supervisory finding that issuers misstated limitations periods when selling debt; Regulation F 1006.30(b) already bars selling paid, settled or discharged debts, which could be broadened.",
+     "source_ids": [
+      "cfpb-fdcpa-2025",
+      "lii-1006-30"
+     ]
+    }
+   ],
+   "source_ids": [
+    "cfpb-fdcpa-2025",
+    "lii-1006-30"
+   ]
+  },
+  {
+   "title": "Phone and text rules that keep moving",
+   "who": "Collectors and lenders that call or text, especially small shops on off-the-shelf dialers",
+   "problem": "Regulation F counts calls per debt, while the FCC's TCPA consent rules have changed three times since 2024: a 'revoke all' rule was delayed to January 31, 2027, then revised in a September 2026 order that lets callers name exclusive opt-out methods. Each change means reprogramming dialers and retraining staff.",
+   "reform_ideas": [
+    {
+     "idea": "Ask the FCC and CFPB to line up their opt-out rules so one 'stop' process satisfies both",
+     "example": "The FCC's September 2026 Report and Order allows exclusive opt-out methods such as standard keywords, and its companion proposal would cut the honoring time from 10 to 7 business days; comments on that proposal are a place to raise alignment with Regulation F 1006.6(e).",
+     "source_ids": [
+      "troutman-tcpa-2026",
+      "lii-64-1200",
+      "lii-1006-6"
+     ]
+    }
+   ],
+   "source_ids": [
+    "troutman-tcpa-2026",
+    "lii-64-1200",
+    "lii-1006-14"
+   ]
+  },
+  {
+   "title": "A federal payday rule in limbo",
+   "who": "Payday, title and high-cost installment lenders; Ohio short-term lenders",
+   "problem": "The payment provisions of 12 CFR 1041 reached their compliance date March 30, 2025, two days after the CFPB said it would not enforce them. The CFPB's 2026 agenda planned a proposal to reconsider the remaining provisions. Lenders must decide whether to build to a rule that may change. In Ohio, R.C. 1321.411 already sets a similar two-failed-attempts limit.",
+   "reform_ideas": [
+    {
+     "idea": "Ask the CFPB to finish its reconsideration and set one clear status, or to treat lenders in states with an equivalent rule as meeting the federal one",
+     "example": "The CFPB's 2026 regulatory agenda listed an NPRM to reconsider the 2017 rule's remaining provisions and compliance dates; Ohio R.C. 1321.411 is an existing state version of the two-failed-attempts limit.",
+     "source_ids": [
+      "sheppard-payday-2026",
+      "orc-1321-411"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ab-payday-2025",
+    "sheppard-payday-2026",
+    "orc-1321-411"
+   ]
+  },
+  {
+   "title": "Ohio's price caps and the number of storefronts",
+   "who": "Small Ohio short-term lenders and borrowers who need small loans",
+   "problem": "Ohio's 2018 law caps interest at 28%, the monthly fee at $30 and total charges at 60% of the loan. Pew's research found a $500, four-month Ohio loan cost $159 in fees (124% average APR) versus $645 in Texas, that store counts fell after reform, and that nearly 120 locations were licensed by early 2022, each serving about 1,266 customers a year. Fewer, larger stores can mean longer drives for rural borrowers and tighter margins for small lenders.",
+   "reform_ideas": [
+    {
+     "idea": "Compare Ohio's caps and terms with other reformed states before proposing changes to the Ohio House or Senate",
+     "example": "Pew's 2022 brief compares Ohio with Colorado (2010 reform, $110 for the same loan), Virginia ($138) and Hawaii ($158); Ohio legislators consider consumer finance bills in the House Financial Institutions Committee (for example HB 534, 136th General Assembly, on debt services licensure).",
+     "source_ids": [
+      "pew-2022",
+      "oh-hb534"
+     ]
+    }
+   ],
+   "source_ids": [
+    "pew-2022",
+    "orc-1321-40",
+    "orc-1321-403"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "The CFPB writes Regulation F (FDCPA), Regulation Z (TILA), Regulation B (ECOA), Regulation V (FCRA) and the payday rule (12 CFR 1041). The Defense Department writes the Military Lending Act rule (32 CFR part 232). The FCC writes the TCPA rules (47 CFR 64.1200). In Ohio, the General Assembly sets short-term and small loan terms in R.C. Chapter 1321 and the Division of Financial Institutions administers them.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": null,
+  "lawmakers": "In Congress, the House Financial Services Committee and the Senate Banking Committee oversee the CFPB, the FDCPA and lending law; the Armed Services committees oversee the Military Lending Act. In Ohio, consumer finance bills go to the House Financial Institutions Committee (as HB 534 did); write your own state representative and senator about R.C. Chapter 1321.",
+  "source_ids": [
+   "cfpb-payday",
+   "sheppard-payday-2026",
+   "oh-hb534",
+   "orc-1321",
+   "lii-232-4",
+   "lii-64-1200"
+  ]
+ },
+ "templates": [
+  {
+   "id": "col-validation-disputes",
+   "name": "Validation notice and dispute procedure",
+   "icon": "doc",
+   "summary": "How {business} sends the validation notice, computes the validation period, and handles disputes and original-creditor requests.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} gives consumers validation information under Regulation F (12 CFR 1006.34) and handles disputes and requests for the original creditor (12 CFR 1006.38). It applies to every account {business} collects on for a creditor or owns. It was adopted on {effective} and will be reviewed by {review_date}."
+      },
+      {
+       "p": "{compliance_lead} owns this procedure. Questions go to {phone} or {email}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: preparing the notice",
+     "blocks": [
+      {
+       "ol": [
+        "When an account is loaded, the intake clerk checks that the file has: consumer name and address, account number, the creditor on the itemization date, the current creditor, the itemization date and the amount on that date, and every interest charge, fee, payment and credit since that date. Missing items go back to the creditor; the account is not worked until they arrive.",
+        "{business} uses one itemization date per client portfolio (last statement, charge-off, last payment, transaction or judgment date) and records which one in the client file.",
+        "The letter system builds the notice on the CFPB Model Form B-1, including the 'How do you want to respond?' section, {business}'s mailing address for disputes and, for consumer financial product debts, the CFPB debt collection website.",
+        "The system computes the validation end date: the send date, plus 5 days not counting Saturdays, Sundays and federal holidays, plus 30 days. The date is printed on the notice and saved on the account.",
+        "If {business} offers the optional Spanish disclosure, the letter vendor must be able to send a full Spanish notice on request."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: sending",
+     "blocks": [
+      {
+       "ol": [
+        "The notice goes out with the first communication or within 5 days after it. If validation information is given in the first call instead, the collector reads every item and notes the account.",
+        "Electronic notices are sent only to an email address allowed under 12 CFR 1006.6(d)(4) and include how to dispute electronically.",
+        "Returned mail is logged the day it arrives; the account goes to skip-trace and no credit reporting happens until a good address is confirmed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: disputes and original-creditor requests",
+     "blocks": [
+      {
+       "ol": [
+        "Any staff member who receives a dispute or a request for the original creditor (letter, form, email, portal or on a call) logs it the same day with the date received and channel.",
+        "If it is in writing and received by the validation end date, the account is placed on hold for the disputed amount the same day: no calls, letters, credit reporting updates or legal referral.",
+        "{compliance_lead} requests verification documents from the creditor within 5 business days and follows up weekly.",
+        "{business} mails verification (or a copy of the judgment), or the original creditor's name and address, and records the mailing date. Only then may collection resume.",
+        "A later dispute that is substantially the same and adds no new and material information may be answered with a written duplicative-dispute notice that briefly explains why and refers to the earlier answer.",
+        "Disputes received after the validation period, or orally, are still logged and investigated; if the account is reported to a credit bureau it is marked as disputed.",
+        "No letter or call during the validation period may urge payment in a way that hides or contradicts the consumer's right to dispute."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Intake clerk",
+         "Checks the data file, loads accounts, logs returned mail"
+        ],
+        [
+         "Collectors",
+         "Log disputes heard on calls, never argue a dispute away, stop collecting when the hold is set"
+        ],
+        [
+         "{compliance_lead}",
+         "Requests verification, approves release of holds, reviews the dispute log monthly"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves the letter template and any change to it"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly check",
+     "blocks": [
+      {
+       "ul": [
+        "Pull 10 new accounts (or all, if fewer): confirm the notice went out within 5 days and the end date is right.",
+        "Pull every dispute from the month: confirm the hold date, verification date and that no collection happened in between.",
+        "Record results and fixes in the monitoring log."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner does every step. Use a letter vendor that prints Model Form B-1 and computes the end date, and keep the dispute log as a simple spreadsheet checked every day mail arrives.",
+    "small": "One person owns intake and disputes; collectors only log and hold. Check the log weekly.",
+    "mid": "A named compliance lead approves every template change, a second person checks hold releases, and monthly sampling results go to the owner.",
+    "large": "Letter templates are controlled by compliance with version history; holds are system-enforced; internal audit tests the process yearly and results go to the board or compliance committee."
+   },
+   "risk": "Consumers often do not recognize a debt that has been sold or placed. The notice and dispute pause give them a chance to check it before paying, and catch wrong-person and wrong-amount errors.",
+   "tested": "Expect an examiner or plaintiff's lawyer to ask for your letter template, proof of mailing dates, how you compute the validation end date, your dispute log, and account notes showing no collection between dispute and verification.",
+   "records": [
+    "Validation notice copy and send date per account (3 years after last collection activity, 12 CFR 1006.100)",
+    "Dispute and original-creditor request log with received, hold, request and mailing dates (3 years)",
+    "Verification documents sent (3 years)",
+    "Monthly sampling results (3 years)"
+   ],
+   "citations": [
+    "12 CFR 1006.34",
+    "12 CFR 1006.38",
+    "12 CFR 1006.6(d)(4)",
+    "12 CFR 1006.100"
+   ],
+   "source_ids": [
+    "lii-1006-34",
+    "lii-1006-38",
+    "lii-1006-6",
+    "lii-1006-100"
+   ]
+  },
+  {
+   "id": "col-contact-frequency",
+   "name": "Call and contact frequency procedure",
+   "icon": "phone",
+   "summary": "Sets the call caps, contact hours, electronic contact checks and stop flags {business} uses on every account.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure keeps {business}'s calls, texts and emails within Regulation F (12 CFR 1006.6 and 1006.14) and the TCPA rules (47 CFR 64.1200). It applies to every collector, every dialer and texting platform, and any vendor contacting consumers for {business}. Adopted {effective}; review by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: dialer and calling rules",
+     "blocks": [
+      {
+       "ol": [
+        "The dialer allows no more than 7 call attempts in 7 consecutive days per debt, and blocks calls for 7 days after any phone conversation about that debt (the conversation day is day 1).",
+        "Calls that do not connect, and calls within 7 days after the consumer directly asks for a call, are logged with a reason code so they are excluded correctly.",
+        "Calls are allowed only between 8 a.m. and 9 p.m. in the consumer's local time, using the time zone of both the address and the phone's area code; if they differ, the narrower window applies.",
+        "Collectors state their identity and {business}'s name on every call.",
+        "Autodialed or prerecorded calls and texts to cell phones are made only with prior express consent recorded on the account."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: flags that stop or limit contact",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Flag",
+         "Set when",
+         "Effect"
+        ],
+        [
+         "Attorney",
+         "Consumer says they have a lawyer for this debt and we can find the lawyer's name and address",
+         "All contact goes to the lawyer; consumer contact resumes only if the lawyer does not respond in a reasonable time or consents"
+        ],
+        [
+         "No work contact",
+         "Consumer says the employer bans calls, or we know it",
+         "No calls or messages at work"
+        ],
+        [
+         "Inconvenient time or place",
+         "Consumer names a time or place",
+         "System blocks it"
+        ],
+        [
+         "Cease",
+         "Written refusal to pay or request to stop",
+         "All contact stops except a notice that collection is ending or of a specific remedy"
+        ],
+        [
+         "Opt-out (by channel)",
+         "Consumer opts out of email, text or a number",
+         "That channel is blocked the same day"
+        ],
+        [
+         "TCPA revocation",
+         "Consumer revokes consent by the method we name or any reasonable means",
+         "Autodialed and prerecorded contact stops within 10 business days; one confirmation text allowed"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: email and text",
+     "blocks": [
+      {
+       "ol": [
+        "Before the first email, staff confirm the address was used by the consumer with us, given with consent, or passed by the creditor after a notice with at least a 35-day opt-out period. Employer-provided addresses are not used.",
+        "Before texting, confirm the number came from the consumer's own text or consent, and that within the past 60 days the consumer texted from it, renewed consent, or a reassigned-numbers check came back clean.",
+        "Every email and text includes a plain opt-out (for example 'Reply STOP to end texts'). No fee or extra information is required to opt out.",
+        "Bounce-backs and wrong-person replies are logged and the address or number is blocked."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monitoring",
+     "blocks": [
+      {
+       "ul": [
+        "Weekly: dialer report of any debt with more than 7 attempts in 7 days or a call within 7 days of a conversation.",
+        "Monthly: listen to a sample of calls per collector (at least 5) for identity disclosure, tone and flag handling.",
+        "Every complaint about contact is reviewed against the dialer log."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use a phone system that logs every attempt. A paper or spreadsheet call log per account works if you check it before each call. Put the opt-out line in your email signature and text templates.",
+    "small": "Lock caps and hours in the dialer settings, not in staff habit. The owner reviews the weekly exception report.",
+    "mid": "Compliance owns dialer settings with change approval; quality staff score calls monthly; results feed training.",
+    "large": "Separate dialer administration from collections management, test settings after every system update, and report exceptions and complaints to the compliance committee quarterly."
+   },
+   "risk": "Repeated and badly timed calls were the largest share of phone-contact complaints to the CFPB. The caps and stop flags protect people from harassment and protect {business} from per-call liability.",
+   "tested": "Expect a request for dialer settings, attempt logs for sampled accounts, call recordings, your flag list, opt-out records and the TCPA consent record for any autodialed number.",
+   "records": [
+    "Dialer attempt logs (3 years after last collection activity)",
+    "Call recordings, if made (3 years from each call, 12 CFR 1006.100)",
+    "Consent, revocation and opt-out records with date and channel (3 years)",
+    "Weekly exception reports and monthly call reviews (3 years)"
+   ],
+   "citations": [
+    "12 CFR 1006.14(b)",
+    "12 CFR 1006.6(b), (c), (d), (e)",
+    "47 CFR 64.1200(a)(1), (a)(10)",
+    "12 CFR 1006.100"
+   ],
+   "source_ids": [
+    "lii-1006-14",
+    "lii-1006-6",
+    "lii-64-1200",
+    "lii-1006-100"
+   ]
+  },
+  {
+   "id": "col-time-barred-reporting",
+   "name": "Time-barred debt and credit reporting procedure",
+   "icon": "check",
+   "summary": "How {business} tracks limitations dates, keeps old debts out of court, and reports accurately to credit bureaus.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers time-barred debt (12 CFR 1006.26), reporting to consumer reporting agencies (12 CFR 1006.30(a); 12 CFR 1022.42 and 1022.43) and debt transfers (12 CFR 1006.30(b)). It is {business}'s written furnisher accuracy and integrity policy. Adopted {effective}; reviewed by {review_date} and at least once a year."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: limitations dates",
+     "blocks": [
+      {
+       "ol": [
+        "At intake, record the consumer's state, contract type (written, oral, open account), charge-off date and last payment date.",
+        "{compliance_lead} keeps a limitations table for each state where {business}'s consumers live. For Ohio: 6 years for written contracts (R.C. 2305.06); 4 years for contracts not in writing, but 6 years for consumer transactions and account stated, starting 30 days after the last charge or payment (R.C. 2305.07). Check the table against current law once a year.",
+        "The system computes a limitations date and flags the account 'time-barred' when it passes.",
+        "Time-barred accounts cannot be referred to an attorney for suit, and letters and scripts on them may not mention suit, court or legal action.",
+        "Any question about which state's limit applies goes to {compliance_lead} before legal referral."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before reporting",
+     "blocks": [
+      {
+       "ol": [
+        "No account is reported until {business} has spoken with the consumer about it, or mailed a letter (or sent an allowed electronic message) and waited a reasonable period for an undeliverable notice. {business}'s waiting period is set by {compliance_lead} and written here: ____ days.",
+        "If the letter comes back undeliverable, no reporting until a new contact step is completed.",
+        "Report only data that matches the creditor file; mismatches go back to the creditor."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: accuracy and disputes",
+     "blocks": [
+      {
+       "ol": [
+        "Direct disputes are accepted at the address on the consumer's credit report, the dispute address we publish, or any business address.",
+        "Disputes about liability, account terms or payment history are investigated: review everything the consumer sent, check the creditor file, and answer before the FCRA section 611(a)(1) deadline.",
+        "If information was wrong, send corrections to every credit bureau we reported to, the same week.",
+        "A dispute found frivolous or irrelevant gets a written notice within 5 business days saying why and what information is needed.",
+        "Accounts paid, settled or with a confirmed error are updated in the next reporting cycle."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: selling or returning accounts",
+     "blocks": [
+      {
+       "ol": [
+        "Before any sale, transfer or placement, scrub out accounts known to be paid, settled or discharged in bankruptcy.",
+        "For a discharged debt with an enforceable lien, tell the buyer in writing that personal liability was discharged.",
+        "Keep the scrub list with the sale file."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Annual review",
+     "blocks": [
+      {
+       "p": "{compliance_lead} reviews this procedure against the Appendix E guidelines to 12 CFR part 1022 once a year, records which guidelines were adopted, and updates it after any finding, complaint trend or law change."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you report to credit bureaus, you still need this written. Keep the limitations table on one page and check each account's date before any legal letter.",
+    "small": "One person owns the limitations table and credit bureau file; another spot-checks 10 reported accounts a month.",
+    "mid": "Automate the time-barred flag and pre-reporting wait in the system; compliance reviews the dispute log monthly and reports results to the owner.",
+    "large": "Data governance owner for furnishing, reconciliation of each reporting file to the system of record, independent testing yearly, and board reporting on dispute volumes and error rates."
+   },
+   "risk": "Old debts are often missing records, and threats to sue on them pressure people to pay what a court would not order. Accurate credit reporting matters because errors can block housing, jobs and credit.",
+   "tested": "Expect a request for your written furnisher policy and its last review date, the limitations table, proof no time-barred account was sued or threatened, the pre-reporting contact record, and your dispute log with response dates.",
+   "records": [
+    "Limitations table and annual review (keep current and prior versions)",
+    "Pre-reporting contact record per account (3 years after last collection activity)",
+    "Direct dispute log and investigation files",
+    "Frivolous dispute notices",
+    "Sale and placement scrub lists"
+   ],
+   "citations": [
+    "12 CFR 1006.26",
+    "12 CFR 1006.30",
+    "12 CFR 1022.42",
+    "12 CFR 1022.43",
+    "R.C. 2305.06",
+    "R.C. 2305.07"
+   ],
+   "source_ids": [
+    "lii-1006-26",
+    "lii-1006-30",
+    "lii-1022-42",
+    "lii-1022-43",
+    "orc-2305-06",
+    "orc-2305-07"
+   ]
+  },
+  {
+   "id": "col-mla-check",
+   "name": "Military Lending Act covered-borrower check",
+   "icon": "shield",
+   "summary": "How {business} checks every applicant's military status, prices covered loans at or under 36% MAPR, and keeps barred terms out of their contracts.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure applies to every consumer credit product {business} offers, including installment loans, short-term loans, buy-now-pay-later plans and rent-to-own agreements that are credit. It follows the Military Lending Act rule, 32 CFR part 232. Adopted {effective}; review by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: checking status",
+     "blocks": [
+      {
+       "ol": [
+        "At application (or no more than 30 days before), staff check status through the Defense Department's MLA database using the applicant's last name, date of birth and Social Security number, or through a nationwide credit bureau report that carries a covered-borrower indicator.",
+        "The result, date, time and method are saved to the loan file automatically or by screenshot.",
+        "For a firm offer of credit screened for status, if the consumer responds more than 60 days after the offer, run a new check.",
+        "Never re-run the database after the loan closes to learn past status."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: if the applicant is covered",
+     "blocks": [
+      {
+       "ol": [
+        "Compute the MAPR including finance charges, application fees, credit insurance, debt cancellation or suspension fees and any add-on product fees.",
+        "If the MAPR is over 36%, do not make the loan on those terms. Reprice or decline.",
+        "Remove from the contract: arbitration, waiver of legal rights (including the SCRA), unreasonable notice before suing, mandatory allotment, prepayment penalties and, for non-bank lenders, vehicle title as security.",
+        "Payday lenders do not roll over, renew or refinance their own covered loans with new credit.",
+        "Give the MLA disclosures required by 32 CFR 232.6 in writing and orally.",
+        "Ohio short-term lenders do not charge the monthly maintenance fee to an active-duty borrower or dependent."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Loan officer",
+         "Runs the check, saves the result, stops if covered and pricing is over 36%"
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the MAPR calculator current and reviews covered-borrower files monthly"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves contract forms used for covered borrowers"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Monthly check",
+     "blocks": [
+      {
+       "ul": [
+        "Sample 10 loans: confirm a check is on file and dated within 30 days before application.",
+        "Review every covered-borrower loan: MAPR at or under 36% and no barred terms."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Check every applicant, even ones who say they are not military, and save the result in the file. Use one contract form for everyone that already meets MLA terms.",
+    "small": "Build the check into the application screen so a loan cannot fund without a result on file.",
+    "mid": "Compliance reviews MAPR calculations on all covered loans and samples non-covered files monthly.",
+    "large": "System controls block funding without a check; independent testing yearly; covered-borrower volumes and exceptions reported to the compliance committee."
+   },
+   "risk": "Service members were targeted by high-cost loans that hurt their finances and security clearances. The cap and contract limits keep debt from undermining readiness.",
+   "tested": "Expect an examiner to pull loan files and ask for the dated MLA check result, the MAPR calculation for covered borrowers, the contract form used, and the 232.6 disclosures given.",
+   "records": [
+    "MLA status check result per application (keep with the loan file for the life of the loan and your general loan retention period)",
+    "MAPR calculation for covered loans",
+    "Monthly sample results"
+   ],
+   "citations": [
+    "32 CFR 232.4",
+    "32 CFR 232.5",
+    "32 CFR 232.8",
+    "R.C. 1321.40"
+   ],
+   "source_ids": [
+    "lii-232-4",
+    "lii-232-5",
+    "lii-232-8",
+    "orc-1321-40"
+   ]
+  },
+  {
+   "id": "col-loan-disclosure-adverse",
+   "name": "Loan origination disclosure and adverse action procedure",
+   "icon": "calculator",
+   "summary": "How {business} gives Truth in Lending disclosures, meets Ohio short-term loan terms, and sends ECOA adverse action notices on time.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers closed-end consumer loans made by {business} under license {license} from {regulator}. It follows Regulation Z (12 CFR 1026.18), Regulation B (12 CFR 1002.9 and 1002.12) and, for Ohio short-term loans, R.C. 1321.39 to 1321.41. Adopted {effective}; review by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before the borrower signs",
+     "blocks": [
+      {
+       "ol": [
+        "Loan officer confirms the license covers the product and the location.",
+        "For Ohio short-term loans: loan is $1,000 or less; term is 91 days to one year, unless the monthly payment is no more than 6% of verified gross or 7% of verified net monthly income; borrower signs the eligibility declaration that total short-term loan principal outstanding will not exceed $2,500; no other short-term loan with {business} is outstanding.",
+        "The loan system prints the Truth in Lending disclosures: creditor, amount financed and itemization, finance charge, APR, payment schedule, total of payments, prepayment, late charge and security interest.",
+        "For Ohio short-term loans, the fee calculator checks: interest no more than 28% a year, monthly maintenance fee no more than the lesser of 10% of the loan or $30, origination fee 2% only on loans of $500 or more, and total fees and charges no more than 60% of the loan.",
+        "The contract includes the boldface cost warning, how to complain to the Division of Financial Institutions, the right to cancel by 5 p.m. on the third business day, and that electronic payment is optional and can be revoked.",
+        "A second person (or the owner, in a one-person shop) checks the disclosures against the note before signing. The borrower gets a copy to keep."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: decisions and adverse action",
+     "blocks": [
+      {
+       "ol": [
+        "Every application is logged with the date it became complete.",
+        "Within 30 days of a completed application, the applicant gets notice of approval, a counteroffer, or adverse action. An incomplete application gets either a decision or a written notice listing what is missing and a deadline.",
+        "Adverse action notices are in writing and include: the action, {business}'s name and address, the ECOA notice, the name and address of {business}'s federal regulator, and either the specific principal reasons or the right to ask for reasons within 60 days (with contact name, address and phone).",
+        "Reasons are taken from the actual decision factors, never 'did not meet our standards'.",
+        "If a credit report was used, the FCRA adverse action disclosures are added.",
+        "Requests for reasons are answered within 30 days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: payments from bank accounts (Ohio short-term loans)",
+     "blocks": [
+      {
+       "ol": [
+        "Electronic debits only with the borrower's written authorization.",
+        "After two consecutive failed attempts, no more attempts until new written authorization is on file.",
+        "No re-presenting a returned check without written approval."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use one loan system that prints compliant disclosures. If you received 150 or fewer applications last year, adverse action notices may be oral, but a written copy is easier to prove.",
+    "small": "Owner or a second staff member checks every loan's disclosures before signing for the first 90 days, then samples 10 a month.",
+    "mid": "Compliance lead tests fee calculator and disclosures after every system change, tracks the 30-day decision clock in a report, and reviews adverse action reasons monthly.",
+    "large": "Separate underwriting from compliance review; fair-lending analysis of decisions; yearly independent test; results to the board."
+   },
+   "risk": "Clear disclosures let borrowers compare the true cost of credit, and adverse action notices let applicants find errors and spot unlawful discrimination.",
+   "tested": "Expect examiners to pull loan files and check disclosures against the contract, recompute fees against Ohio caps, review the application log for the 30-day clock, and read adverse action letters for specific reasons.",
+   "records": [
+    "Signed contract and disclosures per loan (Ohio short-term loans: at least 2 years after final entry, R.C. 1321.422)",
+    "Application log and adverse action notices (25 months, 12 CFR 1002.12)",
+    "Electronic payment authorizations and failed-attempt counts"
+   ],
+   "citations": [
+    "12 CFR 1026.18",
+    "12 CFR 1002.9",
+    "12 CFR 1002.12",
+    "R.C. 1321.39",
+    "R.C. 1321.40",
+    "R.C. 1321.403",
+    "R.C. 1321.41",
+    "R.C. 1321.411",
+    "R.C. 1321.422"
+   ],
+   "source_ids": [
+    "lii-1026-18",
+    "lii-1002-9",
+    "lii-1002-12",
+    "orc-1321-39",
+    "orc-1321-40",
+    "orc-1321-403",
+    "orc-1321-41",
+    "orc-1321-411",
+    "orc-1321-422"
+   ]
+  },
+  {
+   "id": "col-complaints",
+   "name": "Complaint handling for collectors and lenders",
+   "icon": "people",
+   "summary": "How {business} takes in, answers and learns from complaints, including those sent through the CFPB and the Ohio Attorney General.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure applies to every complaint about {business}, from any channel: phone, mail, email, website, the CFPB complaint portal, the FTC, the Ohio Attorney General, {regulator}, a client creditor or a lawyer. Adopted {effective}; review by {review_date}. See also the general complaint-handling template in the basics course."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Any staff member who hears a complaint logs it the same day: date, channel, account, what the consumer says, and whether it is also a dispute or a cease request.",
+        "If the complaint disputes the debt, also follow the validation and dispute procedure; if it asks to stop contact, set the right flag the same day.",
+        "{compliance_lead} acknowledges written complaints within 5 business days and answers portal complaints within the portal's deadline.",
+        "{compliance_lead} pulls the account notes, letters and call recordings, decides what happened, and writes a plain answer.",
+        "If {business} made a mistake, fix the account, correct credit reporting, and refund any amount collected in error.",
+        "Complaints alleging threats, abusive language, wrong-person collection or identity theft go to {owner} ({owner_title}) within one business day.",
+        "Each month {compliance_lead} groups complaints by cause (wrong person, wrong amount, call frequency, notice, credit reporting, staff conduct) and records the fix for each pattern."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Complaint log fields",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Field",
+         "Example"
+        ],
+        [
+         "Received",
+         "Date and channel"
+        ],
+        [
+         "Account",
+         "Account number"
+        ],
+        [
+         "Type",
+         "Dispute, contact, conduct, reporting, other"
+        ],
+        [
+         "Summary",
+         "Consumer's words in brief"
+        ],
+        [
+         "Finding",
+         "Substantiated / not substantiated"
+        ],
+        [
+         "Action",
+         "Correction, refund, coaching"
+        ],
+        [
+         "Closed",
+         "Date answered"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep one complaint log and answer each complaint yourself within a week. Review your log every quarter.",
+    "small": "One person owns the log; collectors only log and pass on.",
+    "mid": "Monthly complaint report to the owner with patterns and fixes; complaints tied to collector scorecards.",
+    "large": "Dedicated complaint team independent of collections, quarterly report to the board, complaint data used in risk assessment and testing."
+   },
+   "risk": "Complaints are the earliest warning that letters, scripts, data or staff are causing harm. Answering them well fixes the account and the cause.",
+   "tested": "Expect a request for the complaint log, sample complaint files with your response and the evidence reviewed, proof of corrections or refunds, and your monthly trend review.",
+   "records": [
+    "Complaint log and files (3 years after last collection activity on the account, 12 CFR 1006.100)",
+    "Monthly trend reviews",
+    "Refund and correction records"
+   ],
+   "citations": [
+    "15 U.S.C. 1692k(c)",
+    "12 CFR 1006.100"
+   ],
+   "source_ids": [
+    "lii-1692k",
+    "lii-1006-100",
+    "cfpb-fdcpa-2025",
+    "ohag-complaint"
+   ]
+  },
+  {
+   "id": "col-vendor-oversight",
+   "name": "Vendor and debt buyer oversight procedure",
+   "icon": "target",
+   "summary": "How {business} chooses and watches collection agencies, law firms, debt buyers, letter vendors and dialer vendors that work its accounts.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure applies when {business} places accounts with an agency or law firm, sells or buys debt, or uses a vendor that contacts consumers or handles their data. Adopted {effective}; review by {review_date}. See also the general vendor-oversight template in the basics course."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before signing",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the vendor holds every license required in the states where it will collect (Ohio has no statewide collection agency license; other states may).",
+        "Ask for its validation notice, call-frequency and dispute procedures, complaint log summary for the past year, and any regulator actions or lawsuits.",
+        "For law firms suing in Ohio on assigned accounts, confirm the assignment meets R.C. 1319.12 and the firm files in the debtor's county.",
+        "The contract requires: compliance with the FDCPA, Regulation F, FCRA, TCPA and state law; no time-barred suits; notice to {business} of complaints and lawsuits within 5 business days; audit rights; data security; and return of accounts on request."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: placing or selling accounts",
+     "blocks": [
+      {
+       "ol": [
+        "Send every account with: the itemization date and amount, itemization since then, last payment and charge-off dates, the consumer's state, and any dispute, cease, attorney or bankruptcy flags.",
+        "Scrub out accounts known to be paid, settled or discharged in bankruptcy before placement or sale; tell any buyer of a discharged lien-secured debt that personal liability was discharged.",
+        "Do not sell or place accounts the consumer disputed as identity theft until resolved.",
+        "Keep a placement or sale file with the account list, data sent and scrub results."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: ongoing oversight",
+     "blocks": [
+      {
+       "table": [
+        [
+         "How often",
+         "What {compliance_lead} does"
+        ],
+        [
+         "Monthly",
+         "Review vendor complaint reports and recall accounts with unresolved complaints"
+        ],
+        [
+         "Quarterly",
+         "Review a sample of the vendor's letters and call recordings on our accounts"
+        ],
+        [
+         "Yearly",
+         "Re-check licenses, insurance, procedures; score the vendor; renew or end"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you send accounts to one agency, a one-page checklist and a yearly call to review their complaints is enough. Keep their license proof on file.",
+    "small": "Owner reviews each vendor yearly and reads every complaint the vendor reports.",
+    "mid": "Vendor scorecards, quarterly sampling of letters and calls, and a written exit plan for each critical vendor.",
+    "large": "Vendor management office, on-site or remote audits of key agencies and law firms, and board reporting on vendor risk."
+   },
+   "risk": "Most consumer harm in collections starts with bad account data or a vendor's conduct. Creditors and buyers that pass clean data and watch their vendors stop the problem at the source.",
+   "tested": "Expect a request for your vendor list, due diligence files, contracts with compliance terms, placement and sale data files, scrub lists, and records of periodic reviews and any accounts recalled.",
+   "records": [
+    "Vendor due diligence files and contracts (life of the contract plus 3 years)",
+    "Placement and sale files with scrub results",
+    "Quarterly sampling and yearly review records"
+   ],
+   "citations": [
+    "12 CFR 1006.30(b)",
+    "R.C. 1319.12",
+    "12 CFR 1006.34"
+   ],
+   "source_ids": [
+    "lii-1006-30",
+    "orc-1319-12",
+    "ohsbdc-collections",
+    "cfpb-fdcpa-2025",
+    "lii-1006-34"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "lii-1692a",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "15 U.S.C. 1692a, Definitions (Fair Debt Collection Practices Act)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/1692a",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1692k",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "15 U.S.C. 1692k, Civil liability (Fair Debt Collection Practices Act)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/1692k",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-6",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.6, Communications in connection with debt collection (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.6",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-14",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.14, Harassing, oppressive, or abusive conduct (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.14",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-26",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.26, Collection of time-barred debts (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.26",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-30",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.30, Other prohibited practices (credit reporting before contact; debt sales) (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.30",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-34",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.34, Notice for validation of debts (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.34",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-38",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.38, Disputes and requests for original-creditor information (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.38",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1006-100",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1006.100, Record retention (Regulation F)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1006.100",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1022-42",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1022.42, Reasonable policies and procedures concerning the accuracy and integrity of furnished information (Regulation V)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1022.42",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1022-43",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1022.43, Direct disputes (Regulation V)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1022.43",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1002-9",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1002.9, Notifications (Regulation B, Equal Credit Opportunity Act)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1002.9",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1002-12",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1002.12, Record retention (Regulation B)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1002.12",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1026-18",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "12 CFR 1026.18, Content of disclosures, closed-end credit (Regulation Z, Truth in Lending)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1026.18",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-232-4",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "32 CFR 232.4, Terms of consumer credit extended to covered borrowers (Military Lending Act)",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.4",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-232-5",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "32 CFR 232.5, Optional identification of covered borrower (Military Lending Act)",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.5",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-232-8",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "32 CFR 232.8, Limitations (Military Lending Act)",
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.8",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-64-1200",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "47 CFR 64.1200, Delivery restrictions (Telephone Consumer Protection Act rules)",
+   "url": "https://www.law.cornell.edu/cfr/text/47/64.1200",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "cfpb-payday",
+   "kind": "regulator",
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "Payday Lending Rule (compliance resources page)",
+   "url": "https://www.consumerfinance.gov/compliance/compliance-resources/consumer-lending-resources/payday-lending-rule/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "cfpb-fdcpa-2025",
+   "kind": "regulator",
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "Fair Debt Collection Practices Act Annual Report 2025 (November 2025, covering 2024)",
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_fdcpa-2025-annual-report_2025-11.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ab-payday-2025",
+   "kind": "news",
+   "publisher": "American Banker",
+   "title": "CFPB will not enforce payday lending rule (March 2025)",
+   "url": "https://www.americanbanker.com/news/cfpb-will-not-enforce-payday-lending-rule",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "sheppard-payday-2026",
+   "kind": "organization",
+   "publisher": "Sheppard Mullin (law firm blog)",
+   "title": "CFPB's 2026 regulatory agenda tees up long-awaited NPRM to reconsider payday lending rule (July 16, 2026)",
+   "url": "https://www.sheppard.com/insights/blogs/cfpbs-2026-regulatory-agenda-tees-up-long-awaited-nprm-to-reconsider-payday-lending-rule",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "troutman-tcpa-2026",
+   "kind": "organization",
+   "publisher": "Troutman Pepper Locke (law firm)",
+   "title": "FCC revises TCPA revocation of consent rules that were set to go into effect in January (September 17, 2026)",
+   "url": "https://www.troutman.com/insights/fcc-revises-tcpa-revocation-of-consent-rules-that-were-set-to-go-into-effect-in-january/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code Chapter 1321, Various Loans (table of sections)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1321",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-39",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.39, Short-term loan requirements and restrictions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.39",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-40",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.40, Maximum interest rate; permissible short-term loan fees",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.40",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-403",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.403, Short-term loan fee cap; exceptions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.403",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-41",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.41, Short-term loan licensee prohibitions",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.41",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-411",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.411, Short-term loan collection limitations",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.411",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-422",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.422, Short-term loan licensee recordkeeping; annual reports",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.422",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1319-12",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1319.12, Collection agencies (definitions; assignment of claims; suits)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1319.12",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-2305-06",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2305.06, Contract in writing (limitation of actions)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2305.06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-2305-07",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Revised Code 2305.07, Contract not in writing; consumer transactions (limitation of actions)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-2305.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oh-hb534",
+   "kind": "government",
+   "publisher": "Ohio General Assembly",
+   "title": "House Bill 534 (136th General Assembly), Provide for the licensure of debt services providers",
+   "url": "https://legislature.ohio.gov/legislation/136/hb534",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohsbdc-collections",
+   "kind": "government",
+   "publisher": "Ohio Small Business Development Center (SBA-funded)",
+   "title": "Collection agencies: Ohio licensing and regulation summary",
+   "url": "https://clients.ohiosbdc.ohio.gov/DocumentMaster.aspx?doc=2604",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohag-complaint",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General",
+   "title": "Where can I file a complaint about a debt collector? (Debt collection FAQs)",
+   "url": "https://www.ohioattorneygeneral.gov/FAQ/Debt-collection-FAQs/Where-can-I-file-a-complaint-about-a-debt-collecto",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohag-myriad-2023",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General",
+   "title": "AG Yost Sues Florida Debt Collector, Alleging Illegal, Abusive Practices in Ohio (October 31, 2023)",
+   "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/October-2023/AG-Yost-Sues-Florida-Debt-Collector-Alleging-Illeg",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oh-dfi-refs",
+   "kind": "regulator",
+   "publisher": "Ohio Department of Commerce, Division of Financial Institutions",
+   "title": "Consumer Finance: References and Resources",
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/guides-and-resources/references-and-resources",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "pew-2022",
+   "kind": "research",
+   "publisher": "The Pew Charitable Trusts",
+   "title": "Payday Loans Cost 4 Times More in States With Few Consumer Protections (issue brief, April 5, 2022, updated June 3, 2022)",
+   "url": "https://www.pew.org/en/research-and-analysis/issue-briefs/2022/04/payday-loans-cost-4-times-more-in-states-with-few-consumer-protections",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1006/subpart-B/section-1006.14",
+   "on": "2026-12-21",
+   "result": "failed at site (client error); used Cornell LII copy of the same section"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-12.xml?part=1006&section=1006.14",
+   "on": "2026-12-21",
+   "result": "refused (robots disallowed)"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1692a&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "failed at site (client error); used Cornell LII"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1692k&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "failed at site (client error); used Cornell LII"
+  },
+  {
+   "url": "https://com.ohio.gov/wps/portal/gov/com/divisions-and-programs/financial-institutions/consumer-finance/applications-and-forms",
+   "on": "2026-12-21",
+   "result": "failed at site (client error)"
+  },
+  {
+   "url": "https://advocacy.sba.gov/2019/09/19/advocacy-submits-comments-on-the-bureau-of-consumer-financial-protections-proposed-rulemaking-on-debt-collection/",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://advocacy.sba.gov/wp-content/uploads/2019/03/CFPB-03-15-19-Payday-lending-delay-fact-sheet.pdf",
+   "on": "2026-12-21",
+   "result": "not fetched: shared web-fetch budget exhausted"
+  },
+  {
+   "url": "https://www.law.cornell.edu/cfr/text/32/232.6",
+   "on": "2026-12-21",
+   "result": "not fetched: hourly fetch limit reached"
+  }
+ ],
+ "gaps": [
+  "eCFR and uscode.house.gov section pages failed to load; all federal rule text was read on Cornell LII, which showed no amendment-date line, so the latest amendment dates of Regulation F, B, V, Z and 32 CFR 232 sections were not confirmed on the official eCFR.",
+  "32 CFR 232.3 (exact covered-borrower and consumer-credit definitions, including which BNPL and rent-to-own products count) and 32 CFR 232.6 (MLA disclosures) were not re-read this round because the shared fetch budget ran out.",
+  "Truth in Lending timing (12 CFR 1026.17) was not re-read; the templates say to give disclosures before the borrower signs. Whether a given buy-now-pay-later or rent-to-own product is 'credit' under Regulation Z was not researched here.",
+  "The FCRA dispute deadline (15 U.S.C. 1681i(a)(1), generally 30 days) was not re-read; 12 CFR 1022.43 ties the furnisher deadline to it without stating the number.",
+  "Payday rule status: compliance date March 30, 2025 and CFPB non-enforcement statement March 28, 2025 come from the CFPB page and news coverage; whether the CFPB published its planned 2026 proposal to reconsider 12 CFR 1041 was not confirmed.",
+  "TCPA: the Cornell copy of 47 CFR 64.1200 already shows exclusive opt-out methods and the 10-business-day limit, matching the September 2026 FCC order described by Troutman; the exact Federal Register effective date was not confirmed.",
+  "The Ohio short-term loan law's 90/180-day borrowing limits, database and R.C. 1321.45-.48 were not read; the Ohio Division of Financial Institutions applications page failed to load, so license types filed through NMLS and fees were not confirmed.",
+  "Ohio collection agency licensing: the 'no statewide license' statement rests on an Ohio SBDC (SBA-funded) summary and R.C. 1319.12, which sets no license; no Division of Financial Institutions statement was found. The Ohio CSPA's application to collectors rests on the SBDC summary and the Attorney General's 2023 lawsuit, not a statute section read here.",
+  "No state_directory: a list of every state's collection agency licensing regulator was not found from an official source this round.",
+  "SBA Office of Advocacy comments on Regulation F (2019, 2020) and the payday rule (2019) could not be read (fetch budget exhausted), so small-business reform ideas from those letters are not included.",
+  "R.C. 2305.06 shows a current version effective September 23, 2026; what changed in that amendment was not checked."
+ ]
+}

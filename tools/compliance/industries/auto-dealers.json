@@ -1,0 +1,2203 @@
+{
+ "id": "auto-dealers",
+ "name": "Car and motor vehicle dealers",
+ "short": "Car dealers",
+ "icon": "car",
+ "audience": "Independent used car dealers, buy-here-pay-here lots, small franchise dealers, and motorcycle and RV dealers, with Ohio as the worked example.",
+ "as_of": "2026-12-21",
+ "summary": "In Ohio, the Registrar of Motor Vehicles and the Motor Vehicle Dealers Board license dealers, county clerks of courts issue titles, and the Attorney General enforces the Consumer Sales Practices Act and its car-sale rule. Federal law adds the FTC Used Car Rule (the Buyers Guide), odometer disclosure, credit rules for dealers who arrange financing, data security, and cash reporting. Small lots most often get tripped up by late titles, missing or contradicted Buyers Guides, advertised prices that leave out fees or add-ons, and paperwork they cannot find when someone asks.",
+ "regulators": [
+  {
+   "name": "Ohio Registrar of Motor Vehicles (Bureau of Motor Vehicles, Ohio Department of Public Safety)",
+   "level": "state",
+   "role": "Issues dealer licenses, inspects the place of business and dealer records, and publishes the yearly documentary fee cap",
+   "url": "https://www.bmv.ohio.gov/titles-et.aspx",
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "oac-4501-1-3-08",
+    "orc-4517-261"
+   ]
+  },
+  {
+   "name": "Ohio Motor Vehicle Dealers Board",
+   "level": "state",
+   "role": "Sets the used dealer training curriculum, hears license cases and can order a dealer to retake training",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4501:1-3",
+   "source_ids": [
+    "orc-4517-05",
+    "oac-4501-1-3",
+    "oac-4501-1-3-01"
+   ]
+  },
+  {
+   "name": "Ohio Attorney General",
+   "level": "state",
+   "role": "Enforces the Consumer Sales Practices Act and its motor vehicle rule, holds used dealer bonds and pays buyers from the title defect recision fund",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-16",
+   "source_ids": [
+    "oac-109-4-3-16",
+    "orc-4505-181",
+    "oac-4501-1-3-11"
+   ]
+  },
+  {
+   "name": "County clerks of courts (title offices)",
+   "level": "local",
+   "role": "Issue Ohio certificates of title; dealers file through the BMV's electronic title systems",
+   "url": "https://www.bmv.ohio.gov/titles-et.aspx",
+   "source_ids": [
+    "bmv-etitle"
+   ]
+  },
+  {
+   "name": "Federal Trade Commission (FTC)",
+   "level": "federal",
+   "role": "Enforces the Used Car Rule, the Holder Rule, the Safeguards Rule, the dealer risk-based pricing rule and the FTC Act ban on deceptive pricing",
+   "url": "https://www.ftc.gov/business-guidance/resources/dealers-guide-used-car-rule",
+   "source_ids": [
+    "ftc-used-car-guide",
+    "ftc-safeguards-auto-faq",
+    "lii-640-1",
+    "ftc-warning-2026"
+   ]
+  },
+  {
+   "name": "National Highway Traffic Safety Administration (NHTSA)",
+   "level": "federal",
+   "role": "Writes the federal odometer disclosure rules and runs the vehicle safety recall system",
+   "url": "https://www.law.cornell.edu/cfr/text/49/part-580",
+   "source_ids": [
+    "lii-580",
+    "usc-30120"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service (with FinCEN)",
+   "level": "federal",
+   "role": "Receives Form 8300 reports of cash over $10,000",
+   "url": "https://irs.gov/businesses/small-businesses-self-employed/irs-form-8300-reference-guide",
+   "source_ids": [
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "name": "Consumer Financial Protection Bureau (rule writer)",
+   "level": "federal",
+   "role": "Writes Regulation B (equal credit) and Regulation Z (Truth in Lending), which apply when a dealer is the creditor or arranges credit",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1002.9",
+   "source_ids": [
+    "lii-1002-9",
+    "lii-1026-18"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "Count your sales and decide if you need a dealer license",
+   "detail": "In Ohio, more than five casual sales in 12 months, or any sales at a flea market, require a dealer license. The federal Buyers Guide duty also starts once you have sold or offered five or more used vehicles in 12 months.",
+   "citation": "R.C. 4517.02; 16 CFR 455.1(d)",
+   "source_ids": [
+    "orc-4517-02",
+    "ecfr-455"
+   ]
+  },
+  {
+   "step": "Take the used dealer training before you apply",
+   "detail": "An owner, officer, partner or director takes a 6 to 24 hour course from an approved provider within six months before the application, unless an exemption applies.",
+   "citation": "R.C. 4517.05; Ohio Adm.Code 4501:1-3-01",
+   "source_ids": [
+    "orc-4517-05",
+    "oac-4501-1-3-01"
+   ]
+  },
+  {
+   "step": "Line up the lot, office, net worth and bond",
+   "detail": "A used dealer needs a 3,500 square foot hard-surface display lot, a 180 square foot office, zoning proof, $75,000 verifiable net worth and, for most new used-dealer applicants, a $75,000 surety bond filed with the Attorney General.",
+   "citation": "Ohio Adm.Code 4501:1-3-08, 4501:1-3-11",
+   "source_ids": [
+    "oac-4501-1-3-08",
+    "oac-4501-1-3-11"
+   ]
+  },
+  {
+   "step": "Set up title and odometer handling before the first sale",
+   "detail": "Sign up for the BMV's dealer electronic title service, and set a rule that every deal's title application goes in within days, not weeks. A buyer can undo the sale if title is not in their name by day 40.",
+   "citation": "R.C. 4505.06, 4505.181; 49 CFR 580.5",
+   "source_ids": [
+    "bmv-etitle",
+    "orc-4505-06",
+    "orc-4505-181",
+    "lii-580-5"
+   ]
+  },
+  {
+   "step": "Order Buyers Guides (English and Spanish) and post one on every used vehicle",
+   "detail": "Post the guide before the car is shown or offered, and add the required window-form sentence to your sales contract.",
+   "citation": "16 CFR 455.2, 455.3, 455.5",
+   "source_ids": [
+    "ecfr-455",
+    "ftc-used-car-guide"
+   ]
+  },
+  {
+   "step": "If you finance or arrange financing, write your information security program",
+   "detail": "Dealers that finance or arrange financing are financial institutions under the FTC Safeguards Rule. Use the Customer data course for the full written program.",
+   "citation": "16 CFR Part 314",
+   "source_ids": [
+    "ftc-safeguards-auto-faq"
+   ]
+  },
+  {
+   "step": "Set up a deal jacket checklist and a records shelf",
+   "detail": "Ohio requires three years of sale records available to the registrar within ten business days of a request; odometer statements and Form 8300 copies need five years.",
+   "citation": "Ohio Adm.Code 4501:1-3-04; 49 CFR 580.8",
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "lii-580-8",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "step": "Set your cash rule for payments over $10,000",
+   "detail": "Train whoever takes deposits to add up cash and small cashier's checks for each deal, and file Form 8300 within 15 days when the total passes $10,000.",
+   "citation": "IRS Form 8300 guidance",
+   "source_ids": [
+    "irs-8300-dealer-qa",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "step": "Run a recall check on every used car you take in",
+   "detail": "Federal law bars selling new vehicles with open recalls, not used ones, but the FTC has acted against dealers who touted safety while open recalls went unmentioned.",
+   "citation": "49 U.S.C. 30120(i)",
+   "source_ids": [
+    "usc-30120",
+    "ftc-recall-orders-2017"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "auto-license",
+   "title": "Getting and keeping an Ohio dealer license",
+   "plain": "In Ohio you need a dealer license to sell used vehicles at retail or wholesale, unless you make five or fewer casual sales in 12 months. Selling at a flea market always needs a license. A used dealer applicant takes pre-licensing training, shows $75,000 in net worth, and most first-time used dealers also post a $75,000 surety bond with the Attorney General. The place of business has set minimums: a hard-surface display lot, a real office with a filing cabinet for secure records, a phone answered as the dealership, and posted hours. Since April 9, 2025, Ohio no longer requires a separate license for salespeople.",
+   "how": [
+    "Count sales over the last 12 months, starting on the day of the month of your first sale.",
+    "Complete a 6 to 24 hour course from an approved provider within six months before you apply, and keep the certificate.",
+    "Get zoning approval and a lease of at least three months (or a deed) before you apply.",
+    "Build the lot and office to the rule: 3,500 square feet of hard-surface lot, a 180 square foot office, a desk, three chairs and a filing cabinet.",
+    "Post the license in a conspicuous place, post your phone number and hours, and be open at least five hours a week with two hours on weekdays between 8 a.m. and 5 p.m.",
+    "Tell the registrar in writing within 15 days if your phone number or hours change."
+   ],
+   "qa": [
+    {
+     "q": "Can I sell a few cars a year from my driveway without a license?",
+     "a": "depends",
+     "detail": "Up to five casual sales in a 12-month period are allowed without a license. A sixth, or any sale at a flea market, needs a dealer license.",
+     "citation": "R.C. 4517.02",
+     "source_ids": [
+      "orc-4517-02"
+     ]
+    },
+    {
+     "q": "Does my salesperson need an Ohio salesperson license?",
+     "a": "no",
+     "detail": "As of April 9, 2025, the registrar no longer requires a salesperson license. Licenses issued before then stay valid until they expire and cannot be renewed.",
+     "citation": "R.C. 4517.10",
+     "source_ids": [
+      "orc-4517-10"
+     ]
+    },
+    {
+     "q": "Do I have to post a bond to get a used dealer license?",
+     "a": "depends",
+     "detail": "Used dealer applicants post a $75,000 surety bond with the Attorney General, unless the applicant or an owner held a new, adaptive mobility or leasing dealer license in good standing within the past year.",
+     "citation": "Ohio Adm.Code 4501:1-3-11(C), (E)",
+     "source_ids": [
+      "oac-4501-1-3-11"
+     ]
+    },
+    {
+     "q": "Can I skip the pre-licensing course if I was a dealer before?",
+     "a": "depends",
+     "detail": "The course is not required if an owner, officer, partner or director held an Ohio new or used dealer license that was not revoked or suspended in the two years before applying, or for licensed auction owners.",
+     "citation": "R.C. 4517.05(B)(2)-(3)",
+     "source_ids": [
+      "orc-4517-05"
+     ]
+    },
+    {
+     "q": "Can I run an appointment-only lot open a few hours a week?",
+     "a": "yes",
+     "detail": "The minimum is five posted hours a week, with at least two between 8 a.m. and 5 p.m. Monday through Friday, staffed by an owner-level person or a salesperson.",
+     "citation": "Ohio Adm.Code 4501:1-3-08(A)(5), (B)",
+     "source_ids": [
+      "oac-4501-1-3-08"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4517-02",
+    "orc-4517-05",
+    "orc-4517-10",
+    "oac-4501-1-3-08",
+    "oac-4501-1-3-11",
+    "oac-4501-1-3-01"
+   ]
+  },
+  {
+   "id": "auto-buyers-guide",
+   "title": "The Buyers Guide and selling 'as is'",
+   "plain": "The FTC Used Car Rule says any dealer who has sold or offered five or more used vehicles in the past 12 months must put a completed Buyers Guide on every used vehicle offered for sale. The guide says whether the car is sold 'As Is - No Dealer Warranty', with implied warranties only, or with a dealer warranty, and whether a service contract is available. The guide becomes part of the sales contract and overrides anything in the contract that says otherwise. If you conduct the sale in Spanish, the guide and contract disclosures must be in Spanish. Ohio law allows 'as is' sales when the wording makes it clear there is no implied warranty. Motorcycles and heavier vehicles (over 8,500 pounds gross vehicle weight rating) fall outside the federal rule.",
+   "how": [
+    "Fill in the guide before the vehicle goes on the lot or online: make, model, year, VIN, warranty box, dealer name and address, and a complaint contact.",
+    "Hang it where both sides can be read, such as from the mirror. Not the glove box, trunk or under a seat.",
+    "Put it back after every test drive.",
+    "Add this sentence to every sales contract: 'The information you see on the window form for this vehicle is part of this contract.'",
+    "If you agree to a warranty during the deal, change the guide to match before closing and give the buyer the final copy.",
+    "Keep Spanish guides on hand and use them when the deal is conducted in Spanish."
+   ],
+   "qa": [
+    {
+     "q": "Can I write 'as is' in the contract but leave the Buyers Guide blank?",
+     "a": "no",
+     "detail": "The guide is required on every used vehicle you offer and it overrides contrary contract terms. Statements that contradict the guide are a violation.",
+     "citation": "16 CFR 455.2, 455.3(b), 455.4",
+     "source_ids": [
+      "ecfr-455"
+     ]
+    },
+    {
+     "q": "Can I sell 'as is' in Ohio?",
+     "a": "yes",
+     "detail": "Ohio's commercial code lets a seller exclude implied warranties with 'as is' language that makes it plain there is no implied warranty.",
+     "citation": "R.C. 1302.29(C)(1)",
+     "source_ids": [
+      "orc-1302-29"
+     ]
+    },
+    {
+     "q": "Do motorcycles need a federal Buyers Guide?",
+     "a": "no",
+     "detail": "The federal rule's definition of vehicle excludes motorcycles. Ohio's Consumer Sales Practices Act rule still applies to motorcycle advertising and freight fees.",
+     "citation": "16 CFR 455.1(d); Ohio Adm.Code 109:4-3-16(B)(35)-(36)",
+     "source_ids": [
+      "ecfr-455",
+      "ftc-used-car-guide",
+      "oac-109-4-3-16"
+     ]
+    },
+    {
+     "q": "If a customer negotiates in Spanish, do I need the Spanish guide?",
+     "a": "yes",
+     "detail": "When the sale is conducted in Spanish, the window form and the contract disclosures must be in Spanish. You may post both versions.",
+     "citation": "16 CFR 455.5",
+     "source_ids": [
+      "ecfr-455",
+      "ftc-used-car-guide"
+     ]
+    },
+    {
+     "q": "Is there a real penalty for skipping the guide?",
+     "a": "yes",
+     "detail": "The FTC lists civil penalties of up to $53,088 per violation (its January 2025 figure), and state officials can enforce similar laws.",
+     "citation": "16 CFR Part 455; FTC Dealer's Guide",
+     "source_ids": [
+      "ftc-used-car-guide"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-455",
+    "ftc-used-car-guide",
+    "orc-1302-29"
+   ]
+  },
+  {
+   "id": "auto-title-odometer",
+   "title": "Titles and odometer statements",
+   "plain": "An Ohio dealer must get the title into the buyer's name, and the clock is short. When a lender has a lien, the dealer files the title application and tax within seven business days, and owes the lender late fees after that. If the title is not in the buyer's name by the 40th day after the sale, the buyer can demand to undo the deal and get their money back, and the Attorney General can pay the buyer from a state fund and then come after the dealer. A dealer may sell a car before getting title in its own name only if it holds a bill of sale or power of attorney from the prior owner. Every transfer also needs a federal odometer disclosure, signed by the seller and then the buyer, unless the vehicle is exempt by age or weight.",
+   "how": [
+    "Before you buy a car for stock, check the title for liens, brands and the prior odometer reading.",
+    "Never put a car on the lot without the title, a bill of sale or a power of attorney in the file.",
+    "File the buyer's title application through the BMV's dealer electronic title service the same week as the sale.",
+    "Fill in the odometer disclosure with the reading (no tenths), date, both names and addresses, and the vehicle description, and pick one of the three mileage statements.",
+    "Have the seller sign first, then the buyer, and give the buyer a copy.",
+    "Track every open title on a list until it is issued, and call the buyer before day 30 if anything is stuck."
+   ],
+   "qa": [
+    {
+     "q": "Do I need an odometer statement on a 2009 car I sell in 2026?",
+     "a": "no",
+     "detail": "Vehicles from model year 2010 or older are exempt once they are at least 10 years old. Model year 2011 and newer stay covered until 20 years old.",
+     "citation": "49 CFR 580.17",
+     "source_ids": [
+      "lii-580-17"
+     ]
+    },
+    {
+     "q": "Do I need an odometer statement on a 2018 pickup?",
+     "a": "yes",
+     "detail": "Model year 2011 and newer vehicles need a disclosure until 20 years after January 1 of the model year, unless the gross vehicle weight rating is over 16,000 pounds.",
+     "citation": "49 CFR 580.17",
+     "source_ids": [
+      "lii-580-17"
+     ]
+    },
+    {
+     "q": "Can a buyer undo the sale if the title is late?",
+     "a": "yes",
+     "detail": "If the dealer has not obtained title in the buyer's name by the 40th day, the buyer may demand rescission and a refund of money paid, with notice within 60 days.",
+     "citation": "R.C. 4505.181(B)(1), (C)",
+     "source_ids": [
+      "orc-4505-181"
+     ]
+    },
+    {
+     "q": "Can I keep odometer statements on my computer instead of paper?",
+     "a": "yes",
+     "detail": "Electronic copies are allowed if they are stored in a format that cannot be altered and shows any attempt to alter it. When the disclosure is made on an electronic title, the state keeps it.",
+     "citation": "49 CFR 580.8",
+     "source_ids": [
+      "lii-580-8"
+     ]
+    },
+    {
+     "q": "Can one person sign the odometer statement as both seller and buyer?",
+     "a": "no",
+     "detail": "The same person cannot sign as both transferor and transferee in one transaction unless a power of attorney under 49 CFR 580.13 or 580.14 allows it.",
+     "citation": "49 CFR 580.5(f)",
+     "source_ids": [
+      "lii-580-5"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-4505-06",
+    "orc-4505-181",
+    "lii-580-5",
+    "lii-580-8",
+    "lii-580-17",
+    "bmv-etitle"
+   ]
+  },
+  {
+   "id": "auto-advertising",
+   "title": "Advertising, prices and fees",
+   "plain": "Ohio's Consumer Sales Practices Act rule for motor vehicles lists what dealers may not do in ads and sales. An advertised price must include everything the buyer has to pay except tax, title, registration and a documentary fee that stays under the legal cap. Discounts in the price must be open to everyone, used cars must be labeled used, and you must tell the buyer before they sign if a car was a rental, demonstrator, or had a salvage title. The FTC's 'CARS Rule' is gone: the Fifth Circuit vacated it on January 27, 2025 and the FTC withdrew it on February 12, 2026. The FTC still polices pricing under the FTC Act; in March 2026 it warned 97 dealer groups about prices that leave out fees, add-ons or financing conditions.",
+   "how": [
+    "Before any ad runs, check the price against what a walk-in buyer would actually pay.",
+    "Leave out only tax, title, registration and a doc fee at or under the current cap.",
+    "Say 'subject to approved credit' next to any rate that depends on credit.",
+    "Put start and end dates on sales, or a quantity with 'while supply lasts'.",
+    "Make sure every advertised car is on the lot or clearly marked as needing to be ordered.",
+    "Write the doc fee as one figure on the paperwork; Ohio law says not to itemize what it covers.",
+    "Never tell a buyer an add-on is required unless it truly is, and get the buyer's express, informed consent before charging for any add-on."
+   ],
+   "qa": [
+    {
+     "q": "Is the FTC CARS Rule in effect?",
+     "a": "no",
+     "detail": "The Fifth Circuit vacated it on January 27, 2025 for skipping a required advance notice step, and the FTC withdrew it effective February 12, 2026.",
+     "citation": "NADA v. FTC, No. 24-60013 (5th Cir. 2025); FR Doc. 2026-02866",
+     "source_ids": [
+      "ca5-cars",
+      "fr-cars-withdrawal"
+     ]
+    },
+    {
+     "q": "Can I leave the doc fee out of my advertised price?",
+     "a": "yes",
+     "detail": "Tax, title, registration and a documentary fee may be left out, but the fee cannot exceed Ohio's cap: the lesser of the yearly inflation-adjusted amount the registrar publishes or 10% of the price (not counting tax, title, registration and negative equity).",
+     "citation": "Ohio Adm.Code 109:4-3-16(B)(21); R.C. 4517.261",
+     "source_ids": [
+      "oac-109-4-3-16",
+      "orc-4517-261"
+     ]
+    },
+    {
+     "q": "Can I advertise a price that only applies if the buyer finances with me?",
+     "a": "no",
+     "detail": "The FTC's 2026 warning letters list prices that depend on dealer financing or on rebates not open to everyone as problems; Ohio's rule only lets you deduct rebates all consumers qualify for.",
+     "citation": "FTC Act; Ohio Adm.Code 109:4-3-16(B)(21)",
+     "source_ids": [
+      "ftc-warning-2026",
+      "oac-109-4-3-16"
+     ]
+    },
+    {
+     "q": "Do I have to tell a buyer a car was a rental?",
+     "a": "yes",
+     "detail": "If you know a vehicle was used as a rental, demonstrator or factory official car, tell the buyer before they sign. The same goes for a known prior salvage title.",
+     "citation": "Ohio Adm.Code 109:4-3-16(B)(15), (B)(29)",
+     "source_ids": [
+      "oac-109-4-3-16"
+     ]
+    },
+    {
+     "q": "Can I deliver a car before the financing is final?",
+     "a": "depends",
+     "detail": "Only with a written agreement that says what happens if the financing falls through.",
+     "citation": "Ohio Adm.Code 109:4-3-16(B)(30)",
+     "source_ids": [
+      "oac-109-4-3-16"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-109-4-3-16",
+    "orc-4517-261",
+    "ca5-cars",
+    "fr-cars-withdrawal",
+    "ftc-warning-2026",
+    "ftc-leader-2024"
+   ]
+  },
+  {
+   "id": "auto-credit",
+   "title": "Dealer financing and buy-here-pay-here",
+   "plain": "When the dealer is the creditor on a retail installment contract, or sends credit applications to lenders, several federal rules apply. Truth in Lending (Regulation Z) requires written disclosures such as the amount financed, finance charge, APR, payment schedule and total sale price. The Equal Credit Opportunity Act (Regulation B) requires a notice within 30 days when credit is denied, with specific reasons or the right to ask for them, and 25 months of records. The FTC's risk-based pricing rule for dealers requires a notice (or a credit score disclosure) when a consumer report leads to worse terms than most customers get. Every consumer credit contract must carry the FTC Holder notice. Ohio's retail installment law bars extra charges the statute does not allow. Dealers that finance or arrange financing are also covered by the FTC Safeguards Rule.",
+   "how": [
+    "Use a retail installment contract form that includes the Truth in Lending disclosure box and the Holder notice in at least 10-point bold type.",
+    "Log every credit application with the date and outcome.",
+    "Send an adverse action notice within 30 days when no lender approves, naming every creditor it covers.",
+    "Give a risk-based pricing notice or a credit score disclosure to customers who pulled a credit report, no later than signing.",
+    "Keep applications and notices for 25 months.",
+    "Follow the written information security program from the Customer data course."
+   ],
+   "qa": [
+    {
+     "q": "If I send an application to three lenders and none approve, does someone owe the customer a notice?",
+     "a": "yes",
+     "detail": "Each creditor taking adverse action must give notice, directly or through a third party such as the dealer. A single notice may cover several creditors if it names each one.",
+     "citation": "12 CFR 1002.9",
+     "source_ids": [
+      "lii-1002-9"
+     ]
+    },
+    {
+     "q": "Can the denial reason be 'did not meet our credit standards'?",
+     "a": "no",
+     "detail": "Reasons must be specific. Saying the applicant failed internal standards or did not reach a qualifying score is not enough.",
+     "citation": "12 CFR 1002.9",
+     "source_ids": [
+      "lii-1002-9"
+     ]
+    },
+    {
+     "q": "Does every financed customer need a risk-based pricing notice?",
+     "a": "depends",
+     "detail": "Dealers that use a consumer report and offer materially worse terms than a substantial share of customers must notify, unless an exception applies, such as giving every applicant a credit score disclosure no later than consummation.",
+     "citation": "16 CFR 640.1, 640.5(e)",
+     "source_ids": [
+      "lii-640-1",
+      "lii-640-5"
+     ]
+    },
+    {
+     "q": "Can I leave the Holder notice out of my buy-here-pay-here contract?",
+     "a": "no",
+     "detail": "Taking a consumer credit contract without the notice is an unfair or deceptive act under the FTC rule.",
+     "citation": "16 CFR 433.2",
+     "source_ids": [
+      "lii-433-2"
+     ]
+    },
+    {
+     "q": "Can I add a processing fee to an Ohio retail installment contract?",
+     "a": "no",
+     "detail": "Ohio limits the contract to the time balance, agreed delinquent charges, taxes and lawful filing fees; other fees are barred unless another law allows them (the doc fee is allowed under R.C. 4517.261).",
+     "citation": "R.C. 1317.07",
+     "source_ids": [
+      "orc-1317-07",
+      "orc-4517-261"
+     ]
+    }
+   ],
+   "source_ids": [
+    "lii-1026-18",
+    "lii-1002-9",
+    "lii-1002-12",
+    "lii-640-1",
+    "lii-640-5",
+    "lii-433-2",
+    "orc-1317-07",
+    "ftc-safeguards-auto-faq"
+   ]
+  },
+  {
+   "id": "auto-cash",
+   "title": "Cash over $10,000 and Form 8300",
+   "plain": "A dealer that receives more than $10,000 in cash for one sale, or for related payments, files IRS Form 8300 within 15 days. For a car sale, cashier's checks, money orders, bank drafts and traveler's checks of $10,000 or less count as cash; a single one over $10,000 does not. Wire transfers, cards and ACH are not cash. Payments within 24 hours are added together, and so are payments you know are connected, like weekly cash payments on the same car. By January 31 you send each customer a written statement. Never help a customer split payments to avoid the form. Sanctions screening and suspicious activity are covered in the AML course.",
+   "how": [
+    "Add up currency and small monetary instruments on every deal jacket.",
+    "When the total passes $10,000, collect name, address, date of birth, ID and taxpayer number.",
+    "File within 15 days, electronically through the BSA E-Filing System if you file 10 or more other information returns a year.",
+    "Send the customer statement by January 31 of the next year.",
+    "Keep a copy of each form and statement for five years.",
+    "Report a suspicious cash deal under $10,000 voluntarily if you choose, and do not tell the customer."
+   ],
+   "qa": [
+    {
+     "q": "Do I file if a customer pays with a $15,000 cashier's check?",
+     "a": "no",
+     "detail": "A monetary instrument over $10,000 is not cash for Form 8300. Two $7,500 cashier's checks would be.",
+     "citation": "IRS Form 8300 guidance",
+     "source_ids": [
+      "irs-8300-dealer-qa",
+      "irs-8300-guide"
+     ]
+    },
+    {
+     "q": "Do weekly cash payments on a buy-here-pay-here account count?",
+     "a": "yes",
+     "detail": "Payments on the same vehicle are added up. File within 15 days after the total passes $10,000, and again each time it passes the next $10,000.",
+     "citation": "IRS motor vehicle dealership Q&As",
+     "source_ids": [
+      "irs-8300-dealer-qa"
+     ]
+    },
+    {
+     "q": "If the deal is cancelled after I took $12,000 in cash, do I still file?",
+     "a": "yes",
+     "detail": "The IRS says to file, and notes a cancelled cash deal can be a sign of laundering.",
+     "citation": "IRS motor vehicle dealership Q&As",
+     "source_ids": [
+      "irs-8300-dealer-qa"
+     ]
+    },
+    {
+     "q": "Should I tell the customer I filed a suspicious-transaction Form 8300?",
+     "a": "no",
+     "detail": "Voluntary suspicious filings are confidential and the parties should never be told.",
+     "citation": "IRS Form 8300 reference guide",
+     "source_ids": [
+      "irs-8300-guide"
+     ]
+    }
+   ],
+   "source_ids": [
+    "irs-8300-dealer-qa",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "id": "auto-recalls",
+   "title": "Safety recalls on used cars",
+   "plain": "Federal law stops a dealer from selling a new vehicle that is under a recall until it is fixed. It does not say the same for used vehicles. A bill in the 119th Congress (S. 2956, introduced September 30, 2025) would require used-car dealers to fix open recalls before selling, with manufacturer payments when parts are not available. The FTC has also acted against dealers who advertised rigorous inspections or safety while some cars had unrepaired recalls. The Buyers Guide itself tells shoppers to check for recalls. So for used cars, a recall check is good practice and the way to keep your ads honest.",
+   "how": [
+    "Check every VIN for open recalls when the car comes into stock and again before delivery.",
+    "If there is a free fix and parts exist, get it done before sale when you can.",
+    "If you sell with an open recall, tell the buyer in writing and get a signature.",
+    "Do not call cars 'safe', 'inspected' or 'certified' in ads unless the car has no open recall, or the open recall is clearly disclosed.",
+    "Keep the dated recall check result in the deal jacket."
+   ],
+   "qa": [
+    {
+     "q": "Does federal law bar me from selling a used car with an open recall?",
+     "a": "no",
+     "detail": "The dealer ban in 49 U.S.C. 30120(i) covers new vehicles in the dealer's possession when the recall notice arrives. A pending bill would extend it to used cars.",
+     "citation": "49 U.S.C. 30120(i); S. 2956 (119th Congress)",
+     "source_ids": [
+      "usc-30120",
+      "s2956"
+     ]
+    },
+    {
+     "q": "Can I advertise a '125-point inspection' on a car with an open recall?",
+     "a": "depends",
+     "detail": "The FTC's 2017 orders barred three dealers from touting inspections or safety unless cars had no open recalls or the recall risk was clearly disclosed with a way to check status.",
+     "citation": "FTC orders, March 2017 (CarMax, Asbury, West-Herr)",
+     "source_ids": [
+      "ftc-recall-orders-2017"
+     ]
+    },
+    {
+     "q": "Can I sell a new car I have in stock after a recall notice arrives?",
+     "a": "no",
+     "detail": "A dealer may not sell or lease it until the defect is remedied, though you may keep offering it for sale.",
+     "citation": "49 U.S.C. 30120(i)",
+     "source_ids": [
+      "usc-30120"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-30120",
+    "s2956",
+    "ftc-recall-orders-2017",
+    "ftc-used-car-guide"
+   ]
+  },
+  {
+   "id": "auto-records",
+   "title": "Deal jackets and how long to keep records",
+   "plain": "Ohio requires dealers to keep, on paper or electronically, records of every vehicle bought and sold: the prior owner, VIN, title number, year and make, the purchase agreement with price and odometer reading, lease and security agreements, the odometer statement, and temporary tags sold. Keep them three years unless a federal rule says longer, and produce them within ten business days when the registrar asks. Federal rules set longer or different periods for some papers: five years for odometer statements and Form 8300, and 25 months for credit applications and adverse action notices. The office filing cabinet the Ohio rule requires is there to keep customer information secure under the Safeguards Rule.",
+   "how": [
+    "Use one deal jacket per vehicle, with a checklist stapled to the front.",
+    "Store jackets by year sold, and label each box with its destroy-after date (the longest period that applies).",
+    "Lock the cabinet and limit who can open it.",
+    "Scan to a system that locks files after saving if you go paperless.",
+    "Shred on schedule, and log what was destroyed and when."
+   ],
+   "qa": [
+    {
+     "q": "Is three years enough for every paper in the deal jacket?",
+     "a": "no",
+     "detail": "Ohio's three years applies unless federal law requires a different period. Odometer statements need five years, Form 8300 copies five years, and credit records 25 months.",
+     "citation": "Ohio Adm.Code 4501:1-3-04(B); 49 CFR 580.8; 12 CFR 1002.12",
+     "source_ids": [
+      "oac-4501-1-3-04",
+      "lii-580-8",
+      "irs-8300-guide",
+      "lii-1002-12"
+     ]
+    },
+    {
+     "q": "Can I keep all dealer records electronically?",
+     "a": "yes",
+     "detail": "Ohio allows records 'electronically or by paper'. Odometer copies must be in a format that cannot be altered.",
+     "citation": "Ohio Adm.Code 4501:1-3-04(A); 49 CFR 580.8",
+     "source_ids": [
+      "oac-4501-1-3-04",
+      "lii-580-8"
+     ]
+    },
+    {
+     "q": "Is there a deadline to show my records when the registrar asks?",
+     "a": "yes",
+     "detail": "Records must be available for reasonable inspection within ten business days of the request.",
+     "citation": "Ohio Adm.Code 4501:1-3-04(D)",
+     "source_ids": [
+      "oac-4501-1-3-04"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "lii-580-8",
+    "lii-1002-12",
+    "irs-8300-guide",
+    "oac-4501-1-3-08"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ecfr-455",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "16 CFR Part 455, Used Motor Vehicle Trade Regulation Rule (sections 455.1-455.7)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-455",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-used-car-guide",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "Dealer's Guide to the Used Car Rule",
+   "url": "https://www.ftc.gov/business-guidance/resources/dealers-guide-used-car-rule",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-580-5",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "49 CFR 580.5, Disclosure of odometer information",
+   "url": "https://www.law.cornell.edu/cfr/text/49/580.5",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-580-8",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "49 CFR 580.8, Odometer disclosure statement retention",
+   "url": "https://www.law.cornell.edu/cfr/text/49/580.8",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-580-17",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "49 CFR 580.17, Exemptions",
+   "url": "https://www.law.cornell.edu/cfr/text/49/580.17",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-580",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "49 CFR Part 580, Odometer Disclosure Requirements (table of sections)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/part-580",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-433-2",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "16 CFR 433.2, Preservation of consumers' claims and defenses (Holder Rule)",
+   "url": "https://www.law.cornell.edu/cfr/text/16/433.2",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1002-9",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "12 CFR 1002.9, Notifications (Regulation B)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1002.9",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1002-12",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "12 CFR 1002.12, Record retention (Regulation B)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1002.12",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-1026-18",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "12 CFR 1026.18, Content of disclosures (Regulation Z, closed-end credit)",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1026.18",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-640-1",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "16 CFR 640.1, Scope (Duties of Creditors Regarding Risk-Based Pricing, motor vehicle dealers)",
+   "url": "https://www.law.cornell.edu/cfr/text/16/640.1",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "lii-640-5",
+   "kind": "statute",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "title": "16 CFR 640.5, Exceptions (risk-based pricing notices)",
+   "url": "https://www.law.cornell.edu/cfr/text/16/640.5",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-safeguards-auto-faq",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "FTC Safeguards Rule FAQs for Auto Dealers (2025)",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2025-GLB-Safeguards-FAQs-for-Auto-dealers.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "irs-8300-dealer-qa",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "Report of cash payments over $10,000 received in a trade or business: Motor vehicle dealership Q&As",
+   "url": "https://www.irs.gov/node/5600",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "irs-8300-guide",
+   "kind": "regulator",
+   "publisher": "Internal Revenue Service",
+   "title": "IRS Form 8300 reference guide",
+   "url": "https://irs.gov/businesses/small-businesses-self-employed/irs-form-8300-reference-guide",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-30120",
+   "kind": "statute",
+   "publisher": "U.S. Government Publishing Office (govinfo)",
+   "title": "49 U.S.C. 30120, Remedies for defects and noncompliance (United States Code, 2024 edition)",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title49/html/USCODE-2024-title49-subtitleVI-partA-chap301-subchapII-sec30120.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ca5-cars",
+   "kind": "government",
+   "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+   "title": "National Automobile Dealers Ass'n v. FTC, No. 24-60013 (5th Cir. Jan. 27, 2025), opinion vacating the CARS Rule",
+   "url": "https://www.ca5.uscourts.gov/Opinions/pub/24/24-60013-CV0.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fr-cars-withdrawal",
+   "kind": "statute",
+   "publisher": "Federal Register (govinfo)",
+   "title": "FTC final rule, Federal Register Feb. 12, 2026 (FR Doc. 2026-02866): withdrawal of the CARS Rule and conforming changes",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-12/html/2026-02866.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-warning-2026",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "FTC Warns 97 Auto Dealership Groups About Deceptive Pricing (press release, March 2026)",
+   "url": "https://ftc.gov/news-events/news/press-releases/2026/03/ftc-warns-97-auto-dealership-groups-about-deceptive-pricing",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-recall-orders-2017",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "FTC Approves Final Orders Settling Charges that Used Auto Dealers Touted Inspections Without Disclosing Unrepaired Safety Recalls (March 2017)",
+   "url": "https://search.ftc.gov/news-events/news/press-releases/2017/03/ftc-approves-final-orders-settling-charges-used-auto-dealers-touted-inspections-without-disclosing",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "s2956",
+   "kind": "government",
+   "publisher": "U.S. Congress (congress.gov)",
+   "title": "S. 2956, Used Car Safety Recall Repair Act, 119th Congress (introduced Sept. 30, 2025)",
+   "url": "https://www.congress.gov/119/bills/s2956/BILLS-119s2956is.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "sba-advocacy-safeguards",
+   "kind": "government",
+   "publisher": "U.S. Small Business Administration, Office of Advocacy",
+   "title": "Comment letter to the FTC on proposed amendments to the Standards for Safeguarding Customer Information (July 31, 2019)",
+   "url": "https://advocacy.sba.gov/wp-content/uploads/2019/08/FTC-Standards-for-Safeguarding-Customer-Information-for-Web2.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4517-02",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4517.02, Dealer license required; casual sales (eff. June 30, 2025)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4517-05",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4517.05, Used motor vehicle dealer pre-licensing training (eff. Oct. 3, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.05",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4517-10",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4517.10, Display of licenses; salesperson licenses no longer required (eff. April 9, 2025)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.10",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4517-261",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4517.261, Documentary service charges (eff. Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.261",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4505-06",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4505.06, Application for certificate of title (eff. Oct. 3, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4505.06",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4505-181",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 4505.181, Dealer sale without title in dealer's name; buyer rescission; title defect recision fund (eff. Jan. 21, 2018)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4505.181",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1317-07",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1317.07, Charges permitted in retail installment contracts (eff. Oct. 24, 2024)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1317.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1302-29",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1302.29, Exclusion or modification of warranties",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1302.29",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4501-1-3",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Administrative Code Chapter 4501:1-3, Motor Vehicle Dealers Board (list of rules)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-4501:1-3",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4501-1-3-01",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 4501:1-3-01, Used motor vehicle dealer training",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4501:1-3-01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4501-1-3-04",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 4501:1-3-04, Dealer required to maintain records (eff. Jan. 1, 2026)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4501:1-3-04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4501-1-3-08",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 4501:1-3-08, Place of business required for used motor vehicle dealers (eff. Jan. 1, 2026)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4501:1-3-08",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4501-1-3-11",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 4501:1-3-11, Net worth and bond (eff. April 1, 2026)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4501%3A1-3-11",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-109-4-3-16",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 109:4-3-16, Advertisement and sale of motor vehicles (Consumer Sales Practices Act rule, eff. Sept. 18, 2017)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-16",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "bmv-etitle",
+   "kind": "regulator",
+   "publisher": "Ohio Bureau of Motor Vehicles",
+   "title": "Vehicle Titles: electronic title options (ETA, Ohio Title Gateway, ETS for dealers, ELT, Ohio Title Portal)",
+   "url": "https://www.bmv.ohio.gov/titles-et.aspx",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-leader-2024",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "FTC, Illinois Take Action Against Leader Automotive Group for Overcharging and Deceiving Consumers Through Add-On Fees (Dec. 19, 2024)",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-illinois-take-action-against-leader-automotive-group-overcharging-deceiving-consumers-through",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "programs": [
+  {
+   "template": "auto-buyers-guide-procedure",
+   "required": "expected",
+   "who": "Every dealer that sold or offered five or more used vehicles in the past 12 months",
+   "citation": "16 CFR 455.2-455.5",
+   "must_include": [
+    "A completed Buyers Guide on every used vehicle before it is offered",
+    "The correct warranty box (as is, implied warranties only, or dealer warranty) and service contract box",
+    "Display rules, including after test drives",
+    "The window-form sentence in every sales contract",
+    "Final guide given to the buyer, matching any negotiated warranty",
+    "Spanish guide when the sale is conducted in Spanish"
+   ],
+   "source_ids": [
+    "ecfr-455",
+    "ftc-used-car-guide"
+   ]
+  },
+  {
+   "template": "auto-title-odometer-procedure",
+   "required": "expected",
+   "who": "Every Ohio dealer",
+   "citation": "R.C. 4505.06, 4505.181; 49 CFR 580.5, 580.8",
+   "must_include": [
+    "Title, bill of sale or power of attorney in hand before a car is offered",
+    "Title application deadlines (seven business days with a lien; title in buyer's name before day 40)",
+    "Odometer disclosure content, signing order and exemptions",
+    "Open-title tracking",
+    "Five-year odometer record retention"
+   ],
+   "source_ids": [
+    "orc-4505-06",
+    "orc-4505-181",
+    "lii-580-5",
+    "lii-580-8"
+   ]
+  },
+  {
+   "template": "auto-deal-jacket-retention",
+   "required": "required",
+   "who": "Every Ohio dealer (the rule requires the records, not a written policy)",
+   "citation": "Ohio Adm.Code 4501:1-3-04",
+   "must_include": [
+    "Each record Ohio lists for every vehicle bought or sold",
+    "Three-year minimum, longer where a federal rule requires",
+    "Access for the registrar within ten business days",
+    "Secure storage of customer information"
+   ],
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "oac-4501-1-3-08",
+    "lii-580-8"
+   ]
+  },
+  {
+   "template": "auto-advertising-review",
+   "required": "good-practice",
+   "who": "Any dealer that advertises prices, rates, trade-ins or sales",
+   "citation": "Ohio Adm.Code 109:4-3-16; FTC Act",
+   "must_include": [
+    "Price check against what a buyer actually pays",
+    "Doc fee at or under the current cap",
+    "Credit qualifiers, sale dates and stock availability",
+    "Prior-use and used-vehicle disclosures"
+   ],
+   "source_ids": [
+    "oac-109-4-3-16",
+    "ftc-warning-2026",
+    "orc-4517-261"
+   ]
+  },
+  {
+   "template": "auto-credit-privacy-procedure",
+   "required": "required",
+   "who": "Dealers that finance or arrange financing (the Safeguards Rule requires a written information security program; the full program template is in the Customer data course)",
+   "citation": "16 CFR Part 314; 12 CFR 1002.9; 16 CFR Part 640",
+   "must_include": [
+    "A qualified individual who oversees the program and reports in writing at least yearly",
+    "Written risk assessment, access controls, encryption and multifactor authentication",
+    "Adverse action notices within 30 days",
+    "Risk-based pricing notices or credit score disclosures",
+    "FTC notice within 30 days of a breach affecting 500 or more consumers"
+   ],
+   "source_ids": [
+    "ftc-safeguards-auto-faq",
+    "lii-1002-9",
+    "lii-640-1"
+   ]
+  },
+  {
+   "template": "auto-cash-8300-procedure",
+   "required": "expected",
+   "who": "Any dealer that takes cash or cashier's checks",
+   "citation": "IRS Form 8300 rules",
+   "must_include": [
+    "What counts as cash in a vehicle sale",
+    "Adding up related payments",
+    "15-day filing and January 31 customer statement",
+    "Five-year copies",
+    "No structuring"
+   ],
+   "source_ids": [
+    "irs-8300-dealer-qa",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "template": "auto-recall-check-procedure",
+   "required": "good-practice",
+   "who": "Every used vehicle dealer; required for new vehicles in stock",
+   "citation": "49 U.S.C. 30120(i)",
+   "must_include": [
+    "VIN recall check at intake and before delivery",
+    "No sale of new vehicles with open recalls",
+    "Written disclosure when a used car is sold with an open recall",
+    "Ad claims about safety or inspections"
+   ],
+   "source_ids": [
+    "usc-30120",
+    "ftc-recall-orders-2017"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Submit the title application and tax when a lender holds a lien",
+   "when": "Within 7 business days after delivery (or after the dealer gets the prior title, if later); late fees to the lender of $10 a day, then $25 a day after 21 business days",
+   "citation": "R.C. 4505.06(A)(5)(a)",
+   "source_ids": [
+    "orc-4505-06"
+   ]
+  },
+  {
+   "what": "Have title in the buyer's name",
+   "when": "By the 40th day after the sale, or the buyer may demand rescission",
+   "citation": "R.C. 4505.181(B)(1)",
+   "source_ids": [
+    "orc-4505-181"
+   ]
+  },
+  {
+   "what": "File Form 8300 for cash over $10,000",
+   "when": "Within 15 days of receiving the payment that puts the total over $10,000",
+   "citation": "IRS Form 8300 guidance",
+   "source_ids": [
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "what": "Send Form 8300 customer statements",
+   "when": "By January 31 of the following year",
+   "citation": "IRS Form 8300 guidance",
+   "source_ids": [
+    "irs-8300-guide",
+    "irs-8300-dealer-qa"
+   ]
+  },
+  {
+   "what": "Send an adverse action notice",
+   "when": "Within 30 days after a completed credit application is denied",
+   "citation": "12 CFR 1002.9",
+   "source_ids": [
+    "lii-1002-9"
+   ]
+  },
+  {
+   "what": "Notify the FTC of a customer data breach",
+   "when": "No later than 30 days after discovery, if unencrypted data of 500 or more consumers was acquired",
+   "citation": "16 CFR Part 314",
+   "source_ids": [
+    "ftc-safeguards-auto-faq"
+   ]
+  },
+  {
+   "what": "Qualified individual's written report to owners or board",
+   "when": "At least once a year",
+   "citation": "16 CFR Part 314",
+   "source_ids": [
+    "ftc-safeguards-auto-faq"
+   ]
+  },
+  {
+   "what": "Refund a deposit",
+   "when": "Promptly if the offer is not accepted within four working days, or if the deal is rescinded",
+   "citation": "Ohio Adm.Code 109:4-3-16(B)(16)",
+   "source_ids": [
+    "oac-109-4-3-16"
+   ]
+  },
+  {
+   "what": "Tell the registrar about a new phone number or new hours",
+   "when": "Within 15 days of the change",
+   "citation": "Ohio Adm.Code 4501:1-3-08(A)(4), (B)",
+   "source_ids": [
+    "oac-4501-1-3-08"
+   ]
+  },
+  {
+   "what": "Check the new documentary fee cap",
+   "when": "The registrar recalculates it each year on the last day of September",
+   "citation": "R.C. 4517.261",
+   "source_ids": [
+    "orc-4517-261"
+   ]
+  },
+  {
+   "what": "Finish used dealer training",
+   "when": "Within six months before the license application",
+   "citation": "R.C. 4517.05",
+   "source_ids": [
+    "orc-4517-05"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Buyers Guide missing, in the glove box, or contradicted",
+   "detail": "The guide must be posted where both sides can be read before the car is offered, put back after test drives, and match the final deal. A salesperson's promise that contradicts the guide is itself a violation.",
+   "source_ids": [
+    "ftc-used-car-guide",
+    "ecfr-455"
+   ]
+  },
+  {
+   "title": "Advertised prices that nobody can actually get",
+   "detail": "Leaving out fees or required add-ons, counting rebates not everyone qualifies for, or requiring dealer financing for the ad price were the problems in the FTC's 2026 warning letters to 97 dealer groups. Ohio's rule allows leaving out only tax, title, registration and a capped doc fee.",
+   "source_ids": [
+    "ftc-warning-2026",
+    "oac-109-4-3-16"
+   ]
+  },
+  {
+   "title": "Add-ons called 'required' or slipped into the finance paperwork",
+   "detail": "In December 2024 the FTC and Illinois settled with ten Leader Automotive Group dealerships for $20 million, alleging coatings and theft devices were falsely called required, GAP and service contracts were added without consent, and some add-ons were never installed. The settlement requires express informed consent before charging for any add-on.",
+   "source_ids": [
+    "ftc-leader-2024"
+   ]
+  },
+  {
+   "title": "Late titles",
+   "detail": "Missing day 40 lets the buyer undo the sale, and if the dealer does not settle within seven business days the Attorney General can pay the buyer from the state fund and then pursue the dealer. A dealer whose buyer was paid from the fund in the prior three years must post a separate $25,000 bond.",
+   "source_ids": [
+    "orc-4505-181"
+   ]
+  },
+  {
+   "title": "Touting inspections while recalls are open",
+   "detail": "In 2017 the FTC finalized orders against CarMax, Asbury and West-Herr for promoting rigorous inspections without disclosing unrepaired recalls, and required them to notify past buyers.",
+   "source_ids": [
+    "ftc-recall-orders-2017"
+   ]
+  },
+  {
+   "title": "Spot deliveries without a written plan for failed financing",
+   "detail": "Ohio's rule makes it deceptive to deliver a car on a financing-contingent deal without a written agreement covering what happens if financing fails.",
+   "source_ids": [
+    "oac-109-4-3-16"
+   ]
+  },
+  {
+   "title": "Helping a customer split cash",
+   "detail": "A dealer cannot help structure payments to avoid Form 8300. Payments within 24 hours, and payments you know are connected, are added together.",
+   "source_ids": [
+    "irs-8300-dealer-qa"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "High up-front cost to open a small used car lot",
+   "who": "First-time independent used dealers, online or appointment-only sellers, and veterans or others starting small",
+   "problem": "Before the first sale, an Ohio used dealer applicant needs $75,000 in verifiable net worth, a $75,000 surety bond with the Attorney General, a hard-surface display lot of at least 3,500 square feet, a 180 square foot office with set furniture, zoning approval, a lease of at least three months, posted weekday hours, and a 6 to 24 hour course. For an operator selling a handful of cars a month, the lot and capital rules can cost more than the inventory.",
+   "reform_ideas": [
+    {
+     "idea": "Waive or lower the bond for applicants with a clean licensing record, not only former new-car or leasing dealers",
+     "example": "Ohio already waives the $75,000 bond for applicants who held a new, adaptive mobility or leasing dealer license in good standing within the past year, and waives training for anyone licensed in the prior two years.",
+     "source_ids": [
+      "oac-4501-1-3-11",
+      "orc-4517-05"
+     ]
+    },
+    {
+     "idea": "Write clear variance standards for lot size and layout for appointment-only and online dealers",
+     "example": "The registrar may already approve 'reasonable variances' to the office and lot rules (except zoning) and written exceptions to the barrier rule.",
+     "source_ids": [
+      "oac-4501-1-3-08"
+     ]
+    },
+    {
+     "idea": "Keep cutting licenses that duplicate the dealer license",
+     "example": "Ohio stopped requiring salesperson licenses as of April 9, 2025 (House Bill 238, 135th General Assembly).",
+     "source_ids": [
+      "orc-4517-10"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4501-1-3-11",
+    "oac-4501-1-3-08",
+    "orc-4517-05"
+   ]
+  },
+  {
+   "title": "Selling used cars with recalls that cannot be fixed yet",
+   "who": "Used dealers holding trade-ins and auction cars, and their buyers",
+   "problem": "Federal law bars sale of new cars with open recalls but is silent on used cars, so used dealers set their own rules. When a manufacturer has no parts yet, a dealer that holds a car off the market carries it at a cost, while a dealer that sells it risks buyer harm and FTC action if its ads talk up safety.",
+   "reform_ideas": [
+    {
+     "idea": "Require recall repair before used retail sale, with manufacturer payments when no remedy exists",
+     "example": "S. 2956, the Used Car Safety Recall Repair Act (119th Congress, introduced September 30, 2025), would bar sale until repair, exempt wholesale sales, and require manufacturers to pay dealers at least 1% of the vehicle's value a month after 60 days without a remedy.",
+     "source_ids": [
+      "s2956"
+     ]
+    },
+    {
+     "idea": "Rely on clear disclosure instead of a sales ban",
+     "example": "The FTC's 2017 orders required dealers to disclose possible open recalls clearly and tell buyers how to check status, without banning sales.",
+     "source_ids": [
+      "ftc-recall-orders-2017"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-30120",
+    "s2956",
+    "ftc-recall-orders-2017"
+   ]
+  },
+  {
+   "title": "Two sets of records clocks and paper title delays",
+   "who": "Small dealers without a dealer management system",
+   "problem": "Ohio says keep dealer records three years, but odometer statements and Form 8300 copies need five years and credit files 25 months, so the shortest clock is the wrong one for half the jacket. Paper titles also slow things down: a buyer can rescind after day 40, and late lien filings cost $10 to $25 a day, even when the delay is waiting on a prior lien payoff or a county office.",
+   "reform_ideas": [
+    {
+     "idea": "Set Ohio's dealer record period to match the five-year federal odometer period",
+     "example": "Ohio's own rule already defers to longer federal periods (Ohio Adm.Code 4501:1-3-04(B)); one period would remove the guesswork.",
+     "source_ids": [
+      "oac-4501-1-3-04",
+      "lii-580-8"
+     ]
+    },
+    {
+     "idea": "Expand electronic titling so the state holds the odometer record",
+     "example": "Under 49 CFR 580.8, when the disclosure is made on an electronic title the state keeps it and the dealer need not. Ohio already offers free electronic title filing for dealers (ETS) and the Ohio Title Gateway.",
+     "source_ids": [
+      "lii-580-8",
+      "bmv-etitle"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "lii-580-8",
+    "orc-4505-06",
+    "orc-4505-181"
+   ]
+  },
+  {
+   "title": "Bank-style data security rules for a three-person finance office",
+   "who": "Buy-here-pay-here lots and any dealer that arranges financing",
+   "problem": "Because they finance or arrange credit, dealers are financial institutions under the Safeguards Rule. They need a qualified individual, a written risk assessment, encryption, multifactor authentication, and either continuous monitoring or yearly penetration tests plus vulnerability scans at least every six months, and must report breaches of 500 or more people to the FTC within 30 days.",
+   "reform_ideas": [
+    {
+     "idea": "Scale the requirements to size, or keep the older rule for small entities until costs are measured",
+     "example": "The SBA Office of Advocacy asked the FTC on July 31, 2019 to keep the status quo for small entities, gather small-business cost data and weigh less burdensome options, noting the proposed exemption for institutions with fewer than 5,000 customers.",
+     "source_ids": [
+      "sba-advocacy-safeguards"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ftc-safeguards-auto-faq",
+    "sba-advocacy-safeguards"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "In Ohio, the Registrar of Motor Vehicles and the Motor Vehicle Dealers Board write the dealer rules (Ohio Adm.Code Chapter 4501:1-3) under R.C. Chapter 4517, and the Attorney General writes the Consumer Sales Practices Act rules (Ohio Adm.Code 109:4-3) under R.C. Chapter 1345. Federally, the FTC writes the Used Car Rule, Holder Rule, Safeguards Rule and dealer risk-based pricing rule; NHTSA writes the odometer rules; the CFPB writes Regulations B and Z.",
+  "comment_url": "https://www.regulations.gov/ (federal dockets; search by agency, for example FTC or NHTSA)",
+  "feedback_url": "https://advocacy.sba.gov/",
+  "lawmakers": "In Congress, the Senate Commerce, Science, and Transportation Committee handles vehicle safety bills such as S. 2956, and the House Energy and Commerce Committee covers the FTC and NHTSA. In Ohio, write your own state representative and senator; dealer licensing lives in R.C. Chapter 4517, titles in Chapter 4505, and retail installment sales in Chapter 1317.",
+  "source_ids": [
+   "oac-4501-1-3",
+   "oac-109-4-3-16",
+   "s2956",
+   "sba-advocacy-safeguards"
+  ]
+ },
+ "templates": [
+  {
+   "id": "auto-buyers-guide-procedure",
+   "name": "Buyers Guide and as-is disclosure procedure",
+   "icon": "doc",
+   "summary": "How {business} prepares, posts and hands over the FTC Buyers Guide on every used vehicle, and keeps the warranty promise on the guide, the contract and the sales floor the same.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every used car, light truck and van that {business} offers for sale at {address}, online or off-site, including demonstrators and program cars. It applies once {business} has sold or offered five or more used vehicles in any 12 months. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "Which box to check",
+     "blocks": [
+      {
+       "table": [
+        [
+         "If the vehicle is sold...",
+         "Check this on the guide"
+        ],
+        [
+         "With no dealer warranty, and {state_name} allows as-is sales",
+         "As Is - No Dealer Warranty"
+        ],
+        [
+         "With no written warranty, where {state_name} limits as-is sales",
+         "Implied Warranties Only (use that version of the guide)"
+        ],
+        [
+         "With a {business} warranty",
+         "Full or Limited Warranty; list covered systems by name, the length, and the percent of repair cost {business} pays"
+        ],
+        [
+         "With a service contract available",
+         "Service Contract box (unless {state_name} treats it as insurance)"
+        ]
+       ]
+      },
+      {
+       "p": "Motorcycles and vehicles over 8,500 pounds gross vehicle weight rating are outside the federal rule. {business} may still post a guide on them so every unit is handled the same way."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: when a unit comes into stock",
+     "blocks": [
+      {
+       "ol": [
+        "The person who checks the unit in ({compliance_lead} or a named staff member) fills in a Buyers Guide the same day: make, model, year, VIN, stock number, the warranty box, the service contract box, the dealer name and address, and the complaint contact on the back.",
+        "Use guides printed to the FTC format (black ink on white stock, at least 11 by 7 1/4 inches). Do not change the wording.",
+        "Hang the guide from the rearview mirror or another place where both sides can be read. Never in the glove box, trunk or under a seat.",
+        "Write the stock number and the guide date on the intake log.",
+        "For online listings, post the same warranty status in the listing text."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: on the sales floor",
+     "blocks": [
+      {
+       "ol": [
+        "Remove the guide only for a test drive and put it back right after.",
+        "Staff never say, write or text anything that contradicts the guide (for example, 'we'll fix anything for 30 days' on an as-is car). Any promise goes through {owner} and gets written into the guide and contract.",
+        "If the warranty terms change during the deal, cross out the old box, complete the new warranty terms on the guide, and initial and date the change.",
+        "If the deal is conducted in Spanish, use the Spanish guide and Spanish contract disclosures."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: at closing",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the sales contract contains, in plain view: 'The information you see on the window form for this vehicle is part of this contract.'",
+        "Give the buyer the original guide or a copy showing every final change. If the guide has the optional signature line, the buyer signs the final version.",
+        "If {business} gives a written warranty, give the separate warranty document too. The guide is not the warranty.",
+        "Put a copy of the final guide in the deal jacket."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Checks",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What",
+         "How often"
+        ],
+        [
+         "{compliance_lead}",
+         "Walk the lot: every used unit has a guide, correct box, both sides visible",
+         "Weekly"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Pull five closed deal jackets and match guide, contract and any warranty",
+         "Monthly"
+        ],
+        [
+         "New staff",
+         "Read this procedure and sign the training log",
+         "Before first sale"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner fills in guides at intake and does the weekly lot walk. Keep a pad of English and Spanish guides in the office and a laminated sample showing which box to check.",
+    "small": "Name one person to check units in. The salesperson and the closer cross-check the guide against the contract before signing.",
+    "mid": "Print guides from the dealer management system so VIN and warranty data come from one record. The compliance lead audits ten jackets a month and reports findings in writing.",
+    "large": "Set one guide template per rooftop, lock the wording in the system, audit each site quarterly, and report results to leadership. Train every new hire, including online sales and BDC staff."
+   },
+   "risk": "Used car buyers often cannot tell what warranty they are getting. The guide puts the warranty terms in writing on the car so a sales pitch cannot quietly change them.",
+   "tested": "Expect an FTC or state investigator to walk the lot looking for guides on every used unit, then compare closed deal jackets: the guide, the warranty box, the contract's window-form sentence, and any written warranty.",
+   "records": [
+    "Final Buyers Guide copy in each deal jacket (keep with the jacket; at least 3 years under Ohio Adm.Code 4501:1-3-04)",
+    "Weekly lot walk checklist (keep 3 years)",
+    "Training sign-off log (keep while employed plus 3 years)"
+   ],
+   "citations": [
+    "16 CFR 455.2",
+    "16 CFR 455.3",
+    "16 CFR 455.4",
+    "16 CFR 455.5",
+    "R.C. 1302.29"
+   ],
+   "source_ids": [
+    "ecfr-455",
+    "ftc-used-car-guide",
+    "orc-1302-29",
+    "oac-4501-1-3-04"
+   ]
+  },
+  {
+   "id": "auto-title-odometer-procedure",
+   "name": "Title and odometer procedure",
+   "icon": "check",
+   "summary": "Steps {business} follows so every vehicle it buys has clean paperwork, every buyer gets title on time, and every odometer statement is complete.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers titles and odometer disclosures for every vehicle {business} buys, takes in trade, sells or wholesales. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: buying or taking in a vehicle",
+     "blocks": [
+      {
+       "ol": [
+        "Before paying, check the title: owner name matches ID, VIN matches the vehicle, liens are listed, and brands such as salvage or rebuilt salvage are noted.",
+        "Get the seller's odometer disclosure on the title or reassignment: reading without tenths, date, both names and addresses, vehicle description, and one of three statements (actual mileage, exceeds mechanical limits, or not actual mileage). The seller signs first, then {business}.",
+        "If there is a lien, get the payoff letter and pay it off within the time promised. Log the payoff date.",
+        "Do not offer the vehicle for sale until the file holds the title, or a bill of sale or power of attorney from the prior owner.",
+        "Record the purchase on the stock log: prior owner name and address, VIN, title number, county and state, year and make."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: selling a vehicle",
+     "blocks": [
+      {
+       "ol": [
+        "Complete the odometer disclosure for the buyer. {business} signs as seller first, the buyer signs second, and the buyer gets a copy.",
+        "Skip the odometer disclosure only if the vehicle is exempt: model year 2010 or older; heavier than 16,000 pounds gross vehicle weight rating; or not self-propelled (such as a trailer). Model year 2011 and newer vehicles need a disclosure until they are 20 years old.",
+        "No one signs as both seller and buyer unless a valid power of attorney allows it.",
+        "File the buyer's title application through the BMV dealer electronic title service the same business day if possible, and no later than 7 business days after delivery when a lender holds a lien.",
+        "Add the deal to the open-title list with the sale date, the day-30 check date and the day-40 date."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: open-title list",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} reviews the open-title list every business day.",
+        "Day 20: if a title has not issued, call the clerk's title office or lender and note the reason.",
+        "Day 30: if still open, {owner} calls the buyer, explains the delay and the plan, and logs the call.",
+        "Before day 40: if title cannot be issued, {owner} decides whether to offer the buyer a rescission and refund. A buyer who is not titled by day 40 may demand rescission.",
+        "Close each line only when title in the buyer's name is confirmed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "Task"
+        ],
+        [
+         "Buyer or appraiser",
+         "Title and lien check, seller's odometer statement"
+        ],
+        [
+         "Title clerk or {compliance_lead}",
+         "Buyer's title application, open-title list, lien payoffs"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Day-30 buyer calls, rescission decisions, monthly review"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Use the BMV's free dealer electronic title service and keep a one-page open-title list on the wall. File titles the day of the sale; it is the cheapest risk control a small lot has.",
+    "small": "One title clerk owns filings and the open-title list; the owner signs off on any deal open past day 20.",
+    "mid": "Run the open-title list as a report from the dealer management system, reviewed each morning by the office manager, with a weekly count of titles over 20 days sent to the owner.",
+    "large": "Centralize titling, track open titles by store, set a target such as no titles past day 30, and include late-title counts and any rescissions or Attorney General claims in quarterly reports."
+   },
+   "risk": "Title is proof of ownership and odometer statements are the main defense against rollback fraud. A late title can leave a buyer unable to register, insure or sell the car.",
+   "tested": "Expect the registrar or Attorney General to ask for the open-title list, sale dates against title issue dates, odometer statements on file for five years, and the bill of sale or power of attorney for any car offered before title was in the dealer's name.",
+   "records": [
+    "Odometer disclosure statements issued and received, and powers of attorney: 5 years at the primary place of business (49 CFR 580.8)",
+    "Purchase agreements with price and odometer reading, prior owner information, and title numbers: 3 years (Ohio Adm.Code 4501:1-3-04)",
+    "Bills of sale or powers of attorney used to sell before title issued: until title issues (R.C. 4505.181(A)), then with the deal jacket",
+    "Open-title list and call notes: 3 years"
+   ],
+   "citations": [
+    "R.C. 4505.06",
+    "R.C. 4505.181",
+    "49 CFR 580.5",
+    "49 CFR 580.8",
+    "49 CFR 580.17",
+    "Ohio Adm.Code 4501:1-3-04"
+   ],
+   "source_ids": [
+    "orc-4505-06",
+    "orc-4505-181",
+    "lii-580-5",
+    "lii-580-8",
+    "lii-580-17",
+    "oac-4501-1-3-04",
+    "bmv-etitle"
+   ]
+  },
+  {
+   "id": "auto-deal-jacket-retention",
+   "name": "Deal jacket and record retention procedure",
+   "icon": "doc",
+   "summary": "What goes in every {business} deal jacket, where it is kept, how long, and how it is produced for the registrar.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers sales, purchase, lease, finance and cash records for every vehicle {business} buys or sells. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "Deal jacket checklist",
+     "blocks": [
+      {
+       "ul": [
+        "Purchase agreement: vehicle description, buyer name and address, sale price, odometer reading",
+        "Odometer disclosure statement (or note of exemption)",
+        "Prior owner's name and address, VIN, title number, county and state, year and make",
+        "Final Buyers Guide copy",
+        "Retail installment contract or lease and security agreement, if any",
+        "Credit application, any adverse action or risk-based pricing notice",
+        "Temporary tag record",
+        "Recall check printout and any open-recall disclosure",
+        "Cash payment tally and Form 8300 copy, if filed",
+        "Doc fee as one written figure",
+        "Any written financing-contingency (spot delivery) agreement"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "How long to keep each record",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Record",
+         "Keep at least",
+         "Rule"
+        ],
+        [
+         "Purchase agreements, prior owner, VIN and title data, temporary tags, lease and security agreements",
+         "3 years",
+         "Ohio Adm.Code 4501:1-3-04(B)"
+        ],
+        [
+         "Odometer statements and powers of attorney",
+         "5 years",
+         "49 CFR 580.8"
+        ],
+        [
+         "Credit applications and adverse action notices",
+         "25 months",
+         "12 CFR 1002.12"
+        ],
+        [
+         "Form 8300 copies and customer statements",
+         "5 years",
+         "IRS Form 8300 guidance"
+        ]
+       ]
+      },
+      {
+       "p": "When periods differ, {business} keeps the whole jacket for the longest period that applies to anything in it."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "The closer completes the checklist and initials each line before the jacket is filed.",
+        "{compliance_lead} reviews each jacket within two business days and returns any gaps.",
+        "Jackets are filed by month of sale in a locked cabinet in the office. Only {owner}, {compliance_lead} and named office staff have keys or system access.",
+        "If records are electronic, they are stored in a system that keeps an audit trail and does not allow saved odometer records to be changed.",
+        "When the registrar asks for records, {compliance_lead} logs the request date and produces them within ten business days.",
+        "Each January, {compliance_lead} lists boxes past their keep-until date, {owner} approves, and they are shredded. Log what was destroyed and when.",
+        "Stop destruction for any jacket tied to a complaint, lawsuit, audit or investigation until {owner} releases the hold."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "One fireproof locking cabinet, one folder per car, and a checklist on the front. Scan jackets monthly as a backup and keep the scans on an encrypted drive.",
+    "small": "Assign one office person to review every jacket. Keep a request log for the registrar and any customer records requests.",
+    "mid": "Use the dealer management system's document scanning with role-based access; run a monthly missing-document report; keep a written destruction log.",
+    "large": "Set one retention schedule for all stores, a records custodian per site, legal holds managed centrally, and an annual internal audit of a sample of jackets per store."
+   },
+   "risk": "Complete records let a dealer prove what it disclosed, what it charged and who owned the vehicle. Missing papers turn a routine complaint into a finding against the dealer.",
+   "tested": "Expect the registrar to request specific deal files and expect them within ten business days, complete with purchase agreement, odometer statement and title data; federal examiners ask for odometer files for five years and credit files for 25 months.",
+   "records": [
+    "Deal jackets (longest period that applies, at least 5 years if an odometer statement is inside)",
+    "Registrar request log (3 years)",
+    "Destruction log and legal hold list (permanently or as long as {business} operates)"
+   ],
+   "citations": [
+    "Ohio Adm.Code 4501:1-3-04",
+    "Ohio Adm.Code 4501:1-3-08(A)(3)",
+    "49 CFR 580.8",
+    "12 CFR 1002.12"
+   ],
+   "source_ids": [
+    "oac-4501-1-3-04",
+    "oac-4501-1-3-08",
+    "lii-580-8",
+    "lii-1002-12",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "id": "auto-advertising-review",
+   "name": "Advertising review procedure",
+   "icon": "target",
+   "summary": "A checklist {business} runs before any ad, listing, post or sign with a price, rate, trade-in offer or sale goes out.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every advertisement by {business}: website and marketplace listings, social media, print, radio, video, signs and windshield prices. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "Pre-publication checklist",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Check",
+         "Pass if..."
+        ],
+        [
+         "Full price",
+         "The price is what any buyer pays, except tax, title, registration and the doc fee"
+        ],
+        [
+         "Doc fee",
+         "At or below {state_name}'s current cap; for Ohio, the lesser of the registrar's published amount or 10% of the price"
+        ],
+        [
+         "Rebates and discounts",
+         "Only discounts every consumer qualifies for are taken out of the price, and they are disclosed"
+        ],
+        [
+         "Financing",
+         "Price does not depend on financing with {business}; any rate says 'subject to approved credit'"
+        ],
+        [
+         "Add-ons",
+         "No required add-on or extra down payment hidden from the price"
+        ],
+        [
+         "Availability",
+         "The vehicle is on hand, or the ad says it must be ordered"
+        ],
+        [
+         "Sale dates",
+         "Start and end dates are shown, or a quantity with 'while supply lasts'"
+        ],
+        [
+         "Used vehicles",
+         "Labeled used, previously owned or pre-owned, with model and year"
+        ],
+        [
+         "Comparisons",
+         "Used prices are not compared to list, sticker or invoice"
+        ],
+        [
+         "Trade-ins",
+         "No 'up to' trade-in ranges; any trade-in offer states its conditions"
+        ],
+        [
+         "Safety claims",
+         "No 'safe', 'inspected' or 'certified' claim on a car with an open recall unless the recall is clearly disclosed"
+        ],
+        [
+         "Motorcycles",
+         "Freight is stated and not more than actual cost"
+        ],
+        [
+         "Add-ons",
+         "No add-on is described as required unless it is; preinstalled add-ons are in the advertised price or not charged"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "The person who writes the ad completes the checklist and saves it with a copy of the ad.",
+        "{compliance_lead} approves before it runs. Rush ads still need approval by text or email, saved to the ad file.",
+        "When an ad runs, the advertised vehicles and prices are posted at the sales desk so staff honor them.",
+        "Any staff member who learns an ad is wrong tells {compliance_lead} the same day; the ad is pulled or corrected and the fix is logged.",
+        "Each quarter, {owner} mystery-shops one ad: ask for the advertised car at the advertised price and record the result."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sale-floor rules tied to ads",
+     "blocks": [
+      {
+       "ul": [
+        "Tell any customer who asks the currently advertised price.",
+        "Do not raise a price for one customer without their consent.",
+        "Disclose before signing that a trade-in may be re-evaluated.",
+        "Disclose before signing any known rental, demonstrator or salvage history.",
+        "Refund deposits promptly if an offer is not accepted within four working days.",
+        "Charge for an add-on, GAP or service contract only with the buyer's express, informed consent, shown on a separate signed menu."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Run the checklist on your phone before posting any listing. Save screenshots of every ad in one folder by month.",
+    "small": "The owner approves all price ads. Keep an ad log with the date, channel, vehicles and approver.",
+    "mid": "Feed listings from the dealer management system so price, fees and status update in one place; the compliance lead spot-checks 20 listings a week.",
+    "large": "Require written approval for each campaign, keep agency contracts that make the agency follow this checklist, audit third-party listing sites monthly, and report findings to leadership."
+   },
+   "risk": "Car ads are the first place buyers get misled about price. Prices that leave out fees or depend on conditions draw buyers in on numbers they cannot get.",
+   "tested": "Expect the Attorney General or FTC to compare your ads against completed deals: advertised price versus contract price, fees added, add-ons charged, and whether the advertised car existed. They also ask for your ad approval records.",
+   "records": [
+    "Ad file: copy of each ad, completed checklist and approval (keep 3 years)",
+    "Correction log (3 years)",
+    "Quarterly mystery-shop notes (3 years)"
+   ],
+   "citations": [
+    "Ohio Adm.Code 109:4-3-16",
+    "R.C. 4517.261",
+    "FTC Act (as applied in the FTC's March 2026 warning letters)"
+   ],
+   "source_ids": [
+    "oac-109-4-3-16",
+    "orc-4517-261",
+    "ftc-warning-2026",
+    "ftc-recall-orders-2017",
+    "ftc-leader-2024"
+   ]
+  },
+  {
+   "id": "auto-credit-privacy-procedure",
+   "name": "Credit application, adverse action and customer privacy procedure",
+   "icon": "lock",
+   "summary": "How {business} takes credit applications, sends required credit notices, uses compliant contracts, and protects customer financial data.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure applies whenever {business} is the creditor on a retail installment contract (including buy-here-pay-here) or sends a customer's application to a lender. The full written information security program is in the Customer data and cybersecurity course; this document covers the dealer-specific steps. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: taking an application",
+     "blocks": [
+      {
+       "ol": [
+        "Take applications only in the private office or a secure online form. Never leave applications on desks.",
+        "Verify the applicant's identity with a government photo ID.",
+        "Pull a consumer report only with the applicant's authorization and a permissible purpose.",
+        "Log the application: date, applicant, vehicle, lenders sent to, and outcome.",
+        "Send applications to lenders only through the lender portals, never by plain email."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: credit notices",
+     "blocks": [
+      {
+       "ol": [
+        "Approved on the terms asked for: no risk-based pricing notice is needed if the customer gets exactly the specific terms they applied for.",
+        "Approved on other terms after pulling a report: give the credit score disclosure notice (or a risk-based pricing notice) before the contract is signed. {business} uses the FTC model forms.",
+        "Denied by every lender, or the customer does not accept a counteroffer: send a written adverse action notice within 30 days. It states the action, {business}'s name and address, the ECOA rights statement, the federal agency, and the specific principal reasons or the right to request them within 60 days. Name every creditor the notice covers.",
+        "Incomplete application: within 30 days, tell the applicant in writing what is missing and give a reasonable deadline.",
+        "Keep applications, notices and reasons for 25 months."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: the contract",
+     "blocks": [
+      {
+       "ol": [
+        "Use a retail installment contract that shows the Truth in Lending disclosures: amount financed and its itemization, finance charge, APR, payment schedule, total of payments, total sale price, late charges, and security interest.",
+        "Confirm the FTC Holder notice appears in at least 10-point bold type.",
+        "Charge only what {state_name} law allows. In Ohio that means the time balance, agreed delinquent charges, taxes, lawful filing fees and the capped doc fee.",
+        "For spot deliveries, sign the written financing-contingency agreement before the car leaves.",
+        "Give the customer copies of everything signed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Customer data safeguards (summary)",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "Duty"
+        ],
+        [
+         "{compliance_lead} (qualified individual)",
+         "Runs the information security program and reports in writing to {owner} at least yearly"
+        ],
+        [
+         "Everyone",
+         "Multifactor authentication on the dealer management system, lender portals and email; lock screens; shred paper"
+        ],
+        [
+         "{compliance_lead}",
+         "Vulnerability scans at least every six months and a yearly penetration test, unless systems are continuously monitored"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Notify the FTC within 30 days of discovering a breach of unencrypted data of 500 or more consumers"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner is the qualified individual. Use cloud lender portals with multifactor login, keep no paper applications after funding beyond the jacket, and use a managed IT provider for scans. A yearly one-page written report to yourself still counts.",
+    "small": "Name the office manager as qualified individual. Train staff yearly. Keep the adverse action log on a shared, access-controlled sheet.",
+    "mid": "Use a dealer management system that generates adverse action and credit score notices automatically, with a weekly exceptions report. Contract an outside firm for testing and a written incident response plan.",
+    "large": "Set a compliance committee, independent testing of credit notices and fair lending, vendor oversight for every lender portal and software provider, and written reports to the board."
+   },
+   "risk": "Car buyers share income, Social Security numbers and credit history at the dealership. These rules keep that data from being stolen, let buyers learn why they were turned down, and keep their legal defenses if the contract is sold to a lender.",
+   "tested": "Expect FTC or state examiners to ask for the written information security program, the qualified individual's latest annual report, test results, the adverse action log with sample notices, risk-based pricing or credit score notices, and sample contracts showing the Holder notice.",
+   "records": [
+    "Credit applications and adverse action notices: 25 months (12 CFR 1002.12)",
+    "Retail installment contracts and security agreements: 3 years after sale under Ohio Adm.Code 4501:1-3-04, or longer while the account is open",
+    "Risk assessment, test results and annual reports: keep each version for at least 3 years (good practice; no set period found)",
+    "Breach investigations and FTC notices: at least 5 years (good practice; no set period found)"
+   ],
+   "citations": [
+    "12 CFR 1002.9",
+    "12 CFR 1002.12",
+    "12 CFR 1026.18",
+    "16 CFR 640.1",
+    "16 CFR 640.5",
+    "16 CFR 433.2",
+    "16 CFR Part 314",
+    "R.C. 1317.07"
+   ],
+   "source_ids": [
+    "lii-1002-9",
+    "lii-1002-12",
+    "lii-1026-18",
+    "lii-640-1",
+    "lii-640-5",
+    "lii-433-2",
+    "ftc-safeguards-auto-faq",
+    "orc-1317-07",
+    "oac-109-4-3-16"
+   ]
+  },
+  {
+   "id": "auto-cash-8300-procedure",
+   "name": "Cash over $10,000 and Form 8300 procedure",
+   "icon": "calculator",
+   "summary": "How {business} counts cash on each deal, files Form 8300 on time, and sends customer statements.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every payment {business} receives for a vehicle sale, down payment, add-on, or loan or lease payment. Sanctions screening and suspicious activity are in the AML course. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "What counts as cash on a vehicle sale",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Payment",
+         "Counts as cash?"
+        ],
+        [
+         "U.S. or foreign currency",
+         "Yes"
+        ],
+        [
+         "Cashier's check, bank draft, money order or traveler's check of $10,000 or less",
+         "Yes, for a vehicle sale (unless it is loan proceeds)"
+        ],
+        [
+         "A single such instrument over $10,000",
+         "No"
+        ],
+        [
+         "Personal check, wire, ACH, credit or debit card",
+         "No"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "The cashier records every cash and small-instrument payment on the deal jacket cash tally, with the date and amount.",
+        "Add together all payments from the same buyer within 24 hours, and any payments known to be connected (add-ons negotiated with the sale, weekly payments on the same vehicle).",
+        "When the total passes $10,000, collect name, address, date of birth, occupation, ID type and number, and taxpayer number. If the customer has no number, request one, document the request and file anyway.",
+        "{compliance_lead} files Form 8300 within 15 days of the payment that pushed the total over $10,000. File electronically through the BSA E-Filing System; electronic filing is required if {business} files 10 or more other information returns (like W-2s or 1099s) in the year.",
+        "For installment accounts, file again within 15 days each time cash in a 12-month period passes the next $10,000.",
+        "If a deal is cancelled after more than $10,000 in cash was received, still file.",
+        "By January 31, mail each customer named on a form a written statement: {business}'s name and address, a contact name and phone, the total reportable cash for the year, and a notice that it was reported to the IRS. Do not send a copy of the form.",
+        "Never suggest splitting payments, using several people, or coming back tomorrow to avoid the form. If a customer asks, stop and tell {compliance_lead}.",
+        "A suspicious cash deal of $10,000 or less may be reported voluntarily with the suspicious-transaction box checked. Never tell the customer."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The owner takes all cash, keeps a running cash tally on each jacket, and calendars the 15-day due date the day the cash comes in. Bank deposits match the tally.",
+    "small": "Only the office manager and owner accept cash. Weekly, compare cash deposits against deal tallies.",
+    "mid": "Use the dealer management system's cash aggregation report daily, with a named filer and backup. Train every cashier yearly.",
+    "large": "Centralize filing, run aggregation across stores for the same customer, test a sample of deals each quarter, and report filings and late filings to leadership."
+   },
+   "risk": "Cars are an easy way to turn cash from crime into an asset. The report lets investigators trace large cash purchases.",
+   "tested": "Expect an IRS examiner to ask for cash receipts and deposit records, compare them to filed Forms 8300, check filing dates and customer statements, and look for patterns of payments just under $10,000.",
+   "records": [
+    "Form 8300 copies, supporting documents and customer statements: at least 5 years (IRS)",
+    "Deal jacket cash tallies: with the jacket",
+    "Training log: 5 years (good practice)"
+   ],
+   "citations": [
+    "IRS Form 8300 reference guide",
+    "IRS motor vehicle dealership Q&As"
+   ],
+   "source_ids": [
+    "irs-8300-dealer-qa",
+    "irs-8300-guide"
+   ]
+  },
+  {
+   "id": "auto-recall-check-procedure",
+   "name": "Safety recall check procedure",
+   "icon": "shield",
+   "summary": "How {business} checks every vehicle for open safety recalls, handles new and used units with recalls, and keeps ads accurate.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every vehicle {business} takes into stock, sells, leases or loans as a courtesy car. Effective {effective}. Policy owner: {compliance_lead}. Next review: {review_date}. Dealer license: {license}. Questions: {phone}, {email}."
+      }
+     ]
+    },
+    {
+     "h": "What the law requires and what this policy adds",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Situation",
+         "Rule"
+        ],
+        [
+         "New vehicle in stock when a recall notice arrives",
+         "Federal law: do not sell or lease it until the defect is remedied (you may still advertise it)"
+        ],
+        [
+         "Used vehicle with an open recall",
+         "No federal sale ban as of {effective}; {business} policy below applies"
+        ],
+        [
+         "Ads that mention safety, inspections or certification",
+         "Only if the car has no open recall, or the recall is clearly disclosed with how to check"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "At intake, run the VIN through the manufacturer's or the federal recall lookup and print or save the dated result to the jacket.",
+        "If there is an open recall, tag the unit 'RECALL OPEN' on the stock list and key tag.",
+        "Franchise dealers: schedule the repair before the unit goes on the lot. Independent dealers: call a franchise dealer for the brand; recall repairs are free to the owner.",
+        "If parts are not available, {owner} decides whether to hold, wholesale or retail the unit, and records the decision.",
+        "If a used unit is sold with an open recall, give the buyer a written notice naming the recall and how to get it fixed, and get the buyer's signature.",
+        "Run the VIN again within three days before delivery and save the result.",
+        "Courtesy and loaner cars are checked monthly and parked until repaired.",
+        "{compliance_lead} checks the 'RECALL OPEN' list weekly for parts that have become available."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Check the VIN on your phone at the auction or trade-in appraisal, before you buy. Print the result for the jacket.",
+    "small": "Make the recall check a line on the intake form, done by whoever checks the car in.",
+    "mid": "Use an inventory tool that runs recall checks automatically on every VIN nightly and flags changes.",
+    "large": "Track open recalls by store, set a target for days-to-repair, and report units retailed with open recalls to leadership each quarter."
+   },
+   "risk": "Unrepaired recalls can cause crashes, fires and injuries. Buyers rarely know a car has one unless someone tells them.",
+   "tested": "Expect the FTC or a state investigator to compare your safety or inspection ads with the recall status of the advertised cars, and to ask for dated recall checks and buyer notices in deal jackets.",
+   "records": [
+    "Dated recall check results in each deal jacket (with the jacket)",
+    "Signed open-recall buyer notices (with the jacket)",
+    "Weekly open-recall list (3 years)"
+   ],
+   "citations": [
+    "49 U.S.C. 30120(i)",
+    "FTC orders against CarMax, Asbury and West-Herr (2017)"
+   ],
+   "source_ids": [
+    "usc-30120",
+    "ftc-recall-orders-2017",
+    "ftc-used-car-guide"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-580",
+   "on": "2026-12-21",
+   "result": "Site error (client error); used Cornell LII section pages for 49 CFR 580 instead"
+  },
+  {
+   "url": "https://uscode.house.gov/us/usc/119-118/t49/s30120/",
+   "on": "2026-12-21",
+   "result": "Site error (client error); used the govinfo 2024 U.S. Code edition instead"
+  },
+  {
+   "url": "https://codes.ohio.gov/orc/section-4517.09",
+   "on": "2026-12-21",
+   "result": "Page reported no section 4517.09; salesperson licensing confirmed in R.C. 4517.10"
+  }
+ ],
+ "gaps": [
+  "Ohio's current documentary service charge cap in dollars was not confirmed: R.C. 4517.261 says the registrar publishes it on a Department of Public Safety page, and the BMV fees page read (bmv.ohio.gov/doc-fees.aspx) did not list it. The outcomes of the FTC's pending Asbury and Lindsay Chevrolet cases were not read.",
+  "The FTC's civil penalty figure of $53,088 per violation is its January 2025 number; any 2026 inflation adjustment was not confirmed.",
+  "No primary source was found listing every state's dealer licensing agency, so state_directory is empty.",
+  "The Safeguards Rule's final small-institution exemption (fewer than 5,000 consumers) and which parts it excuses were not read from 16 CFR 314 itself; the SBA Advocacy letter confirms only that the FTC proposed it. See the Customer data course.",
+  "No Ohio statute or rule was found that requires recall repair or disclosure before selling a used vehicle; none was confirmed either way.",
+  "Ohio's rules on RV, travel trailer and motorcycle dealer license categories were not reviewed separately; this course treats them under the general dealer license in R.C. 4517.02.",
+  "Several pages were served from the fetch tool's stored copies dated between October and December 2026; retrieved_on is the date this course read them (2026-12-21).",
+  "Truth in Lending timing rules (when disclosures must be given) and Regulation B multiple-creditor paragraph letters were summarized from 12 CFR 1026.18 and 1002.9 but not cited to paragraph level."
+ ]
+}

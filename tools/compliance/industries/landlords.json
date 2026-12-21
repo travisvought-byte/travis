@@ -1,0 +1,2138 @@
+{
+ "id": "landlords",
+ "name": "Landlords and rental housing",
+ "short": "Landlords",
+ "icon": "home",
+ "audience": "Small landlords with one to a few hundred units, property managers, and (briefly) short-term rental hosts, with Ohio as the worked example.",
+ "as_of": "2026-12-21",
+ "summary": "Renting homes in Ohio is governed mainly by the state Landlord-Tenant Act (R.C. Chapter 5321), the eviction statute (R.C. Chapter 1923) and fair housing law, with federal rules on fair housing, lead paint, screening reports, servicemembers and federally backed properties layered on top. The core duties are keeping homes fit and safe, treating applicants equally, handling deposits on time, giving proper notice, and using courts, never self-help. Small landlords most often trip on defective eviction notices, missed 30-day deposit deadlines, missing lead forms, and changing federal rules on animals and notices.",
+ "regulators": [
+  {
+   "name": "Ohio municipal and county courts",
+   "level": "local",
+   "role": "Hear eviction (forcible entry and detainer), rent escrow and deposit cases",
+   "url": "https://www.supremecourt.ohio.gov/",
+   "source_ids": [
+    "orc-1923-04",
+    "orc-5321-07",
+    "sco-evictions-2020"
+   ]
+  },
+  {
+   "name": "Ohio Civil Rights Commission",
+   "level": "state",
+   "role": "Investigates housing discrimination charges under R.C. 4112.02(H)",
+   "url": "https://civ.ohio.gov/",
+   "source_ids": [
+    "orc-4112-05"
+   ]
+  },
+  {
+   "name": "County auditor",
+   "level": "local",
+   "role": "Keeps the record of each residential rental property owner's contact information",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5323.02",
+   "source_ids": [
+    "orc-5323-02"
+   ]
+  },
+  {
+   "name": "U.S. Department of Housing and Urban Development (HUD), Office of Fair Housing and Equal Opportunity",
+   "level": "federal",
+   "role": "Enforces the federal Fair Housing Act; runs the voucher program through local housing authorities",
+   "url": "https://www.hud.gov/",
+   "source_ids": [
+    "hud-animal-memo",
+    "pih-2026-18"
+   ]
+  },
+  {
+   "name": "U.S. Environmental Protection Agency",
+   "level": "federal",
+   "role": "Writes and enforces the lead-based paint disclosure rule with HUD",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-F/section-745.107",
+   "source_ids": [
+    "ecfr-745-107"
+   ]
+  },
+  {
+   "name": "Federal Trade Commission",
+   "level": "federal",
+   "role": "Enforces Fair Credit Reporting Act duties of landlords who use screening reports",
+   "url": "https://ftc.gov/business-guidance/resources/using-consumer-reports-what-landlords-need-know",
+   "source_ids": [
+    "ftc-landlords"
+   ]
+  }
+ ],
+ "state_directory": null,
+ "first_steps": [
+  {
+   "step": "File your owner information with the county auditor",
+   "detail": "List owner name, address, phone, each property's street address and parcel number, and a designated person if an entity owns it. Update within 60 days of any change. A manager may file for you. Your city may have its own registration too.",
+   "citation": "R.C. 5323.02",
+   "source_ids": [
+    "orc-5323-02"
+   ]
+  },
+  {
+   "step": "Write your rental criteria and fair housing statement",
+   "detail": "One sheet, given to every applicant, applied the same way to everyone.",
+   "citation": "42 U.S.C. 3604; R.C. 4112.02(H)",
+   "source_ids": [
+    "usc-3604",
+    "orc-4112-02"
+   ]
+  },
+  {
+   "step": "Find the build year of every building",
+   "detail": "Pre-1978 homes need the lead pamphlet and signed disclosure form before each lease.",
+   "citation": "40 CFR 745.107, 745.113",
+   "source_ids": [
+    "ecfr-745-107",
+    "ecfr-745-113"
+   ]
+  },
+  {
+   "step": "Fix your lease form",
+   "detail": "Remove waivers, confession of judgment and attorney-fee clauses, add the rent escrow exemption if you have three or fewer units.",
+   "citation": "R.C. 5321.13; 5321.07",
+   "source_ids": [
+    "orc-5321-13",
+    "orc-5321-07"
+   ]
+  },
+  {
+   "step": "Set up a deposit ledger and photo routine",
+   "detail": "Track deposits, yearly interest when owed, and the 30-day return deadline.",
+   "citation": "R.C. 5321.16",
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "step": "Set up a repair log and entry notice template",
+   "detail": "24 hours' notice is presumed reasonable; emergencies excepted.",
+   "citation": "R.C. 5321.04(A)(8)",
+   "source_ids": [
+    "orc-5321-04"
+   ]
+  },
+  {
+   "step": "Check whether federal notice rules apply to each property",
+   "detail": "A federally backed mortgage or federal housing program can bring in the CARES Act 30-day notice to vacate.",
+   "citation": "15 U.S.C. 9058",
+   "source_ids": [
+    "usc-9058",
+    "crs-r48955"
+   ]
+  },
+  {
+   "step": "Prepare your eviction notice and SCRA check",
+   "detail": "Use the exact three-day notice words, and check military status before filing.",
+   "citation": "R.C. 1923.04; 50 U.S.C. 3931",
+   "source_ids": [
+    "orc-1923-04",
+    "usc-3931"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ll-duties",
+   "title": "Your basic duties to tenants in Ohio",
+   "plain": "Ohio's Landlord-Tenant Act (R.C. Chapter 5321) covers most homes rented as a residence. It does not cover hotels, motels, tourist homes or other transient lodging, or farm homes rented with two or more acres of farmland. A landlord must follow housing and safety codes, keep the home fit to live in, keep common areas safe, keep wiring, plumbing, heat and appliances working, supply running water and reasonable heat and hot water, and follow tenants' military-service rights. A lease cannot waive these duties.",
+   "how": [
+    "Keep a repair log and answer requests on a set schedule (see the repair procedure).",
+    "Check your local housing code; many cities add their own rules.",
+    "Use a lease that leaves out the clauses Ohio voids: waivers of tenant rights, confession of judgment, and tenant-pays-landlord's-attorney-fees.",
+    "If you own three or fewer units, decide whether to put the rent escrow exemption in your written leases.",
+    "Give tenants a working phone number and email for repairs."
+   ],
+   "qa": [
+    {
+     "q": "Can my lease say the tenant handles all repairs?",
+     "a": "depends",
+     "detail": "A landlord can agree to take on a tenant duty, but a lease cannot waive the landlord's own duties under Chapter 5321. Any agreement shifting your duties to the tenant is not enforceable.",
+     "citation": "R.C. 5321.13(A)",
+     "source_ids": [
+      "orc-5321-13"
+     ]
+    },
+    {
+     "q": "Can I add a clause that the tenant pays my lawyer if I win?",
+     "a": "no",
+     "detail": "Ohio does not recognize agreements in residential leases to pay either side's attorney fees.",
+     "citation": "R.C. 5321.13(C)",
+     "source_ids": [
+      "orc-5321-13"
+     ]
+    },
+    {
+     "q": "Does the Landlord-Tenant Act cover my short-term vacation rental?",
+     "a": "depends",
+     "detail": "It excludes tourist homes, hotels, motels and similar places 'where circumstances indicate a transient occupancy'. A nightly or weekly guest stay is usually transient; a months-long stay may not be. Local zoning, licensing and lodging tax rules still apply to hosts.",
+     "citation": "R.C. 5321.01(C)(3)",
+     "source_ids": [
+      "orc-5321-01"
+     ]
+    },
+    {
+     "q": "Do I have to supply heat?",
+     "a": "yes",
+     "detail": "Yes, reasonable heat, running water and reasonable hot water at all times, unless the tenant controls the heat or hot water and it comes from a direct utility connection, or the building is not required by law to have them.",
+     "citation": "R.C. 5321.04(A)(6)",
+     "source_ids": [
+      "orc-5321-04"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-5321-01",
+    "orc-5321-04",
+    "orc-5321-13"
+   ]
+  },
+  {
+   "id": "ll-fair-housing",
+   "title": "Fair housing: who you can and can't turn away",
+   "plain": "You may set standards about income, rental history and the like, as long as you apply them the same way to everyone. You may not refuse, steer, set different terms, or advertise a preference based on race, color, religion, sex, national origin, disability or familial status (federal law), plus ancestry and military status (Ohio law). Federal law exempts some very small owners, but never from the rule against discriminatory ads, and Ohio's housing section does not repeat that exemption in division (H) itself. Complaints can go to HUD, the Ohio Civil Rights Commission (within one year), or court.",
+   "how": [
+    "Write your rental criteria down and hand them to every applicant.",
+    "Describe the unit in ads, not the tenant you want.",
+    "Process applications in order and record the reason for each decision.",
+    "Don't ask about disabilities, religion, national origin or plans for children.",
+    "Learn your city's added protected classes, if any."
+   ],
+   "qa": [
+    {
+     "q": "Can I put 'no children' or 'adults only' in my ad?",
+     "a": "no",
+     "detail": "Familial status is protected, and the ad rule applies even to owners exempt from the rest of the Act. (Qualifying housing for older persons is handled under separate rules not covered here.)",
+     "citation": "42 U.S.C. 3604(c); 3603(b)",
+     "source_ids": [
+      "usc-3604",
+      "usc-3603"
+     ]
+    },
+    {
+     "q": "I rent rooms in the house I live in with three other units. Am I covered by the federal Act?",
+     "a": "depends",
+     "detail": "The federal Act exempts owner-occupied buildings with four or fewer units from most of 3604, but not from the advertising ban. Ohio's R.C. 4112.02(H) has no such exemption written into division (H); it is subject to R.C. 4112.024, which this course did not review.",
+     "citation": "42 U.S.C. 3603(b)(2); R.C. 4112.02(H)",
+     "source_ids": [
+      "usc-3603",
+      "orc-4112-02"
+     ]
+    },
+    {
+     "q": "Is military status protected in Ohio housing?",
+     "a": "yes",
+     "detail": "Ohio lists military status among the protected classes for housing.",
+     "citation": "R.C. 4112.02(H)",
+     "source_ids": [
+      "orc-4112-02"
+     ]
+    },
+    {
+     "q": "How long does someone have to file with the Ohio Civil Rights Commission?",
+     "a": "yes",
+     "detail": "A housing charge must be filed within one year after the alleged practice. The commission can award actual damages, attorney fees, and civil penalties up to $10,000, $25,000 or $50,000 depending on prior violations.",
+     "citation": "R.C. 4112.05",
+     "source_ids": [
+      "orc-4112-05"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-3603",
+    "usc-3604",
+    "orc-4112-02",
+    "orc-4112-05"
+   ]
+  },
+  {
+   "id": "ll-screening",
+   "title": "Screening reports and adverse action notices",
+   "plain": "When you use a credit report, eviction report or background check from a screening company, the Fair Credit Reporting Act applies. You need a housing purpose (an application or renewal) and should get written permission. If the report affects your decision at all, even partly, and you deny, require a co-signer, charge a bigger deposit or charge more rent, you must give an adverse action notice that names the screening company and explains the person's right to a free copy within 60 days and to dispute errors. When you're done with a report, destroy it securely.",
+   "how": [
+    "Get signed screening permission with every application.",
+    "Keep one adverse action letter template and send it every time it applies.",
+    "Include the credit score details if you used a score.",
+    "Shred paper reports and wipe electronic copies when no longer needed."
+   ],
+   "qa": [
+    {
+     "q": "If I approve someone but require a co-signer because of their credit, do I need to send a notice?",
+     "a": "yes",
+     "detail": "Requiring a co-signer, a bigger deposit or higher rent because of a report is an adverse action.",
+     "citation": "15 U.S.C. 1681m(a)",
+     "source_ids": [
+      "usc-1681m",
+      "ftc-landlords"
+     ]
+    },
+    {
+     "q": "Can the adverse action notice be oral?",
+     "a": "yes",
+     "detail": "The FTC says it can be oral, written or electronic, but written is best practice because it proves you sent it. Credit score details must be in a written or electronic notice.",
+     "citation": "15 U.S.C. 1681m(a)",
+     "source_ids": [
+      "ftc-landlords"
+     ]
+    },
+    {
+     "q": "Do I have to explain why I denied the person?",
+     "a": "no",
+     "detail": "The notice must say the screening company didn't make the decision and can't explain it, and give the company's contact information and the person's rights. It doesn't require your reasons, though fair housing records should show them.",
+     "citation": "15 U.S.C. 1681m(a)",
+     "source_ids": [
+      "usc-1681m"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-1681m",
+    "ftc-landlords"
+   ]
+  },
+  {
+   "id": "ll-lead",
+   "title": "Lead paint disclosure for homes built before 1978",
+   "plain": "If a home was built before 1978, federal law requires you, before the tenant is bound by the lease, to give the EPA lead pamphlet, tell what you know about lead paint or hazards, and hand over any reports. The lease must include a signed lead disclosure form. Keep it at least three years. Studios and single rooms, elderly or disability housing with no child under 6, certified lead-free units, and non-renewable leases of 100 days or less are exempt.",
+   "how": [
+    "Find the build year of each building.",
+    "Keep the pamphlet and blank forms on hand.",
+    "Do the disclosure before the tenant signs or pays a binding deposit.",
+    "Keep each signed form at least three years from the lease start."
+   ],
+   "qa": [
+    {
+     "q": "Do I have to test for lead before renting?",
+     "a": "no",
+     "detail": "The disclosure rule does not require an inspection or lead removal; it requires disclosure of what you know and the records you have. (Other rules, such as HUD voucher inspections or local ordinances, may.)",
+     "citation": "40 CFR 745.107",
+     "source_ids": [
+      "ecfr-745-107"
+     ]
+    },
+    {
+     "q": "Does a lease renewal need a new disclosure?",
+     "a": "depends",
+     "detail": "Not if you already made the disclosure and have learned nothing new. If you got a new lead report, disclose it.",
+     "citation": "40 CFR 745.101",
+     "source_ids": [
+      "ecfr-745-101"
+     ]
+    },
+    {
+     "q": "I rent a studio apartment in a 1960 building. Do I need the form?",
+     "a": "depends",
+     "detail": "A 0-bedroom unit is not target housing unless a child under 6 lives there or is expected to.",
+     "citation": "40 CFR 745.103",
+     "source_ids": [
+      "ecfr-745-103"
+     ]
+    },
+    {
+     "q": "How long must I keep the signed form?",
+     "a": "yes",
+     "detail": "At least 3 years from the start of the leasing period, by the lessor and any agent.",
+     "citation": "40 CFR 745.113(c)",
+     "source_ids": [
+      "ecfr-745-113"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-745-101",
+    "ecfr-745-103",
+    "ecfr-745-107",
+    "ecfr-745-113"
+   ]
+  },
+  {
+   "id": "ll-deposits",
+   "title": "Security deposits and move-out",
+   "plain": "Ohio's deposit law sets rules for interest and return, not a maximum amount. If a tenant stays six months or more, you owe 5% a year on the part of the deposit above $50 or one month's rent, whichever is greater. After the lease ends and the tenant hands back the home, you have 30 days to send an itemized list of deductions and any money due. If you wrongfully keep money, the tenant can recover it plus an equal amount and attorney fees, but only if they gave you a written forwarding address.",
+   "how": [
+    "Keep deposits at or under one month's rent to avoid interest math.",
+    "Take dated move-in and move-out photos.",
+    "Ask for a written forwarding address when notice is given.",
+    "Calendar the 30-day deadline the day you get the keys back."
+   ],
+   "qa": [
+    {
+     "q": "Do I owe interest on a deposit of one month's rent?",
+     "a": "no",
+     "detail": "Interest is due only on the part above the greater of $50 or one month's rent, and only if the tenant stays at least six months.",
+     "citation": "R.C. 5321.16(A)",
+     "source_ids": [
+      "orc-5321-16"
+     ]
+    },
+    {
+     "q": "Can I take 45 days to return a deposit if repairs take time?",
+     "a": "no",
+     "detail": "The itemized notice and any balance are due within 30 days after termination and delivery of possession. Use estimates if final invoices aren't in.",
+     "citation": "R.C. 5321.16(B)",
+     "source_ids": [
+      "orc-5321-16"
+     ]
+    },
+    {
+     "q": "If a tenant never gives me a forwarding address, can they still sue for double?",
+     "a": "no",
+     "detail": "Without a written forwarding address the tenant loses the right to the added damages and attorney fees, though they can still seek the money itself.",
+     "citation": "R.C. 5321.16(B)-(C)",
+     "source_ids": [
+      "orc-5321-16"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "id": "ll-repairs-entry",
+   "title": "Repairs, entry, rent escrow and retaliation",
+   "plain": "You may enter to inspect, repair or show the unit, but only at reasonable times and with reasonable notice; Ohio presumes 24 hours is reasonable, except in emergencies. If you don't fix a problem after written notice, a tenant who is current on rent may deposit rent with the court, ask the court to order repairs or end the lease, after a reasonable time or 30 days, whichever is sooner. You may not raise rent, cut services or threaten eviction because a tenant complained to you or a code office, or organized with other tenants.",
+   "how": [
+    "Send written entry notices at least 24 hours ahead.",
+    "Treat any written repair notice as urgent and track the 30-day clock.",
+    "Document the real reason for any rent increase.",
+    "If you have three or fewer units and want the escrow exemption, put it in the written lease."
+   ],
+   "qa": [
+    {
+     "q": "Can I enter without notice to check on a leaking pipe in the unit above?",
+     "a": "yes",
+     "detail": "In an emergency, or where notice is impracticable, you may enter without the usual notice. Tell the tenant right afterward.",
+     "citation": "R.C. 5321.04(A)(8)",
+     "source_ids": [
+      "orc-5321-04"
+     ]
+    },
+    {
+     "q": "Can a tenant withhold rent and pay me nothing until I fix things?",
+     "a": "no",
+     "detail": "Ohio's remedy is depositing rent with the clerk of court after proper notice, not simply withholding it, and the tenant must be current on rent to use it.",
+     "citation": "R.C. 5321.07",
+     "source_ids": [
+      "orc-5321-07"
+     ]
+    },
+    {
+     "q": "Can I raise rent after a tenant calls the code inspector?",
+     "a": "depends",
+     "detail": "Not because of the complaint. You may raise rent to cover improvements you made or increases in operating costs, so document those reasons.",
+     "citation": "R.C. 5321.02",
+     "source_ids": [
+      "orc-5321-02"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-5321-02",
+    "orc-5321-04",
+    "orc-5321-07"
+   ]
+  },
+  {
+   "id": "ll-eviction",
+   "title": "Eviction: the lawful path",
+   "plain": "Only a court can remove a tenant in Ohio. Lockouts, utility shutoffs, removing doors or taking belongings to collect rent are illegal and make you liable for damages and attorney fees. Before filing, you must serve a three-day notice to leave with exact warning language. If the property has a federally backed mortgage or is in a federal housing program, the CARES Act 30-day notice to vacate may also apply. Month-to-month tenancies end with 30 days' notice before a rent date; week-to-week with 7 days.",
+   "how": [
+    "Use the exact statutory warning words in the three-day notice.",
+    "Serve by hand, at the premises, or certified mail, and record it.",
+    "Check CARES Act and SCRA status before the notice.",
+    "Entities need a lawyer to file and appear.",
+    "Ask the court about mediation."
+   ],
+   "qa": [
+    {
+     "q": "Can I shut off the water to get a nonpaying tenant out?",
+     "a": "no",
+     "detail": "Self-help eviction, including cutting utilities or services or locking out, is prohibited even after the tenant's right to stay has ended.",
+     "citation": "R.C. 5321.15",
+     "source_ids": [
+      "orc-5321-15"
+     ]
+    },
+    {
+     "q": "Can I email the three-day notice?",
+     "a": "no",
+     "detail": "The statute lists certified mail with return receipt, handing it to the tenant, or leaving it at the tenant's home or the premises.",
+     "citation": "R.C. 1923.04(A)",
+     "source_ids": [
+      "orc-1923-04"
+     ]
+    },
+    {
+     "q": "Does the CARES Act 30-day notice still apply in 2026?",
+     "a": "depends",
+     "detail": "A May 2026 Congressional Research Service report says most courts hold it has no end date for covered properties, though Iowa's top court disagreed and Fannie Mae retired its notice supplement in October 2025. A repeal bill, H.R. 1078, was reported by the House Financial Services Committee in February 2026. Check with your lender or a lawyer.",
+     "citation": "15 U.S.C. 9058(c)",
+     "source_ids": [
+      "usc-9058",
+      "crs-r48955"
+     ]
+    },
+    {
+     "q": "Can my property management company file the eviction without a lawyer?",
+     "a": "no",
+     "detail": "The Supreme Court of Ohio's 2020 eviction report notes that business entities, and property managers who are not owners, must be represented by a lawyer in court.",
+     "citation": "Supreme Court of Ohio, Evictions Report (2020)",
+     "source_ids": [
+      "sco-evictions-2020"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-1923-04",
+    "orc-5321-15",
+    "orc-5321-17",
+    "usc-9058",
+    "crs-r48955",
+    "sco-evictions-2020"
+   ]
+  },
+  {
+   "id": "ll-accommodation",
+   "title": "Disability accommodations and assistance animals",
+   "plain": "You must make reasonable exceptions to your rules and allow reasonable physical changes (at the tenant's cost) when a person with a disability needs them to use and enjoy the home. You may deny if the request is unreasonable or the person would be a direct threat to others' safety or property. For animals, federal enforcement changed: HUD withdrew its 2013 and 2020 guidance in 2025 and, on May 22, 2026, said it will pursue cases only where the animal is individually trained to perform disability-related tasks. That memo does not change the law itself, private lawsuits, or Ohio law, and HUD plans a formal rule.",
+   "how": [
+    "Log and answer every request in writing, quickly.",
+    "Ask for disability-related information only when the need isn't obvious, and never for a diagnosis.",
+    "Don't charge extra deposits for modifications.",
+    "Write your current policy on untrained emotional support animals and review it when HUD's rule comes out."
+   ],
+   "qa": [
+    {
+     "q": "Can I charge a pet fee for a trained service animal?",
+     "a": "no",
+     "detail": "HUD's 2026 memo treats waiving pet policies for trained animals as presumptively reasonable; a fee would defeat the accommodation.",
+     "citation": "42 U.S.C. 3604(f)(3)(B)",
+     "source_ids": [
+      "usc-3604",
+      "hud-animal-memo"
+     ]
+    },
+    {
+     "q": "Do I have to allow an untrained emotional support animal in 2026?",
+     "a": "depends",
+     "detail": "HUD will not treat these requests as presumptively reasonable, but courts, private suits and Ohio's civil rights law still apply. Decide case by case and document it.",
+     "citation": "42 U.S.C. 3604(f)(3)(B); R.C. 4112.02(H)",
+     "source_ids": [
+      "hud-animal-memo",
+      "nlihc-esa",
+      "orc-4112-02"
+     ]
+    },
+    {
+     "q": "Must I pay for a tenant's grab bars or ramp?",
+     "a": "no",
+     "detail": "Under the federal Act, reasonable modifications are at the tenant's expense, and you may require reasonable restoration of the interior when they move out.",
+     "citation": "42 U.S.C. 3604(f)(3)(A)",
+     "source_ids": [
+      "usc-3604"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-3604",
+    "orc-4112-02",
+    "fr-2026-06624",
+    "hud-animal-memo",
+    "nlihc-esa"
+   ]
+  },
+  {
+   "id": "ll-vouchers-military",
+   "title": "Vouchers, inspections and servicemember tenants",
+   "plain": "If you accept Housing Choice Vouchers, the local housing authority inspects the unit. HUD's new NSPIRE standards replace the old Housing Quality Standards for vouchers by February 1, 2027; until then, authorities may use either. Life-threatening problems must be fixed within 24 hours and others within 30 days, or payments can be held back. For servicemember tenants, federal law bars eviction during service without a court order when rent is at or below a yearly cap ($10,542.60 a month in 2026), requires a military-status affidavit before default judgments, and lets them end a lease on orders with no penalty.",
+   "how": [
+    "Ask your housing authority which standard it uses and when it switches.",
+    "Fix 24-hour items the same day.",
+    "Use sealed 10-year battery or hardwired smoke alarms and working carbon monoxide alarms where required.",
+    "Check military status before filing any eviction."
+   ],
+   "qa": [
+    {
+     "q": "Do voucher units still get inspected under the old HQS in December 2026?",
+     "a": "depends",
+     "detail": "HUD extended the NSPIRE compliance date for vouchers to February 1, 2027, so a housing authority may still use HQS until then.",
+     "citation": "Notice PIH 2026-18; FR-6086-N-12",
+     "source_ids": [
+      "fr-2025-19070",
+      "pih-2026-18"
+     ]
+    },
+    {
+     "q": "Can I charge a servicemember an early termination fee when they get PCS orders?",
+     "a": "no",
+     "detail": "No early termination charge is allowed; rent is prorated to the termination date.",
+     "citation": "50 U.S.C. 3955",
+     "source_ids": [
+      "usc-3955"
+     ]
+    },
+    {
+     "q": "Do I have to say whether the tenant is in the military before getting a default judgment?",
+     "a": "yes",
+     "detail": "You must file an affidavit stating whether the defendant is in military service, with supporting facts, before a default judgment. A false affidavit is a crime.",
+     "citation": "50 U.S.C. 3931(b)",
+     "source_ids": [
+      "usc-3931"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fr-2025-19070",
+    "pih-2026-18",
+    "usc-3951",
+    "fr-2026-04689",
+    "usc-3955",
+    "usc-3931"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "ll-screening",
+   "required": "expected",
+   "who": "Every landlord who screens applicants or uses screening reports",
+   "citation": "42 U.S.C. 3604; 15 U.S.C. 1681m",
+   "must_include": [
+    "Written criteria applied equally",
+    "No questions or ads that show a preference based on a protected class",
+    "Adverse action notice with the screening company's contact details and the applicant's rights",
+    "Secure disposal of reports"
+   ],
+   "source_ids": [
+    "usc-3604",
+    "usc-1681m",
+    "ftc-landlords"
+   ]
+  },
+  {
+   "template": "ll-lease-lead",
+   "required": "required",
+   "who": "Landlords of housing built before 1978 that is not exempt",
+   "citation": "40 CFR 745.107, 745.113",
+   "must_include": [
+    "EPA pamphlet before the tenant is bound",
+    "Disclosure of known lead-based paint and hazards",
+    "List of records provided",
+    "Lead Warning Statement",
+    "Tenant acknowledgment, agent statement, signatures and dates",
+    "Copy kept 3 years"
+   ],
+   "source_ids": [
+    "ecfr-745-107",
+    "ecfr-745-113"
+   ]
+  },
+  {
+   "template": "ll-deposit",
+   "required": "required",
+   "who": "Every Ohio landlord who takes a security deposit",
+   "citation": "R.C. 5321.16",
+   "must_include": [
+    "Yearly 5% interest on the amount above the greater of $50 or one month's rent for tenancies of six months or more",
+    "Itemized written notice of deductions and any balance within 30 days"
+   ],
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "template": "ll-repair-entry",
+   "required": "good-practice",
+   "who": "Every Ohio landlord",
+   "citation": "R.C. 5321.04",
+   "must_include": [
+    "How tenants report repairs",
+    "Response times",
+    "Entry with reasonable notice (24 hours presumed) at reasonable times",
+    "No retaliation"
+   ],
+   "source_ids": [
+    "orc-5321-04",
+    "orc-5321-02"
+   ]
+  },
+  {
+   "template": "ll-accommodation",
+   "required": "expected",
+   "who": "Every landlord covered by the federal or Ohio fair housing law",
+   "citation": "42 U.S.C. 3604(f)(3); R.C. 4112.02(H)",
+   "must_include": [
+    "How requests are received and logged",
+    "What information may be asked for",
+    "Decision timeline and written decision",
+    "Modification terms",
+    "Assistance animal policy"
+   ],
+   "source_ids": [
+    "usc-3604",
+    "orc-4112-02",
+    "hud-animal-memo"
+   ]
+  },
+  {
+   "template": "ll-eviction",
+   "required": "good-practice",
+   "who": "Every Ohio landlord",
+   "citation": "R.C. 1923.04; 5321.15",
+   "must_include": [
+    "No self-help",
+    "Three-day notice with statutory wording and service method",
+    "Federal notice checks",
+    "Lawyer for entity owners"
+   ],
+   "source_ids": [
+    "orc-1923-04",
+    "orc-5321-15",
+    "sco-evictions-2020"
+   ]
+  },
+  {
+   "template": "ll-scra",
+   "required": "good-practice",
+   "who": "Every landlord",
+   "citation": "50 U.S.C. 3931, 3951, 3955; R.C. 5321.04(A)(10)",
+   "must_include": [
+    "Military status check before eviction or default",
+    "Lease termination on orders with prorated rent and no fee",
+    "Refund of advance rent within 30 days"
+   ],
+   "source_ids": [
+    "usc-3931",
+    "usc-3951",
+    "usc-3955",
+    "orc-5321-04"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Update owner information with the county auditor",
+   "when": "Within 60 days after any change",
+   "citation": "R.C. 5323.02",
+   "source_ids": [
+    "orc-5323-02"
+   ]
+  },
+  {
+   "what": "Return deposit with itemized deductions",
+   "when": "Within 30 days after the lease ends and the tenant gives back possession",
+   "citation": "R.C. 5321.16(B)",
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "what": "Pay deposit interest (if owed)",
+   "when": "Each year, for tenants who have stayed at least six months",
+   "citation": "R.C. 5321.16(A)",
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "what": "Entry notice",
+   "when": "At least 24 hours before entering, except emergencies (presumed reasonable)",
+   "citation": "R.C. 5321.04(A)(8)",
+   "source_ids": [
+    "orc-5321-04"
+   ]
+  },
+  {
+   "what": "Three-day notice to leave",
+   "when": "At least three days before filing an eviction",
+   "citation": "R.C. 1923.04",
+   "source_ids": [
+    "orc-1923-04"
+   ]
+  },
+  {
+   "what": "Notice to end a month-to-month tenancy",
+   "when": "At least 30 days before the periodic rental date (7 days for week-to-week)",
+   "citation": "R.C. 5321.17",
+   "source_ids": [
+    "orc-5321-17"
+   ]
+  },
+  {
+   "what": "Keep lead disclosure forms",
+   "when": "At least 3 years from the start of each lease",
+   "citation": "40 CFR 745.113(c)",
+   "source_ids": [
+    "ecfr-745-113"
+   ]
+  },
+  {
+   "what": "Voucher inspection repairs",
+   "when": "Life-threatening items within 24 hours of notice; other items within 30 days or an approved extension",
+   "citation": "Notice PIH 2026-18",
+   "source_ids": [
+    "pih-2026-18"
+   ]
+  },
+  {
+   "what": "Refund a servicemember's advance rent after lease termination",
+   "when": "Within 30 days of the termination date",
+   "citation": "50 U.S.C. 3955",
+   "source_ids": [
+    "usc-3955"
+   ]
+  },
+  {
+   "what": "NSPIRE replaces HQS for voucher inspections",
+   "when": "By February 1, 2027",
+   "citation": "FR-6086-N-12",
+   "source_ids": [
+    "fr-2025-19070"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "A three-day notice without the exact warning words",
+   "detail": "Ohio requires specific wording, printed or written so it stands out, and a listed service method. A notice missing it can get the case dismissed. Copy the words exactly from R.C. 1923.04.",
+   "source_ids": [
+    "orc-1923-04"
+   ]
+  },
+  {
+   "title": "Lockouts and utility shutoffs",
+   "detail": "Even after a tenant stops paying, cutting services or changing locks is illegal and makes the landlord liable for all damages plus attorney fees. Go through court.",
+   "source_ids": [
+    "orc-5321-15"
+   ]
+  },
+  {
+   "title": "Missing the 30-day deposit deadline",
+   "detail": "Late or unitemized returns let tenants recover the withheld amount plus an equal amount and attorney fees. Calendar the date and send by a method you can prove.",
+   "source_ids": [
+    "orc-5321-16"
+   ]
+  },
+  {
+   "title": "No lead form for an older home",
+   "detail": "Every non-exempt lease of pre-1978 housing needs the signed disclosure attachment, kept 3 years. Missing forms are the first thing an inspector checks.",
+   "source_ids": [
+    "ecfr-745-113"
+   ]
+  },
+  {
+   "title": "Skipping the adverse action notice",
+   "detail": "Requiring a co-signer or a larger deposit because of a screening report is an adverse action that needs a notice, not just outright denials.",
+   "source_ids": [
+    "ftc-landlords"
+   ]
+  },
+  {
+   "title": "Filing for an LLC without a lawyer",
+   "detail": "Business entities and non-owner managers must be represented by a lawyer in Ohio eviction court.",
+   "source_ids": [
+    "sco-evictions-2020"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "Evictions are slow, costly and leave lasting records",
+   "who": "Small landlords who depend on rent to pay the mortgage, and tenants who fall behind",
+   "problem": "Ohio courts reported roughly 104,000 new eviction filings across the four quarters of 2019 (sum of the Supreme Court of Ohio's Table 1), and Eviction Lab estimated about 158 evictions a day in Ohio. Owners who hold property in an LLC must hire a lawyer for every case. A June 2020 survey found only 39% of municipal and county courts referred eviction cases to mediation; of those that didn't, 40% cited no funding for mediators. Ohio has no statute for sealing eviction records, so tenants with dismissed or old cases rely on court rules.",
+   "reform_ideas": [
+    {
+     "idea": "Fund and expand court eviction mediation and settlement sessions",
+     "example": "The Supreme Court of Ohio's 2020 Evictions Report recommended every local court adopt an eviction mediation program and time-certain scheduling.",
+     "source_ids": [
+      "sco-evictions-2020"
+     ]
+    },
+    {
+     "idea": "Pass a statute for sealing eviction records in dismissed or resolved cases",
+     "example": "The same report notes Ohio has no sealing statute and that the Cleveland Municipal Court Housing Division has a local rule allowing expungement.",
+     "source_ids": [
+      "sco-evictions-2020"
+     ]
+    }
+   ],
+   "source_ids": [
+    "sco-evictions-2020"
+   ]
+  },
+  {
+   "title": "Federal rules keep shifting under small landlords",
+   "who": "Landlords with federally backed mortgages or voucher tenants, and anyone with a no-pets policy",
+   "problem": "Whether the CARES Act 30-day notice to vacate still applies, and to what kinds of evictions, has split courts (Iowa and Washington read it narrowly), Fannie Mae retired its notice supplement in October 2025, and HUD's 2026 attempt to roll back its own 30-day rule was delayed indefinitely. On animals, HUD withdrew its 2013 and 2020 guidance (effective September 17, 2025), issued a new enforcement memo on May 22, 2026, and promised a rule later. A small owner without a lawyer can't easily tell which notice period or animal policy is safe.",
+   "reform_ideas": [
+    {
+     "idea": "Settle the CARES Act notice question in statute, one way or the other",
+     "example": "H.R. 1078 (119th Congress), the Respect State Housing Laws Act, would repeal the requirement and was reported by the House Financial Services Committee on February 25, 2026; minority views argued to keep it. HUD's December 2024 rule took the other direction for project-based programs.",
+     "source_ids": [
+      "crs-r48955"
+     ]
+    },
+    {
+     "idea": "Comment on HUD's planned rulemaking on animal-related accommodations so it sets clear documentation rules",
+     "example": "HUD's May 22, 2026 memo says it plans notice-and-comment rulemaking on animal accommodations, aligning with the ADA where possible.",
+     "source_ids": [
+      "hud-animal-memo"
+     ]
+    }
+   ],
+   "source_ids": [
+    "crs-r48955",
+    "fr-2026-06624",
+    "hud-animal-memo"
+   ]
+  },
+  {
+   "title": "Voucher inspections slow move-ins and discourage landlords",
+   "who": "Landlords who accept Housing Choice Vouchers and families using them",
+   "problem": "A unit can't be leased to a voucher family until it passes inspection, and missed repair deadlines can stop payments. HUD delayed NSPIRE for vouchers three times, to February 1, 2027, citing landlord participation concerns and unfinished inspection software.",
+   "reform_ideas": [
+    {
+     "idea": "Let recent inspections from other programs count, and allow pre-inspection for new landlords",
+     "example": "Section 405 of P.L. 119-101 (the 21st Century ROAD to Housing Act, July 11, 2026) lets LIHTC, HOME and certain rural program inspections satisfy initial voucher inspections, allows conditional remote inspections in rural or small areas, and creates a pre-inspection option for newly participating landlords. Ask your housing authority when it will use them.",
+     "source_ids": [
+      "crs-r49354"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fr-2025-19070",
+    "pih-2026-18",
+    "crs-r49354"
+   ]
+  },
+  {
+   "title": "Deposit interest math with no cap on the deposit",
+   "who": "Small Ohio landlords and tenants paying large move-in costs",
+   "problem": "Ohio sets no maximum deposit but requires yearly 5% interest on the part above the greater of $50 or one month's rent once a tenant stays six months, which many small landlords don't know to calculate. Tenants can face large up-front costs.",
+   "reform_ideas": [
+    {
+     "idea": "Cap deposits at one month's rent with a small-landlord exception, which would also remove most interest calculations",
+     "example": "California's AB 12 capped deposits at one month's rent for deposits collected on or after July 1, 2024, while letting individual owners (or LLCs of individuals) with no more than two rental properties and four units collect up to two months.",
+     "source_ids": [
+      "sf-ab12"
+     ]
+    }
+   ],
+   "source_ids": [
+    "orc-5321-16",
+    "sf-ab12"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "Ohio's landlord-tenant, eviction, rental registration and fair housing rules are statutes passed by the General Assembly (R.C. Chapters 5321, 1923, 5323 and 4112), so changes come from lawmakers rather than an agency; courts set local eviction procedures. Federally, HUD writes fair housing and voucher rules (24 CFR parts 100 and 982, NSPIRE), EPA and HUD write the lead disclosure rule (40 CFR 745 subpart F and 24 CFR 35), the FTC and CFPB oversee screening report duties, and Congress sets the CARES Act and SCRA rules.",
+  "comment_url": "https://www.regulations.gov/",
+  "feedback_url": null,
+  "lawmakers": "In Ohio, the House and Senate committees that handle civil justice and housing write changes to the landlord-tenant and eviction statutes; contact your own state representative and senator. In Congress, the House Financial Services Committee and the Senate Banking, Housing and Urban Affairs Committee oversee HUD and the CARES Act notice rule (the committee that reported H.R. 1078 in 2026), and the Armed Services committees oversee the SCRA.",
+  "source_ids": [
+   "crs-r48955",
+   "hud-animal-memo",
+   "orc-5321-16",
+   "orc-1923-04"
+  ]
+ },
+ "templates": [
+  {
+   "id": "ll-screening",
+   "name": "Tenant screening and fair housing procedure",
+   "icon": "people",
+   "summary": "Sets one written, equal screening standard for every applicant, and the steps for using credit and background reports and sending adverse action notices.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} advertises vacancies, takes applications and decides who rents, so every applicant is judged by the same written standard. It applies to {owner} ({owner_title}), any leasing staff, and any property manager acting for {business}. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Our fair housing commitment",
+     "blocks": [
+      {
+       "p": "{business} does not treat anyone differently because of race, color, religion, sex, national origin, disability, familial status, ancestry or military status. Those are the classes protected by the federal Fair Housing Act and Ohio law. Where a city or county protects more classes, we follow that too: list any here: ______."
+      },
+      {
+       "p": "Our ads and listings describe the unit, not the people we want. We never write things like 'no kids', 'perfect for a single professional', 'Christian home' or 'must be able to climb stairs'."
+      }
+     ]
+    },
+    {
+     "h": "Our written rental criteria",
+     "blocks": [
+      {
+       "p": "Fill these in once and give the same sheet to every applicant before they pay any fee."
+      },
+      {
+       "table": [
+        [
+         "Criteria",
+         "Our standard"
+        ],
+        [
+         "Income",
+         "Monthly income of at least ___ times the rent (count all lawful, verifiable income, including vouchers or benefits if we accept them: ______)"
+        ],
+        [
+         "Rental history",
+         "No eviction judgment for nonpayment in the past ___ years; landlord references from the past ___ years"
+        ],
+        [
+         "Credit",
+         "How we use it: ______ (for example, unpaid rental or utility debt only)"
+        ],
+        [
+         "Criminal history",
+         "Only convictions (not arrests) of these kinds within ___ years: ______. We look at each case individually: what happened, how long ago, and anything the applicant wants us to consider."
+        ],
+        [
+         "Occupancy",
+         "Up to ___ people per bedroom, following the local housing code"
+        ],
+        [
+         "Application fee",
+         "$___ per adult, and what it covers: ______"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: from inquiry to decision",
+     "blocks": [
+      {
+       "ol": [
+        "Log every inquiry (date, name, contact, unit). Answer every inquirer the same way, in the order they came in.",
+        "Give each applicant the written criteria sheet before taking a fee.",
+        "Get the applicant's signed written permission to pull a consumer report (credit, eviction or criminal background). We certify to the screening company that we use reports only for housing.",
+        "Check the application against the written criteria only. Do not ask about disability, diagnoses, medicine, religion, national origin or plans to have children.",
+        "Process complete applications in the order received. Record the decision and the reason on the application.",
+        "If the decision is approve, send the lease package (see the lease signing procedure).",
+        "If anything in a consumer report played any part in a denial, a co-signer requirement, a higher deposit or higher rent, send an adverse action notice the same day or the next business day (next section).",
+        "Store applications and reports in a locked file or protected folder. Shred or securely delete screening reports when we no longer need them."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: adverse action notice",
+     "blocks": [
+      {
+       "p": "Send this notice in writing (email or letter) whenever a consumer report affected the decision, even in part:"
+      },
+      {
+       "ul": [
+        "That we denied the application, or approved it with a co-signer, higher deposit or higher rent.",
+        "The name, address and phone number of the screening company (toll-free if it is a nationwide company).",
+        "That the screening company did not make the decision and cannot explain why it was made.",
+        "That the applicant may get a free copy of the report from that company if they ask within 60 days, and may dispute anything inaccurate or incomplete.",
+        "If a credit score was used: the score, who made it, the date, the possible range, and the key factors that hurt it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves the written criteria, decides close calls, reviews this procedure each year."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the inquiry log, sends adverse action notices, keeps the files."
+        ],
+        [
+         "Anyone showing units",
+         "Gives every visitor the same information, the criteria sheet and the same application."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Contact",
+     "blocks": [
+      {
+       "p": "Questions about this procedure: {owner}, {phone}, {email}."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You are the owner and the leasing office. The written criteria sheet is still the key document: print it, hand it to everyone, and keep a simple inquiry log in a notebook or spreadsheet. If you own three or fewer single-family houses and rent without an agent, or live in a building of four or fewer units, the federal Act exempts you from most of 3604, but never from the advertising rule, and Ohio's division (H) does not repeat that exemption, so follow this procedure anyway.",
+    "small": "One person sends all adverse action notices from a standard template so nothing is missed. Spot-check five applications a quarter against the criteria.",
+    "mid": "Name a fair housing lead. Train leasing staff when hired and yearly; keep sign-in sheets. Run a quarterly report of approvals and denials by property to look for patterns.",
+    "large": "Put criteria and adverse action letters into the screening software so they generate automatically. Use test shopping (paired testers) or an outside audit each year, and report results to leadership."
+   },
+   "risk": "Housing discrimination keeps people out of homes for reasons that have nothing to do with paying rent, and screening reports often contain errors that people never get a chance to fix.",
+   "tested": "Expect a fair housing investigator to ask for your written criteria, ads, the inquiry log, the applications for a unit, and why each was approved or denied. Expect a consumer complaint to turn on whether you sent the adverse action notice and what it said.",
+   "records": [
+    "Inquiry log: keep at least 2 years (the federal private lawsuit window HUD cites is two years).",
+    "Applications, criteria sheet in effect, decision and reason: keep at least 2 years.",
+    "Signed screening permission and adverse action notices: keep at least 2 years.",
+    "Consumer reports: dispose of securely when no longer needed."
+   ],
+   "citations": [
+    "42 U.S.C. 3604",
+    "42 U.S.C. 3603(b)",
+    "R.C. 4112.02(H)",
+    "15 U.S.C. 1681m(a)"
+   ],
+   "source_ids": [
+    "usc-3604",
+    "usc-3603",
+    "orc-4112-02",
+    "usc-1681m",
+    "ftc-landlords",
+    "hud-animal-memo"
+   ]
+  },
+  {
+   "id": "ll-lease-lead",
+   "name": "Lease signing and lead-based paint disclosure procedure",
+   "icon": "doc",
+   "summary": "Makes sure every lease is signed with the right attachments, Ohio-lawful terms, and, for homes built before 1978, the federal lead disclosure done before the tenant is bound.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} prepares and signs leases at {address} and our other properties. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Before the lease is signed",
+     "blocks": [
+      {
+       "ol": [
+        "Confirm the year each building was built. If before 1978, it is 'target housing' and the lead steps below apply, unless it is a 0-bedroom unit (studio, efficiency, single room) or housing for the elderly or people with disabilities where no child under 6 lives or is expected to live.",
+        "Check the lead exemptions: a short-term lease of 100 days or less that cannot be renewed or extended, a unit certified lead-based-paint-free by a certified inspector, or a renewal where we already made the disclosure and have learned nothing new.",
+        "For target housing, BEFORE the tenant signs or pays anything that binds them: give the EPA pamphlet 'Protect Your Family From Lead in Your Home', tell the tenant of any lead-based paint or hazards we know about, and hand over every lead record or report we have for the unit and common areas.",
+        "Fill in the lead disclosure form attached to the lease: the Lead Warning Statement, our disclosure (or 'no knowledge'), the list of records given (or 'none'), the tenant's acknowledgment of the pamphlet and information, the agent statement if a manager or agent is involved, and signatures and dates of everyone.",
+        "Review the lease for Ohio terms that cannot be used: no waiver of the tenant's rights under R.C. Chapter 5321, no confession of judgment, and no clause making the tenant pay the landlord's attorney fees.",
+        "If {business} owns three or fewer units and wants the rent escrow exemption in R.C. 5321.07, include that statement in the written lease (or give written notice at move-in for an oral tenancy).",
+        "Give the tenant the name and address of the owner and of any agent, and how to reach us for repairs and emergencies: {phone}, {email}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "At signing",
+     "blocks": [
+      {
+       "ol": [
+        "Walk the tenant through rent, due date, late fees and where to pay.",
+        "Both sides sign and date the lease and every attachment.",
+        "Give the tenant a full signed copy the same day.",
+        "Do the move-in condition check together (see the security deposit procedure)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves the lease form; confirms building ages; keeps lead records current."
+        ],
+        [
+         "{compliance_lead}",
+         "Prepares each lease package, gives the pamphlet, collects signatures, files the copies."
+        ],
+        [
+         "Property manager or agent (if any)",
+         "Tells the owner of the lead duties and signs the agent statement."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Our lease attachments checklist",
+     "blocks": [
+      {
+       "ul": [
+        "Lead disclosure form and pamphlet receipt (pre-1978 homes)",
+        "Move-in condition report",
+        "House rules",
+        "Rent escrow exemption statement (three or fewer units only, if used)",
+        "Any local disclosures required by our city: ______"
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Keep one folder per unit with the build year, any lead reports and a stack of blank disclosure forms. The pamphlet is free to print.",
+    "small": "Use a checklist on the front of each lease file and do not hand over keys until every box is checked.",
+    "mid": "Build the lead form into your lease software so a pre-1978 address cannot generate a lease without it. Audit 10 files a quarter.",
+    "large": "Keep a property database flag for build year and lead status, track lead reports by building, and include lead disclosure in the yearly internal audit."
+   },
+   "risk": "Lead paint dust and chips poison young children, often without visible symptoms, and the disclosure rule gives families the facts before they commit to a home.",
+   "tested": "Expect an EPA or HUD inspector to pull a sample of leases for pre-1978 units and check each for the Lead Warning Statement, the disclosure, the list of records, the tenant's acknowledgment, signatures and dates, and to ask for the copies you kept.",
+   "records": [
+    "Completed lead disclosure attachment or lease containing it: keep at least 3 years from the start of the lease (40 CFR 745.113(c)).",
+    "Lead inspection or risk assessment reports: keep for as long as you own the building.",
+    "Signed lease and all attachments: keep for the tenancy plus at least the period your attorney recommends."
+   ],
+   "citations": [
+    "40 CFR 745.101",
+    "40 CFR 745.103",
+    "40 CFR 745.107",
+    "40 CFR 745.113",
+    "R.C. 5321.13",
+    "R.C. 5321.07"
+   ],
+   "source_ids": [
+    "ecfr-745-101",
+    "ecfr-745-103",
+    "ecfr-745-107",
+    "ecfr-745-113",
+    "orc-5321-13",
+    "orc-5321-07"
+   ]
+  },
+  {
+   "id": "ll-deposit",
+   "name": "Security deposit and move-out procedure",
+   "icon": "calculator",
+   "summary": "Tracks each deposit, pays interest when Ohio requires it, and returns the deposit with an itemized list within 30 days after the tenant leaves.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} takes, holds and returns security deposits under R.C. 5321.16. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Taking the deposit",
+     "blocks": [
+      {
+       "ol": [
+        "Write the deposit amount and what it secures in the lease.",
+        "Give a receipt and record the deposit in the deposit ledger: tenant, unit, amount, date, one month's rent.",
+        "Do a move-in condition report with the tenant, with dated photos of each room. Both sign it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Interest check (every year)",
+     "blocks": [
+      {
+       "p": "Ohio requires 5% yearly interest on the part of a deposit that is more than $50 or one month's rent, whichever is greater, if the tenant stays six months or more. Interest is figured and paid each year."
+      },
+      {
+       "ol": [
+        "Each year on ______, {compliance_lead} reviews the ledger.",
+        "For each tenant there six months or more, subtract the greater of $50 or one month's rent from the deposit. If anything is left, multiply it by 5%.",
+        "Pay or credit that interest to the tenant and record it.",
+        "Easiest option: set deposits at or below one month's rent, so no interest is owed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Move-out",
+     "blocks": [
+      {
+       "ol": [
+        "When a tenant gives notice, send a reminder in writing: 'Please give us your forwarding address in writing so we can return your deposit.'",
+        "Do the move-out inspection, with dated photos matching the move-in photos. Invite the tenant to attend.",
+        "List damage beyond normal wear and tear and unpaid rent or charges. Attach receipts or estimates.",
+        "Within 30 days after the lease ends and the tenant gives back possession, send the itemized list of deductions and any balance due to the forwarding address.",
+        "Record the date sent and how (mail, email, hand delivery)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves deductions over $___."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the ledger, does the yearly interest check, sends the 30-day itemized notice."
+        ],
+        [
+         "Maintenance",
+         "Takes photos and writes repair estimates at move-out."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "If the tenant disputes a deduction",
+     "blocks": [
+      {
+       "p": "Review the photos and receipts within 7 days and answer in writing. If a deduction can't be supported, refund it. A tenant can sue for the amount wrongfully withheld plus an equal amount in damages and attorney fees, and the tenant loses the damages and fee claim if they never gave a written forwarding address."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A one-page spreadsheet with one row per tenant is enough for the ledger. Put the 30-day deadline on your phone calendar the day the keys come back.",
+    "small": "Use the same photo checklist for every unit so move-in and move-out pictures match.",
+    "mid": "A second person reviews every deduction over a set amount before the notice goes out. Track on-time return rate monthly.",
+    "large": "Use property software to calculate interest automatically and to flag any move-out at day 20 without a sent notice. Hold deposits in a separate account by property and reconcile monthly."
+   },
+   "risk": "Deposits are the tenant's money held in trust; without clear records and a firm deadline, people lose money they are owed and landlords lose small-claims cases they could have won.",
+   "tested": "Expect a magistrate in small claims to ask for the lease, move-in and move-out reports and photos, receipts for each deduction, the date the tenant left, the forwarding address, and proof of when the itemized notice was sent.",
+   "records": [
+    "Deposit ledger and interest calculations: keep for the tenancy plus at least 3 years.",
+    "Move-in and move-out reports and photos: keep at least 3 years after move-out.",
+    "Itemized deduction notices and proof of sending: keep at least 3 years."
+   ],
+   "citations": [
+    "R.C. 5321.16",
+    "R.C. 5321.01(E)"
+   ],
+   "source_ids": [
+    "orc-5321-16",
+    "orc-5321-01"
+   ]
+  },
+  {
+   "id": "ll-repair-entry",
+   "name": "Repair request and entry notice procedure",
+   "icon": "hammer",
+   "summary": "Logs every repair request, sets response times by urgency, and gives tenants reasonable notice (24 hours is presumed reasonable in Ohio) before entering.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} takes repair requests, makes repairs, and enters units. It carries out our duties under R.C. 5321.04 to keep homes fit, safe and up to code. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "How tenants ask for repairs",
+     "blocks": [
+      {
+       "ul": [
+        "Emergencies (no heat, no water, gas smell, flooding, fire damage, a broken exterior door lock): call {phone} any time.",
+        "Everything else: email {email} or use our written request form.",
+        "We log every request, even ones made in person."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Response times we commit to",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Type",
+         "Examples",
+         "We start within",
+         "Goal to finish"
+        ],
+        [
+         "Emergency",
+         "No heat in cold weather, no water, gas leak, sewage backup, no working smoke alarm",
+         "______ hours",
+         "As soon as safely possible"
+        ],
+        [
+         "Urgent",
+         "No hot water, broken refrigerator, toilet out (only one in unit), pests",
+         "______ days",
+         "______ days"
+        ],
+        [
+         "Routine",
+         "Dripping faucet, sticking door, worn carpet",
+         "______ days",
+         "______ days"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: repairs",
+     "blocks": [
+      {
+       "ol": [
+        "Log the request: date, time, unit, problem, how received.",
+        "Confirm to the tenant that we received it and when we expect to come.",
+        "Give entry notice (below) unless it is an emergency.",
+        "Do the repair, or have a licensed contractor do it where required. Record what was done and the date.",
+        "Follow up with the tenant to confirm the problem is fixed.",
+        "If a tenant gives a written notice listing problems, treat it as urgent: Ohio lets a tenant deposit rent with the court if a repair isn't made within a reasonable time or 30 days, whichever is sooner (unless we have the three-or-fewer-units exemption in writing).",
+        "Never raise rent, cut services or threaten eviction because a tenant complained to us or to a code office, or joined with other tenants. Rent increases must be for real reasons (improvements, higher operating costs) and the reason documented."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: entering a unit",
+     "blocks": [
+      {
+       "ol": [
+        "Give the tenant at least 24 hours' notice in writing (text or email is fine if the tenant agreed to it): date, time window and reason.",
+        "Enter only at reasonable times, usually ______ to ______ on weekdays.",
+        "Knock and announce before entering. Leave a note saying who came in, when and what was done.",
+        "In an emergency that threatens health or property (fire, flood, gas), enter without notice and tell the tenant right afterward in writing.",
+        "Do not use repeated entry requests to pressure a tenant."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves contractors and repairs over $___; reviews the log monthly."
+        ],
+        [
+         "{compliance_lead}",
+         "Answers requests, sends entry notices, keeps the log."
+        ],
+        [
+         "Maintenance staff and contractors",
+         "Do the work, record what was done, leave the entry note."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A shared spreadsheet or a free work-order app is enough. Keep a list of two backup contractors for after-hours emergencies.",
+    "small": "Post the emergency number in every unit and on every lease. Review open requests every Monday.",
+    "mid": "Track average time to complete by type and property. A named supervisor signs off on emergency responses.",
+    "large": "Use a work-order system with timestamps; report open and overdue requests to leadership monthly; audit entry notices quarterly."
+   },
+   "risk": "Unrepaired homes cause injuries, illness and code violations, and unannounced entries invade the privacy the law gives tenants in their own homes.",
+   "tested": "Expect a housing code inspector or a court hearing a rent escrow or retaliation case to ask for the repair log, dates of notice and repair, contractor invoices, entry notices, and the reason for any rent increase after a complaint.",
+   "records": [
+    "Repair request log and work orders: keep at least 3 years.",
+    "Entry notices and entry notes: keep at least 3 years.",
+    "Contractor invoices and permits: keep for as long as you own the building (useful for tax and code history)."
+   ],
+   "citations": [
+    "R.C. 5321.04(A)(1)-(8)",
+    "R.C. 5321.02",
+    "R.C. 5321.07"
+   ],
+   "source_ids": [
+    "orc-5321-04",
+    "orc-5321-02",
+    "orc-5321-07"
+   ]
+  },
+  {
+   "id": "ll-accommodation",
+   "name": "Reasonable accommodation, modification and assistance animal procedure",
+   "icon": "wheelchair",
+   "summary": "Gives a clear, fast way to handle disability requests for rule changes, physical changes and animals, and records each decision.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} answers requests from tenants and applicants with disabilities. Federal and Ohio law require us to make reasonable changes to rules, policies, practices and services when needed for equal use of a home, and to allow reasonable physical modifications. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "What counts as a request",
+     "blocks": [
+      {
+       "p": "Any request, spoken or written, by the person or someone for them, that asks for a change because of a disability. The person does not need to use the words 'reasonable accommodation'. Examples: a reserved parking spot near the door, a change in the rent due date to match benefit payments, a grab bar, a ramp, or an animal despite a no-pet rule."
+      }
+     ]
+    },
+    {
+     "h": "Procedure",
+     "blocks": [
+      {
+       "ol": [
+        "Log the request the day it comes in: date, person, unit, what is asked for. Send a written acknowledgment within 2 business days.",
+        "If the disability and the need are obvious or already known, do not ask for more information.",
+        "If not obvious, you may ask for reliable information that the person has a disability and how the request relates to it. Do not ask for a diagnosis, medical records, or details of the condition.",
+        "Decide within ______ days (we aim for 10 business days). Approve unless the request would be an undue financial and administrative burden, would fundamentally change our operations, or the specific person or animal poses a direct threat that can't be reduced.",
+        "If we can't approve the exact request, talk with the person about an alternative that meets the need. Record the conversation.",
+        "Send the decision in writing, with the reason for any denial.",
+        "Physical modifications: the tenant pays for the change; we may ask for a description of the work, proof it will be done properly, and where reasonable an agreement to restore the inside of the unit at move-out (normal wear excepted). Ohio law also lets us ask for payments into an interest-bearing escrow for restoration in some cases. We do not charge a bigger security deposit than other tenants pay."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Assistance animals",
+     "blocks": [
+      {
+       "p": "Federal enforcement changed in 2025-2026: HUD withdrew its 2013 and 2020 assistance-animal guidance and, in a May 22, 2026 memo, said it will find cause only where the animal is individually trained to do work or tasks for the person's disability. HUD said this does not change people's right to sue in court and does not change state or local law. Our policy:"
+      },
+      {
+       "ul": [
+        "Animals trained to do disability-related work or tasks (any species): approve as an accommodation; no pet fee, pet deposit or pet rent.",
+        "Emotional support or other untrained animals: review each request under this procedure and Ohio law (R.C. 4112.02(H)), and decide case by case. Our current rule: ______.",
+        "For any approved animal, the tenant is still responsible for its care, cleanup and any damage it causes.",
+        "Deny only for a specific animal's actual behavior or a real direct threat, never based on breed fears or guesses."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Makes or approves every decision and any denial."
+        ],
+        [
+         "{compliance_lead}",
+         "Logs requests, sends acknowledgments and decisions, keeps files private."
+        ],
+        [
+         "All staff",
+         "Pass any request to {compliance_lead} the same day."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Privacy",
+     "blocks": [
+      {
+       "p": "Keep disability information in a separate locked or protected file, not in the general tenant file. Share it only with people who need it to decide or carry out the request."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You will see few requests. Keep a one-page log and a standard letter. Answer quickly: most complaints start with delay or silence, not a denial.",
+    "small": "Use one request form and one decision letter for every property. The owner signs off on denials.",
+    "mid": "Name an accommodation coordinator. Train staff yearly on recognizing a request. Track days to decision.",
+    "large": "Use a committee or legal review for denials and direct-threat findings, track trends by property, and update this policy when HUD issues its planned rule."
+   },
+   "risk": "People with disabilities are often shut out of housing by rules written for everyone else; small, reasonable changes let them live where they choose.",
+   "tested": "Expect a fair housing investigator to ask for the request log, what information you asked for, how long the decision took, the written decision, any alternatives offered, and whether any fee or extra deposit was charged.",
+   "records": [
+    "Accommodation and modification request log: keep at least 2 years after the tenancy ends.",
+    "Written decisions and supporting information: keep in a separate confidential file for the same period.",
+    "Modification agreements and escrow records: keep until restoration is done and the escrow is settled."
+   ],
+   "citations": [
+    "42 U.S.C. 3604(f)(3)",
+    "42 U.S.C. 3604(f)(9)",
+    "R.C. 4112.02(H)"
+   ],
+   "source_ids": [
+    "usc-3604",
+    "orc-4112-02",
+    "fr-2026-06624",
+    "hud-animal-memo"
+   ]
+  },
+  {
+   "id": "ll-eviction",
+   "name": "Nonpayment and eviction procedure (lawful steps only)",
+   "icon": "gavel",
+   "summary": "Lays out every lawful step from a late rent payment to a court judgment, so {business} never uses self-help and never files a case that gets thrown out for a defective notice.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} handles late rent and other lease violations. In Ohio, only a court can remove a tenant. It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "What we never do",
+     "blocks": [
+      {
+       "ul": [
+        "Change the locks, remove doors or windows, or shut off utilities to make a tenant leave.",
+        "Take or hold a tenant's belongings to collect rent without a court order.",
+        "Threaten any of those things.",
+        "Start or threaten an eviction because a tenant complained about conditions or joined a tenant group."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 1: late rent",
+     "blocks": [
+      {
+       "ol": [
+        "On day ___ after rent is due, send a friendly written reminder with the amount owed and how to pay.",
+        "Offer a short payment plan if it makes sense. Put any plan in writing, signed by both sides.",
+        "Point the tenant to local rental help (local community action agency or 211) and record that you did."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 2: check federal notice rules first",
+     "blocks": [
+      {
+       "ol": [
+        "Check whether the property has a federally backed mortgage (Fannie Mae, Freddie Mac, FHA, VA, USDA) or takes part in a federal housing program such as Housing Choice Vouchers. If so, the CARES Act 30-day notice to vacate may apply before you can require the tenant to leave for nonpayment. Many courts treat it as still in effect. Record what you found: ______.",
+        "If the property is HUD-assisted (public housing or project-based Section 8), follow that program's own notice rules and the lease.",
+        "Check the tenant's military status (see the SCRA procedure) before filing."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 3: the three-day notice",
+     "blocks": [
+      {
+       "ol": [
+        "Write the Ohio three-day notice to leave the premises. It must include, printed or written so it stands out: 'You are being asked to leave the premises. If you do not leave, an eviction action may be initiated against you. If you are in doubt regarding your legal rights and obligations as a tenant, it is recommended that you seek legal assistance.'",
+        "Serve it by handing it to the tenant, leaving it at the unit, or certified mail, return receipt requested.",
+        "Write down the date, time, method and who served it. Take a photo if left at the unit.",
+        "Count three full days before filing. If a 30-day federal notice applies, wait out the 30 days."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 4: filing in court",
+     "blocks": [
+      {
+       "ol": [
+        "File the forcible entry and detainer complaint in the municipal or county court for the property's location, with the lease, the notice and proof of service.",
+        "If {business} is an LLC, corporation or other entity, or a manager who is not the owner is acting, a lawyer must file and appear for us. Lawyer: ______.",
+        "If the tenant does not appear, we must file the military service affidavit before a default judgment.",
+        "Attend the hearing with the ledger, lease, notices and photos. Accept court mediation if offered.",
+        "After a judgment, only the court's bailiff carries out a move-out (set-out). We follow the court's instructions and schedule."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Other lease violations and drug activity",
+     "blocks": [
+      {
+       "p": "For violations other than nonpayment, give written notice of the problem and a chance to fix it where the lease provides one, then the three-day notice. If we know of or have reasonable cause to believe there is drug activity covered by R.C. 1923.02(A)(6)(a)(i), Ohio law requires us to give a three-day termination notice and, if the tenant does not leave, promptly file an eviction."
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Decides whether to file; hires the lawyer; signs the complaint (if a sole owner)."
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the rent ledger, sends reminders and notices, records service, checks SCRA and CARES status."
+        ],
+        [
+         "Lawyer",
+         "Files and appears for entity owners; reviews notices before filing."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you own the property in your own name, you may file yourself; many owners still have a lawyer review the notice, because a defective notice usually means starting over.",
+    "small": "Use one notice template and one service log for all properties. The owner approves every filing.",
+    "mid": "A named staff member checks CARES and SCRA status on every file before a notice goes out. Track filings, payment plans and outcomes monthly.",
+    "large": "Have counsel approve the notice templates yearly; report filings by property to leadership; review whether filings fall harder on any group of tenants."
+   },
+   "risk": "Eviction is the most serious step a landlord can take; it can leave a family homeless and leaves a record that follows them. The rules make sure it happens only through a court, with notice.",
+   "tested": "Expect a magistrate to check the notice wording, how and when it was served, whether three days (or 30, if federal rules apply) passed before filing, the rent ledger, whether an entity was represented by a lawyer, and the military affidavit on any default.",
+   "records": [
+    "Rent ledger for each tenant: keep at least 3 years.",
+    "Copies of every notice with proof of service: keep at least 3 years after the case ends.",
+    "Payment plans and court filings and judgments: keep at least 3 years after the case ends.",
+    "CARES Act and SCRA status checks: keep with the case file."
+   ],
+   "citations": [
+    "R.C. 1923.04",
+    "R.C. 5321.15",
+    "R.C. 5321.02",
+    "R.C. 5321.04(A)(9)",
+    "R.C. 5321.17(C)",
+    "15 U.S.C. 9058(c)",
+    "50 U.S.C. 3931"
+   ],
+   "source_ids": [
+    "orc-1923-04",
+    "orc-5321-15",
+    "orc-5321-02",
+    "orc-5321-04",
+    "orc-5321-17",
+    "usc-9058",
+    "crs-r48955",
+    "usc-3931",
+    "sco-evictions-2020"
+   ]
+  },
+  {
+   "id": "ll-scra",
+   "name": "Servicemember (SCRA) check and lease termination procedure",
+   "icon": "shield",
+   "summary": "Checks military status before any eviction or default and handles a servicemember's lease termination on time, with no early-termination fee.",
+   "sections": [
+    {
+     "h": "Purpose",
+     "blocks": [
+      {
+       "p": "This procedure explains how {business} protects tenants who are servicemembers and their dependents under the Servicemembers Civil Relief Act. Ohio law also makes complying with tenants' SCRA rights one of a landlord's duties (R.C. 5321.04(A)(10)). It takes effect {effective} and will be reviewed by {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Procedure: before any eviction filing or default",
+     "blocks": [
+      {
+       "ol": [
+        "Ask on the rental application whether any adult is on active duty or a dependent of someone who is, and update it at renewal.",
+        "Before filing, check the tenant's status using the Defense Department's SCRA status website, and print the result.",
+        "If the tenant is in military service and the monthly rent is at or below the yearly federal cap ($10,542.60 for 2026), we may not evict during service without a court order, and the court may delay the case 90 days or adjust the rent if service affects the tenant's ability to pay. Tell the court.",
+        "If the tenant does not show up in court, file the affidavit stating whether the tenant is in military service, with the facts (attach the status printout). Never sign one you are not sure of: a false affidavit is a federal crime.",
+        "Never hold a servicemember's property or deposit to collect rent for the period after a lawful lease termination."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Procedure: when a servicemember ends the lease",
+     "blocks": [
+      {
+       "ol": [
+        "Accept written notice with a copy of the orders by hand delivery, business carrier, certified mail, or email to {email} or our portal.",
+        "The lease qualifies if it was signed before entering service, or during service followed by permanent change of station orders or deployment of 90 days or more, or with later stop-movement orders.",
+        "For monthly rent, the lease ends 30 days after the next rent due date after notice is delivered. Write that date on the notice and confirm it to the tenant in writing.",
+        "Prorate rent to the end date. Charge no early-termination fee.",
+        "Refund any rent paid in advance for after the end date within 30 days of the end date.",
+        "Handle the security deposit under our normal deposit procedure (30 days, itemized)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Signs or approves any military affidavit; approves terminations."
+        ],
+        [
+         "{compliance_lead}",
+         "Runs and saves status checks; calculates end dates and refunds."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Run the status check yourself before every filing; it takes minutes. Keep the printout in the tenant file.",
+    "small": "Add the SCRA check box to the eviction checklist so no file moves without it.",
+    "mid": "Check status on every delinquent account before the three-day notice, and again before default.",
+    "large": "Batch status checks for all delinquent accounts monthly, and have counsel review every military affidavit."
+   },
+   "risk": "People called to serve can't always be in court or keep up with a lease they signed before orders came; the law keeps them from losing homes or default judgments while serving.",
+   "tested": "Expect a court to require the military affidavit on any default, and a Justice Department or JAG inquiry to ask for status checks, the termination notice and orders received, the end date you set, and refunds of advance rent.",
+   "records": [
+    "Military status check printouts: keep with the case or tenant file at least 3 years.",
+    "Termination notices with orders, end-date letters, refund records: keep at least 3 years after move-out."
+   ],
+   "citations": [
+    "50 U.S.C. 3931",
+    "50 U.S.C. 3951",
+    "50 U.S.C. 3955",
+    "R.C. 5321.04(A)(10)"
+   ],
+   "source_ids": [
+    "usc-3931",
+    "usc-3951",
+    "fr-2026-04689",
+    "usc-3955",
+    "orc-5321-04"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "orc-5321-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.01, Landlord-tenant definitions (residential premises, security deposit, landlord)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.02, Retaliation by landlord prohibited",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-04",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.04, Landlord obligations",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-07",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.07, Tenant remedies: notice to landlord and rent deposit with the court",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.07",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-13",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.13, Prohibited rental agreement terms",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.13",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-15",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.15, Self-help eviction and seizing tenant property prohibited",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.15",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-16",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.16, Security deposits",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.16",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5321-17",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5321.17, Termination of periodic tenancies",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5321.17",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1923-04",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 1923.04, Notice to leave the premises before a forcible entry and detainer action",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1923.04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-5323-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 5323.02, Residential rental property owner information filed with the county auditor",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-5323.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4112-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 4112.02, Unlawful discriminatory practices (division (H), housing)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4112.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-4112-05",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "R.C. 4112.05, Charges and complaints before the Ohio Civil Rights Commission",
+   "url": "https://codes.ohio.gov/orc/4112.05",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-3603",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "42 U.S.C. 3603, Fair Housing Act effective dates and exemptions",
+   "url": "https://www.law.cornell.edu/uscode/text/42/3603",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-3604",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "42 U.S.C. 3604, Discrimination in the sale or rental of housing",
+   "url": "https://www.law.cornell.edu/uscode/text/42/3604",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fr-2026-06624",
+   "kind": "regulator",
+   "publisher": "Federal Register (HUD Office of Fair Housing and Equal Opportunity)",
+   "title": "Notice of withdrawal of FHEO guidance documents, FR-6571-N-01 (FR Doc. 2026-06624), published April 6, 2026",
+   "url": "https://public-inspection.federalregister.gov/2026-06624.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "hud-animal-memo",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Housing and Urban Development, FHEO",
+   "title": "Enforcement Guidance: Assessing Requests for the Use of an Animal as a Reasonable Accommodation Under the Fair Housing Act (May 22, 2026)",
+   "url": "https://www.hud.gov/sites/default/files/hudclips/documents/AS-Trainor-Enforcement-Guidance-Assessing-Requests-for-the-use-of-an-animal-as-a-reasonable-accommodation-under-the-fair-housing-act.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "nlihc-esa",
+   "kind": "organization",
+   "publisher": "National Low Income Housing Coalition",
+   "title": "HUD announces shift away from disability discrimination cases involving emotional support animals",
+   "url": "https://nlihc.org/resource/hud-announces-shift-away-disability-discrimination-cases-involving-emotional-support",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-745-101",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "40 CFR 745.101, Scope and applicability (lead disclosure exemptions)",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-F/section-745.101",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-745-103",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "40 CFR 745.103, Definitions (target housing, 0-bedroom dwelling)",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-F/section-745.103",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-745-107",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "40 CFR 745.107, Disclosure requirements for sellers and lessors",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-F/section-745.107",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-745-113",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "40 CFR 745.113, Certification and acknowledgment of disclosure",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-F/section-745.113",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-1681m",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "15 U.S.C. 1681m, Requirements on users of consumer reports (adverse action notices)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/1681m",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ftc-landlords",
+   "kind": "regulator",
+   "publisher": "Federal Trade Commission",
+   "title": "Using Consumer Reports: What Landlords Need to Know",
+   "url": "https://ftc.gov/business-guidance/resources/using-consumer-reports-what-landlords-need-know",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-3951",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "50 U.S.C. 3951, Servicemembers Civil Relief Act: evictions and distress",
+   "url": "https://www.law.cornell.edu/uscode/text/50/3951",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fr-2026-04689",
+   "kind": "government",
+   "publisher": "Federal Register (Department of Defense)",
+   "title": "Notice of Publication of Housing Price Inflation Adjustment (2026 SCRA rent ceiling), 91 FR 11527, March 10, 2026",
+   "url": "https://www.federalregister.gov/documents/2026/03/10/2026-04689/notice-of-publication-of-housing-price-inflation-adjustment",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-3955",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "50 U.S.C. 3955, Servicemembers Civil Relief Act: termination of residential leases",
+   "url": "https://www.law.cornell.edu/uscode/text/50/3955",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-3931",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "50 U.S.C. 3931, Servicemembers Civil Relief Act: protection against default judgments",
+   "url": "https://www.law.cornell.edu/uscode/text/50/3931",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "usc-9058",
+   "kind": "statute",
+   "publisher": "Cornell Law School Legal Information Institute",
+   "title": "15 U.S.C. 9058, CARES Act temporary moratorium on eviction filings and 30-day notice to vacate",
+   "url": "https://www.law.cornell.edu/uscode/text/15/9058",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "crs-r48955",
+   "kind": "research",
+   "publisher": "Congressional Research Service (report R48955, via EveryCRSReport.com)",
+   "title": "CARES Act Eviction Notice Requirements: Background and Recent Developments (May 20, 2026)",
+   "url": "https://www.everycrsreport.com/reports/R48955.html",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "crs-r49354",
+   "kind": "research",
+   "publisher": "Congressional Research Service (report R49354, via EveryCRSReport.com)",
+   "title": "The 21st Century ROAD to Housing Act (P.L. 119-101)",
+   "url": "https://www.everycrsreport.com/reports/R49354.html",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fr-2025-19070",
+   "kind": "regulator",
+   "publisher": "Federal Register (HUD), via govinfo.gov",
+   "title": "NSPIRE compliance date extended for HCV, PBV and Moderate Rehabilitation to February 1, 2027 (FR-6086-N-12, 90 FR 46911, September 30, 2025)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-30/html/2025-19070.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "pih-2026-18",
+   "kind": "regulator",
+   "publisher": "U.S. Department of Housing and Urban Development, Office of Public and Indian Housing",
+   "title": "Notice PIH 2026-18, Implementation of NSPIRE Administrative Procedures for Voucher Programs (July 15, 2026)",
+   "url": "https://www.hud.gov/sites/default/files/PIH/documents/PIH-2026-18.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "sco-evictions-2020",
+   "kind": "government",
+   "publisher": "The Supreme Court of Ohio",
+   "title": "EVICTIONS Report and Recommendations (July 2020)",
+   "url": "https://www.supremecourt.ohio.gov/docs/Publications/JCS/evictionsReport.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "sf-ab12",
+   "kind": "government",
+   "publisher": "City and County of San Francisco",
+   "title": "Security deposit laws are changing July 1, 2024 (California AB 12)",
+   "url": "https://www.sf.gov/news/security-deposit-laws-are-changing-july-1-2024",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3603&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "Site error (client_error); used Cornell LII instead"
+  },
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "Site error (client_error); used Cornell LII instead"
+  },
+  {
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5",
+   "on": "2026-12-21",
+   "result": "Site error (client_error); used the City and County of San Francisco summary of AB 12"
+  },
+  {
+   "url": "https://civilcourtdata.lsc.gov/data/eviction/ohio",
+   "on": "2026-12-21",
+   "result": "Loaded, but the filings table was empty; no figures used"
+  },
+  {
+   "url": "https://scra.dmdc.osd.mil/scra/services/content/faqs",
+   "on": "2026-12-21",
+   "result": "Not fetched: shared web-fetch budget exhausted"
+  }
+ ],
+ "gaps": [
+  "Current statewide Ohio eviction filing totals for 2023-2025 were not found on a government page; the course uses the Supreme Court of Ohio's 2019 quarterly figures (summed) from its 2020 report.",
+  "The Defense Department SCRA status website was not reviewed (fetch budget ran out); the SCRA template names it in general terms only.",
+  "Whether H.R. 1078 (CARES Act notice repeal) advanced after the May 20, 2026 CRS report was not confirmed. P.L. 119-101 (July 2026) does not appear to address it, based on the CRS summary.",
+  "HUD's planned rule on animal accommodations had not been proposed as of the sources read; no documentation standard currently replaces the withdrawn 2020 notice.",
+  "R.C. 4112.024 (which division (H) of 4112.02 is subject to) was not reviewed, so any Ohio small-owner exemption is unconfirmed.",
+  "HUD's parallel lead disclosure rule (24 CFR part 35 subpart A) was not separately reviewed; the course relies on the identical EPA text at 40 CFR 745 subpart F.",
+  "The HUD fair housing complaint deadline under 42 U.S.C. 3610 was not reviewed; the two-year private lawsuit window is as stated in HUD's 2026 memo.",
+  "R.C. 5323.02 sets no fee or penalty; county and city rental registration fees and penalties (set locally) were not reviewed. The section was amended by H.B. 96 effective September 30, 2025.",
+  "Short-term rental hosts face local zoning, licensing and lodging-tax rules that vary by city and county; these were not researched. No single official list of every state's landlord-tenant regulator was found, so state_directory is null.",
+  "Retention periods in templates other than the 3-year lead rule are recommended practice, not set by a rule."
+ ]
+}

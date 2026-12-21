@@ -1,0 +1,2159 @@
+{
+ "id": "hemp",
+ "name": "Hemp farms and hemp processors",
+ "short": "Hemp farms and processors",
+ "icon": "leaf",
+ "audience": "Licensed hemp growers (fiber, grain, seed, CBD and floral), hemp processors and manufacturers of hemp products such as fiber, seed foods and CBD goods; not retailers (see the tobacco and vape course) and not licensed marijuana businesses (see the-reefer.com).",
+ "as_of": "2026-12-21",
+ "summary": "USDA licenses hemp growers directly in Ohio and 11 other states (other states and tribes run USDA-approved plans) and sets the rules for FSA reporting, sampling within 30 days before harvest, total-THC testing by DEA-registered labs, and destroying or fixing hot crops. The Ohio Department of Agriculture licenses processors of cannabinoid products, with batch testing, certificates of analysis, labels, bonds and 5-year records. The big change is the federal hemp definition from Pub. L. 119-37, fully in force since December 11, 2026 (Ohio since March 20, 2026): total THC counts THCA, and finished products over 0.4 mg THC per container or made with synthesized cannabinoids are no longer hemp.",
+ "regulators": [
+  {
+   "name": "USDA Agricultural Marketing Service (AMS), Hemp Program",
+   "level": "federal",
+   "role": "Runs the Domestic Hemp Production Program (7 CFR part 990): approves state and tribal plans, licenses growers directly in states without a plan (Ohio included since January 1, 2026), sets sampling, testing, disposal and negligence rules",
+   "url": "https://www.ams.usda.gov/rules-regulations/hemp",
+   "source_ids": [
+    "ams-hemp",
+    "ecfr-990",
+    "ams-plans"
+   ]
+  },
+  {
+   "name": "USDA Farm Service Agency (FSA)",
+   "level": "federal",
+   "role": "Takes each licensed grower's hemp acreage report (where each lot is, how many acres or square feet, license number) within 30 days of planting",
+   "url": "https://www.fsa.usda.gov/",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "name": "Drug Enforcement Administration (DEA)",
+   "level": "federal",
+   "role": "Registers the labs that may test hemp for compliance and the reverse distributors that may take non-compliant plants; plants over the limit are treated as marijuana, a Schedule I controlled substance",
+   "url": "https://www.dea.gov/",
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "name": "Ohio Department of Agriculture (ODA), Hemp Program",
+   "level": "state",
+   "role": "Licenses and inspects hemp processors that make hemp-derived cannabinoid products (OAC chapter 901:14-2); no longer licenses growers",
+   "url": "https://agri.ohio.gov/",
+   "source_ids": [
+    "orc-928-02",
+    "oac-901-14-2",
+    "osu-hemp-2026"
+   ]
+  },
+  {
+   "name": "Ohio Division of Cannabis Control",
+   "level": "state",
+   "role": "Regulates marijuana; under S.B. 56, intoxicating hemp-derived products over the limits are treated as marijuana and may be sold only through licensed dispensaries",
+   "url": "https://com.ohio.gov/divisions-and-programs/cannabis-control/cannabis-control",
+   "source_ids": [
+    "ohio-senate-sb56",
+    "orc-928-01"
+   ]
+  },
+  {
+   "name": "U.S. Food and Drug Administration (FDA)",
+   "level": "federal",
+   "role": "Regulates food, dietary supplements, cosmetics and drugs; treats added CBD or THC in food or supplements as unlawful, accepted three hemp seed ingredients as GRAS, and is charged with publishing the cannabinoid lists for the new hemp definition",
+   "url": "https://www.fda.gov/",
+   "source_ids": [
+    "fda-cannabis",
+    "usc-1639o"
+   ]
+  }
+ ],
+ "state_directory": {
+  "title": "USDA: List of USDA-approved hemp plans (who licenses growers in each state, territory and tribe)",
+  "url": "https://www.ams.usda.gov/rules-regulations/hemp/state-and-tribal-plan-review",
+  "source_ids": [
+   "ams-plans"
+  ]
+ },
+ "first_steps": [
+  {
+   "step": "Find out who licenses you",
+   "detail": "Growers get a license from their state or tribe if USDA approved its plan, otherwise from USDA. Ohio is one of 12 states where USDA licenses growers directly; ODA cultivation licenses were void as of January 1, 2026. Ohio processors still need an ODA processing license.",
+   "citation": "7 CFR 990.20-990.21; Ohio R.C. 928.02",
+   "source_ids": [
+    "ams-plans",
+    "osu-hemp-2026",
+    "orc-928-02",
+    "ecfr-990"
+   ]
+  },
+  {
+   "step": "Apply on USDA's HeMP portal before you plant",
+   "detail": "Each applicant and key participant (owner, general partner, CEO, COO, CFO) sends an FBI Identity History Summary dated within 60 days. A controlled-substance felony bars you for 10 years from the conviction date. Applications are taken year-round.",
+   "citation": "7 CFR 990.20(b), 990.21(a)",
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "step": "Report your planting to FSA within 30 days",
+   "detail": "Give FSA the street address and, where practical, the GPS location of each lot, greenhouse or building, the acres or square feet, and your license number.",
+   "citation": "7 CFR 990.23",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "step": "Line up a sampling agent and a DEA-registered lab before harvest",
+   "detail": "A sampling agent (not you) samples each lot no more than 30 days before harvest, and you harvest within 30 days of the sample. USDA delays enforcing the DEA-registration rule for labs only until December 31, 2026.",
+   "citation": "7 CFR 990.24-990.26",
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "step": "Write a plan for a hot crop",
+   "detail": "Decide now whether you would remediate (remove flowers or shred and retest) or dispose (plow, compost, burn or bury), and who you would notify. The report is due within 30 days of finishing.",
+   "citation": "7 CFR 990.27, 990.71(b)",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "step": "Processors: get the ODA license and bond",
+   "detail": "Ohio charges a $100 application fee and an annual $3,000 per site for raw floral processing and $500 per site for cannabinoids in food, supplements or cosmetics. Processors that buy raw hemp file a $10,000 surety bond ($20,000 if last year's raw-hemp purchases topped $100,000). Grain- and fiber-only processors are exempt from the license.",
+   "citation": "OAC 901:14-2-02, 901:14-2-04, 901:14-2-07",
+   "source_ids": [
+    "oac-901-14-2-02",
+    "oac-901-14-2-04",
+    "oac-901-14-2-07"
+   ]
+  },
+  {
+   "step": "Check every finished product against the new federal limits",
+   "detail": "Since December 11, 2026, a finished product with more than 0.4 mg total THC (and similar cannabinoids) per container, or any synthesized cannabinoid, is not hemp under federal law. Ohio adopted the same limits on March 20, 2026.",
+   "citation": "7 U.S.C. 1639o(1) as amended by Pub. L. 119-37; Ohio R.C. 928.01(C)",
+   "source_ids": [
+    "usc-1639o",
+    "plaw-119-103",
+    "senate-approps-cr2",
+    "orc-928-01"
+   ]
+  },
+  {
+   "step": "Set up records you can show an inspector",
+   "detail": "Growers keep production, storage and disposal records at least 3 years; Ohio processors keep purchase records, certificates of analysis, extraction and disposal records on site for 5 years.",
+   "citation": "7 CFR 990.32; OAC 901:14-2-18",
+   "source_ids": [
+    "ecfr-990",
+    "oac-901-14-2-18"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "hemp-definition",
+   "title": "What counts as hemp now",
+   "plain": "Hemp is cannabis with no more than 0.3% total THC on a dry weight basis. Since the November 2025 federal law (Pub. L. 119-37), total THC counts THCA too, not just delta-9 THC, and the definition splits into industrial hemp (fiber, grain, seed, microgreens, research) and hemp-derived cannabinoid products. Intermediate products over 0.3% combined THC and similar cannabinoids, intermediate products sold straight to consumers, finished products with more than 0.4 mg of those cannabinoids per container, and anything with cannabinoids made outside the plant are no longer hemp. The exclusion for cannabinoids the plant cannot naturally produce took effect November 12, 2026; a September 2026 stopgap law (Pub. L. 119-103, Division B, section 2019) held back everything else, including the 0.4 mg cap and the ban on plant-identical cannabinoids made outside the plant, until December 11, 2026. The December 12, 2026 stopgap did not extend that delay, so the full new definition is the law on December 21, 2026. Ohio wrote the same definition into R.C. 928.01, effective March 20, 2026.",
+   "how": [
+    "Treat 0.3% total THC (THC plus 0.877 times THCA) as the line for plants, biomass and in-process material.",
+    "Sort each product line: industrial hemp (fiber, grain, seed oil), intermediate cannabinoid product (crude, distillate, isolate sold to another maker), or final product sold at retail.",
+    "For every final product, total the THC-type cannabinoids per container from the certificate of analysis. Over 0.4 mg is not hemp.",
+    "Drop any input made by chemical conversion or synthesis outside the plant (for example delta-8 made from CBD).",
+    "Do not sell intermediate products (crude, distillate) to consumers; they are hemp only when sold to other makers.",
+    "Watch for FDA's cannabinoid lists, which the 2025 law ordered within 90 days, and Ohio's matching lists, which the Superintendent of Cannabis Control sets with the Director of Agriculture and updates when federal lists change."
+   ],
+   "qa": [
+    {
+     "q": "Is the new federal hemp definition in force today?",
+     "a": "yes",
+     "detail": "The exclusion for cannabinoids the plant cannot naturally produce started November 12, 2026, and the rest (total THC, the 0.4 mg cap, cannabinoids synthesized outside the plant) started December 11, 2026 when the Pub. L. 119-103 delay ran out. The stopgap signed December 12, 2026 runs to March 19, 2027 and does not extend the hemp delay.",
+     "citation": "Pub. L. 119-37, div. B, sec. 781; Pub. L. 119-103, div. B, sec. 2019",
+     "source_ids": [
+      "usc-1639o",
+      "plaw-119-103",
+      "senate-approps-cr2",
+      "astho-dec-2026",
+      "hemplawgroup-2026"
+     ]
+    },
+    {
+     "q": "Does a full-spectrum CBD tincture with 2 mg of THC per bottle still count as hemp?",
+     "a": "no",
+     "detail": "A final product over 0.4 mg combined total THC and similar cannabinoids per container is excluded from hemp, even if it is under 0.3% by weight. The container is the innermost package that touches the product.",
+     "citation": "7 U.S.C. 1639o(1), (3) as amended",
+     "source_ids": [
+      "usc-1639o"
+     ]
+    },
+    {
+     "q": "Does the change hit hemp grown for fiber or grain?",
+     "a": "depends",
+     "detail": "Industrial hemp is still hemp, but the plants must still test at or under 0.3% total THC, so fiber and grain growers still sample and test under 7 CFR part 990. The 0.4 mg cap is for cannabinoid products, not fiber or grain.",
+     "citation": "7 U.S.C. 1639o(2) as amended; 7 CFR 990.24-990.25",
+     "source_ids": [
+      "usc-1639o",
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Is hemp seed from a hot plant still hemp?",
+     "a": "no",
+     "detail": "Viable seed from a plant over the 0.3% total THC limit is excluded from the new definition.",
+     "citation": "7 U.S.C. 1639o(1) as amended",
+     "source_ids": [
+      "usc-1639o"
+     ]
+    },
+    {
+     "q": "Did Ohio adopt the same limits?",
+     "a": "yes",
+     "detail": "S.B. 56 put the total-THC, 0.4 mg per container and synthetic-cannabinoid limits into R.C. 928.01(C), effective March 20, 2026. Products over the limits are sold only through licensed marijuana dispensaries.",
+     "citation": "Ohio R.C. 928.01(C)",
+     "source_ids": [
+      "orc-928-01",
+      "ohio-senate-sb56"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-1639o",
+    "plaw-119-103",
+    "senate-approps-cr2",
+    "orc-928-01",
+    "ohio-lsc-sb56"
+   ]
+  },
+  {
+   "id": "hemp-licensing",
+   "title": "Who licenses growers and processors",
+   "plain": "Every hemp grower needs a license before planting. If USDA approved your state's or tribe's plan, the state or tribe licenses you; otherwise USDA does. Ohio gave up grower licensing in the 2025 budget (H.B. 96): ODA started handing growers to USDA on July 25, 2025, and since January 1, 2026 Ohio growers must hold a USDA license. Processing is the other way around in Ohio: ODA still licenses anyone who makes hemp-derived cannabinoid products, but a processor that handles only industrial hemp (fiber, grain) needs no Ohio license.",
+   "how": [
+    "Look up your state or tribe on USDA's list of approved plans.",
+    "Ohio growers: create an account on USDA's Hemp eManagement Platform (HeMP) and apply. List every key participant and attach each one's FBI Identity History Summary, dated within 60 days.",
+    "Note the license end date: December 31 of the third year after issue. Renewal is not automatic.",
+    "Ask USDA for a license modification before adding a new growing location or a new key participant. A license cannot be sold or transferred.",
+    "Ohio processors: apply to ODA for each site and each component (raw floral, cannabinoids in food or cosmetics). Pay the annual fee before years two and three of the three-year license.",
+    "Report a key participant change or proposed transfer to ODA in writing. A key participant convicted of a disqualifying offense must leave the business within 30 days or the license is at risk."
+   ],
+   "qa": [
+    {
+     "q": "Can I grow hemp in Ohio with an ODA license?",
+     "a": "no",
+     "detail": "ODA cultivation licenses were void as of January 1, 2026. Ohio growers need a USDA hemp producer license. Ohio is one of 12 states on USDA licensing.",
+     "citation": "Ohio R.C. 928.02; 7 CFR 990.21",
+     "source_ids": [
+      "osu-hemp-2026",
+      "ams-plans",
+      "orc-928-02"
+     ]
+    },
+    {
+     "q": "Does a past drug felony keep me out?",
+     "a": "depends",
+     "detail": "A state or federal controlled-substance felony bars you for 10 years from the conviction date. People lawfully growing under the 2014 pilot before December 20, 2018, with a conviction before then, are excepted. Ohio uses the same 10-year bar for processors.",
+     "citation": "7 CFR 990.20(b); Ohio R.C. 928.03; OAC 901:14-2-99",
+     "source_ids": [
+      "ecfr-990",
+      "orc-928-03",
+      "oac-901-14-2-99"
+     ]
+    },
+    {
+     "q": "Do I need an Ohio processing license to make hemp rope or dehulled hemp seed?",
+     "a": "no",
+     "detail": "A person processing only industrial hemp is exempt from the ODA processing license.",
+     "citation": "OAC 901:14-2-02",
+     "source_ids": [
+      "oac-901-14-2-02"
+     ]
+    },
+    {
+     "q": "Does a USDA license renew itself?",
+     "a": "no",
+     "detail": "It runs until December 31 of the third year after it was issued, and you must apply to renew.",
+     "citation": "7 CFR 990.21(a)(6), (b)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ams-plans",
+    "osu-hemp-2026",
+    "ecfr-990",
+    "orc-928-02",
+    "oac-901-14-2-02"
+   ]
+  },
+  {
+   "id": "hemp-fsa-records",
+   "title": "FSA reporting and grower records",
+   "plain": "USDA tracks where hemp is growing so law enforcement can tell a licensed field from an illegal one. Within 30 days of planting, each licensed grower reports to the Farm Service Agency where each lot is, how big it is and the license number. Giving a wrong land description is one of the listed negligent violations. Growers keep records of buying, growing, handling, storing and disposing of hemp for at least 3 years, and USDA licensees file an annual report by December 15.",
+   "how": [
+    "Give each lot (one contiguous area of one variety) its own ID before planting and use it on every record.",
+    "Within 30 days of planting, report to your FSA county office: street address, GPS location where practical, acres or indoor square feet per lot, and license number.",
+    "Report again if you replant, add a lot or change a lot's size.",
+    "Keep seed or clone purchase records, planting dates, field maps, sampling and lab reports, harvest and sales records, and disposal or remediation records for at least 3 years.",
+    "File the USDA annual report by December 15 if USDA licenses you.",
+    "Keep records ready for USDA inspectors during reasonable business hours."
+   ],
+   "qa": [
+    {
+     "q": "Is the FSA report due before I plant?",
+     "a": "no",
+     "detail": "It is due within 30 days of planting, but you must hold a valid license before you plant.",
+     "citation": "7 CFR 990.21(a), 990.23",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Can a mistake in my land description count against me?",
+     "a": "yes",
+     "detail": "Failing to give an accurate legal description of the land where you grow is a negligent violation, like growing without a license.",
+     "citation": "7 CFR 990.29(a)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "How long do I keep grower records?",
+     "a": "depends",
+     "detail": "At least 3 years under the USDA rule. State and tribal plans may require more.",
+     "citation": "7 CFR 990.32",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "id": "hemp-sampling-testing",
+   "title": "Pre-harvest sampling and testing",
+   "plain": "Before harvest, a sampling agent (not the grower) cuts samples from each lot no more than 30 days before the expected harvest. The sample is the top 5 to 8 inches of flowering tops. A lab tests total THC on a dry weight basis using post-decarboxylation or a similar method, which counts THCA. The lab must report its measurement of uncertainty, and a lot passes if the range includes 0.3% or less. Labs must be registered with DEA; USDA is delaying enforcement of that rule only through December 31, 2026. If you do not harvest within 30 days of sampling, the lot must be sampled again.",
+   "how": [
+    "Book the sampling agent 2 to 4 weeks before you plan to harvest each lot; stagger lots so one late test does not hold up the whole farm.",
+    "Confirm in writing that your lab is DEA-registered and reports measurement of uncertainty.",
+    "Be present (or send a representative) when samples are cut. Do not cut, move or harvest the lot until it is sampled.",
+    "Ensure the lab reports every official result to USDA with license number, lot ID, test date and result.",
+    "Harvest within 30 days of the sample date. If weather or crews delay you, ask for a new sample before harvest.",
+    "Run your own informal monitoring tests mid-season if you like; those do not have to be reported."
+   ],
+   "qa": [
+    {
+     "q": "Can I cut my own samples to save money?",
+     "a": "no",
+     "detail": "Producers may not sample their own crop under the USDA rule; a sampling agent collects them. Ask whether your plan allows a performance-based method (USDA's own plan allows that only for research).",
+     "citation": "7 CFR 990.24; 990.3(a)(2)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Can I use a lab that is not DEA-registered in 2027?",
+     "a": "no",
+     "detail": "USDA delayed enforcement of the DEA-registration requirement only until December 31, 2026.",
+     "citation": "7 CFR 990.25(g)(3)",
+     "source_ids": [
+      "ams-hemp",
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Does a result of 0.33% always fail?",
+     "a": "depends",
+     "detail": "The lab reports a range using its measurement of uncertainty. If that range includes 0.3% or less, the lot is at an acceptable hemp THC level.",
+     "citation": "7 CFR 990.1, 990.25",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "If I think the lab got it wrong, can I retest?",
+     "a": "yes",
+     "detail": "A producer can ask for additional pre-harvest testing, and a remediated lot is sampled and tested again.",
+     "citation": "7 CFR 990.26(f), 990.27(c)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "id": "hemp-noncompliant",
+   "title": "Hot crops: remediation, disposal and negligence",
+   "plain": "A lot that tests over the acceptable level is treated as marijuana. You can dispose of it on the farm (plow or disk it under, compost it, burn it or bury it) or through a DEA-registered reverse distributor or law enforcement. Or you can remediate: strip and destroy the flowers while keeping stalks, stems, leaves and seeds, or shred the whole plant into biomass, then sample and retest. Tell USDA before you start and send the disposal or remediation form within 30 days of finishing. A hot crop is not negligent if you made reasonable efforts and it tested at or under 1.0% total THC; you can have at most one negligent violation per year, and three in five years cost you your license for five years.",
+   "how": [
+    "On a failing result, stop all movement of the lot. Do not harvest, sell or move it off the farm.",
+    "Decide within a few days: remediate or dispose. Notify USDA (or your state or tribe) of the plan.",
+    "Document the work with dated photos, the method used, the weight or acres affected and a witness.",
+    "For remediation, have the remediated material sampled and retested before you sell it.",
+    "Send the disposal or remediation report within 30 days of finishing.",
+    "If you get a notice of violation, write the corrective action plan: what went wrong, the fix, the date, and how you will check it. It runs for at least 2 years."
+   ],
+   "qa": [
+    {
+     "q": "Is a lot at 0.8% total THC a negligent violation?",
+     "a": "depends",
+     "detail": "No, if you made reasonable efforts to grow hemp and it is at or under 1.0% total THC on a dry weight basis. It still has to be remediated or destroyed.",
+     "citation": "7 CFR 990.29(a)(3)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Does a negligent violation lead to criminal charges?",
+     "a": "no",
+     "detail": "A negligent violation alone is not referred for criminal enforcement. Violations made intentionally, knowingly or recklessly are reported to the Attorney General and local law enforcement.",
+     "citation": "7 CFR 990.29(c), (f)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "Can I salvage a hot field?",
+     "a": "yes",
+     "detail": "Remove and destroy the flower and keep stalks, stems, leaves and seeds, or shred the whole plant into biomass and retest it.",
+     "citation": "7 CFR 990.27",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "q": "How many negligent violations before I lose my license?",
+     "a": "depends",
+     "detail": "Three in five years means revocation and five years of ineligibility. Only one negligent violation is counted per calendar year (per growing season under state and tribal plans).",
+     "citation": "7 CFR 990.29(a), (e); 990.6(b)-(c)",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "id": "hemp-processing-ohio",
+   "title": "Running a licensed processor in Ohio",
+   "plain": "An Ohio hemp processor holds a three-year ODA license for each inspected facility. You may buy plant material only from licensed growers (Ohio, a USDA-approved program elsewhere, or tested foreign sources) and intermediate products only from licensed processors or tested sources. Every batch or lot of a cannabinoid product is tested before sale: cannabinoid potency, microbes, mycotoxins, heavy metals, and residual solvents if you used a solvent other than carbon dioxide. Batches that fail a contaminant test are destroyed. If you extract, you need a written extraction operational plan and documented staff training. ODA can enter and sample at any listed location, samples are free to the department, and ODA enforces the processing law together with the Ohio Investigative Unit of the Department of Public Safety.",
+   "how": [
+    "Apply for each site and each component; budget $100 to apply plus the annual license fees.",
+    "If you buy raw plant material, file a surety bond with ODA from an Ohio-authorized surety.",
+    "Collect each supplier's license and a certificate of analysis showing the material is hemp before it comes in the door.",
+    "Pull a random sample from every batch or lot for testing at an ISO-certified lab; get a unique COA per batch.",
+    "Write and train on the extraction operational plan; keep fire, safety and building inspection records with it.",
+    "Destroy failing batches and hemp waste over 0.3% total THC by grinding and mixing with at least 51% other waste, and log each disposal.",
+    "Keep purchase records, COAs, extraction and disposal records on the premises for 5 years."
+   ],
+   "qa": [
+    {
+     "q": "What does an Ohio raw floral processing license cost?",
+     "a": "depends",
+     "detail": "$100 per application plus $3,000 a year per site for the raw floral component. Making cannabinoid food, supplements, cosmetics or personal care products is $500 a year per site. Each component is charged separately, and fees are not refundable.",
+     "citation": "OAC 901:14-2-04",
+     "source_ids": [
+      "oac-901-14-2-04"
+     ]
+    },
+    {
+     "q": "Do I need a bond?",
+     "a": "depends",
+     "detail": "Yes if you buy raw hemp plant material: $10,000 if last year's raw-hemp purchases were $100,000 or less, $20,000 above that. It pays growers if you are suspended, revoked or insolvent.",
+     "citation": "OAC 901:14-2-07",
+     "source_ids": [
+      "oac-901-14-2-07"
+     ]
+    },
+    {
+     "q": "Can I skip testing if my distillate supplier sent a COA?",
+     "a": "depends",
+     "detail": "A product made with a tested intermediate from an approved source may skip microbial, mycotoxin, heavy metal and solvent tests if the supplier's COA meets Ohio's rules, but potency testing still applies.",
+     "citation": "OAC 901:14-2-13(G)",
+     "source_ids": [
+      "oac-901-14-2-13"
+     ]
+    },
+    {
+     "q": "Can I sell a batch that failed for lead?",
+     "a": "no",
+     "detail": "A batch that fails microbial, mycotoxin, heavy metal or pesticide testing is a prohibited product, and the whole batch must be destroyed right away. Lead limits are 0.5 ppm for inhaled and consumed products and 10 ppm for cosmetics.",
+     "citation": "OAC 901:14-2-19",
+     "source_ids": [
+      "oac-901-14-2-19"
+     ]
+    },
+    {
+     "q": "If ODA finds a negligent violation, do I have to follow a corrective action plan?",
+     "a": "yes",
+     "detail": "After a negligent violation the processor submits a corrective action plan with a correction date and documents compliance for two calendar years; not following it is itself a violation. Three negligent violations in five years means denial, suspension or revocation, with a hearing under R.C. Chapter 119.",
+     "citation": "Ohio R.C. 928.04(C); OAC 901:14-2-99",
+     "source_ids": [
+      "orc-928-04",
+      "oac-901-14-2-99"
+     ]
+    }
+   ],
+   "source_ids": [
+    "oac-901-14-2-02",
+    "oac-901-14-2-04",
+    "oac-901-14-2-07",
+    "oac-901-14-2-08",
+    "oac-901-14-2-10",
+    "oac-901-14-2-11",
+    "oac-901-14-2-13",
+    "oac-901-14-2-16",
+    "oac-901-14-2-18",
+    "oac-901-14-2-19",
+    "ohio-lsc-sb56",
+    "orc-928-04"
+   ]
+  },
+  {
+   "id": "hemp-products-fda",
+   "title": "Hemp foods, CBD products and labels",
+   "plain": "FDA's position is that adding CBD or THC to any food or animal food sold across state lines is a prohibited act, and that CBD and THC cannot be sold as dietary supplements because both are active ingredients in approved drugs. Hemp seed foods are different: in December 2018 FDA said it had no questions about GRAS notices for hulled hemp seed, hemp seed protein powder and hemp seed oil, so those can be used in human food. No hemp ingredient is approved for animal food. Cosmetics with CBD do not need FDA approval but cannot claim to affect the body. Ohio adds its own label rules for processors: cannabinoid content, total THC in milligrams, a batch or lot code and a warning statement.",
+   "how": [
+    "Sort products: hemp seed foods (the three GRAS ingredients), CBD or other cannabinoid products, cosmetics and topicals, pet products.",
+    "Remove any claim that a product treats, cures, prevents or diagnoses a disease. FDA sends warning letters for these claims.",
+    "For Ohio-made cannabinoid products, put on the label: milligrams of each cannabinoid per serving (foods and supplements) or per unit (cosmetics), or the full profile for other products; total THC in milligrams; and a batch or lot code that is permanently visible.",
+    "Add Ohio's warning in letters at least 1/16 inch tall: consult a licensed healthcare professional if pregnant, breastfeeding, taking medications or under 18 (not needed for products made only from hemp seed oil).",
+    "Follow the federal label rules Ohio adopts by reference: 21 CFR 101.9 for food nutrition labels, 101.36 for supplement facts, part 701 for cosmetics.",
+    "Check that total THC per container on the label is 0.4 mg or less."
+   ],
+   "qa": [
+    {
+     "q": "Can I sell hemp seed oil or hemp hearts as food?",
+     "a": "yes",
+     "detail": "FDA had no questions about GRAS notices for hulled hemp seed, hemp seed protein powder and hemp seed oil (December 2018). The usual food labeling and safety rules apply.",
+     "citation": "FDA GRAS notices on hemp seed ingredients (2018)",
+     "source_ids": [
+      "fda-cannabis"
+     ]
+    },
+    {
+     "q": "Does FDA allow CBD gummies or CBD-infused coffee?",
+     "a": "no",
+     "detail": "FDA says it is a prohibited act to put food with added CBD or THC into interstate commerce. Ohio state law says adding hemp to a product does not adulterate it, but that does not change federal law or the 0.4 mg cap.",
+     "citation": "21 U.S.C. 331(ll); Ohio R.C. 928.02",
+     "source_ids": [
+      "fda-cannabis",
+      "orc-928-02"
+     ]
+    },
+    {
+     "q": "Can I market CBD as a dietary supplement?",
+     "a": "no",
+     "detail": "FDA says CBD and THC are excluded from the dietary supplement definition because they are active ingredients in approved drugs (Epidiolex; Marinol and Syndros).",
+     "citation": "21 U.S.C. 321(ff)(3)(B)",
+     "source_ids": [
+      "fda-cannabis"
+     ]
+    },
+    {
+     "q": "Can a CBD lotion say it relieves arthritis?",
+     "a": "no",
+     "detail": "A product meant to treat a disease or affect the body's structure or function is a drug. Marketing it for therapeutic uses without approval is unlawful under FDA's view.",
+     "citation": "FDA, Regulation of Cannabis and Cannabis-Derived Products",
+     "source_ids": [
+      "fda-cannabis"
+     ]
+    },
+    {
+     "q": "Does every Ohio CBD label need the pregnancy and under-18 warning?",
+     "a": "depends",
+     "detail": "Yes for hemp-derived cannabinoid products made by Ohio processors, except products made only from hemp seed oil. It must be prominent, at least 1/16 inch tall, and on the retail package too.",
+     "citation": "OAC 901:14-2-17",
+     "source_ids": [
+      "oac-901-14-2-17"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-cannabis",
+    "oac-901-14-2-17"
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "template": "hemp-preharvest-sampling",
+   "required": "required",
+   "who": "Every licensed hemp grower",
+   "citation": "7 CFR 990.24-990.26",
+   "must_include": [
+    "Samples taken by a sampling agent, not the grower",
+    "Sampling no more than 30 days before harvest",
+    "No harvest before sampling",
+    "Harvest within 30 days of sampling or resample",
+    "Testing by a DEA-registered lab for total THC with measurement of uncertainty",
+    "Lab reports every official result to USDA"
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "template": "hemp-noncompliant-crop",
+   "required": "required",
+   "who": "Every licensed grower with a lot over the limit; Ohio processors with hemp waste over 0.3% total THC",
+   "citation": "7 CFR 990.27; 7 CFR 990.71(b); OAC 901:14-2-16",
+   "must_include": [
+    "Notice to the regulator before disposal or remediation",
+    "An allowed disposal or remediation method",
+    "Retest of remediated material",
+    "Disposal or remediation report within 30 days of completion",
+    "Processor waste rendered unusable and mixed with at least 51% non-hemp waste, with a disposal record"
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "oac-901-14-2-16"
+   ]
+  },
+  {
+   "template": "hemp-fsa-license-records",
+   "required": "required",
+   "who": "Every licensed hemp grower",
+   "citation": "7 CFR 990.21-990.23; 7 CFR 990.32",
+   "must_include": [
+    "Valid license before planting",
+    "License modification for new locations or key participants",
+    "FSA report within 30 days of planting with location, acreage and license number",
+    "Records kept at least 3 years",
+    "Annual report by December 15 for USDA licensees"
+   ],
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "template": "hemp-processor-intake-coa",
+   "required": "required",
+   "who": "Every Ohio-licensed processor of hemp-derived cannabinoid products",
+   "citation": "OAC 901:14-2-10; 901:14-2-13; 901:14-2-15; 901:14-2-18",
+   "must_include": [
+    "Buy only from allowed sources",
+    "Supplier license, bill of sale and COA on file",
+    "Random sample of every batch or lot tested before sale",
+    "A unique COA per batch with the required contents",
+    "Records on the premises for 5 years"
+   ],
+   "source_ids": [
+    "oac-901-14-2-10",
+    "oac-901-14-2-13",
+    "oac-901-14-2-15",
+    "oac-901-14-2-18"
+   ]
+  },
+  {
+   "template": "hemp-security-inventory",
+   "required": "good-practice",
+   "who": "Processors and extractors, especially those holding extracts or in-process material over 0.3% total THC",
+   "citation": "OAC 901:14-2-08; 901:14-2-16; 901:14-2-18",
+   "must_include": [
+    "Locked storage and locked waste container",
+    "Inventory tracked by intake and batch number",
+    "Regular counts and variance investigation",
+    "Inspector access to all licensed areas and records"
+   ],
+   "source_ids": [
+    "oac-901-14-2-08",
+    "oac-901-14-2-16",
+    "oac-901-14-2-18"
+   ]
+  },
+  {
+   "template": "hemp-extraction-plan",
+   "required": "required",
+   "who": "Ohio processors that extract cannabinoids from hemp",
+   "citation": "OAC 901:14-2-11; 901:14-2-12",
+   "must_include": [
+    "Standards and guidelines for processing plant material and extracting cannabinoids",
+    "Safe operation and upkeep of all extraction equipment",
+    "Documented training on equipment, chemical handling and storage under OSHA protocols, post-extraction refining, and manufacturing including food safety under OAC chapter 901:3-17",
+    "Records of the extraction methods and standards used"
+   ],
+   "source_ids": [
+    "oac-901-14-2-11"
+   ]
+  },
+  {
+   "template": "hemp-label-review",
+   "required": "expected",
+   "who": "Ohio processors labeling hemp-derived cannabinoid products, and any maker of hemp foods or cosmetics",
+   "citation": "OAC 901:14-2-17",
+   "must_include": [
+    "Cannabinoid content per serving, per unit or as a profile",
+    "Total THC in milligrams",
+    "Permanently visible batch or lot code",
+    "Consumer warning at least 1/16 inch tall",
+    "Federal panel for the product class (21 CFR 101.9, 101.36 or part 701)"
+   ],
+   "source_ids": [
+    "oac-901-14-2-17"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Hold a valid hemp license",
+   "when": "Before planting (USDA licenses run to December 31 of the third year after issue; renewal is not automatic)",
+   "citation": "7 CFR 990.21",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Report hemp acreage to FSA",
+   "when": "Within 30 days of planting",
+   "citation": "7 CFR 990.23",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Official pre-harvest sample",
+   "when": "No more than 30 days before the expected harvest",
+   "citation": "7 CFR 990.24",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Finish harvest",
+   "when": "Within 30 days of the sample date, or resample",
+   "citation": "7 CFR 990.26",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Disposal or remediation report",
+   "when": "Within 30 days of finishing disposal or remediation",
+   "citation": "7 CFR 990.71(b)",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "USDA licensee annual report",
+   "when": "December 15 each year",
+   "citation": "7 CFR 990.71(c)",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Switch to a DEA-registered testing lab",
+   "when": "USDA enforcement delay ends December 31, 2026",
+   "citation": "7 CFR 990.25(g)(3)",
+   "source_ids": [
+    "ams-hemp",
+    "ams-labs",
+    "ecfr-990"
+   ]
+  },
+  {
+   "what": "Ohio processor annual license fee",
+   "when": "Before years two and three of each three-year license",
+   "citation": "OAC 901:14-2-02; 901:14-2-04",
+   "source_ids": [
+    "oac-901-14-2-02",
+    "oac-901-14-2-04"
+   ]
+  },
+  {
+   "what": "Remove a key participant convicted of a disqualifying offense (Ohio processors)",
+   "when": "Within 30 days, or risk suspension or revocation",
+   "citation": "OAC 901:14-2-02",
+   "source_ids": [
+    "oac-901-14-2-02"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Harvesting before the sample or after the 30-day window",
+   "detail": "The crop may not be harvested before it is sampled, and harvest must finish within 30 days of the sample. Put both dates on the crew schedule for each lot and resample if weather pushes you past day 30.",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "title": "Counting only delta-9 THC",
+   "detail": "Official tests count THCA (total THC = THC + 0.877 x THCA), and since December 11, 2026 the federal definition does too for every stage. A delta-9-only COA does not show a product is hemp.",
+   "source_ids": [
+    "ecfr-990",
+    "usc-1639o"
+   ]
+  },
+  {
+   "title": "Using a lab that is not DEA-registered after 2026",
+   "detail": "USDA's enforcement delay for non-registered labs ends December 31, 2026. Confirm your lab's registration before the 2027 season.",
+   "source_ids": [
+    "ams-hemp"
+   ]
+  },
+  {
+   "title": "Wrong or late FSA location reports",
+   "detail": "An inaccurate description of where you grow is a negligent violation. Report within 30 days of planting and check the FSA record against your field map.",
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "title": "Buying biomass or distillate with no license or COA on file",
+   "detail": "Ohio processors must buy from allowed sources and keep the supplier's license, bill of sale and a COA showing the material is hemp for 5 years. Do not unload without them.",
+   "source_ids": [
+    "oac-901-14-2-10",
+    "oac-901-14-2-18"
+   ]
+  },
+  {
+   "title": "Keeping full-spectrum products over 0.4 mg per container on the market",
+   "detail": "Since December 11, 2026 these are not hemp under federal law, and in Ohio since March 20, 2026. Recalculate total THC per container for every SKU, not per serving.",
+   "source_ids": [
+    "usc-1639o",
+    "orc-928-01"
+   ]
+  }
+ ],
+ "pain_points": [
+  {
+   "title": "The 30-day sampling window and too few DEA-registered labs",
+   "who": "Growers at harvest time, especially in states like Ohio where USDA licenses growers directly",
+   "problem": "Every lot must be sampled by an agent no more than 30 days before harvest and harvested within 30 days after, or sampled again. Under USDA's own plan, growers cannot use a performance-based sampling method except for research, though state and tribal plans may. All official tests must come from a DEA-registered lab, a rule USDA has kept delaying; the current delay ends December 31, 2026. A slow lab or a weather delay at harvest can push a whole lot into resampling or loss.",
+   "reform_ideas": [
+    {
+     "idea": "Let USDA-plan growers use performance-based sampling (fewer samples for growers with certified seed and a clean history)",
+     "example": "7 CFR 990.3(a)(2)(iii)(B) already lets state and tribal plans propose performance-based sampling using certified seed, research activity and compliance history; under the USDA plan it is limited to research (990.21(d)(1))",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    },
+    {
+     "idea": "Make the DEA lab-registration delay permanent or drop the requirement for hemp-only labs",
+     "example": "USDA has delayed enforcement of the DEA-registration requirement through December 31, 2026 (latest notice December 23, 2025)",
+     "source_ids": [
+      "ams-hemp",
+      "ams-labs"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "title": "Total THC and the 0.3% line for plants",
+   "who": "Hemp growers, especially CBD and floral growers",
+   "problem": "Hemp plants must test at or under 0.3% total THC, counting THCA, which rises as the flower matures. A lot that tests over is marijuana and must be destroyed or remediated. Growers are protected from a negligence finding only up to 1.0% total THC, get at most one negligent violation counted per year, and lose their license for 5 years after 3 negligent violations in 5 years. Since December 11, 2026, total THC also applies to stored flower, biomass and every product, not just the pre-harvest test.",
+   "reform_ideas": [
+    {
+     "idea": "Raise the federal hemp THC limit for plants to 1%",
+     "example": "S. 5736, the Hemp Guardrails Act, would set a 1% total THC limit (not past committee as of December 11, 2026, per a law-firm tracker)",
+     "source_ids": [
+      "hemplawgroup-2026"
+     ]
+    },
+    {
+     "idea": "Keep or widen the 1.0% negligence safe harbor in any rewrite of part 990",
+     "example": "7 CFR 990.29(a)(3) sets the 1.0% threshold today",
+     "source_ids": [
+      "ecfr-990"
+     ]
+    }
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "usc-1639o",
+    "hemplawgroup-2026"
+   ]
+  },
+  {
+   "title": "The 0.4 mg per container cap on finished products",
+   "who": "CBD processors and manufacturers of full-spectrum tinctures, gummies, topicals and drinks, and the growers who supply them",
+   "problem": "Since December 11, 2026, a finished hemp product with more than 0.4 mg of THC and similar cannabinoids per container is not hemp under federal law, no matter its weight percentage. Ohio adopted the same cap on March 20, 2026 and sends intoxicating products to licensed dispensaries only. Many full-spectrum products carry trace THC well above 0.4 mg per bottle, so makers must reformulate to isolate or broad-spectrum, or leave the market. FDA's cannabinoid lists, due within 90 days of the November 2025 law, decide which cannabinoids count.",
+   "reform_ideas": [
+    {
+     "idea": "Delay the new definition two more years",
+     "example": "H.R. 7024 and S. 3686, the Hemp Planting Predictability Act, would move the date to November 12, 2028",
+     "source_ids": [
+      "hemplawgroup-2026"
+     ]
+    },
+    {
+     "idea": "Repeal the 2025 change",
+     "example": "H.R. 6209, the American Hemp Protection Act",
+     "source_ids": [
+      "hemplawgroup-2026"
+     ]
+    },
+    {
+     "idea": "Replace the cap with a federal framework for consumable hemp (testing, labeling, age limits)",
+     "example": "H.R. 9830, the Lawful Hemp Protection Act; H.R. 10079 would regulate hemp THC drinks like alcohol",
+     "source_ids": [
+      "hemplawgroup-2026"
+     ]
+    },
+    {
+     "idea": "Let each state decide",
+     "example": "S. 4315, the Hemp Safety Enforcement Act, would let states opt out",
+     "source_ids": [
+      "hemplawgroup-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "usc-1639o",
+    "orc-928-01",
+    "ohio-senate-sb56",
+    "hemplawgroup-2026"
+   ]
+  },
+  {
+   "title": "No federal pathway for CBD in food or supplements",
+   "who": "CBD processors and the growers who supply them",
+   "problem": "FDA treats added CBD or THC in food or animal food as a prohibited act and excludes both from dietary supplements. In January 2023 FDA concluded its existing food and supplement frameworks are not appropriate for CBD and said it would work with Congress on a new way forward. Its main CBD page was last updated July 16, 2024. Ohio law says adding hemp does not adulterate a product, so state and federal rules point in different directions.",
+   "reform_ideas": [
+    {
+     "idea": "Create a federal framework for hemp cannabinoid products (testing, labeling, serving limits)",
+     "example": "FDA's January 2023 statement asked Congress for a new pathway; H.R. 9830, the Lawful Hemp Protection Act, would legalize and regulate consumable hemp",
+     "source_ids": [
+      "fda-cannabis",
+      "hemplawgroup-2026"
+     ]
+    }
+   ],
+   "source_ids": [
+    "fda-cannabis",
+    "orc-928-02"
+   ]
+  }
+ ],
+ "push_back": {
+  "rule_writer": "USDA's Agricultural Marketing Service writes the Domestic Hemp Production Program rules (7 CFR part 990) under the Agricultural Marketing Act of 1946, subtitle G (7 U.S.C. 1639o and following). Congress set the hemp definition itself (Pub. L. 119-37). In Ohio, the Department of Agriculture writes the processing rules (OAC chapter 901:14-2) under R.C. 928.03, in consultation with the Governor and Attorney General.",
+  "comment_url": "https://www.regulations.gov/ (search for Agricultural Marketing Service hemp dockets); Ohio Department of Agriculture rules go through notice and public hearing under R.C. Chapter 119 before they take effect",
+  "feedback_url": "https://www.ams.usda.gov/rules-regulations/hemp (USDA hemp program: farmbill.hemp@usda.gov, 888-721-4367)",
+  "lawmakers": "In Congress, the House and Senate Agriculture Committees write farm bill hemp law, and the Appropriations Committees carried the 2025 change and the 2026 delay. In Ohio, the General Assembly writes R.C. Chapter 928 (S.B. 56 in 2026); write your own state representative and senator.",
+  "source_ids": [
+   "ams-hemp",
+   "ecfr-990",
+   "usc-1639o",
+   "plaw-119-103",
+   "orc-928-03",
+   "oac-901-14-2-99"
+  ]
+ },
+ "templates": [
+  {
+   "id": "hemp-preharvest-sampling",
+   "name": "Pre-harvest sampling and THC testing procedure",
+   "icon": "check",
+   "summary": "How {business} schedules official sampling, works with the sampling agent and a DEA-registered lab, and keeps every lot inside the 30-day sampling and harvest windows.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every hemp lot {business} grows under license {license}, at {address} and every other reported location, from the last weeks of the season through harvest. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Before the season",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps a lot list: lot ID, variety, planting date, acres or square feet, GPS location and the date reported to FSA.",
+        "By mid-season, {compliance_lead} confirms in writing that the testing lab is registered with DEA, uses post-decarboxylation (or another approved method that counts THCA), and reports measurement of uncertainty with each result. File the lab's registration and the confirmation.",
+        "{compliance_lead} gets the sampling agent's contact and booking lead time from {regulator} and writes it on the lot list.",
+        "Optional: run informal monitoring tests on each lot 4 to 6 weeks before the expected harvest. Record them as monitoring only."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Scheduling official samples",
+     "blocks": [
+      {
+       "ol": [
+        "For each lot, write the expected harvest date. Book the official sample for no more than 30 days before that date; 10 to 20 days before is the target so there is time to retest.",
+        "Stagger lots by maturity so one delayed result does not stop the whole harvest.",
+        "Put the 30-day harvest deadline (sample date plus 30 days) on the farm calendar and the crew schedule for each lot."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sampling day",
+     "blocks": [
+      {
+       "ol": [
+        "{owner} or a named representative meets the sampling agent and walks every lot to be sampled. Staff never cut official samples.",
+        "Confirm the agent's lot IDs match the lot list and FSA report. Fix any mismatch on the spot and tell {compliance_lead}.",
+        "Get a copy or photo of the sample record (lot ID, date, number of samples).",
+        "Mark each sampled lot with a flag or sign: SAMPLED, date, DO NOT HARVEST until a passing result."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Results",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} checks each result: license number, lot ID, date, total THC and measurement of uncertainty. Confirm the lab reported it to USDA or the state.",
+        "PASS (the reported range includes 0.3% or less): release the lot for harvest and change the sign to CLEARED with the harvest deadline.",
+        "FAIL: do not harvest or move the lot. Start the non-compliant crop procedure the same day.",
+        "If the result looks wrong (for example far off the monitoring test), {owner} decides within 2 days whether to request additional pre-harvest testing.",
+        "If harvest of a cleared lot cannot finish within 30 days of the sample date, stop, and book a new official sample before cutting the rest."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Attends sampling or names a representative; decides on retests; signs off the season lot list"
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the lot list, books sampling, checks the lab, reviews every result, tracks the 30-day windows"
+        ],
+        [
+         "Harvest crew lead",
+         "Harvests only lots marked CLEARED and logs harvest start and finish dates by lot"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "The grower is every role. Keep the lot list and 30-day deadlines on one sheet in the truck, and set two phone reminders per lot: the day the sample must be booked and the last legal harvest day.",
+    "small": "One person owns the lot list and the calendar; the harvest lead may not start a lot without a CLEARED sign and a copy of the result.",
+    "mid": "Use a shared spreadsheet or farm software with the lab results attached to each lot. The compliance lead reviews the 30-day windows at a weekly harvest meeting.",
+    "large": "Each farm or site has a lot owner. A central compliance lead checks that every official result reached USDA or the state, audits a sample of lots each season against FSA reports, and reports late or failed lots to leadership."
+   },
+   "risk": "Plants over 0.3% total THC are marijuana under federal law. A sample taken by an independent agent close to harvest, tested for THCA as well as THC, is how the program tells hemp from marijuana before the crop moves.",
+   "tested": "Expect USDA or state staff to compare your sample records, lab reports and harvest dates by lot: that a sampling agent took the sample, that it was within 30 days before harvest, that harvest finished within 30 days after, and that the lab is DEA-registered and reported the result.",
+   "records": [
+    "Season lot list with FSA report dates: at least 3 years (7 CFR 990.32)",
+    "Sample records and lab reports (official and monitoring): at least 3 years",
+    "Lab DEA registration confirmation: keep with the season's records",
+    "Harvest start and finish dates by lot: at least 3 years"
+   ],
+   "citations": [
+    "7 CFR 990.24",
+    "7 CFR 990.25",
+    "7 CFR 990.26",
+    "7 CFR 990.32"
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "ams-hemp"
+   ]
+  },
+  {
+   "id": "hemp-noncompliant-crop",
+   "name": "Non-compliant crop remediation and disposal procedure",
+   "icon": "leaf",
+   "summary": "What {business} does, step by step, when a lot or batch tests over the hemp THC limit: hold it, choose remediation or disposal, notify the regulator, document it and report it within 30 days.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers any hemp lot, harvested material or biomass held by {business} (license {license}) that tests above the acceptable hemp THC level. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Step 1: hold (same day)",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} tells {owner} and the crew lead the same day a failing result arrives.",
+        "Stop all harvest, movement and sale of the lot. Put up signs: HOLD, NON-COMPLIANT, lot ID, date.",
+        "Record the lot ID, acres or weight, test date and result in the non-compliance log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 2: decide (within 5 business days)",
+     "blocks": [
+      {
+       "p": "{owner} chooses one path and writes the reason in the log."
+      },
+      {
+       "table": [
+        [
+         "Path",
+         "What it means",
+         "Next step"
+        ],
+        [
+         "Remediate: remove flowers",
+         "Strip and destroy all flower material; keep stalks, stems, leaves and seeds",
+         "Destroy flowers, then have the remaining material sampled and retested"
+        ],
+        [
+         "Remediate: shred",
+         "Shred the whole plant into biomass",
+         "Have the biomass sampled and retested"
+        ],
+        [
+         "Dispose on farm",
+         "Plow or disk under, compost or mulch into green manure, burn, or bury and cover with soil",
+         "Document and report"
+        ],
+        [
+         "Dispose through others",
+         "DEA-registered reverse distributor or law enforcement",
+         "Get their receipt and report"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 3: notify",
+     "blocks": [
+      {
+       "ol": [
+        "Before starting, {compliance_lead} notifies {regulator} of the plan using its required form or system.",
+        "Check local rules first: open burning may need a permit from local fire or environmental authorities."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 4: do the work and document it",
+     "blocks": [
+      {
+       "ol": [
+        "Take dated photos before, during and after.",
+        "A second person witnesses and signs the log (for solo farms, a neighbor or the regulator's inspector if available).",
+        "Log the method, start and finish dates, acres or weight, and equipment used.",
+        "For remediation, keep the remediated material on HOLD until the retest passes. If it fails again, dispose of it."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Step 5: report and close",
+     "blocks": [
+      {
+       "ol": [
+        "Within 30 days of finishing, {compliance_lead} files the disposal or remediation report with {regulator}.",
+        "If the result was over 1.0% total THC, or a notice of violation arrives, {owner} writes the corrective action plan: what happened, the fix (seed source, variety, harvest timing), the date and how it will be checked. Follow it for at least 2 years.",
+        "Record the lesson learned on next season's variety and harvest plan."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Processors (Ohio)",
+     "blocks": [
+      {
+       "p": "Processor byproducts or waste over 0.3% total THC are rendered unusable: ground and mixed with paper, cardboard, food waste, yard waste, soil or other approved waste so at least 51% of the mix is non-hemp waste, put in a locked dumpster or container, and removed by a waste hauler. A product batch that fails contaminant testing is destroyed in full. Log date and time, method, mixing-waste volume and weight, reason, batch or lot numbers, and product weights or unit counts for each disposal."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You make the call and do the work. Ask a neighbor to witness and sign. Keep the photos and the report in one folder per lot.",
+    "small": "The owner decides the path; the crew lead does the work; the compliance lead files the notice and report.",
+    "mid": "Use a written decision checklist and require the owner's signature before any disposal. The compliance lead tracks the 30-day report deadline.",
+    "large": "Site managers may not dispose without a central compliance sign-off. Track every non-compliant lot company-wide and review causes (genetics, harvest timing, labs) at the end of each season."
+   },
+   "risk": "A hot lot is legally marijuana. Prompt holds, a documented choice of remediation or destruction and a report close the loop so the crop does not enter commerce and the grower keeps negligence protections.",
+   "tested": "Expect the regulator to ask for the failing lab report, your notice before disposal or remediation, photos or other proof of the work, any retest results, and the report filed within 30 days of finishing, plus any corrective action plan.",
+   "records": [
+    "Non-compliance log with decision, witness signature and photos: at least 3 years (7 CFR 990.32)",
+    "Notice to the regulator and the 30-day disposal or remediation report: at least 3 years",
+    "Retest lab reports for remediated material: at least 3 years",
+    "Ohio processor disposal records: 5 years (OAC 901:14-2-16, 901:14-2-18)",
+    "Corrective action plan and proof of follow-up: for the life of the plan, at least 2 years"
+   ],
+   "citations": [
+    "7 CFR 990.27",
+    "7 CFR 990.29",
+    "7 CFR 990.71(b)",
+    "OAC 901:14-2-16",
+    "OAC 901:14-2-19"
+   ],
+   "source_ids": [
+    "ecfr-990",
+    "oac-901-14-2-16",
+    "oac-901-14-2-19",
+    "oac-901-14-2-18"
+   ]
+  },
+  {
+   "id": "hemp-fsa-license-records",
+   "name": "FSA reporting and license recordkeeping procedure",
+   "icon": "doc",
+   "summary": "Keeps {business}'s hemp license, key participant list, FSA acreage reports and annual reports current, with a calendar of every renewal and filing date.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers the license {license} held by {business} and every growing location reported under it. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "License file",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps one license file with: the license and its end date (December 31 of the third year after issue), the list of key participants, each one's FBI Identity History Summary submitted with the application, and every modification.",
+        "Before adding a growing location, building or greenhouse, or a new key participant (sole proprietor, general partner, CEO, COO, CFO or other executive), {compliance_lead} files a license modification and waits for approval.",
+        "If any key participant is charged with or convicted of a controlled-substance felony, they tell {owner} at once; {owner} contacts {regulator} about the license.",
+        "Six months before the license ends, {compliance_lead} starts the renewal and gathers what it asks for; background reports sent to USDA must be dated within 60 days of submission."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "FSA acreage report (every planting)",
+     "blocks": [
+      {
+       "ol": [
+        "Give each lot an ID before planting; one lot is a contiguous area of one variety.",
+        "Within 30 days of planting, {compliance_lead} reports to the FSA county office: street address, GPS coordinates where practical, acres or indoor square feet per lot, and the license number.",
+        "Check the FSA record against the field map. Correct any error with FSA right away; an inaccurate land description is a negligent violation.",
+        "Report replanting, added lots or changed lot sizes the same way."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Annual calendar",
+     "blocks": [
+      {
+       "table": [
+        [
+         "When",
+         "What",
+         "Who"
+        ],
+        [
+         "Before planting",
+         "Valid license in hand; modifications approved",
+         "{compliance_lead}"
+        ],
+        [
+         "Within 30 days of each planting",
+         "FSA acreage report",
+         "{compliance_lead}"
+        ],
+        [
+         "No more than 30 days before harvest",
+         "Official sample (see sampling procedure)",
+         "{owner}"
+        ],
+        [
+         "Within 30 days of finishing",
+         "Disposal or remediation report, if any",
+         "{compliance_lead}"
+        ],
+        [
+         "By December 15",
+         "Annual report (USDA licensees)",
+         "{compliance_lead}"
+        ],
+        [
+         "Six months before license end",
+         "Start renewal",
+         "{compliance_lead}"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Keeping records",
+     "blocks": [
+      {
+       "ul": [
+        "Keep records of acquisition (seed, clones), production, handling, storage, sales and disposal or remediation for at least 3 years.",
+        "Store paper records in one fireproof box or binder per season and scan them to a backed-up folder.",
+        "Make records available to inspectors during reasonable business hours."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "One binder per season and a paper wall calendar with the dates above are enough. Take a photo of each FSA receipt.",
+    "small": "One person owns the license file; a second person knows where it is. Review the calendar at the start of each month.",
+    "mid": "Track licenses, lots and filings in a shared spreadsheet with due-date alerts; the compliance lead signs off each FSA report against field maps.",
+    "large": "Keep a license and key-participant register for every entity and state. Legal or compliance confirms modifications before any acquisition or new site, and internal audit checks FSA reports against field maps yearly."
+   },
+   "risk": "Law enforcement uses licensing and FSA location data to tell a licensed field from an illegal grow. Missing or wrong reports are the easiest negligent violations to commit and to prevent.",
+   "tested": "Expect an inspector to compare your license, key participant list, FSA reports and field maps with what is in the ground, and to ask for 3 years of production and disposal records and your annual reports.",
+   "records": [
+    "License, modifications and key participant list: life of license plus 3 years",
+    "FSA acreage reports and receipts: at least 3 years (7 CFR 990.32)",
+    "Annual reports: at least 3 years",
+    "Seed and clone purchase, sales and storage records: at least 3 years"
+   ],
+   "citations": [
+    "7 CFR 990.21",
+    "7 CFR 990.22",
+    "7 CFR 990.23",
+    "7 CFR 990.29",
+    "7 CFR 990.32",
+    "7 CFR 990.71"
+   ],
+   "source_ids": [
+    "ecfr-990"
+   ]
+  },
+  {
+   "id": "hemp-processor-intake-coa",
+   "name": "Processor intake, batch and certificate of analysis procedure",
+   "icon": "check",
+   "summary": "How {business} checks every load of hemp or intermediate product coming in, tracks it by batch, tests each batch before sale and keeps the certificates of analysis that prove it.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers all hemp plant material and intermediate hemp-derived cannabinoid products received, processed or sold by {business} at {address} under {state_name} processing license {license}. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Approved suppliers",
+     "blocks": [
+      {
+       "ol": [
+        "{compliance_lead} keeps an approved supplier list. A grower is approved only with a current license (Ohio, or a USDA-approved state, tribal or USDA program; or a foreign source tested under the federal program). A supplier of intermediates is approved only with a processor license or proof its products were tested to Ohio's standards.",
+        "For out-of-state suppliers, file a copy of the license, the issuing state and the supplier's address.",
+        "Reject any supplier whose material contains cannabinoids the plant cannot make, cannabinoids synthesized outside the plant, or more than 0.3% combined total THC."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Receiving a load",
+     "blocks": [
+      {
+       "ol": [
+        "Before the truck is unloaded, the receiver checks: supplier is on the approved list; bill of sale shows price, quantity and date; a certificate of analysis matches the lot or batch number on the containers and shows total THC at or under 0.3%.",
+        "Weigh the load and compare to the bill of sale. Note any difference over {business}'s set tolerance of ____%.",
+        "Assign an internal intake number and label every container with it.",
+        "If anything is missing or the COA fails, put the load on HOLD in the quarantine area and call {compliance_lead}. Do not process it.",
+        "Record the intake in the receiving log the same day."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Batch records",
+     "blocks": [
+      {
+       "ol": [
+        "Every production run gets a unique batch or lot number that will appear on the product label and the COA.",
+        "The batch record lists: intake numbers used, weights in and out, extraction or production method, operator, dates, and yield.",
+        "In-process material and biomass over 0.3% total THC stays in the locked cage and is either finished into compliant product or destroyed under the disposal procedure."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Testing before sale",
+     "blocks": [
+      {
+       "ol": [
+        "Pull a random sample from each finished batch or lot, large enough for all required tests.",
+        "Send it to an ISO-certified lab that reports measurement of uncertainty for cannabinoids.",
+        "Test: cannabinoid potency (at least delta-9 THC, THCA, delta-8 THC, total THC, CBD, CBDA and every cannabinoid on the label), microbes, mycotoxins, heavy metals, and residual solvents if any solvent other than CO2 was used. Ohio's prohibited-products rule also sets pesticide limits, so {business} also tests for pesticides: yes / no (circle one).",
+        "When a product uses a tested intermediate from an approved source with a compliant COA, potency testing is still required; follow OAC 901:14-2-13(G) for which other tests may be skipped, and keep the supplier COA.",
+        "{compliance_lead} checks each COA has the lab name, address and ISO number, product name, matching batch number, sample and test dates, full cannabinoid profile, contaminant results and the lab manager's signature.",
+        "Release the batch only if every result passes AND the total THC per container is 0.4 mg or less. Otherwise do not sell it: a contaminant failure means the whole batch is destroyed."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "Receiver",
+         "Checks paperwork and COA before unloading, weighs, assigns intake numbers, logs receipts"
+        ],
+        [
+         "Production lead",
+         "Keeps batch records, pulls test samples"
+        ],
+        [
+         "{compliance_lead}",
+         "Keeps the supplier list, reviews every COA, releases or holds batches"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Approves new suppliers and any destruction of product"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "You receive, make and release. Use a one-page checklist taped by the door and do not unload anything without a matching COA in hand.",
+    "small": "Separate receiving from release: the person who made the batch does not release it.",
+    "mid": "Use inventory software that will not allow a batch to ship without an attached passing COA. Requalify suppliers yearly.",
+    "large": "Supplier qualification is a written program with audits of key suppliers; quality assurance releases batches; trend COA results by supplier and lab and report exceptions monthly."
+   },
+   "risk": "Buying from unlicensed or untested sources is how marijuana, synthetic cannabinoids and contaminated material end up in consumer products. Batch testing with a matching COA is the proof that each product is hemp and safe to sell.",
+   "tested": "Expect ODA to pick products and trace them back: the label batch number to the COA, the batch record to intake numbers, and intake to each supplier's license, bill of sale and COA, all on the premises for 5 years.",
+   "records": [
+    "Approved supplier list with license copies: 5 years after last use (OAC 901:14-2-18)",
+    "Receiving log, bills of sale and supplier COAs: 5 years",
+    "Batch records: 5 years (good practice; match the 5-year records rule)",
+    "Certificates of analysis for every batch: 5 years (OAC 901:14-2-18)",
+    "Annual total of raw plant material purchased (also sets the bond amount): 5 years"
+   ],
+   "citations": [
+    "OAC 901:14-2-10",
+    "OAC 901:14-2-13",
+    "OAC 901:14-2-15",
+    "OAC 901:14-2-18",
+    "OAC 901:14-2-19",
+    "7 U.S.C. 1639o(1)"
+   ],
+   "source_ids": [
+    "oac-901-14-2-10",
+    "oac-901-14-2-13",
+    "oac-901-14-2-15",
+    "oac-901-14-2-18",
+    "oac-901-14-2-19",
+    "oac-901-14-2-07",
+    "usc-1639o"
+   ]
+  },
+  {
+   "id": "hemp-label-review",
+   "name": "Product label review procedure",
+   "icon": "doc",
+   "summary": "A sign-off checklist {business} uses before any new or changed hemp product label is printed, covering the THC cap, Ohio's required label items, federal label formats and claims.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers every label, package insert, website product page and social post {business} uses for a hemp product. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "When a review is required",
+     "blocks": [
+      {
+       "ul": [
+        "Every new product or new size (the 0.4 mg cap is per container, so a bigger bottle can fail).",
+        "Any change to formula, serving size, supplier of the cannabinoid ingredient or claims.",
+        "At least once a year for every product, and whenever FDA or {state_name} lists of cannabinoids change."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Checklist",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Check",
+         "Pass / fail",
+         "Notes"
+        ],
+        [
+         "Total THC (and similar cannabinoids) per container from the COA is 0.4 mg or less",
+         "",
+         ""
+        ],
+        [
+         "No cannabinoid the plant cannot make and none synthesized outside the plant",
+         "",
+         ""
+        ],
+        [
+         "Cannabinoid content: mg per serving (food, supplement), total mg per unit (cosmetic) or full profile (other)",
+         "",
+         ""
+        ],
+        [
+         "Total THC shown in milligrams",
+         "",
+         ""
+        ],
+        [
+         "Batch or lot code permanently visible, linking to the batch's COA",
+         "",
+         ""
+        ],
+        [
+         "Ohio warning (pregnant, breastfeeding, medications, under 18) prominent, at least 1/16 inch, also on the retail package",
+         "",
+         ""
+        ],
+        [
+         "Correct federal panel: Nutrition Facts (21 CFR 101.9), Supplement Facts (21 CFR 101.36) or cosmetic labeling (21 CFR part 701)",
+         "",
+         ""
+        ],
+        [
+         "Product name, net quantity, and name and place of business of the maker or distributor",
+         "",
+         ""
+        ],
+        [
+         "No disease claims (treat, cure, prevent, diagnose) and no structure or function claims on cosmetics",
+         "",
+         ""
+        ],
+        [
+         "Not marketed as a dietary supplement if it contains added CBD or THC",
+         "",
+         ""
+        ],
+        [
+         "Not shaped, colored or marketed in a way that appeals to children (good practice)",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Sign-off",
+     "blocks": [
+      {
+       "ol": [
+        "The product lead fills in the checklist with the COA attached.",
+        "{compliance_lead} reviews and signs. Any fail means the label is not printed.",
+        "{owner} signs for new products and any claim language.",
+        "File the signed checklist, the final label proof and the COA together."
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "Do the checklist yourself, then wait a day and do it again before you send the file to the printer.",
+    "small": "The person who designed the label is not the one who signs it off.",
+    "mid": "Keep a label register by SKU with the review date and COA; marketing copy for websites and social media goes through the same checklist.",
+    "large": "Regulatory affairs owns label approval; legal reviews all claims; a label management system locks artwork until both sign off; audit retail packages yearly."
+   },
+   "risk": "Labels are what buyers, retailers and regulators rely on. A wrong THC number, missing warning or disease claim can make a product illegal (not hemp), misbranded or the target of a warning letter, and can harm pregnant or young users.",
+   "tested": "Expect ODA or FDA to pull a retail package and compare it with the batch COA and the rules: cannabinoid amounts and total THC, the batch code, the Ohio warning, the federal nutrition or supplement panel, and any claims on the label or website.",
+   "records": [
+    "Signed label checklists, label proofs and matching COAs: 5 years (good practice; matches OAC 901:14-2-18)",
+    "Label register by SKU: current, with history 5 years"
+   ],
+   "citations": [
+    "OAC 901:14-2-17",
+    "7 U.S.C. 1639o(1)",
+    "21 U.S.C. 331(ll)",
+    "21 CFR 101.9",
+    "21 CFR 101.36",
+    "21 CFR part 701"
+   ],
+   "source_ids": [
+    "oac-901-14-2-17",
+    "usc-1639o",
+    "fda-cannabis"
+   ]
+  },
+  {
+   "id": "hemp-security-inventory",
+   "name": "Security and inventory control for processors",
+   "icon": "lock",
+   "summary": "How {business} keeps hemp material, extracts and finished products secure and counted, so every gram can be traced from intake to sale or destruction.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This procedure covers all storage, production and shipping areas of {business} at {address}. Concentrated extracts and in-process material can exceed 0.3% total THC; material that is not hemp is treated as a controlled substance, so it is controlled like one. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Physical security",
+     "blocks": [
+      {
+       "ol": [
+        "Store intake material, extracts, in-process material and finished goods in locked rooms or cages. Material over 0.3% total THC is kept in a separate locked cage labeled IN PROCESS - NOT FOR SALE.",
+        "{owner} decides who holds keys or codes and keeps a key and code list. Change codes when anyone with access leaves.",
+        "Keep extraction chemicals in approved storage and handle them as the extraction operational plan and OSHA protocols require.",
+        "Put hemp waste only in the locked dumpster or approved locked container after it has been rendered unusable.",
+        "Visitors sign in and are escorted. ODA inspectors are given access to all licensed areas and records on request."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Inventory counts",
+     "blocks": [
+      {
+       "ol": [
+        "Track inventory by intake number and batch number in a log or system: received, used, produced, shipped, destroyed.",
+        "Count high-value items (extracts, distillate, isolate, finished cannabinoid goods) every week and everything else every month.",
+        "Reconcile counts to the log. A variance over ____% (set by {owner}) is investigated within 2 business days.",
+        "Write up any loss or theft: what, how much, when found, who was told. {owner} decides whether to report it to law enforcement and to {regulator}."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Shipping",
+     "blocks": [
+      {
+       "ol": [
+        "Ship only released batches with a passing COA.",
+        "Each shipment carries a bill of lading or invoice naming the product, batch numbers, quantities, and the buyer, plus a copy or link to the COA.",
+        "Do not ship intermediate products (crude, distillate) to consumers; sell them only to other makers.",
+        "Log each shipment and keep the carrier receipt."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Who does what",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Who",
+         "What they do"
+        ],
+        [
+         "{owner} ({owner_title})",
+         "Controls keys and codes, sets variance limits, decides on loss reporting"
+        ],
+        [
+         "{compliance_lead}",
+         "Runs counts, reconciles, investigates variances, keeps logs"
+        ],
+        [
+         "All staff",
+         "Lock up at end of shift, report any missing material at once"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "A locked room and a locked cabinet for extracts, a paper log, and a monthly count you sign and date are enough.",
+    "small": "Two people for every weekly count; the person who counts is not the only one who logs shipments.",
+    "mid": "Cameras on storage and shipping doors, badge or code logs, and inventory software tied to batch records.",
+    "large": "Separate duties for receiving, production, inventory control and shipping; internal audit counts quarterly; a site security owner at each location reports losses to leadership."
+   },
+   "risk": "Extracts and in-process material can be far over the hemp limit and are easy to divert. Locks, counts and a paper trail protect the license, the surety bond and the business from loss, theft and diversion claims.",
+   "tested": "Expect an inspector to walk the storage areas, ask who has keys, pick a batch and check its count against the log and shipping records, and look at waste disposal logs and the locked waste container.",
+   "records": [
+    "Key and code list: current, keep changes 5 years",
+    "Inventory logs and count sheets: 5 years (match OAC 901:14-2-18)",
+    "Loss and theft reports: 5 years",
+    "Shipping logs and bills of lading: 5 years",
+    "Visitor sign-in log: 2 years (good practice)"
+   ],
+   "citations": [
+    "OAC 901:14-2-08",
+    "OAC 901:14-2-11",
+    "OAC 901:14-2-16",
+    "OAC 901:14-2-18",
+    "7 U.S.C. 1639o(1)"
+   ],
+   "source_ids": [
+    "oac-901-14-2-08",
+    "oac-901-14-2-11",
+    "oac-901-14-2-16",
+    "oac-901-14-2-18",
+    "usc-1639o",
+    "ecfr-990"
+   ]
+  },
+  {
+   "id": "hemp-extraction-plan",
+   "name": "Extraction operational plan and training record",
+   "icon": "doc",
+   "summary": "The written extraction plan Ohio requires of {business}: how plant material is processed and extracted, how equipment and chemicals are handled safely, and how every operator is trained and documented.",
+   "sections": [
+    {
+     "h": "Purpose and scope",
+     "blocks": [
+      {
+       "p": "This plan covers every extraction, refining and manufacturing step {business} performs at {address} under processing license {license}. Effective {effective}. Owner: {owner} ({owner_title}). Compliance lead: {compliance_lead}, {phone}, {email}. Next review: {review_date}."
+      }
+     ]
+    },
+    {
+     "h": "Processing and extraction standards",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Step",
+         "Method and equipment",
+         "Key settings and limits",
+         "Responsible"
+        ],
+        [
+         "Intake and drying",
+         "____",
+         "____",
+         "____"
+        ],
+        [
+         "Milling",
+         "____",
+         "____",
+         "____"
+        ],
+        [
+         "Extraction (CO2 / ethanol / hydrocarbon / other)",
+         "____",
+         "____",
+         "____"
+        ],
+        [
+         "Solvent recovery",
+         "____",
+         "____",
+         "____"
+        ],
+        [
+         "Refining (winterization, distillation, isolation, THC remediation)",
+         "____",
+         "____",
+         "____"
+        ],
+        [
+         "Formulation and packaging",
+         "____",
+         "____",
+         "____"
+        ]
+       ]
+      },
+      {
+       "p": "Attach equipment manuals, the manufacturer's operating limits and any engineering sign-off for closed-loop systems. Keep fire, safety and building code documents and inspection reports with this plan."
+      }
+     ]
+    },
+    {
+     "h": "Equipment operation and upkeep",
+     "blocks": [
+      {
+       "ol": [
+        "Only trained operators listed in the training record run extraction equipment.",
+        "Before each run, the operator completes the pre-run checklist (seals, pressure gauges, ventilation, gas detection, fire extinguisher, eyewash) and signs it.",
+        "Maintenance follows the manufacturer's schedule; log every service, repair and calibration.",
+        "Any leak, fire, injury or near miss: stop, make safe, tell {owner} at once, and record it in the incident log."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Chemical handling and storage",
+     "blocks": [
+      {
+       "ol": [
+        "Keep a current inventory and safety data sheet for every solvent and chemical.",
+        "Store flammable solvents in approved cabinets or rooms, in the amounts the fire code allows, away from ignition sources.",
+        "Label every container with its contents and hazards.",
+        "Train every worker who handles chemicals on hazards, labels, safety data sheets and protective equipment before they start, and when a new chemical is added."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Post-extraction refining and manufacturing",
+     "blocks": [
+      {
+       "ol": [
+        "Follow written work instructions for each refining step and each product formula.",
+        "Make food products under Ohio's food manufacturing rules (OAC chapter 901:3-17): clean and sanitize equipment between runs and log it.",
+        "If a residual solvent other than CO2 was used, every batch is tested for residual solvents before release (see the intake, batch and COA procedure)."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Training record",
+     "blocks": [
+      {
+       "table": [
+        [
+         "Name",
+         "Topic (equipment / chemicals / refining / manufacturing and food safety)",
+         "Date",
+         "Trainer",
+         "Signature"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "p": "Retrain each operator every ____ months and whenever equipment, solvents or methods change."
+      }
+     ]
+    }
+   ],
+   "by_size": {
+    "solo": "If you run a small CO2 unit yourself, the plan can be a few pages: your steps, the machine's limits, your checklist and your own training record.",
+    "small": "Name one trained lead operator per shift; no one runs the system alone without that training on file.",
+    "mid": "A named safety lead owns this plan, reviews it yearly, and audits pre-run checklists monthly.",
+    "large": "Each site keeps its own plan; corporate safety or engineering approves equipment changes; incidents are trended and reported to leadership."
+   },
+   "risk": "Solvent extraction can cause fires, explosions and chemical injuries, and poor refining leaves solvents or contaminants in products. A written plan and documented training are how a processor shows its staff can run the process safely and consistently.",
+   "tested": "Expect ODA to ask for the written plan, the training records for everyone involved in processing, the extraction method records, and the fire, safety and building inspection reports, and to watch whether operators follow it.",
+   "records": [
+    "Extraction operational plan and method records: on the premises, 5 years after each version (OAC 901:14-2-18)",
+    "Training records: 5 years",
+    "Fire, safety and building code documents and inspection reports: 5 years (OAC 901:14-2-18)",
+    "Pre-run checklists, maintenance and incident logs: 5 years (good practice)"
+   ],
+   "citations": [
+    "OAC 901:14-2-11",
+    "OAC 901:14-2-18"
+   ],
+   "source_ids": [
+    "oac-901-14-2-11",
+    "oac-901-14-2-18"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "usc-1639o",
+   "kind": "statute",
+   "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+   "title": "7 U.S.C. 1639o, Hemp production definitions, with notes on the Pub. L. 119-37 amendment (current through Pub. L. 119-162, December 12, 2026)",
+   "url": "https://uscode.house.gov/us/usc/t7/s1639o/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "plaw-119-103",
+   "kind": "statute",
+   "publisher": "GovInfo (U.S. Government Publishing Office)",
+   "title": "Public Law 119-103, Continuing Appropriations and Extensions Act, 2027 (September 2, 2026), Division B, section 2019, Section 781 extension",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "senate-approps-cr2",
+   "kind": "government",
+   "publisher": "U.S. Senate Committee on Appropriations",
+   "title": "Further Continuing Appropriations Act, 2027: section-by-section summary (funding through March 19, 2027)",
+   "url": "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "astho-dec-2026",
+   "kind": "organization",
+   "publisher": "Association of State and Territorial Health Officials",
+   "title": "Federal Funding Update: Dec 2026 (stopgap signed December 12, 2026)",
+   "url": "https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/federal-funding-update-dec-2026/",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "hemplawgroup-2026",
+   "kind": "organization",
+   "publisher": "Hemp Law Group (law firm, secondary)",
+   "title": "Federal hemp ban 2026: where things stand (content current as of December 11, 2026)",
+   "url": "https://www.hemplawgroup.com/news/federal-hemp-ban-2026-where-things-stand",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ecfr-990",
+   "kind": "statute",
+   "publisher": "eCFR (Office of the Federal Register)",
+   "title": "7 CFR part 990, Domestic Hemp Production Program (current as of December 17, 2026)",
+   "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-IX/part-990",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ams-hemp",
+   "kind": "regulator",
+   "publisher": "USDA Agricultural Marketing Service",
+   "title": "Hemp Production (program home: licensing through HeMP, DEA-registered laboratory enforcement delay to December 31, 2026, contacts)",
+   "url": "https://www.ams.usda.gov/rules-regulations/hemp",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ams-plans",
+   "kind": "regulator",
+   "publisher": "USDA Agricultural Marketing Service",
+   "title": "List of USDA-approved Hemp Plans (table updated February 17, 2026)",
+   "url": "https://www.ams.usda.gov/rules-regulations/hemp/state-and-tribal-plan-review",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "osu-hemp-2026",
+   "kind": "organization",
+   "publisher": "Ohio State University, Farm Office (Ohio Ag Law Blog)",
+   "title": "Interested in growing hemp in Ohio? There are some regulatory and statutory changes (March 26, 2026)",
+   "url": "https://farmoffice.osu.edu/blog/thu-03262026-931am/interested-growing-hemp-ohio-there-are-some-regulatory-and-statutory-changes",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-928-01",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "Ohio Revised Code 928.01, Definitions (effective March 20, 2026, S.B. 56)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-928.01",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-928-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "Ohio Revised Code 928.02, Hemp cultivation and processing licensing (effective March 20, 2026)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-928.02",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-928-03",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "Ohio Revised Code 928.03, Rules (effective March 20, 2026)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-928.03",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-928-04",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "Ohio Revised Code 928.04, Licenses required; compliance (effective March 20, 2026)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-928.04",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "Ohio Administrative Code chapter 901:14-2, Hemp processing (rule list and effective dates)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-901%3A14-2",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-02, Processing license (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-02_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-04",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-04, Fees (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-04_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-07",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-07, Financial responsibility (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-07_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-08",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-08, Inspection and sampling (effective January 31, 2020)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-08_20200131.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-10",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-10, Sources (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-10_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-11",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-11, Extraction operational plan (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-11_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-13",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-13, Laboratory testing (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-901:14-2-13",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-15",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-15, Laboratory reporting (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-15_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-16",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-16, Processor waste disposal (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-16_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-17",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-17, Labeling (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-17_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-18",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-18, Records (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-18_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-19",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-19, Prohibited products (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-19_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-901-14-2-99",
+   "kind": "statute",
+   "publisher": "Ohio Laws (codes.ohio.gov)",
+   "title": "OAC 901:14-2-99, Enforcement (effective November 9, 2026)",
+   "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/901/14/2/901$14-2-99_20261109.pdf",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohio-senate-sb56",
+   "kind": "government",
+   "publisher": "Ohio Senate",
+   "title": "Ohio's New Marijuana and Hemp Law (January 1, 2026)",
+   "url": "https://ohiosenate.gov/news/on-the-record/ohios-new-marijuana-and-hemp-law",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "fda-cannabis",
+   "kind": "regulator",
+   "publisher": "U.S. Food and Drug Administration",
+   "title": "FDA Regulation of Cannabis and Cannabis-Derived Products, Including Cannabidiol (CBD) (content current as of July 16, 2024)",
+   "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohio-lsc-sb56",
+   "kind": "government",
+   "publisher": "Ohio Legislative Service Commission",
+   "title": "Final Analysis, S.B. 56, 136th General Assembly (hemp sections)",
+   "url": "https://www.legislature.ohio.gov/download?key=27450",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ams-labs",
+   "kind": "regulator",
+   "publisher": "USDA Agricultural Marketing Service",
+   "title": "Information for Hemp Testing Laboratories (DEA registration enforcement delayed until December 31, 2026; December 23, 2025 notice)",
+   "url": "https://www.ams.usda.gov/rules-regulations/hemp/information-laboratories",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title7-section1639o&num=0&edition=prelim",
+   "on": "2026-12-21",
+   "result": "client error, nothing retrieved (read the uscode.house.gov /us/usc/t7/s1639o/ page instead)"
+  },
+  {
+   "url": "https://www.congress.gov/crs-product/LSB11496",
+   "on": "2026-12-21",
+   "result": "refused (robots disallowed)"
+  },
+  {
+   "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF13136/IF13136.5.pdf",
+   "on": "2026-12-21",
+   "result": "refused (robots disallowed)"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ162/html/PLAW-119publ162.htm",
+   "on": "2026-12-21",
+   "result": "page not found (guessed public law number for the December 12, 2026 stopgap; not confirmed)"
+  },
+  {
+   "url": "https://agri.ohio.gov/divisions/hemp-program/faqs/questions",
+   "on": "2026-12-21",
+   "result": "client error, nothing retrieved"
+  }
+ ],
+ "gaps": [
+  "What is in force on December 21, 2026: Pub. L. 119-103 (Div. B, sec. 2019) limited the Pub. L. 119-37 hemp amendments to cannabinoids the plant cannot naturally produce only until December 11, 2026, and the Senate Appropriations section-by-section for the stopgap signed December 12, 2026 lists no hemp extension. I could not read the enacted text of that December stopgap (its public law number was not confirmed; a guessed govinfo page did not exist). A summary of the uscode.house.gov page still described the pre-2025 definition as the one in effect, which may reflect how the Law Revision Counsel displays delayed amendments; a law-firm tracker (secondary) confirms the change took effect December 11, 2026.",
+  "FDA's lists of naturally produced cannabinoids and THC-class cannabinoids (due within 90 days of November 12, 2025) and its clarification of 'container' were not found; FDA's main CBD page reads 'content current as of July 16, 2024'. Ohio's matching lists from the Superintendent of Cannabis Control were not checked.",
+  "USDA has not yet amended 7 CFR part 990 for the new statutory definition (eCFR current as of December 17, 2026 shows the 2021 rule as amended in 2023). Whether USDA will extend the DEA-registered lab enforcement delay past December 31, 2026 is not known.",
+  "No official count of DEA-registered hemp testing labs was found, so the lab-shortage pain point has no number.",
+  "Bill numbers and status for federal hemp bills (H.R. 7024, S. 3686, H.R. 6209, S. 4315, H.R. 9830, H.R. 10079, S. 5736) come from a law-firm tracker; congress.gov refused automated access, so they were not confirmed on congress.gov. Earlier 2025 framework bills were not reviewed.",
+  "The ODA hemp program FAQ page did not load, so ODA's current processing application process, contacts and any guidance on the November 9, 2026 rule changes were not read. OAC 901:14-2-08, -09, -14 and -21 still carry January 31, 2020 dates; rules 901:14-2-01, -03, -05, -06, -09, -12, -14 and -20 were not read.",
+  "Whether a licensed Ohio hemp processor may make or sell over-limit (intoxicating) products to the marijuana dispensary system, and the penalties for doing so, was not established from the LSC analysis portion read.",
+  "USDA's annual report contents and the national number of licensed growers and acres were not read (USDA NASS hemp reports were not fetched)."
+ ]
+}

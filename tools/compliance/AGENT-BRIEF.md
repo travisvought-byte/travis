@@ -33,3 +33,17 @@ How to work:
   own output file, and do NOT call any mcp__hearthbot__ tool. Do not email or contact anyone.
 - Your final message: 5-10 lines: counts (lessons, Q&As, templates, sources), anything in `gaps`
   that matters, and any rule you found that changed recently.
+
+## Round 2 additions (December 21, 2026)
+- Every template now also needs `risk` (why the rule exists, the harm it prevents) and `tested` (what an inspector,
+  examiner or auditor asks to see; start with "Expect ..."). The checker enforces both.
+- Template ids must be unique across ALL course files: prefix every template id with your course's short prefix
+  (for example `pawn-`, `hemp-`, `hh-`). The checker reports clashes.
+- Up to 7 templates per course is fine.
+- The web-fetch budget is SHARED by about a dozen agents (roughly 400 fetches an hour in total). Be economical:
+  read the exact section page (codes.ohio.gov/ohio-revised-code/section-X, ecfr.gov section) rather than whole
+  chapters, don't re-fetch pages, and if you're rate-limited, wait a minute and continue rather than giving up.
+  A rate-limited fetch is an attempt, not a review.
+- Courses already in the school (don't duplicate their content; link by referring to them in text if useful):
+  basics, employers, data-security, accessibility, nonprofits, food, aml, health-privacy, alcohol, tobacco-vape,
+  trucking, childcare, charitable-gaming, firearms. Cannabis lives on the-reefer.com.
