@@ -18,6 +18,7 @@ GIVE = "https://www.zeffy.com/en-US/donation-form/giving-tuesday-no-veteran-left
 EMAIL = "travis@vethomeguard.org"
 REEFER = "https://the-reefer.com/cannabis-compliance.html"
 REEFER_BUILDER = "https://the-reefer.com/cannabis-compliance-templates.html"
+REEFER_DOCS = "https://the-reefer.com/cannabis-compliance-documents.html"  # one free policy per state rule, 40 programs (December 21, 2026)
 REEFER_AOV = "https://the-reefer.com/ohio-anything-of-value-policy.html"  # OAC 1301:18-9-07, effective January 1, 2027 (read December 20, 2026)
 
 # Course order on the home page: the foundation first, then by how many businesses each reaches.
@@ -426,6 +427,8 @@ def home(courses):
              '<span>Growers, processors, dispensaries and labs: 40 state programs compared, on The Reefer.</span><small>Lives on the-reefer.com</small></a></li>')
     b.append(f'<li><a href="{REEFER_AOV}">{ico("scale", "big")}<b>Ohio cannabis: anything-of-value policy</b>'
              '<span>Required of every Ohio cannabis licensee from January 1, 2027 under OAC 1301:18-9-07: the rule in plain words, a checklist and a full policy to fill in free.</span><small>Lives on the-reefer.com</small></a></li>')
+    b.append(f'<li><a href="{REEFER_DOCS}">{ico("leaf", "big")}<b>Cannabis: free policy documents by state</b>'
+             '<span>Security, inventory, track and trace, waste, recalls, transport, training, ID checks, labels and advertising, each built around one state\'s rule with the citation.</span><small>Lives on the-reefer.com</small></a></li>')
     b.append("</ul>")
     b.append(f'<h2 id="sizes">{ico("people")}Right-sized for you</h2>')
     b.append('<p>The rules usually don\'t care how big you are, but how you meet them should. Every template says what changes at each size:</p><ul class="cards sizes">')
@@ -516,7 +519,7 @@ def builder(courses):
         if c["id"] == "basics":
             continue
         b.append(f'<label><input type="checkbox" name="course" value="{c["id"]}"> {ico(c["icon"])}<span><b>{esc(c["short"])}</b><small>{esc(short_text(c["audience"], 110))}</small></span></label>')
-    b.append(f'</div><p class="muted">Cannabis business? Use the <a href="{REEFER_BUILDER}">cannabis policy builder on The Reefer</a>, which knows 40 state programs. Ohio licensee? The <a href="{REEFER_AOV}">anything-of-value policy</a> Ohio requires from January 1, 2027 is free there too. The core program documents below fit every business, so you can build them here too.</p></fieldset>')
+    b.append(f'</div><p class="muted">Cannabis business? Use the <a href="{REEFER_BUILDER}">cannabis policy builder on The Reefer</a>, which knows 40 state programs. Ready-made documents for your state are in the <a href="{REEFER_DOCS}">free cannabis policy library</a>. Ohio licensee? The <a href="{REEFER_AOV}">anything-of-value policy</a> Ohio requires from January 1, 2027 is free there too. The core program documents below fit every business, so you can build them here too.</p></fieldset>')
     b.append('<fieldset><legend><span class="num">2</span>How big is it?</legend><div class="sizes-pick">')
     for i, (k, name, what) in enumerate(SIZES):
         chk = " checked" if k == "small" else ""
