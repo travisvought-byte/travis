@@ -166,12 +166,12 @@ legend .muted{font-weight:400;font-size:.95rem}
 .st-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:.5rem;background:var(--sheet)}
 .st{border-collapse:collapse;width:100%;font-size:.97rem;line-height:1.45}
 .st caption{text-align:left;padding:.6rem .8rem;font-family:var(--display);color:var(--slate)}
-.st th,.st td{border-top:1px solid var(--rule);padding:.55rem .7rem;text-align:left;vertical-align:top}
+.st th,.st td{overflow-wrap:anywhere;border-top:1px solid var(--rule);padding:.55rem .7rem;text-align:left;vertical-align:top}
 .st thead th{font-family:var(--display);font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;color:var(--brass-ink);border-top:0}
 .st tbody th{font-family:var(--display);white-space:nowrap}
 .st tr.oh{background:var(--honey)}
 .st .stn{display:block;color:var(--slate);font-size:.92rem;margin:.15rem 0 .35rem}
-.st td:nth-child(2){min-width:16rem}.st td:nth-child(3),.st td:nth-child(4){min-width:8rem}
+.st td:nth-child(2){min-width:14rem;max-width:26rem}.st td:nth-child(3),.st td:nth-child(4){min-width:8rem}
 .st .stat{display:inline-block;font:700 .78rem var(--display);padding:.05rem .45rem;border-radius:.3rem;border:1px solid var(--slate);color:var(--slate);white-space:nowrap}
 .st .srcl{font-size:.85rem}
 .st-key{font-size:.95rem;color:var(--slate)}

@@ -92,8 +92,15 @@ GC = ('<script>window.goatcounter={path:function(){return "/travisvought.com"+lo
       '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
 
 
+def css_version():
+    import hashlib
+    with open(os.path.join(OUT, "assets", "school.css"), "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()[:10]
+
+
 def page(path, title, desc, body, extra_head="", scripts=""):
     url = BASE + path
+    CSSV = css_version()
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -114,7 +121,7 @@ def page(path, title, desc, body, extra_head="", scripts=""):
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/compliance/assets/school.css">
+<link rel="stylesheet" href="/compliance/assets/school.css?v={CSSV}">
 {extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
