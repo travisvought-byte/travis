@@ -166,7 +166,7 @@
     "Apply for each location; post the license and your business hours at the main door.",
     "Keep a monthly record that shows liquid assets of at least $75,000 per license, or keep the $50,000 bond in force and on file with the Division.",
     "Give the Division at least 30 days' notice before you move; moving out of your city or county costs another license fee.",
-    "Renew in June of each even-numbered year. The Division's 2024 renewal checklist listed $600 per location.",
+    "Renew in June of each even-numbered year. The Division's 2024 renewal checklist listed $600 per location, and state law caps the two-year renewal fee at $600. The 2026 amount was not confirmed here, so check the Division's renewal notice.",
     "If a customer sues you or wins a judgment under the pawn law, tell the Division by certified mail within 10 days.",
     "Make sure one employee at each shop finishes eight hours of approved continuing education every two years."
    ],
@@ -217,7 +217,8 @@
     "orc-4727-19",
     "orc-4727-20",
     "orc-4727-21",
-    "dfi-pb-renewal"
+    "dfi-pb-renewal",
+    "orc-1321-20"
    ]
   },
   {
@@ -350,9 +351,9 @@
    "plain": "If you buy items containing gold, silver, platinum, other precious metals or jewels and tell the public you will buy them, Ohio calls you a precious metals dealer and you need a license from the Division of Financial Institutions. Licensed pawnbrokers don't need a second license but must follow the dealer rules for metal and jewelry they buy. For each purchase you record the item and its marks, the maker, the seller's name, age, address, ID number and a short physical description, in books the Division approves. Every business day you report the prior day's items to local police, and you keep bought items in Ohio for five days (30 days if police flag one). Some buyers are excluded from the license, including dealer-to-dealer trades, banks, scrap processors, coin buyers paying for collectible value, and jewelers whose buying is incidental to retail; those jewelers and coin buyers still keep a 12-month record of public purchases.",
    "how": [
     "Check the exclusions in R.C. 4728.11 before deciding you don't need a license.",
-    "Renew the dealer license every year by the last day of June; the fee is set by the superintendent and capped at $300.",
+    "Renew the dealer license every year by the last day of June; the fee is set by the superintendent and capped at $300. The amount the Division charges now was not confirmed here.",
     "Keep $10,000 net worth or a $10,000 surety bond the whole time you're licensed.",
-    "For a coin show or buying event, get a temporary exhibition permit, display it, and notify the superintendent or local police at least two weeks ahead (seven days per event at most).",
+    "For a coin show or buying event, get a temporary exhibition permit, display it, and notify the superintendent or local police at least two weeks ahead (seven days per event at most). The permit fee was not confirmed here; ask the Division.",
     "Do not melt, part out or ship bought items during the five-day hold.",
     "If you are an exempt jeweler or coin buyer, tell local police in writing within 60 days of opening where your purchase records are kept."
    ],
@@ -2160,6 +2161,14 @@
    "title": "CS/HB 1345 (2026) bill history",
    "url": "https://www.flsenate.gov/Session/Bill/2026/1345",
    "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1321-20",
+   "kind": "statute",
+   "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
+   "title": "Ohio Revised Code 1321.20, Fees for licenses and registrations, including pawnbrokers and precious metals dealers",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1321.20",
+   "retrieved_on": "2026-12-21"
   }
  ],
  "attempts": [
@@ -2187,12 +2196,22 @@
    "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/applications-and-forms/pawnbroker-renewal-2026",
    "on": "2026-12-21",
    "result": "not fetched: hourly fetch limit reached"
+  },
+  {
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/applications-and-forms/pawnbroker-renewal-2026",
+   "on": "2026-12-21",
+   "result": "failed at site (client error); nothing retrieved"
+  },
+  {
+   "url": "https://mortgage.nationwidelicensingsystem.org/slr/PublishedStateDocuments/OH-DFIRenewalChecklist.pdf",
+   "on": "2026-12-21",
+   "result": "returned an empty page shell; no checklist or fees retrieved"
   }
  ],
  "gaps": [
   "Several codes.ohio.gov, eCFR and Cornell pages were served from the research tool's stored copies dated October to December 2026; no newer amendments were seen, but a same-day check of each page was not possible.",
-  "Ohio pawnbroker license fee: R.C. 4727.03 leaves it to the superintendent; the $600 per location figure is from the Division's 2024 renewal checklist. The 2026 renewal page was found but not read, so the 2026 fee was not confirmed.",
-  "Ohio precious metals dealer license fee: the statute caps it at $300 and lets the superintendent set it; the actual fee and the temporary exhibition permit fee were not found.",
+  "Ohio pawnbroker license fee: R.C. 4727.03 leaves it to the superintendent, and R.C. 1321.20 caps a two-year renewal at $600 (four times the fee the superintendent sets). The $600 per location figure is from the Division's 2024 renewal checklist. The Division's 2026 renewal page failed to load on December 21, 2026, so the 2026 fee was not confirmed.",
+  "Ohio precious metals dealer license fee: the statute caps it at $300 and lets the superintendent set it; the amount charged now and the temporary exhibition permit fee were not found in the statutes read, and no Division fee page or Ohio Adm.Code fee rule for dealers loaded (shared fetch budget ran out).",
   "R.C. 4728.06 sets no retention period for dealer purchase books; the templates suggest keeping them at least two years to match the pawn rule. R.C. 4728.08 (purchases from intoxicated persons) was known only from the chapter's table of sections; its text was not read.",
   "Ohio Administrative Code rules for pawnbrokers and precious metals dealers (adopted under R.C. 4727.13) were not read, so any rule-level form or record details are not included.",
   "R.C. 4727.21 makes the state the sole regulator of pawnbrokers but does not name cities; whether it preempts a specific city ordinance (for example, an electronic reporting vendor requirement) is not settled here. Chapter 4728 has no matching preemption section in the table of sections read.",

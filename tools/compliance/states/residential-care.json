@@ -1,0 +1,899 @@
+{
+  "course": "residential-care",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses assisted living facilities (also called residential care facilities, personal care homes, adult care homes or assisted living residences), plus a second agency where adult group or foster homes are licensed separately.",
+  "national": [],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Alabama Department of Public Health, Bureau of Health Provider Standards",
+          "url": "https://www.alabamapublichealth.gov/providerstandards/index.html",
+          "covers": "assisted living facilities and specialty care assisted living facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Ala. Admin. Code ch. 420-5-4 (assisted living) and 420-5-20 (specialty care assisted living)",
+        "url": "https://admincode.legislature.state.al.us/administrative-code/420-5-4"
+      },
+      "note": "The bureau's facilities directory does not say whether it lists assisted living.",
+      "source_urls": [
+        "https://www.alabamapublichealth.gov/providerstandards/index.html",
+        "https://www.alabamapublichealth.gov/providerstandards/rules.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Arizona Department of Health Services, Residential Facilities Licensing",
+          "url": "https://www.azdhs.gov/licensing/residential-facilities/index.php",
+          "covers": "assisted living facilities"
+        }
+      ],
+      "lookup_url": "https://hsapps.azdhs.gov/ls/sod/SearchProv.aspx?type=AL",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.azdhs.gov/licensing/residential-facilities/index.php"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Department of Social Services, Community Care Licensing Division (Adult and Senior Care Program)",
+          "url": "https://www.cdss.ca.gov/inforesources/senior-care-licensing/resources-for-residents-and-families",
+          "covers": "residential care facilities for the elderly (RCFEs)"
+        }
+      ],
+      "lookup_url": "https://www.cdss.ca.gov/inforesources/community-care-licensing/facility-search-welcome",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.cdss.ca.gov/inforesources/senior-care-licensing/resources-for-residents-and-families"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Colorado Department of Public Health and Environment",
+          "url": "https://cdphe.colorado.gov/assisted-living-residences",
+          "covers": "assisted living residences"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "6 CCR 1011-1, Standards for Hospitals and Health Facilities",
+        "url": null
+      },
+      "note": "The page read names no facility lookup; the assisted living chapter number was not shown.",
+      "source_urls": [
+        "https://cdphe.colorado.gov/assisted-living-residences"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Agency for Health Care Administration, Bureau of Health Facility Regulation, Assisted Living Unit",
+          "url": "https://ahca.myflorida.com/health-quality-assurance/bureau-of-health-facility-regulation/assisted-living-unit/assisted-living-facility.html",
+          "covers": "assisted living facilities"
+        }
+      ],
+      "lookup_url": "https://quality.healthfinder.fl.gov/Facility-Provider/",
+      "rules": {
+        "cite": "Chapter 429, Part I and Chapter 408, Part II, F.S.; Chapters 59A-36 and 59A-35, F.A.C.",
+        "url": null
+      },
+      "note": "The same unit's pages also cover adult family-care homes.",
+      "source_urls": [
+        "https://ahca.myflorida.com/health-quality-assurance/bureau-of-health-facility-regulation/assisted-living-unit/assisted-living-facility.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Georgia Department of Community Health, Division of Healthcare Facility Regulation",
+          "url": "https://rules.sos.ga.gov/gac/111-8-63",
+          "covers": "assisted living communities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Ga. Comp. R. & Regs. 111-8-63; O.C.G.A. Title 31, Chapter 7",
+        "url": "https://rules.sos.ga.gov/gac/111-8-63"
+      },
+      "note": "The agency's own pages failed to load; agency confirmed from the state rule text. Personal care homes (111-8-62) were not read.",
+      "source_urls": [
+        "https://rules.sos.ga.gov/gac/111-8-63"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Hawaii Department of Health, Office of Health Care Assurance, State Licensing Section",
+          "url": "https://health.hawaii.gov/ohca/state-licensing-section/",
+          "covers": "assisted living facilities, adult residential care homes and expanded ARCHs"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The page read names no rules and no facility lookup; community care foster family homes are licensed through a contractor the office designates.",
+      "source_urls": [
+        "https://health.hawaii.gov/ohca/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Illinois Department of Public Health, Division of Assisted Living",
+          "url": "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html",
+          "covers": "assisted living and shared housing establishments"
+        }
+      ],
+      "lookup_url": "https://llcs.dph.illinois.gov/s/?language=en_US",
+      "rules": {
+        "cite": "Assisted Living and Shared Housing Act; 77 Ill. Adm. Code Part 295",
+        "url": null
+      },
+      "note": "The page does not say who handles supportive living facilities.",
+      "source_urls": [
+        "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana Department of Health",
+          "url": "https://secure.in.gov/health/ltc/facility-licensing-and-certification/residential",
+          "covers": "residential care facilities"
+        }
+      ],
+      "lookup_url": "https://isdh.maps.arcgis.com/apps/webappviewer/index.html?id=ce9b358f567b49198bcf202133c49da7",
+      "rules": {
+        "cite": "IC 16-28-2; 410 IAC 16.2-5",
+        "url": "https://secure.in.gov/health/ltc/facility-licensing-and-certification/residential"
+      },
+      "note": "The lookup is the department's consumer map application.",
+      "source_urls": [
+        "https://secure.in.gov/health/ltc/facility-licensing-and-certification/residential"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Cabinet for Health and Family Services, Office of Inspector General",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/902/020/480/",
+          "covers": "assisted living communities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "902 KAR 20:480; KRS 194A.700 to 194A.729",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/902/020/480/"
+      },
+      "note": "Applications go to the Cabinet's Office of Inspector General.",
+      "source_urls": [
+        "https://apps.legislature.ky.gov/law/kar/titles/902/020/480/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Executive Office of Aging & Independence",
+          "url": "https://www.mass.gov/assisted-living-residences",
+          "covers": "assisted living residences (certification)"
+        }
+      ],
+      "lookup_url": "https://www.mass.gov/assisted-living-residences/locations",
+      "rules": {
+        "cite": "651 CMR 12.00",
+        "url": null
+      },
+      "note": "Massachusetts certifies assisted living residences rather than licensing them.",
+      "source_urls": [
+        "https://www.mass.gov/assisted-living-residences"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of Licensing and Regulatory Affairs, Bureau of Community and Health Systems",
+          "url": "https://www.michigan.gov/lara/bureau-list/bchs/adult/overview/adult-foster-care-homes-for-the-aged-licensing",
+          "covers": "adult foster care homes and homes for the aged"
+        }
+      ],
+      "lookup_url": "https://adultfostercare.apps.lara.state.mi.us/",
+      "rules": null,
+      "note": "Michigan licenses adult foster care homes and homes for the aged; the page does not use a separate assisted living license.",
+      "source_urls": [
+        "https://www.michigan.gov/lara/bureau-list/bchs/adult/overview/adult-foster-care-homes-for-the-aged-licensing"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Minnesota Department of Health, Health Regulation Division, Assisted Living Licensure",
+          "url": "https://www.health.state.mn.us/facilities/regulation/assistedliving/index.html",
+          "covers": "assisted living facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Minn. Stat. chapter 144G",
+        "url": null
+      },
+      "note": "The page read gives no license lookup and does not cover adult foster care.",
+      "source_urls": [
+        "https://www.health.state.mn.us/facilities/regulation/assistedliving/index.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Health",
+          "url": "https://www.nj.gov/health/healthfacilities/",
+          "covers": "assisted living residences"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The page lists a long-term care facility search but does not say it covers assisted living.",
+      "source_urls": [
+        "https://www.nj.gov/health/healthfacilities/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New York State Department of Health",
+          "url": "https://healthweb-back.health.ny.gov/facilities/adult_care/intro.htm",
+          "covers": "adult care facilities (adult homes, enriched housing, residences for adults) and assisted living residences"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "18 NYCRR Parts 487, 488, 490 and 494; 10 NYCRR Part 1001",
+        "url": null
+      },
+      "note": "The page read names no dedicated adult care facility lookup.",
+      "source_urls": [
+        "https://healthweb-back.health.ny.gov/facilities/adult_care/intro.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "North Carolina Department of Health and Human Services, Division of Health Service Regulation, Adult Care Licensure Section",
+          "url": "https://info.ncdhhs.gov/dhsr/acls/index.html",
+          "covers": "adult care homes (7 or more beds) and family care homes (2 to 6 beds)"
+        }
+      ],
+      "lookup_url": "https://info.ncdhhs.gov/dhsr/acls/star/search.asp",
+      "rules": null,
+      "note": "Assisted living as multi-unit housing with services is registered, not licensed, by the same section.",
+      "source_urls": [
+        "https://www.ncdhhs.gov/divisions/health-service-regulation",
+        "https://info.ncdhhs.gov/dhsr/acls/index.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Department of Health",
+          "url": "https://publicapps.odh.ohio.gov/eid/default.aspx",
+          "covers": "residential care facilities (assisted living)"
+        },
+        {
+          "name": "Ohio Department of Behavioral Health",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-5119.34",
+          "covers": "Class 1, 2 and 3 residential facilities (adult care homes)"
+        }
+      ],
+      "lookup_url": "https://publicapps.odh.ohio.gov/eid/default.aspx",
+      "rules": {
+        "cite": "R.C. Chapter 3721 and OAC Chapter 3701-16; DBH: R.C. 5119.34 and OAC Chapter 5122-30",
+        "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-16"
+      },
+      "note": "ODH licenses residential care facilities; DBH licenses Class 2 residential facilities.",
+      "source_urls": [
+        "https://publicapps.odh.ohio.gov/eid/default.aspx",
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-16",
+        "https://codes.ohio.gov/ohio-revised-code/section-5119.34"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oregon Department of Human Services, Community-Based Care Facility Licensing",
+          "url": "https://www.oregon.gov/odhs/licensing/community-based-care/pages/default.aspx",
+          "covers": "assisted living facilities, residential care facilities and memory care communities"
+        }
+      ],
+      "lookup_url": "https://ltclicensing.oregon.gov",
+      "rules": {
+        "cite": "OAR Chapter 411, Division 54",
+        "url": null
+      },
+      "note": "The lookup is the department's facility inspections and reports site; adult foster homes were not covered on the page read.",
+      "source_urls": [
+        "https://www.oregon.gov/odhs/licensing/community-based-care/pages/default.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Human Services",
+          "url": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/personal-care-homes",
+          "covers": "personal care homes and assisted living residences"
+        }
+      ],
+      "lookup_url": "https://www.humanservices.dhs.pa.gov/human_service_provider_directory/",
+      "rules": {
+        "cite": "55 Pa. Code Chapter 2600 (personal care homes) and Chapter 2800 (assisted living residences)",
+        "url": null
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/personal-care-homes"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Health and Human Services Commission",
+          "url": "https://www.hhs.texas.gov/es/node/2316",
+          "covers": "assisted living facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Health and Safety Code Chapter 247; 26 TAC Chapter 553",
+        "url": null
+      },
+      "note": "No public lookup link was shown on the page read.",
+      "source_urls": [
+        "https://www.hhs.texas.gov/es/node/2316"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Virginia Department of Social Services, Division of Licensing Programs",
+          "url": "https://www.dss.virginia.gov/facility/alf.cgi",
+          "covers": "assisted living facilities"
+        }
+      ],
+      "lookup_url": "https://www.dss.virginia.gov/licensed-care/search-licensing-programs/",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.dss.virginia.gov/facility/alf.cgi"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Washington State Department of Social and Health Services, Residential Care Services",
+          "url": "https://www.dshs.wa.gov/altsa/residential-care-services/residential-care-services",
+          "covers": "assisted living facilities and adult family homes"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Chapter 18.20 RCW, Assisted Living Facilities",
+        "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.20"
+      },
+      "note": "Residential Care Services licenses both assisted living facilities and adult family homes.",
+      "source_urls": [
+        "https://www.dshs.wa.gov/altsa/residential-care-services/residential-care-services",
+        "https://app.leg.wa.gov/rcw/default.aspx?cite=18.20"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of Health Facility Licensure and Certification (OHFLAC)",
+          "url": "https://oig.wv.gov/OHFLAC",
+          "covers": "assisted living residences and residential care communities"
+        }
+      ],
+      "lookup_url": "https://ohflac.wvdhhr.org/Apps/Lookup/FacilitySearch",
+      "rules": null,
+      "note": "OHFLAC's page sits under the West Virginia Office of Inspector General.",
+      "source_urls": [
+        "https://oig.wv.gov/OHFLAC"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.ahcancal.org/Assisted-Living/Policy/Pages/state-regulations.aspx",
+      "on": "2026-12-21",
+      "result": "read, but the state-by-state tables were empty in the fetched copy; no agency names or links"
+    },
+    {
+      "url": "https://aspe.hhs.gov/sites/default/files/private/pdf/110391/15alcom.pdf",
+      "on": "2026-12-21",
+      "result": "refused by this session's network settings (HTTP 403)"
+    },
+    {
+      "url": "https://dch.georgia.gov/divisions/healthcare-facility-regulation/long-term-care",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://dch.georgia.gov/divisions/healthcare-facility-regulation",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://www.tn.gov/health/health-program-areas/health-professional-boards/hcf-board.html",
+      "on": "2026-12-21",
+      "result": "read, but the copy did not name assisted care living facilities or their rules"
+    },
+    {
+      "url": "https://www.tn.gov/health/health-program-areas/health-care-facilities.html",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://www.alabamapublichealth.gov/healthcarefacilities/",
+      "on": "2026-12-21",
+      "result": "404 page not found"
+    },
+    {
+      "url": "https://health.alaska.gov/dhcs/Pages/rl/default.aspx",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://portal.ct.gov/dph/facility-licensing--investigations/assisted-living-services-agencies/assisted-living-services-agencies",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/regulations/assisted-living/index.htm",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://health.maryland.gov/ohcq/al/Pages/Home.aspx",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://dchealth.dc.gov/service/assisted-living-residence-regulation",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://dlp.vermont.gov/",
+      "on": "2026-12-21",
+      "result": "read, but the home page did not say which settings the division licenses"
+    },
+    {
+      "url": "https://dhss.delaware.gov/dhss/dhcq/",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://www.ahcancal.org/Assisted-Living/Policy/Documents/2025_RegReview_Overview%20and%20Executive%20Summary.pdf",
+      "on": "2026-12-21",
+      "result": "read; overview only, no per-state agencies"
+    },
+    {
+      "url": "https://aspe.hhs.gov/sites/default/files/private/pdf/110391/15alcom.pdf (web reader)",
+      "on": "2026-12-21",
+      "result": "only the first sections came through; the state profiles were cut off"
+    }
+  ],
+  "gaps": [
+    "No official all-state list of assisted living regulators was read: NCAL's state regulatory resources page showed no per-state agency data in the fetched copy, and the 2015 ASPE compendium (HHS) could not be downloaded. Every row was built from the state's own pages.",
+    "28 rows are not-checked (AK, AR, CT, DE, DC, ID, IA, KS, LA, ME, MD, MS, MO, MT, NE, NV, NH, NM, ND, OK, RI, SC, SD, TN, UT, VT, WI, WY): the shared page-fetch budget was repeatedly exhausted and this session's web search budget ran out, so no official page was read for them. Several guessed agency pages (AK, CT, DE, DC, MD, TN, WI) failed at the site.",
+    "Second agencies for adult foster or family homes were confirmed only where the page read named them (Ohio DBH; Washington adult family homes under the same agency). Michigan's adult foster care is under the same bureau. Other states' adult foster care agencies were not checked.",
+    "Rows marked checked with only a rule citation still lack a confirmed public lookup (TX, NY, KY, AL, CO, MN, GA); rows with only a lookup lack a rule citation read (MI, WV, CA, NC, VA).",
+    "Georgia's row is confirmed from the state rule text because the Department of Community Health pages failed to load; personal care home rules (111-8-62) were not read.",
+    "New Jersey and Hawaii are partial: the agency pages named the settings but gave no rule and no confirmed assisted living lookup.",
+    "Kentucky's agency URL is the regulation page on the legislature's site; the Cabinet's own program page was not read."
+  ]
+}

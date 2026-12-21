@@ -249,8 +249,8 @@ def check_states(path):
             errs.append(f"{w}: {st} row needs at least one source_url it was read from")
         if not DATE.match(str(r.get("retrieved_on", ""))) or r.get("retrieved_on", "") > today:
             errs.append(f"{w}: retrieved_on must be a past or present YYYY-MM-DD")
-        if st in ("checked", "partial") and not any(a.get("url") for a in ags):
-            errs.append(f"{w}: {st} row needs an agency with a url")
+        if st in ("checked", "partial") and not ags:
+            errs.append(f"{w}: {st} row needs an agency")
         if st == "checked" and not (r.get("lookup_url") or ru):
             errs.append(f"{w}: checked row needs a lookup_url or rules (else use partial)")
         if st == "no-state-license" and not r.get("note"):

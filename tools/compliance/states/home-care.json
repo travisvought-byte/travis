@@ -1,0 +1,980 @@
+{
+  "course": "home-care",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses home health agencies, and the agency that licenses non-medical home care (personal care or companion) agencies where that is different.",
+  "national": [
+    {
+      "title": "Contact Information for State Survey Agencies",
+      "url": "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alabama Department of Public Health, Bureau of Health Provider Standards",
+          "url": "https://www.alabamapublichealth.gov/providerstandards/complaints.html",
+          "covers": "home health and hospice agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The bureau takes complaints about home health agencies; its rules and directory pages were not read, and non-medical home care was not checked.",
+      "source_urls": [
+        "https://www.alabamapublichealth.gov/providerstandards/complaints.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Arkansas Department of Health, Health Facility Services",
+          "url": "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/health-facility-services/health-facility-services/",
+          "covers": "home health agencies and private care agencies (non-medical)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Rules for Home Health Agencies; Rules for Private Care Agencies (2024)",
+        "url": "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/health-facility-services/hfs-rules/"
+      },
+      "note": "Non-medical private care agencies have their own licensure rule from the same section.",
+      "source_urls": [
+        "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/health-facility-services/health-facility-services/",
+        "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/health-facility-services/hfs-rules/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Department of Public Health, Licensing and Certification Division",
+          "url": "https://www.cdph.ca.gov/Programs/CHCQ/LCP/Pages/AppPacket/HHA-Initial.aspx",
+          "covers": "home health agencies"
+        },
+        {
+          "name": "California Department of Social Services, Community Care Licensing Division, Home Care Services Branch",
+          "url": "https://www.cdss.ca.gov/inforesources/cdss-programs/community-care-licensing/home-care-services/home-care-org-application-process",
+          "covers": "home care organizations (non-medical) and the Home Care Aide Registry"
+        }
+      ],
+      "lookup_url": "https://www.cdph.ca.gov/chcq/lcp/calhealthfind/home/",
+      "rules": {
+        "cite": "22 CCR 74600 (home health agency definition)",
+        "url": null
+      },
+      "note": "Non-medical home care organizations are licensed separately by the social services department's Home Care Services Branch.",
+      "source_urls": [
+        "https://www.cdph.ca.gov/Programs/CHCQ/LCP/Pages/AppPacket/HHA-Initial.aspx",
+        "https://www.cdss.ca.gov/inforesources/cdss-programs/community-care-licensing/home-care-services/home-care-org-application-process"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Office of Health Facilities Licensing and Certification (OHFLC)",
+          "url": "https://dhss.delaware.gov/dhss/dhcq/ohflcmain.html",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this office as Delaware's state survey agency; the home health and personal assistance agency rules were not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://dhss.delaware.gov/dhss/dhcq/ohflcmain.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "DC Health",
+          "url": "https://dchealth.dc.gov/service/health-care-facilities",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists DC Health as the District's state survey agency; its home care agency licensing page was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://dchealth.dc.gov/node/145702"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Georgia Department of Community Health, Healthcare Facility Regulation Division",
+          "url": "https://dch.georgia.gov/divisionsoffices/hfrd",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this division as Georgia's state survey agency; its home health licensing page was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://dch.georgia.gov/divisionsoffices/healthcare-facility-regulation/facility-licensure/hfr-file-complaint"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Idaho Department of Health and Welfare, Bureau of Facility Standards",
+          "url": "https://healthandwelfare.idaho.gov/providers/acute-and-continuing-care/home-health-agencies",
+          "covers": "Medicare certification applications and surveys for home health agencies"
+        }
+      ],
+      "lookup_url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=25467&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "rules": {
+        "cite": "Idaho Code 39-1303 (Streamlined Facilities Licensing and Inspection Act)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH13/SECT39-1303/"
+      },
+      "note": "Since July 1, 2025 Medicare-certified home health agencies no longer need an Idaho license; the state issues no new ones and runs Medicare certification only.",
+      "source_urls": [
+        "https://healthandwelfare.idaho.gov/providers/acute-and-continuing-care/home-health-agencies"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Illinois Department of Public Health, Division of Health Care Facilities and Programs",
+          "url": "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health/faq.html",
+          "covers": "home health, home services (non-medical) and home nursing agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "77 Ill. Adm. Code 245 (Home Health, Home Services, and Home Nursing Agency Code)",
+        "url": "https://www.ilga.gov/commission/jcar/admincode/077/07700245sections.html"
+      },
+      "note": "Non-medical home services agencies are licensed by the same division.",
+      "source_urls": [
+        "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-health/faq.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana Department of Health, Division of Home and Community Based Care",
+          "url": "https://www.in.gov/health/",
+          "covers": "home health agencies (IC 16-27-1) and personal services agencies (IC 16-27-4)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "IC 16-27-1 (home health agencies); IC 16-27-4 (personal services agencies)",
+        "url": null
+      },
+      "note": "Non-medical personal services agencies need their own state license unless run inside a licensed home health agency.",
+      "source_urls": [
+        "https://www.IN.gov/health/cshcr/files/PSA-License-Requirements.pdf",
+        "https://www.in.gov/health/ltc/contact/complaints/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Department of Inspections, Appeals, & Licensing",
+          "url": "https://dial.iowa.gov/licenses/health",
+          "covers": "state survey agency for health facilities and programs"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS links Iowa's survey agency to dia.iowa.gov, which now redirects to this department; whether Iowa licenses home health agencies was not confirmed.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://dial.iowa.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Kansas Department of Health and Environment, Health Facilities Program",
+          "url": "https://www.kdhe.ks.gov/582/Home-Health-Agencies",
+          "covers": "home health agency licensure, with skilled and non-medical supportive care services types"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "KDHE's home health agency licensure has two types, skilled services and non-medical supportive care services; rule citations were not read.",
+      "source_urls": [
+        "https://www.kdhe.ks.gov/625/Complaint-Hotline",
+        "https://www.kdhe.ks.gov/582/Home-Health-Agencies"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Cabinet for Health and Family Services, Office of Inspector General, Division of Health Care",
+          "url": "https://www.chfs.ky.gov/agencies/os/oig/dhc/Pages/default.aspx",
+          "covers": "home health agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "902 KAR 20:081; KRS 216B.010-216B.130",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/902/020/081/"
+      },
+      "note": "Non-medical home care licensing was not confirmed.",
+      "source_urls": [
+        "https://apps.legislature.ky.gov/law/kar/titles/902/020/081/",
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://www.chfs.ky.gov/agencies/os/oig/dhc/Pages/default.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Division of Licensing & Certification (DLC)",
+          "url": "https://www.maine.gov/dhhs/dlc/safety-reporting/file-a-complaint",
+          "covers": "state survey agency for licensed health care facilities and agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this division as Maine's state survey agency; its home health and home care licensing pages were not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://www.maine.gov/dhhs/dlc/safety-reporting/file-a-complaint"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Department of Public Health, Division of Health Care Facility Licensure and Certification",
+          "url": "https://www.mass.gov/how-to/file-a-complaint-regarding-a-nursing-home-or-other-health-care-facility",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this department as Massachusetts's state survey agency; whether it licenses home health or home care agencies was not confirmed.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://www.mass.gov/how-to/file-a-complaint-regarding-a-nursing-home-or-other-health-care-facility"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Michigan Department of Licensing and Regulatory Affairs, Bureau of Survey and Certification",
+          "url": "https://www.michigan.gov/lara/bureau-list/bsc/accs-division/hha",
+          "covers": "Medicare and Medicaid certification surveys of home health agencies for CMS"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "LARA says state licensing is not required for home health agencies; it certifies them for Medicare and Medicaid only.",
+      "source_urls": [
+        "https://www.michigan.gov/en/lara/bureau-list/BSC/ACCS-Division/hha"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Missouri Department of Health and Senior Services, Bureau of Home Care and Rehabilitative Standards",
+          "url": "https://health.mo.gov/providers/home-care",
+          "covers": "state licenses for home health and hospice agencies; Medicare certification"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "RSMo 197.400-197.478; 19 CSR 30-26.010",
+        "url": "https://health.mo.gov/providers/home-care/home-health-state-licensure"
+      },
+      "note": "The bureau issues state licenses for home health agencies; non-medical in-home services were not checked.",
+      "source_urls": [
+        "https://health.mo.gov/providers/home-care",
+        "https://health.mo.gov/safety/abuse/",
+        "https://health.mo.gov/providers/home-care/home-health-state-licensure"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nebraska Department of Health and Human Services, Licensure Unit",
+          "url": "https://dhhs.ne.gov/licensure/Pages/Facilities-Services-and-Establishments.aspx",
+          "covers": "state survey agency for health care facilities and services"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this department as Nebraska's state survey agency; its home health and in-home personal services licensing pages were not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://dhhs.ne.gov/licensure/Pages/Health-Care-Facilities-and-Services-Complaints.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "NH Department of Health & Human Services, Health Facility Licensing Unit",
+          "url": "https://www.dhhs.nh.gov/file-complaint-against-health-facility-nh",
+          "covers": "licensed health facilities, including home health"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The licensing unit lists home health among the facilities it handles complaints for; its rules and home care licensing were not read.",
+      "source_urls": [
+        "https://www.dhhs.nh.gov/file-complaint-against-health-facility-nh"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Health, Division of Health Facility Survey and Field Operations",
+          "url": "https://www.nj.gov/health/healthfacilities/",
+          "covers": "home health agencies (surveys and complaints)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The department takes complaints about home health agencies; its licensing rules and non-medical home care licensing were not confirmed.",
+      "source_urls": [
+        "https://www.nj.gov/health/healthfacilities/file_complaint.shtml"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Mexico Department of Health, Division of Health Improvement (DHI)",
+          "url": "https://www.nmhealth.org/about/dhi/ane/rane/",
+          "covers": "state survey agency for licensed health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists DHI as New Mexico's state survey agency, and DHI's page says it is moving to the Health Care Authority; home health licensing was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://www.nmhealth.org/about/dhi/ane/rane/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New York State Department of Health",
+          "url": "https://profiles.health.ny.gov/home_care/",
+          "covers": "licensed home care services agencies (LHCSAs) and certified home health agencies (CHHAs)"
+        }
+      ],
+      "lookup_url": "https://profiles.health.ny.gov/home_care/counties_served?type=LHCSA",
+      "rules": {
+        "cite": "N.Y. Public Health Law 3605-b (LHCSA registration)",
+        "url": null
+      },
+      "note": "LHCSAs must also register with the Department of Health.",
+      "source_urls": [
+        "https://profiles.health.ny.gov/home_care/pages/lhcsa"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "NC Division of Health Service Regulation",
+          "url": "https://info.ncdhhs.gov/dhsr/index.html",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this division as North Carolina's state survey agency; its home care licensing page was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://info.ncdhhs.gov/dhsr/ciu/filecomplaint.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "North Dakota Department of Health and Human Services, Health Facilities Unit",
+          "url": "https://www.hhs.nd.gov/health/health-facilities-unit/home-health-agencies",
+          "covers": "home health agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "NDCC Chapter 23-17.3; NDAC Chapter 33-03-10.1 (North Dakota Licensing Rules for Home Health Agencies)",
+        "url": "https://ndlegis.gov/information/acdata/pdf/33-03-10.1.pdf"
+      },
+      "note": "North Dakota has state licensing rules for home health agencies; non-medical home care licensing was not mentioned.",
+      "source_urls": [
+        "https://www.hhs.nd.gov/health-facility-concerns",
+        "https://www.hhs.nd.gov/health/health-facilities-unit/home-health-agencies"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Department of Health",
+          "url": "https://odh.ohio.gov/",
+          "covers": "licenses skilled and non-medical home health services providers (R.C. Chapter 3740)"
+        },
+        {
+          "name": "Ohio Department of Aging",
+          "url": "https://aging.ohio.gov/",
+          "covers": "certifies providers for PASSPORT and other aging programs"
+        },
+        {
+          "name": "Ohio Department of Medicaid",
+          "url": "https://medicaid.ohio.gov/",
+          "covers": "enrolls Medicaid home care and waiver providers"
+        }
+      ],
+      "lookup_url": "https://publicapps.odh.ohio.gov/eid/default.aspx",
+      "rules": {
+        "cite": "R.C. Chapter 3740; Ohio Adm.Code Chapter 3701-60",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3740"
+      },
+      "note": "ODH issues separate skilled and non-medical home health services licenses; aging and Medicaid program certification is separate.",
+      "source_urls": [
+        "https://codes.ohio.gov/ohio-revised-code/section-3740.02",
+        "https://codes.ohio.gov/ohio-revised-code/section-3740.03",
+        "https://publicapps.odh.ohio.gov/eid/default.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oklahoma State Department of Health, Medical Facilities Service",
+          "url": "https://oklahoma.gov/health/licensing-and-facilities/medical-facilities.html",
+          "covers": "state survey agency for non-long-term care facilities and agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this department as Oklahoma's state survey agency; its home care agency licensing page was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://oklahoma.gov/health/services/licensing-inspections/medical-facilities-service/complaints-and-enforcement-division.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oregon Health Authority, Health Facility Licensing & Certification",
+          "url": "https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/HEALTHCAREPROVIDERSFACILITIES/HEALTHCAREHEALTHCAREREGULATIONQUALITYIMPROVEMENT/Pages/complaint.aspx",
+          "covers": "home health agencies and in-home care agencies (non-medical)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "OHA's regulated facility list shows both home health agencies and non-medical in-home care agencies as state licensed; rule citations were not given there.",
+      "source_urls": [
+        "https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/HEALTHCAREPROVIDERSFACILITIES/HEALTHCAREHEALTHCAREREGULATIONQUALITYIMPROVEMENT/Pages/complaint.aspx",
+        "https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/HEALTHCAREPROVIDERSFACILITIES/HEALTHCAREHEALTHCAREREGULATIONQUALITYIMPROVEMENT/Documents/ALLFACILITIESRegulatedFacilityTypeList.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Health, Division of Home Health",
+          "url": "https://www.pa.gov/agencies/health/facilities/out-patient-healthcare-facilities/home-health/licensure",
+          "covers": "home health agencies, home care agencies and home care registries"
+        }
+      ],
+      "lookup_url": "https://sais.health.pa.gov/commonpoc/dohQALocatorcommon.asp",
+      "rules": {
+        "cite": "28 Pa. Code Chapter 601 (home health care agencies); 28 Pa. Code Chapter 611 (home care agencies and registries)",
+        "url": "https://www.pa.gov/agencies/health/facilities/out-patient-healthcare-facilities/home-care/home-care-regulations"
+      },
+      "note": "The same division licenses non-medical home care agencies and registries.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/health/facilities/out-patient-healthcare-facilities/home-health/licensure",
+        "https://www.pa.gov/en/agencies/health/facilities/out-patient-healthcare-facilities/home-care.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "State of Rhode Island Department of Health",
+          "url": "https://health.ri.gov/",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists this department as Rhode Island's state survey agency; its home nursing care and home care provider licensing pages were not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://health.ri.gov/complaints/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "South Dakota Department of Health, Office of Health Care Facilities Licensure & Certification",
+          "url": "https://doh.sd.gov/healthcare-professionals/health-facility-licensure/facility-types/home-health-agencies-hha/",
+          "covers": "Medicare certification of home health agencies"
+        }
+      ],
+      "lookup_url": "https://www.sdhls.org/verify/",
+      "rules": null,
+      "note": "South Dakota does not require a state license for certified home health agencies, and the Department of Health does not regulate non-medical in-home providers.",
+      "source_urls": [
+        "https://doh.sd.gov/health-care-professionals/health-facility-licensure/health-facility-complaints/",
+        "https://doh.sd.gov/healthcare-professionals/health-facility-licensure/facility-types/home-health-agencies-hha/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Health Facilities Commission",
+          "url": "https://www.tn.gov/hfc/division-of-licensure-and-regulation/filing-a-complaint.html",
+          "covers": "state survey agency for health care facilities"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CMS lists the commission as Tennessee's state survey agency; its home care organization licensing page was not read.",
+      "source_urls": [
+        "https://www.cms.gov/medicare/health-safety-standards/quality-safety-oversight-general-information/contact-information",
+        "https://www.tn.gov/hfc/division-of-licensure-and-regulation/filing-a-complaint.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Health and Human Services",
+          "url": "https://www.hhs.texas.gov/providers/long-term-care-providers/home-community-support-services-agencies-hcssa",
+          "covers": "home and community support services agencies: licensed home health, hospice and personal assistance services"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Tex. Health & Safety Code Chapter 142; 26 TAC Chapter 558",
+        "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.142.htm"
+      },
+      "note": "Non-medical personal assistance services are a category of the same HCSSA license.",
+      "source_urls": [
+        "https://hhs.texas.gov/node/2724",
+        "https://www.hhs.texas.gov/providers/long-term-care-providers/home-community-support-services-agencies-hcssa/hcssa-statutes-rules"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Division of Licensing and Protection, Survey and Certification",
+          "url": "https://dlp.vermont.gov/survey-cert/sc-complaints",
+          "covers": "surveys of home health agencies and other health care providers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Survey and Certification staff inspect home health agencies; the licensing rules were not read.",
+      "source_urls": [
+        "https://dlp.vermont.gov/survey-cert/sc-complaints"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Virginia Department of Health, Office of Licensure and Certification",
+          "url": "https://www.vdh.virginia.gov/licensure-and-certification/division-of-acute-care-services/home-care-and-hospice/",
+          "covers": "home care organizations, including home health and personal care services"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "12VAC5-381 (Home Care Organization Licensure Regulations)",
+        "url": "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381"
+      },
+      "note": "One home care organization license covers skilled home health and hourly personal care at the home.",
+      "source_urls": [
+        "https://www.vdh.virginia.gov/licensure-and-certification/complaint-unit/",
+        "https://www.vdh.virginia.gov/licensure-and-certification/division-of-acute-care-services/home-care-and-hospice/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Washington State Department of Health",
+          "url": "https://doh.wa.gov/licenses-permits-and-certificates/file-complaint-about-provider-or-facility/facility-complaint-process",
+          "covers": "home health, home care and hospice agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The department inspects home care (non-medical) and home health agencies; its licensing law was not read.",
+      "source_urls": [
+        "https://www.doh.wa.gov/LicensesPermitsandCertificates/FileComplaintAboutProviderorFacility/FacilityComplaintProcess"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Office of Health Facility Licensure and Certification (OHFLAC)",
+          "url": "https://oig.wv.gov/OHFLAC",
+          "covers": "home health agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "OHFLAC lists home health agencies among the facility types it oversees; whether a state license (not just Medicare certification) is required was not confirmed.",
+      "source_urls": [
+        "https://oig.wv.gov/OHFLAC"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Wisconsin Department of Health Services, Division of Quality Assurance",
+          "url": "https://www.dhs.wisconsin.gov/dqa/index.htm",
+          "covers": "home health agencies and personal care agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The division takes complaints about home health and personal care agencies; licensing rules were not read.",
+      "source_urls": [
+        "https://www.dhs.wisconsin.gov/guide/complaints.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Wyoming Department of Health, Aging Division, Healthcare Licensing and Surveys",
+          "url": "https://health.wyo.gov/aging/hls/facility-types/home-health-agency-wyoming-licensure-information/",
+          "covers": "home health agencies"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Wyoming Department of Health rules, Home Health Agency Chapter 10 (Licensure) and Chapter 9 (Program Administration)",
+        "url": "https://health.wyo.gov/wp-content/uploads/2016/11/HLS-Rule-Ch-10-Home-Health-Agency.pdf"
+      },
+      "note": "A state license is required before a home health agency serves anyone; non-medical home care licensing was not mentioned.",
+      "source_urls": [
+        "https://health.wyo.gov/aging/hls/complaints-against-healthcare-facilities/",
+        "https://health.wyo.gov/aging/hls/facility-types/home-health-agency-wyoming-licensure-information/"
+      ],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://ldh.la.gov/page/health-standards-section-complaints",
+      "on": "2026-12-21",
+      "result": "client error, page not retrieved"
+    },
+    {
+      "url": "https://dphflisevents.ct.gov/Complaints",
+      "on": "2026-12-21",
+      "result": "request rejected by the site"
+    }
+  ],
+  "gaps": [
+    "The shared fetch budget ran out repeatedly and the web search budget was used up mid-task, so 14 rows (AK, AZ, CO, CT, FL, HI, LA, MD, MN, MS, MT, NV, SC, UT) are not-checked; no agency is named for them.",
+    "No official list of every state's home health licensing agency was found. CMS's state survey agency list (official) names the agency that certifies home health agencies for Medicare; rows marked partial with a CMS note rely on it and on the agency's own complaint page, and the state license itself was not confirmed there.",
+    "Non-medical home care (personal care or companion) licensing was confirmed only for AR, CA, IL, IN, KS, OR, PA, TX and VA (licensed) and SD (not regulated by the Department of Health); it was not checked elsewhere.",
+    "Florida: the statute part on home health services (ss. 400.461-400.54) was read but did not name the licensing agency, and AHCA's complaint page did not give its full name, so the row was left not-checked.",
+    "CMS's link for Mississippi points to a child care licensure page, not health facilities, so Mississippi was not confirmed.",
+    "Several pages came from the fetch tool's stored copies dated December 2026 or undated; they were read on 2026-12-21.",
+    "South Carolina's CMS link goes to a DHEC page that names only DHEC; the agency's current name after the 2024 reorganization was not confirmed."
+  ]
+}

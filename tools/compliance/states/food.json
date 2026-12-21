@@ -1,0 +1,1119 @@
+{
+  "course": "food",
+  "as_of": "2026-12-21",
+  "what": "The state agency that runs the retail food program for restaurants, food trucks and retail food stores, and the cottage food agency where it differs and was confirmed.",
+  "national": [
+    {
+      "title": "Adoption of the FDA Food Code by State and Territorial Agencies Responsible for the Oversight of Restaurants and/or Retail Food Stores",
+      "url": "https://www.fda.gov/food/fda-food-code/adoption-fda-food-code-state-and-territorial-agencies-responsible-oversight-restaurants-andor-retail",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "2025 Food Code Adoption Annual Report (Table 5, agencies and Food Code edition by state)",
+      "url": "https://www.fda.gov/media/195946/download",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alabama Department of Public Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alaska Department of Environmental Conservation/Food Safety and Sanitation Program",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2005 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arizona Department of Health Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arkansas Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Department of Public Health, Food and Drug Branch, Retail Food Program",
+          "url": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/RetailFoodProgram.aspx",
+          "covers": "guidance on the California Retail Food Code; 62 local environmental health agencies permit and inspect"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "California Retail Food Code (California Health and Safety Code)",
+        "url": null
+      },
+      "note": "Primarily enforced by 62 local environmental health agencies; the state Food and Drug Branch gives technical support.",
+      "source_urls": [
+        "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/RetailFoodProgram.aspx",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Colorado Department of Public Health and Environment",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Connecticut Department of Public Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        },
+        {
+          "name": "Connecticut Department of Consumer Protections",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Delaware Department of Health and Social Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "District of Columbia Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2009 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Department of Business and Professional Regulation, Division of Hotels and Restaurants",
+          "url": "https://www2.myfloridalicense.com/hotels-restaurants/",
+          "covers": "public food service establishments, caterers, mobile food dispensing vehicles (food trucks), temporary events"
+        },
+        {
+          "name": "Florida Department of Agriculture and Consumer Services",
+          "covers": "retail food stores (named in FDA's adoption report; its own page not read)"
+        }
+      ],
+      "lookup_url": "https://www.myfloridalicense.com/portalsearches/VerifyLicensee",
+      "rules": {
+        "cite": "Chapter 509, Florida Statutes (adopts the 2017 FDA Food Code for food service)",
+        "url": null
+      },
+      "note": "Restaurants and food trucks are licensed by the state Division of Hotels and Restaurants; it also runs an online inspection search.",
+      "source_urls": [
+        "https://www2.myfloridalicense.com/hotels-restaurants/",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Georgia Department of Public Health",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Georgia Department of Agriculture",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 and 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Hawaii Department of Health/Food Safety Branch",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Idaho Department of Health and Welfare",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Illinois Department of Public Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana Department of Health, Food Protection Division",
+          "url": "https://www.in.gov/health/food-protection/retail/",
+          "covers": "retail food establishments, restaurants and food trucks"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "410 IAC 7-26, Retail Food Establishment Sanitation Requirements",
+        "url": null
+      },
+      "note": "410 IAC 7-26 replaced 410 IAC 7-24; FDA lists Indiana on the 2022 Food Code.",
+      "source_urls": [
+        "https://www.in.gov/health/food-protection/retail/",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Iowa Department of Inspections, Appeals, and Licensing",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Kansas Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Cabinet for Health and Family Services, Department for Public Health, Food Safety Branch",
+          "url": "https://www.chfs.ky.gov/agencies/dph/dphps/fsb/Pages/default.aspx",
+          "covers": "retail food program (run by local health departments), food manufacturing, home-based processing and microprocessing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "902 KAR 45:005, Kentucky food code (adopts the 2013 FDA Food Code)",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/902/045/005/"
+      },
+      "note": "Local health departments carry out the retail food program in each county under state rules.",
+      "source_urls": [
+        "https://www.chfs.ky.gov/agencies/dph/dphps/fsb/Pages/default.aspx",
+        "https://apps.legislature.ky.gov/law/kar/titles/902/045/005/",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Louisiana Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2001 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maine Department of Health and Human Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        },
+        {
+          "name": "Maine Department of Agriculture",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2009 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maryland Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports no Food Code edition adopted.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Massachusetts Department of Public Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of Agriculture & Rural Development",
+          "url": "https://www.michigan.gov/mdard/licensing/food/foodest/food-establishment-licensing-guide-determine-which-agency-to-contact",
+          "covers": "grocery stores, bakeries and other places that mainly sell, store or make food"
+        }
+      ],
+      "lookup_url": "https://www.michigan.gov/mdard/licensing/findafirm",
+      "rules": {
+        "cite": "Michigan Food Law, Act 92 of 2000, and the Michigan Modified Food Code (2009)",
+        "url": null
+      },
+      "note": "Local health departments license restaurants, bars and food trucks, not MDARD; MDARD's firm search covers only MDARD licenses such as grocery stores.",
+      "source_urls": [
+        "https://www.michigan.gov/mdard/licensing/food/service",
+        "https://www.michigan.gov/mdard/licensing/food/foodest/food-establishment-licensing-guide-determine-which-agency-to-contact",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Minnesota Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        },
+        {
+          "name": "Minnesota Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Mississippi Department of Health",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Mississippi Department of Agriculture and Commerce",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Missouri Department of Health and Senior Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2009 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Montana Department of Health and Human Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nebraska Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nevada Department of Agriculture/ Division of Animal Industry/Food Safety Program",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2009 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Hampshire Department of Health and Human Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2001 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Mexico Environment Department",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New York State Department of Health",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "New York State Department of Agriculture",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2001 Food Code for one agency and none adopted for the other.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "North Carolina Department of Health and Human Services",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "North Dakota Department of Health and Human Services - Food and Lodging Unit",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Department of Health",
+          "url": "https://odh.ohio.gov/know-our-programs/food-safety-program/welcome-to",
+          "covers": "food service operations (restaurants, food trucks, caterers), licensed and inspected by local health districts"
+        },
+        {
+          "name": "Ohio Department of Agriculture, Division of Food Safety",
+          "url": "https://agri.ohio.gov/divisions/food-safety/Retail",
+          "covers": "retail food establishment rules (licensed by local health districts), cottage food and home bakeries"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Ohio Adm. Code Chapter 3717-1 (State of Ohio Uniform Food Safety Code); R.C. Chapter 3717",
+        "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3717-1"
+      },
+      "note": "Local health districts license and inspect under state rules; FDA lists Ohio on the 2022 Food Code; no statewide inspection search was found.",
+      "source_urls": [
+        "https://agri.ohio.gov/divisions/food-safety/Retail",
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-3717-1",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oklahoma State Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oregon Department of Health/Food Pools and Lodging",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Oregon Department of Agriculture",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Agriculture",
+          "url": "https://www.pa.gov/agencies/pda/food/food-safety/retail-food-inspection-reports",
+          "covers": "eating and drinking places and retail food facilities under its jurisdiction"
+        }
+      ],
+      "lookup_url": "https://www.pafoodsafety.pa.gov/Web/Inspection/PublicInspectionSearch.aspx",
+      "rules": {
+        "cite": "7 Pa. Code Chapter 46 (adopts the FDA Food Code)",
+        "url": null
+      },
+      "note": "Some counties and cities (including Allegheny, Bucks, Delaware, Erie, Montgomery and Philadelphia) run their own inspections.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/pda/food/food-safety/retail-food-inspection-reports",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Rhode Island Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "South Dakota Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 1995 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Tennessee Department of Health",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Tennessee Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2009 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Department of State Health Services, Retail Food Safety Unit",
+          "url": "https://www.dshs.texas.gov/retail-food-establishments",
+          "covers": "retail food establishment permits where DSHS has jurisdiction, and Texas cottage food production guidance"
+        }
+      ],
+      "lookup_url": "https://vo.ras.dshs.state.tx.us/datamart/login.do",
+      "rules": null,
+      "note": "Many cities and counties run their own permits; DSHS publishes a jurisdiction map to find the right health department.",
+      "source_urls": [
+        "https://www.dshs.texas.gov/retail-food-establishments",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Utah Department of Health and Human Services",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Utah Department of Agriculture and Food",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2022 and 2022 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Vermont Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2001 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Virginia Department of Health",
+          "url": null,
+          "covers": "restaurants"
+        },
+        {
+          "name": "Virginia Department of Agriculture and Consumer Services",
+          "url": null,
+          "covers": "retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 and 2022 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Washington State Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2017 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "West Virginia Department of Health",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "W. Va. Code St. R. 64CSR17, Food Establishments (effective April 1, 2023)",
+        "url": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=64-17"
+      },
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=64-17",
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Wisconsin Department of Agriculture Trade and Consumer Protection",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Wyoming Department of Agriculture",
+          "url": null,
+          "covers": "restaurants and retail food stores"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency as named in FDA's 2025 Food Code adoption report (the agency's own page was not read yet); FDA reports the 2013 with supplement Food Code.",
+      "source_urls": [
+        "https://www.fda.gov/media/195946/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://odh.ohio.gov/know-our-programs/food-safety-program/welcome-to",
+      "on": "2026-12-21",
+      "result": "fetch failed (client error at the site)"
+    },
+    {
+      "url": "https://www.health.ny.gov/environmental/indoors/food_safety/regs.htm",
+      "on": "2026-12-21",
+      "result": "fetch failed (client error at the site)"
+    },
+    {
+      "url": "https://regs.health.ny.gov/content/section-14-1190-permits-application-fees-issuance-inspection",
+      "on": "2026-12-21",
+      "result": "fetch failed (client error at the site)"
+    },
+    {
+      "url": "https://www.in.gov/health/food-protection/files/Retail-Food-Establishment-Sanitation-Requirements-410-IAC-7-26-3.pdf",
+      "on": "2026-12-21",
+      "result": "not fetched: shared web-fetch budget exhausted"
+    }
+  ],
+  "gaps": [
+    "42 rows are partial: the agency comes only from FDA's 2025 Food Code adoption report (Table 5), so the agency link in those rows points to that FDA report, not the agency's own site. The shared web-search budget for this turn ran out and the shared fetch budget was exhausted repeatedly, so those agencies' own pages, inspection lookups and food code rules were not read.",
+    "Agency names in the partial rows are as FDA's report prints them; some may be out of date or styled differently on the agency's own site (for example FDA prints 'Connecticut Department of Consumer Protections' and 'Montana Department of Health and Human Services').",
+    "The fetch tool served stored copies of several pages rather than live ones: FDA's 2025 adoption report (stored December 16, 2026), FDA's adoption page (December 20), Ohio Adm. Code Chapter 3717-1 (November 22) and others; changes since then were not checked.",
+    "New York's Department of Health pages (food service regulations and 10 NYCRR 14-1.190) failed at the site, so New York's permitting split (state, county and New York City) was not confirmed.",
+    "Ohio has no statewide restaurant inspection search that was found; inspection records are kept by each local health district. The Ohio Department of Health food safety page failed to load.",
+    "Cottage food or home food processing agencies were confirmed only for Ohio (Department of Agriculture), Kentucky (Food Safety Branch home-based processing and microprocessing) and Texas (DSHS cottage food production page linked); other states were not checked.",
+    "Local licensing under state rules is confirmed only for Ohio, Michigan, Kentucky, California, Texas and Pennsylvania (some counties and cities); many other states also license through local health departments, but this was not read on a source.",
+    "FDA reports two state agencies with no Food Code edition adopted (Maryland Department of Health and the New York State Department of Health for restaurants); their own food rules were not read."
+  ]
+}

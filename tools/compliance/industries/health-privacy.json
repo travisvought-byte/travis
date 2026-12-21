@@ -266,7 +266,7 @@
     {
      "q": "Can I charge a search and retrieval fee to a patient asking for their own records?",
      "a": "no",
-     "detail": "Patients may be charged only a reasonable, cost-based fee for copying and postage. In Ohio, total costs to a patient or their representative must be the reasonable cost-based amounts federal law allows, and electronic copies are capped at $50 total.",
+     "detail": "Patients may be charged only a reasonable, cost-based fee for copying and postage. In Ohio, total costs to a patient or their representative must be the reasonable cost-based amounts federal law allows, and the statute's text caps electronic copies at $50 total. The Ohio Department of Health adjusts the state's copy fee amounts each year; its 2026 list was not confirmed here, so check the Department's Medical Records Price Index before you set prices.",
      "citation": "45 CFR 164.524(c)(4); R.C. 3701.741(B)(1)",
      "source_ids": [
       "hhs-privacy-summary",
@@ -2388,6 +2388,16 @@
    "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.526",
    "on": "2026-12-19",
    "result": "client error, nothing retrieved"
+  },
+  {
+   "url": "https://odh.ohio.gov/know-our-programs/medical-records-price-index/resources/medicalrecordspriceindex",
+   "on": "2026-12-21",
+   "result": "loaded a page titled Medical Records Price Index 2023 with no fee amounts (download not included); not a review of 2026 fees"
+  },
+  {
+   "url": "https://odh.ohio.gov/about-us/offices-bureaus-and-departments/ogc/medical-records-idex",
+   "on": "2026-12-21",
+   "result": "failed at site (client error); nothing retrieved"
   }
  ],
  "gaps": [
@@ -2397,7 +2407,7 @@
   "Status of the Security Rule proposal (July 2027 projected final action) comes from a law firm summary of Reginfo.gov dated July 2026; the Fall 2026 Unified Agenda was not checked.",
   "Penalty amounts are HHS's 2025 inflation-adjusted figures (91 FR 3665); HHS published notice that it will make no 2026 adjustment. HHS's Privacy Rule summary page shows lower annual caps for lower tiers, which reflect a 2019 OCR enforcement discretion notice that was not read here.",
   "The eCFR text of 45 CFR 164.520 still prints the reproductive health notice items (b)(1)(ii)(F)-(H) that the Purl court vacated; HHS's status page says not to build notices around them. Whether HHS has appealed or formally removed them was not confirmed.",
-  "Ohio's current (2026) adjusted medical record copy fees from the Ohio Department of Health were not read; the dollar figures cited are those in the text of R.C. 3701.741 as posted on codes.ohio.gov.",
+  "Ohio's current (2026) adjusted medical record copy fees from the Ohio Department of Health were not confirmed: ODH's 'Medical Records Price Index 2026' address returned the 2023 page with no amounts, and its Office of General Counsel index page failed to load on December 21, 2026. The dollar figures cited are those in the text of R.C. 3701.741 as posted on codes.ohio.gov.",
   "Ohio R.C. 1349.19 penalty amounts (in R.C. 1349.192) were not read.",
   "No SBA Office of Advocacy letter on the HIPAA Security Rule proposal was confirmed (the shared web-fetch limit ran out).",
   "Some regulation paragraph citations (for example 164.302, 164.506, 164.514(d), 164.312 sub-paragraphs) rely on HHS's Privacy and Security Rule summary pages rather than a fresh read of each section. Committee names in push_back were not checked against a page this session.",

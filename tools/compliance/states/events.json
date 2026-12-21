@@ -1,0 +1,1029 @@
+{
+  "course": "events",
+  "as_of": "2026-12-21",
+  "what": "The state agency that permits or inspects amusement rides and inflatables (bounce houses, slides) used at fairs, festivals and events, or a note that the state has no state program.",
+  "national": [
+    {
+      "title": "Directory of State Amusement Ride Safety Officials (May 2015)",
+      "url": "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "U.S. Federal and State Amusement Ride Regulation (last 50-state update April 2017)",
+      "url": "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/",
+      "publisher": "Saferparks / RidesDatabase.org",
+      "kind": "secondary",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride safety inspection per both lists; CPSC lists the Department of Revenue's Business and License Tax Division as contact.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alaska Department of Labor and Workforce Development, Labor Standards and Safety, Mechanical Inspection",
+          "url": "https://labor.alaska.gov/lss/mihome.htm",
+          "covers": "annual inspections of amusement rides, water slides, go-karts and ziplines"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The section's page does not say whether inflatables are covered or cite the amusement ride law.",
+      "source_urls": [
+        "https://labor.alaska.gov/lss/mihome.htm",
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "A.R.S. 44-1799.62 (municipality and county powers)",
+        "url": "https://www.azleg.gov/ars/44/01799-62.htm"
+      },
+      "note": "No state agency; cities and counties may run permit programs, and state law requires insurance and annual inspection.",
+      "source_urls": [
+        "https://www.azleg.gov/ars/44/01799-62.htm",
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arkansas Department of Labor, Division of Amusement Ride Inspection",
+          "url": "https://www.arkansas.gov/labor",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Department of Industrial Relations, Division of Occupational Safety and Health (Cal/OSHA), Amusement Ride and Tramway Unit",
+          "url": "https://dir.ca.gov/dosh/ARoffices.htm",
+          "covers": "temporary (portable) and permanent amusement rides"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Labor Code 7900-7932; 8 CCR 3900-3920 (temporary rides)",
+        "url": null
+      },
+      "note": "The state page does not say whether inflatables fall under the temporary ride program; ask the unit.",
+      "source_urls": [
+        "https://dir.ca.gov/dosh/ARoffices.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Colorado Division of Oil and Public Safety, Amusement Rides and Devices Program",
+          "url": "https://ops.colorado.gov/Amusements/RegisteredOperatorsList",
+          "covers": "amusement ride and device permits and operator registration"
+        }
+      ],
+      "lookup_url": "https://ops.colorado.gov/Amusements/RegisteredOperatorsList",
+      "rules": null,
+      "note": "The program publishes its list of registered ride operators and their permit standing.",
+      "source_urls": [
+        "https://ops.colorado.gov/Amusements/RegisteredOperatorsList"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Delaware Office of State Fire Marshal",
+          "url": "https://www.statefiremarshal.delaware.gov",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Florida Department of Agriculture and Consumer Services, Division of Consumer Services, Bureau of Fair Rides Inspection",
+          "url": "https://fairrides.fdacs.gov/",
+          "covers": "temporary and permanent amusement rides, go-kart tracks, water rides and ziplines"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "s. 616.242, F.S.; Fla. Admin. Code Chapter 5J-18",
+        "url": "https://www.flrules.org/gateway/RuleNo.asp?ID=5J-18.002"
+      },
+      "note": "",
+      "source_urls": [
+        "https://fairrides.fdacs.gov/",
+        "https://www.flrules.org/gateway/RuleNo.asp?ID=5J-18.002"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the Insurance and Safety Fire Commissioner, Safety Fire Division, Safety Engineering Section",
+          "url": "https://rules.sos.ga.gov/GAC/120-3-27",
+          "covers": "amusement rides; unpowered inflatables are exempt"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "O.C.G.A. Title 25, Chapter 15; Ga. Comp. R. & Regs. 120-3-27",
+        "url": "https://rules.sos.ga.gov/GAC/120-3-27"
+      },
+      "note": "Agency link is the state rule page; Rule 120-3-27-.05 exempts unpowered playground equipment, including inflatables.",
+      "source_urls": [
+        "https://rules.sos.ga.gov/GAC/120-3-27"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Hawaii Department of Labor and Industrial Relations, HIOSH Boiler and Elevator Inspection Branch",
+          "url": "https://labor.hawaii.gov/hiosh/home/boilers-elevators-amusement-rides/",
+          "covers": "permits to operate amusement rides"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Boiler and Elevator Safety Law; Hawaii Administrative Rules Chapter 12-250 (Amusement Rides)",
+        "url": null
+      },
+      "note": "The branch's page does not mention inflatables.",
+      "source_urls": [
+        "https://labor.hawaii.gov/hiosh/home/boilers-elevators-amusement-rides/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Illinois Department of Labor, Amusement Ride and Attraction Safety Division",
+          "url": "https://labor.illinois.gov/rides.html",
+          "covers": "carnival rides, inflatables (moonwalks, bounce houses), zip lines, trampoline parks and other attractions"
+        }
+      ],
+      "lookup_url": "https://labor.illinois.gov/rides/permitted-rides.html",
+      "rules": {
+        "cite": "Amusement Ride and Attraction Safety Act, 430 ILCS 85; 56 Ill. Adm. Code 6000",
+        "url": null
+      },
+      "note": "",
+      "source_urls": [
+        "https://labor.illinois.gov/rides.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Indiana Department of Homeland Security, Elevators and Amusement Rides Section (State Fire Marshal)",
+          "url": "https://www.in.gov/dhs/fire-and-building-safety/elevators-and-amusement-rides",
+          "covers": "amusement ride permits, licenses and inspections"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Permits run through the IDHS Public Safety Portal; ride records are available by public records request.",
+      "source_urls": [
+        "https://in.gov/dhs/fire-and-building-safety/elevators-and-amusement-rides"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Iowa Workforce Development, Division of Labor (Amusement Ride Inspections)",
+          "url": "https://www.iowaworkforce.org/labor/amusement.htm",
+          "covers": "amusement rides and concessions: annual inspection and Labor Commissioner permit"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Iowa Code Chapter 88A; Division of Labor rules chapters 61 and 62",
+        "url": null
+      },
+      "note": "The program page read looks dated (it links a 2015 permit form), so confirm the current agency before relying on it.",
+      "source_urls": [
+        "https://www.iowaworkforce.org/labor/amusement.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Kansas Department of Labor, Division of Industrial Safety and Health",
+          "url": "https://www.dol.ks.gov",
+          "covers": "amusement ride safety"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Department of Agriculture, amusement ride inspection program",
+          "url": "https://www.kyagr.com/Content.aspx?PageId=312",
+          "covers": "amusement rides and attractions, including air inflatables, carnivals and water parks"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "302 KAR 16:020 (authority KRS 247.234 and 247.236)",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/302/016/020/"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.kyagr.com/Content.aspx?PageId=312",
+        "https://apps.legislature.ky.gov/law/kar/titles/302/016/020/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Louisiana Office of State Fire Marshal (Amusements licensing)",
+          "url": "https://www.lasfm.org/",
+          "covers": "amusement ride licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The Fire Marshal's site lists Amusements under Licensing; CPSC's 2015 directory names its Mechanical Safety Division.",
+      "source_urls": [
+        "https://www.lasfm.org/",
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maine Department of Public Safety, Office of State Fire Marshal",
+          "url": "https://www.maine.gov/dps/fmo/index.htm",
+          "covers": "amusement rides (per CPSC 2015 directory)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CPSC's 2015 directory names this office for rides; its home page does not mention rides.",
+      "source_urls": [
+        "https://www.maine.gov/dps/fmo/index.htm",
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maryland Department of Labor, Division of Labor and Industry, Safety Inspection Unit",
+          "url": "https://www.dllr.maryland.gov/labor/safety/amus.shtml",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "CPSC's 2015 directory lists this unit under the former Department of Labor, Licensing and Regulation; link as listed there, not yet confirmed on its current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Massachusetts Office of Public Safety and Inspections",
+          "url": "https://www.mass.gov/orgs/office-of-public-safety-and-inspections",
+          "covers": "amusement device inspection program"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "M.G.L. c. 140, s. 205A; 520 CMR 5.00",
+        "url": null
+      },
+      "note": "Owners apply for inspections through the office's Inspections and Permitting System portal.",
+      "source_urls": [
+        "https://www.mass.gov/doc/amusement-device-safety-inspection-program-2026-presentation/download"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of Licensing and Regulatory Affairs, Bureau of Construction Codes, Ski-Amusement Section",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/ski-amusement-section",
+          "covers": "carnival and amusement rides and traveling shows"
+        }
+      ],
+      "lookup_url": "https://aca-prod.accela.com/LARA/Cap/CapHome.aspx?module=Devices&TabName=Devices",
+      "rules": {
+        "cite": "Carnival-Amusement Safety Act, 1966 PA 225",
+        "url": null
+      },
+      "note": "Lookup is LARA's Accela license check, which the state's page links for ski and amusement licenses.",
+      "source_urls": [
+        "https://www.michigan.gov/lara/bureau-list/bcc/sections/ski-amusement-section"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Minnesota Department of Labor and Industry, Construction Codes and Licensing Division",
+          "url": "https://www.revisor.leg.state.mn.us/statutes/?id=184B",
+          "covers": "amusement ride law (Minn. Stat. ch. 184B, per CPSC 2015 directory)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride inspection statute in CPSC's 2015 directory; cities and municipalities handle rides locally.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Missouri Division of Fire Safety, Amusement Ride Safety",
+          "url": "https://dfs.dps.mo.gov/programs/amusement/",
+          "covers": "mechanical rides, dry slides over 20 feet, bungee devices and climbing walls over 10 feet"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "RSMo 316.200-316.237; 11 CSR 40-6.010 to 40-6.100",
+        "url": null
+      },
+      "note": "The division's page does not mention inflatables; it publishes a list of qualified ride inspectors.",
+      "source_urls": [
+        "https://dfs.dps.mo.gov/programs/amusement/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride inspections required per CPSC's 2015 directory; the health department only asks to be told of recalls.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nebraska Department of Labor, Office of Safety and Labor Standards, Elevator/Amusement Ride Program",
+          "url": "https://www.dol.nebraska.gov/",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride inspection agency in CPSC's 2015 directory; local agencies such as Clark County handle rides.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Hampshire Department of Safety, Tramway and Amusement Ride Safety",
+          "url": "https://www.nh.gov",
+          "covers": "amusement ride safety"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Community Affairs, Division of Codes and Standards, Carnival-Amusement Ride Safety Unit",
+          "url": "https://www.nj.gov/dca/codes/offices/rides.shtml",
+          "covers": "carnival and amusement rides, including inflatables"
+        }
+      ],
+      "lookup_url": "https://www.nj.gov/dca/codes/publications/pdf_rides/permitted_rides.pdf",
+      "rules": {
+        "cite": "Carnival and Amusement Ride Safety Act; N.J.A.C. 5:14A",
+        "url": null
+      },
+      "note": "Lookup is the state's downloadable list of permitted rides by owner.",
+      "source_urls": [
+        "https://www.nj.gov/dca/codes/offices/rides.shtml"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Mexico Regulation and Licensing Department, Construction Industries Division, Carnival Ride Insurance Program",
+          "url": "https://www.rld.state.nm.us/construction/Carnival_Ride_Insurance_Program.aspx",
+          "covers": "carnival ride insurance"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New York State Department of Labor, Division of Safety and Health",
+          "url": "https://dol.ny.gov/amusement-device-permitting-new-york-state",
+          "covers": "amusement device, viewing stand and tent operating permits"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Operators apply each year through the department's MPWR system at least 10 days before first use.",
+      "source_urls": [
+        "https://dol.ny.gov/amusement-device-permitting-new-york-state",
+        "https://dol.ny.gov/guide-amusement-device-operators-new-york-state-p217"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "N.C. Department of Labor, Elevator and Amusement Device Bureau",
+          "url": "https://www.labor.nc.gov/safety-and-health/amusement-device",
+          "covers": "amusement devices; inflatables no longer inspected since House Bill 600 (2023)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Amusement Device Safety Act, G.S. Chapter 95, Article 14B; 13 NCAC 15",
+        "url": null
+      },
+      "note": "The bureau says House Bill 600 (October 10, 2023) removed inflatables from its program, so it no longer inspects them.",
+      "source_urls": [
+        "https://www.labor.nc.gov/safety-and-health/amusement-device"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride inspection agency in the 2015 and 2017 lists; CPSC shows oversight as locally determined.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Department of Agriculture, Division of Amusement Ride Safety and Fairs",
+          "url": "https://agri.ohio.gov/",
+          "covers": "amusement rides, including inflatables: annual operating permits and inspections"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "R.C. Chapter 993; Ohio Adm. Code Chapter 901:9-1",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-993"
+      },
+      "note": "Owners schedule inspections and pay permits in the department's account-only web portal; there is no public ride lookup.",
+      "source_urls": [
+        "https://codes.ohio.gov/ohio-revised-code/chapter-993",
+        "https://apps.agri.ohio.gov/amusementrides/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oklahoma Department of Labor, Safety Standards Division, Amusement Ride Safety",
+          "url": "https://www.oklahoma.gov/labor/safety-and-health/safety-standards/amusement-rides.html",
+          "covers": "amusement rides and inflatable amusement devices: annual inspections and stickers"
+        }
+      ],
+      "lookup_url": "https://www.oklahoma.gov/content/dam/ok/en/labor/documents/compliance-lists/amusement/2026/december/Amusement%20Show%20Directory%20-%20December%202026.pdf",
+      "rules": null,
+      "note": "Lookup is the department's monthly Amusement Ride Directory of registered operators.",
+      "source_urls": [
+        "https://www.oklahoma.gov/labor/safety-and-health/safety-standards/amusement-rides.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oregon Department of Consumer and Business Services, Building Codes Division",
+          "url": "https://www.bcd.oregon.gov",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; the division's home page read today does not mention rides.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Agriculture, Division of Amusement Rides and Attractions",
+          "url": "https://www.pa.gov/en/agencies/pda/consumer-protection/amusement-rides-and-attractions.html",
+          "covers": "amusement rides and attractions; licenses ride inspectors, including for inflatables"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Amusement Ride Inspection Act; 7 Pa. Code Chapter 139",
+        "url": null
+      },
+      "note": "The department posts amusement events scheduled in the next 72 hours at its Ride Safe site.",
+      "source_urls": [
+        "https://www.pa.gov/en/agencies/pda/consumer-protection/amusement-rides-and-attractions.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Rhode Island Department of Administration, Building Code Commission",
+          "url": "https://www.ribcc.ri.gov/amusement",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Labor, Licensing and Regulation",
+          "url": "https://www.scstatehouse.gov/code/t41c018.php",
+          "covers": "amusement ride operating permits and inspections"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "South Carolina Amusement Rides Safety Code, S.C. Code Title 41, Chapter 18",
+        "url": "https://www.scstatehouse.gov/code/t41c018.php"
+      },
+      "note": "Agency link is the statute; section 41-18-30(C) excludes air-supported structures, which may include some inflatables.",
+      "source_urls": [
+        "https://www.scstatehouse.gov/code/t41c018.php"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state ride inspection statute in CPSC's 2015 directory; oversight is local.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Tennessee Department of Labor & Workforce Development, Amusement Device Unit",
+          "url": "https://www.tn.gov/workforce/employers/safety---health/regulations-compliance/regulations---compliance-redirect/amusement-devices.html",
+          "covers": "amusement devices, including inflatables, carnivals, zip lines and haunted houses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Rules are set by the Elevator and Amusement Device Safety Board; the page cites no section numbers.",
+      "source_urls": [
+        "https://www.tn.gov/workforce/employers/safety---health/regulations-compliance/regulations---compliance-redirect/amusement-devices.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Department of Insurance, Amusement Rides Program",
+          "url": "https://tdi.texas.gov/commercial/lcamuseinfo.html",
+          "covers": "amusement rides, including inflatables: insurance and annual inspection certificates"
+        }
+      ],
+      "lookup_url": "https://tdi.texas.gov/commercial/lcamcurrentsticker.html",
+      "rules": {
+        "cite": "Occupations Code Chapter 2151; 28 TAC 5.9001-5.9014",
+        "url": null
+      },
+      "note": "TDI does not inspect rides itself; the owner's insurer inspects and TDI issues compliance stickers.",
+      "source_urls": [
+        "https://tdi.texas.gov/commercial/lcamuseinfo.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Virginia Department of Housing and Community Development (with local building inspection departments)",
+          "url": "https://www.dhcd.virginia.gov/amusement-device",
+          "covers": "Virginia Amusement Device Regulations; DHCD issues the inspection seal"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Virginia Amusement Device Regulations (2021)",
+        "url": null
+      },
+      "note": "Local building departments enforce the state rules and certified inspectors inspect; DHCD issues the seal.",
+      "source_urls": [
+        "https://www.dhcd.virginia.gov/amusement-device"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Washington State Department of Labor & Industries, Amusement Ride Safety (Electrical Program)",
+          "url": "https://www.lni.wa.gov/licensing-permits/other-licenses-permits/amusement-ride-safety-permits-and-inspections/",
+          "covers": "amusement rides and structures, including inflatables"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Chapter 67.42 RCW; Chapter 296-403A WAC",
+        "url": null
+      },
+      "note": "Each ride or inflatable must show a valid L&I decal near the operator's station.",
+      "source_urls": [
+        "https://www.lni.wa.gov/licensing-permits/other-licenses-permits/amusement-ride-safety-permits-and-inspections/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "West Virginia Division of Labor, Safety Section, Consumer Safety (Amusement Rides and Attractions)",
+          "url": "https://labor.wv.gov/safety/consumer-safety/amusement-rides-attractions",
+          "covers": "amusement rides and amusement attractions"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Inspected rides carry a current-year decal or security seal.",
+      "source_urls": [
+        "https://labor.wv.gov/safety/consumer-safety/amusement-rides-attractions"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Wisconsin Department of Safety and Professional Services, Industry Services",
+          "url": "https://www.dsps.wisconsin.gov/Home",
+          "covers": "amusement ride inspection"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Agency and link as listed in CPSC's 2015 directory; not yet confirmed on the agency's current page.",
+      "source_urls": [
+        "https://www.cpsc.gov/s3fs-public/DirectoryofStateAmusementRideSafetyOfficials.pdf",
+        "https://ridesdatabase.org/saferparks/u-s-regulatory-agencies/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.dsps.wisconsin.gov/Home",
+      "on": "2026-12-21",
+      "result": "robots.txt unreachable; not fetched"
+    },
+    {
+      "url": "https://www.ribcc.ri.gov/amusement",
+      "on": "2026-12-21",
+      "result": "site error; nothing retrieved"
+    },
+    {
+      "url": "https://www.dllr.maryland.gov/labor/safety/amus.shtml",
+      "on": "2026-12-21",
+      "result": "robots.txt unreachable; not fetched"
+    },
+    {
+      "url": "https://www.ct.gov/dcp/cwp/view.asp?a=1622&q=481848",
+      "on": "2026-12-21",
+      "result": "returned binary data; no readable page"
+    },
+    {
+      "url": "https://dbs.idaho.gov",
+      "on": "2026-12-21",
+      "result": "302 redirect to dopl.idaho.gov; not followed"
+    },
+    {
+      "url": "https://www.lasfm.org/amusements/amusements-contact-information/",
+      "on": "2026-12-21",
+      "result": "refused: shared fetch budget exhausted"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/44/01799-63.htm",
+      "on": "2026-12-21",
+      "result": "refused: shared fetch budget exhausted (44-1799.62 was read instead)"
+    }
+  ],
+  "gaps": [
+    "The only official all-state list found is CPSC's Directory of State Amusement Ride Safety Officials from May 2015. Rows that say 'Agency and link as listed in CPSC's 2015 directory' (AR, DE, KS, MD, MN, NE, NH, NM, OR, RI, WI) were not confirmed on a current agency page; names and links may have changed (for example, Maryland's department is now named differently and Idaho's Division of Building Safety address now redirects to another agency).",
+    "The no-state-license rows for AL, MS, MT, NV, ND and SD rest on CPSC's 2015 directory and Saferparks' 2017 list, not on a current state page; a state may have passed a ride law since. Arizona's is confirmed in its statute (A.R.S. 44-1799.62): cities and counties, not the state, run permits.",
+    "Left not-checked: Connecticut (the 2015 agency page returned no readable text, and the program may have moved), District of Columbia (CPSC listed the Department of Consumer and Regulatory Affairs, which no longer exists under that name), Idaho (CPSC's entry cites Illinois statutes, and the agency address redirects), Utah (CPSC says no statute but Saferparks lists a state agency), Vermont (CPSC lists the Secretary of State with no inspections) and Wyoming (CPSC gives no information).",
+    "Whether inflatables are covered was not stated on the pages read for CA, FL, IN, MA, MI, MO, NY, PA, VA and WV. Georgia exempts unpowered inflatables, North Carolina removed inflatables from its program in 2023 (House Bill 600), and South Carolina excludes air-supported structures.",
+    "The optional second agency (State Fire Marshal for tents and outdoor events) was not researched for any state except where the Fire Marshal is itself the ride agency (DE, IN, LA, ME, MO), because the shared fetch and search budgets ran out.",
+    "Work stopped early because the session's shared web search budget (200 per turn) and fetch budget (400 per hour) ran out; about 50 pages were read. The remaining partial rows can be upgraded by reading each agency's current ride program page and statute."
+  ]
+}

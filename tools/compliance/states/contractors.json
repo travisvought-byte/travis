@@ -1,0 +1,1021 @@
+{
+  "course": "contractors",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses or registers construction contractors: the general or residential contractor board where the state has one, otherwise the state agency that licenses trade contractors such as electrical, plumbing and HVAC.",
+  "national": [
+    {
+      "title": "State Licensing Information",
+      "url": "https://www.nascla.org/state-licensing-information",
+      "publisher": "National Association of State Contractors Licensing Agencies (NASCLA)",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "NASCLA State Contractor Licensing Research: Summarization of Licensing Requirements (copy filed with the Vermont Legislature, February 2018)",
+      "url": "https://legislature.vermont.gov/Documents/2018/WorkGroups/Senate%20Government%20Operations/Office%20of%20Professional%20Regulation/Possible%20Sunrise%20for%20Home%20Builders/OPR~Sandra%20Vitzthum~NASCLA%20State%20Research~2-8-2018.pdf",
+      "publisher": "NASCLA, filed by the Vermont Office of Professional Regulation",
+      "kind": "secondary",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alabama Licensing Board for General Contractors",
+          "url": "https://genconbd.alabama.gov/default.aspx",
+          "covers": "general contractors"
+        },
+        {
+          "name": "Alabama Home Builders Licensure Board",
+          "url": null,
+          "covers": "residential home builders"
+        },
+        {
+          "name": "Alabama Electrical Contractors Board",
+          "url": "https://aecb.alabama.gov/",
+          "covers": "electrical contractors"
+        },
+        {
+          "name": "Alabama Plumbers & Gas Fitters Examining Board",
+          "url": "https://pgfb.alabama.gov/",
+          "covers": "plumbers and gas fitters"
+        },
+        {
+          "name": "Alabama Board of Heating, Air Conditioning and Refrigeration Contractors",
+          "url": "https://www.hacr.alabama.gov/",
+          "covers": "HVAC and refrigeration contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Alabama splits contractor licensing among several boards.",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alaska Department of Commerce, Community, and Economic Development, Division of Corporations, Business and Professional Licensing (Construction Contractors program)",
+          "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/ConstructionContractors/NationalOrganizations",
+          "covers": "construction contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/ConstructionContractors/NationalOrganizations"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arizona Registrar of Contractors",
+          "url": "https://roc.az.gov/",
+          "covers": "contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Arkansas Contractors Licensing Board, Arkansas Department of Labor and Licensing",
+          "url": "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/",
+          "covers": "contractors and, through its Residential Committee, new-home builders"
+        }
+      ],
+      "lookup_url": "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/find-a-licensed-contractor/",
+      "rules": null,
+      "note": "The board's former address now forwards to the Department of Labor and Licensing site.",
+      "source_urls": [
+        "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/",
+        "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/find-a-licensed-contractor/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Contractors State License Board",
+          "url": "https://www.cslb.ca.gov/",
+          "covers": "contractors in 45 license classifications"
+        }
+      ],
+      "lookup_url": "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx",
+      "rules": null,
+      "note": "The board sits within the Department of Consumer Affairs.",
+      "source_urls": [
+        "https://www.cslb.ca.gov/",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Colorado State Electrical and Examining Board of Plumbers",
+          "url": "https://www.colorado.gov/dora/dpo",
+          "covers": "electrical and plumbing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The all-state list names only Colorado's electrical and plumbing boards; general contractor rules were not read.",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Connecticut State Department of Consumer Protection",
+          "url": "https://portal.ct.gov/DCP/License-Services-Division/All-License-Applications/Home-Improvement-Applications",
+          "covers": "home improvement contractor registration"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "District of Columbia Department of Consumer & Regulatory Affairs",
+          "url": "https://dlcp.dc.gov/",
+          "covers": "contractor licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The all-state list still uses the agency's former name; its link goes to the Department of Licensing and Consumer Protection site.",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Construction Industry Licensing Board (Florida Department of Business and Professional Regulation)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/",
+          "covers": "construction contractors"
+        },
+        {
+          "name": "Florida Electrical Contractors Licensing Board",
+          "url": "https://www.myfloridalicense.com/DBPR/electrical-contractors/",
+          "covers": "electrical contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The construction board's page cites section 489.105, Florida Statutes, for its license categories.",
+      "source_urls": [
+        "https://www2.myfloridalicense.com/construction-industry/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Hawaii Contractors License Board",
+          "url": "https://cca.hawaii.gov/pvl/boards/contractor/",
+          "covers": "contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Idaho Bureau of Occupational Licenses Idaho State Contractors Board",
+          "url": "https://ibol.idaho.gov/IBOL/BoardPage.aspx?Bureau=CON",
+          "covers": "contractor registration"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Indiana Professional Licensing Agency (Plumbing Commission)",
+          "url": "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information",
+          "covers": "plumbing contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "IC 25-28.5",
+        "url": null
+      },
+      "note": "Plumbers are the only contractors Indiana licenses; general, electrical and HVAC contractors are licensed by cities and counties.",
+      "source_urls": [
+        "https://www.in.gov/core/business_guide.html",
+        "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Department of Housing, Buildings and Construction",
+          "url": "https://dhbc.ky.gov/",
+          "covers": "electrical, plumbing, HVAC and fire protection contractors"
+        }
+      ],
+      "lookup_url": "https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx",
+      "rules": null,
+      "note": "The department licenses trade contractors; no page read said whether Kentucky licenses general contractors.",
+      "source_urls": [
+        "https://dhbc.ky.gov/",
+        "https://dhbc.ky.gov/newstatic_Info.aspx?static_ID=573",
+        "https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Louisiana State Licensing Board for Contractors",
+          "url": "https://lslbc.gov/",
+          "covers": "commercial and residential contractors"
+        },
+        {
+          "name": "Louisiana State Plumbing Board",
+          "url": "https://public.spbla.com/",
+          "covers": "plumbers"
+        }
+      ],
+      "lookup_url": "https://lslbc.gov/contractor-search/",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://lslbc.gov/",
+        "https://lslbc.gov/contractor-search/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maryland Home Improvement Commission",
+          "url": "https://www.dllr.state.md.us/license/mhic/",
+          "covers": "home improvement contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of Licensing and Regulatory Affairs, Bureau of Construction Codes",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/residential-builders/lic-info/maintenance-alteration-contractor-license-information",
+          "covers": "residential builders and maintenance and alteration contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "MCL 339.2401 et seq. (Occupational Code, Article 24)",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2401"
+      },
+      "note": "The bureau's license lookup could not be opened; the bureau's page links to LARA's online verification.",
+      "source_urls": [
+        "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/residential-builders/lic-info/maintenance-alteration-contractor-license-information",
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2401"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Minnesota Department of Labor & Industry",
+          "url": "https://www.dli.mn.gov/",
+          "covers": "contractor licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Mississippi State Board of Contractors",
+          "url": "https://www.msboc.us/",
+          "covers": "commercial and residential contractors and roofers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.msboc.us/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Nevada State Contractors Board",
+          "url": "https://www.nvcontractorsboard.com/",
+          "covers": "contractors"
+        }
+      ],
+      "lookup_url": "https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx",
+      "rules": {
+        "cite": "NRS Chapter 624",
+        "url": null
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.nvcontractorsboard.com/",
+        "https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Hampshire Office of Professional Licensure and Certification",
+          "url": "https://www.oplc.nh.gov/",
+          "covers": "trade licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Mexico Construction Industries Division",
+          "url": "https://www.rld.state.nm.us/construction/",
+          "covers": "contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors",
+          "url": "https://www.nclbgc.org/",
+          "covers": "general contractors"
+        },
+        {
+          "name": "North Carolina State Board of Examiners of Electrical Contractors",
+          "url": "https://www.ncbeec.org/",
+          "covers": "electrical contractors"
+        },
+        {
+          "name": "North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors",
+          "url": "https://www.nclicensing.org/",
+          "covers": "plumbing, heating and fire sprinkler contractors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Ohio Construction Industry Licensing Board",
+          "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/DICO/OCILB/OCILB_CPW_DIC_website.pdf",
+          "covers": "electrical, HVAC, plumbing, hydronics and refrigeration contractors"
+        }
+      ],
+      "lookup_url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx",
+      "rules": {
+        "cite": "R.C. Chapter 4740",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4740"
+      },
+      "note": "Ohio licenses only these trades; residential and general contractors are not state-licensed and register with cities or counties.",
+      "source_urls": [
+        "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/DICO/OCILB/OCILB_CPW_DIC_website.pdf",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4740",
+        "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oklahoma Construction Industries Board",
+          "url": "https://www.ok.gov/cib/",
+          "covers": "construction trades"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oregon Construction Contractors Board",
+          "url": "https://www.oregon.gov/ccb/Pages/index.aspx",
+          "covers": "construction contractors and specialty licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board's license search refused automated reading.",
+      "source_urls": [
+        "https://www.oregon.gov/ccb/Pages/index.aspx",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Office of Attorney General",
+          "url": "https://www.attorneygeneral.gov/businesses-and-organizations/home-improvement-contractor-registration/",
+          "covers": "home improvement contractor registration"
+        }
+      ],
+      "lookup_url": "https://hicsearch.attorneygeneral.gov/",
+      "rules": {
+        "cite": "Home Improvement Consumer Protection Act, 73 P.S. § 517.1 et seq.",
+        "url": null
+      },
+      "note": "Pennsylvania registers home improvement contractors rather than licensing them, and since July 1, 2009 local governments may not separately license or register them.",
+      "source_urls": [
+        "https://www.attorneygeneral.gov/businesses-and-organizations/home-improvement-contractor-registration/",
+        "https://www.attorneygeneral.gov/resources/home-improvement-contractor-registration/contractor-frequently-asked-questions/",
+        "https://hicsearch.attorneygeneral.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Rhode Island Contractors' Registration and Licensing Board",
+          "url": "https://crb.ri.gov/",
+          "covers": "contractor registration and licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "South Carolina Contractors Licensing Board",
+          "url": "https://llr.sc.gov/",
+          "covers": "contractors"
+        },
+        {
+          "name": "South Carolina Residential Builders Commission",
+          "url": "https://llr.sc.gov/res/",
+          "covers": "residential builders"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Tennessee Board for Licensing Contractors",
+          "url": "https://www.tn.gov/commerce/section/contractors-home-improvement",
+          "covers": "contractors and home improvement"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Department of Licensing and Regulation",
+          "url": "https://www.tdlr.texas.gov/index.htm",
+          "covers": "electricians, air conditioning and refrigeration contractors"
+        }
+      ],
+      "lookup_url": "https://www.tdlr.texas.gov/LicenseSearch/",
+      "rules": null,
+      "note": "No page read said whether Texas licenses general contractors.",
+      "source_urls": [
+        "https://www.tdlr.texas.gov/index.htm",
+        "https://www.tdlr.texas.gov/LicenseSearch/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Utah Construction Trades Bureau - Division of Occupational and Professional Licensing",
+          "url": "https://www.dopl.utah.gov/",
+          "covers": "construction trades"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Vermont Office of Professional Regulation",
+          "url": "https://sos.vermont.gov/opr/",
+          "covers": "professional and trade licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board for Contractors, Virginia Department of Professional and Occupational Regulation",
+          "url": "https://www.dpor.virginia.gov/Boards/Contractors/",
+          "covers": "Class A, B and C contractor firms and tradesmen"
+        }
+      ],
+      "lookup_url": "https://www.dpor.virginia.gov/LicenseLookup",
+      "rules": {
+        "cite": "Code of Virginia, Title 54.1, Chapter 11",
+        "url": null
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.dpor.virginia.gov/Boards/Contractors/",
+        "https://www.dpor.virginia.gov/LicenseLookup",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Washington State Department of Labor & Industries",
+          "url": "https://lni.wa.gov/",
+          "covers": "contractor registration and trades licensing"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Washington registers contractors through this department.",
+      "source_urls": [
+        "https://lni.wa.gov/",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Contractor Licensing Board (administered by the WV Division of Labor)",
+          "url": "https://labor.wv.gov/licensing",
+          "covers": "contractors under the Contractor Licensing Act"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board's own verification site refused automated reading.",
+      "source_urls": [
+        "https://labor.wv.gov/licensing",
+        "https://www.nascla.org/state-licensing-information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.nascla.org/",
+      "on": "2026-12-21",
+      "result": "proxy refused direct connection (403); page read through the fetch tool instead"
+    },
+    {
+      "url": "https://www.com.ohio.gov/dico/ocilb/",
+      "on": "2026-12-21",
+      "result": "client error, page not retrieved"
+    },
+    {
+      "url": "https://wvclboard.wv.gov/verify/",
+      "on": "2026-12-21",
+      "result": "robots disallowed, not retrieved"
+    },
+    {
+      "url": "https://aca-prod.accela.com/LARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+      "on": "2026-12-21",
+      "result": "client error, not retrieved"
+    },
+    {
+      "url": "https://www.nclbgc.org/",
+      "on": "2026-12-21",
+      "result": "robots disallowed, not retrieved"
+    },
+    {
+      "url": "https://www.tn.gov/commerce/section/contractors-home-improvement",
+      "on": "2026-12-21",
+      "result": "client error, not retrieved"
+    },
+    {
+      "url": "https://roc.az.gov/",
+      "on": "2026-12-21",
+      "result": "read, but the stored copy showed no agency name or lookup link"
+    },
+    {
+      "url": "https://sos.ga.gov/georgia-state-licensing-board-residential-and-general-contractors",
+      "on": "2026-12-21",
+      "result": "client error, not retrieved"
+    },
+    {
+      "url": "https://www.njconsumeraffairs.gov/hic/Pages/default.aspx",
+      "on": "2026-12-21",
+      "result": "client error, not retrieved"
+    },
+    {
+      "url": "https://www.commerce.alaska.gov/CBP/Main/",
+      "on": "2026-12-21",
+      "result": "robots disallowed, not retrieved"
+    },
+    {
+      "url": "https://search.ccb.state.or.us/search/",
+      "on": "2026-12-21",
+      "result": "robots disallowed, not retrieved"
+    }
+  ],
+  "gaps": [
+    "Web search and page fetches ran out partway (shared limits), so 16 states stay not-checked: Delaware, Georgia, Illinois, Iowa, Kansas, Maine, Massachusetts, Missouri, Montana, Nebraska, New Jersey, New York, North Dakota, South Dakota, Wisconsin and Wyoming. NASCLA's current all-state page does not list them.",
+    "Leads for those 16 states from NASCLA's 2018 research summary (secondary, dated, agency pages not read, so not used in rows): Georgia State Licensing Board for Residential and General Contractors; Massachusetts Office of Consumer Affairs and Business Regulation (home improvement); New Jersey Division of Consumer Affairs (home improvement registration); Iowa and Montana contractor registration through their labor departments; Nebraska Department of Labor registration; Illinois, Kansas, Maine, Missouri, New York, South Dakota, Wisconsin and Wyoming showed no state general or residential contractor license in that summary.",
+    "Rows marked partial with only the NASCLA list as source (AL, AZ, CO, CT, DC, HI, ID, MD, MN, NH, NM, NC, OK, RI, SC, TN, UT, VT) use NASCLA's agency names and its links switched to https; those agency pages were not opened, and some links look dated (for example Maryland's dllr.state.md.us and New Mexico's rld.state.nm.us addresses).",
+    "NASCLA's list is partly out of date: it still names DC's Department of Consumer & Regulatory Affairs, its Alabama Home Builders Licensure Board link points to the electrical board's site (so that agency has no URL here), its Arkansas and Louisiana links now forward to new addresses, and it lists Kentucky's Department of Professional Licensing where the trade licenses read here come from the Department of Housing, Buildings and Construction.",
+    "No page read said whether Kentucky, Texas, New Hampshire, Colorado or Minnesota license general contractors at the state level, so none of those rows uses no-state-license.",
+    "The fetch tool served stored copies for several pages (copies dated December 16 to 21, 2026, and a few undated); facts were taken from those copies.",
+    "Statute pages were read only for Ohio (R.C. Chapter 4740) and Michigan (MCL 339.2401); other rules citations come from the agency's own page (PA, IN, VA, NV) and carry no statute link.",
+    "Florida's construction board page links to no lookup; DBPR's license search was not reached. North Carolina's general contractor board site refused automated reading."
+  ]
+}

@@ -71,21 +71,23 @@
  "first_steps": [
   {
    "step": "Get the right individual license for every service you do",
-   "detail": "Cosmetologist 1,500 hours of school, hair designer 1,000, esthetician 600, manicurist 200, natural hair stylist 450, barber 1,800 (or 1,000 if already a cosmetologist or hair designer). Applicants must be at least 16.",
-   "citation": "R.C. 4713.28; R.C. 4709.07",
+   "detail": "Cosmetologist 1,500 hours of school, hair designer 1,000, esthetician 600, manicurist 200, natural hair stylist 450, barber 1,800 (or 1,000 if already a cosmetologist or hair designer). Applicants must be at least 16. State fees under the board's current fee rule: the exam application is $40 ($55 for barbers), the first practicing license is $45 ($30 for a barber license), and each renewal is $65. Restoring a lapsed license costs the renewal fee plus $45 for each missed renewal period, up to three.",
+   "citation": "R.C. 4713.28; R.C. 4709.07; Ohio Adm.Code 4713-1-17",
    "source_ids": [
     "orc-4713-28",
-    "orc-4709-07"
+    "orc-4709-07",
+    "oac-4713-1-17"
    ]
   },
   {
    "step": "License the shop before you open",
-   "detail": "A salon needs a salon license that lists the branches it may offer, and a licensed person in charge whenever it is open. A barber shop needs a barber shop license, a licensed barber in immediate charge, and an initial inspection. Shop licenses do not move to a new owner or address.",
-   "citation": "R.C. 4713.41; R.C. 4709.09; R.C. 4713.55",
+   "detail": "A salon needs a salon license that lists the branches it may offer, and a licensed person in charge whenever it is open. A barber shop needs a barber shop license, a licensed barber in immediate charge, and an initial inspection. Shop licenses do not move to a new owner or address. A new salon or barber shop license, or one for a new owner or name, costs $85; each renewal costs $75.",
+   "citation": "R.C. 4713.41; R.C. 4709.09; R.C. 4713.55; Ohio Adm.Code 4713-1-17",
    "source_ids": [
     "orc-4713-41",
     "orc-4709-09",
-    "orc-4713-55"
+    "orc-4713-55",
+    "oac-4713-1-17"
    ]
   },
   {
@@ -2215,6 +2217,14 @@
    "title": "Update on House Bill 1560 (July 30, 2021)",
    "url": "https://www.tdlr.texas.gov/news/2021/07/30/update-on-house-bill-1560",
    "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-4713-1-17",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (Legislative Service Commission)",
+   "title": "Ohio Adm.Code 4713-1-17, Fees (effective Jan. 2, 2025)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-17",
+   "retrieved_on": "2026-12-21"
   }
  ],
  "attempts": [
@@ -2242,13 +2252,18 @@
    "url": "https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/annual_report/FY_25_Annual_Report_10292025.pdf",
    "on": "2026-12-21",
    "result": "not fetched: hourly fetch limit reached"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-9-03",
+   "on": "2026-12-21",
+   "result": "not fetched; shared fetch budget exhausted"
   }
  ],
  "gaps": [
   "The board's own home page (cos.ohio.gov) was not read this session; its address comes from the board's annual report link. The regulator entry cites the statute instead.",
-  "Body art approval fees are set by each local board of health under Ohio Adm.Code 3701-9-03; that rule was not read (fetch budget ran out), so no fee amounts are given.",
+  "Body art approval fees are set by each local board of health; Ohio Adm.Code 3701-9-03 was not read (shared fetch budget ran out again on December 21, 2026), so who sets them and any state limits were not confirmed and no fee amounts are given.",
   "Ohio Adm.Code 3701-9-02 (what a body art approval application must contain, temporary or event approvals) was not read.",
-  "Current Ohio salon, barber shop and individual license fees and renewal cycles were not confirmed from a current rule; only the independent contractor fee ($75, renewal $70, Ohio Adm.Code 4713-13-02) is given. The 2020 LSC report's fee figures are internally inconsistent and old.",
+  "Ohio license fees come from Ohio Adm.Code 4713-1-17 (effective January 2, 2025), read from the fetch tool's stored copy dated December 3, 2026; the rule lists fees by statute section, so the course groups cosmetology, hair design, esthetics, manicuring and natural hair styling under R.C. 4713.28. Advanced, instructor, boutique and tanning fees, and how long each renewal period runs for shop licenses, were not confirmed. The board's own fees page (cos.ohio.gov/for-licensees/fees) was not read.",
   "No official list of every state's cosmetology and barber boards was read, so state_directory is null.",
   "The 2024 OSHA hazard communication text (29 CFR 1910.1200) itself was not read; the program requirements come from OSHA's nail salon page and the January 15, 2026 compliance-date rule.",
   "IRS Publication 4902 is dated February 2011; its 1099 form and dollar figures are out of date, so the course does not repeat them.",

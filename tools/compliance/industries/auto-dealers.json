@@ -409,7 +409,7 @@
     {
      "q": "Can I leave the doc fee out of my advertised price?",
      "a": "yes",
-     "detail": "Tax, title, registration and a documentary fee may be left out, but the fee cannot exceed Ohio's cap: the lesser of the yearly inflation-adjusted amount the registrar publishes or 10% of the price (not counting tax, title, registration and negative equity).",
+     "detail": "Tax, title, registration and a documentary fee may be left out, but the fee cannot exceed Ohio's cap: the lesser of the yearly inflation-adjusted amount the registrar publishes or 10% of the price (not counting tax, title, registration and negative equity). The yearly amount starts from $250 and is adjusted by the consumer price index since July 1, 2006, each September. The current dollar figure was not confirmed here; check the registrar's posted amount before you set your fee.",
      "citation": "Ohio Adm.Code 109:4-3-16(B)(21); R.C. 4517.261",
      "source_ids": [
       "oac-109-4-3-16",
@@ -2191,7 +2191,7 @@
   }
  ],
  "gaps": [
-  "Ohio's current documentary service charge cap in dollars was not confirmed: R.C. 4517.261 says the registrar publishes it on a Department of Public Safety page, and the BMV fees page read (bmv.ohio.gov/doc-fees.aspx) did not list it. The outcomes of the FTC's pending Asbury and Lindsay Chevrolet cases were not read.",
+  "Ohio's current documentary service charge cap in dollars was not confirmed: R.C. 4517.261 sets a $250 base adjusted each September by the CPI since July 1, 2006, and says the registrar publishes the amount on a Department of Public Safety page, but the BMV fees page read (bmv.ohio.gov/doc-fees.aspx) did not list it and a December 21, 2026 search of the BMV and Public Safety sites found no page that does. The outcomes of the FTC's pending Asbury and Lindsay Chevrolet cases were not read.",
   "The FTC's civil penalty figure of $53,088 per violation is its January 2025 number; any 2026 inflation adjustment was not confirmed.",
   "No primary source was found listing every state's dealer licensing agency, so state_directory is empty.",
   "The Safeguards Rule's final small-institution exemption (fewer than 5,000 consumers) and which parts it excuses were not read from 16 CFR 314 itself; the SBA Advocacy letter confirms only that the FTC proposed it. See the Customer data course.",

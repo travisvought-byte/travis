@@ -1,0 +1,1120 @@
+{
+  "course": "tax-preparers",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses or registers paid tax return preparers where one exists, plus the state tax agency that sets e-file rules and preparer notices.",
+  "national": [
+    {
+      "title": "FTA Members (state tax agencies)",
+      "url": "https://taxadmin.org/fta-members/",
+      "publisher": "Federation of Tax Administrators",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "2018 Annual Report to Congress, Most Serious Problem 7: Return Preparer Oversight (names the seven states with minimum competency standards for unenrolled preparers)",
+      "url": "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf",
+      "publisher": "Taxpayer Advocate Service (IRS)",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Alabama Department of Revenue",
+          "url": "https://revenue.alabama.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "State of Alaska Department of Revenue",
+          "url": "https://dor.alaska.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Arizona Department of Revenue",
+          "url": "https://www.azdor.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Arkansas Department of Finance and Administration",
+          "url": "https://www.dfa.arkansas.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Tax Education Council (CTEC)",
+          "url": "https://ctec.org/",
+          "covers": "registers non-exempt paid tax preparers (CTEC Registered Tax Preparers)"
+        },
+        {
+          "name": "California Franchise Tax Board (FTB)",
+          "url": "https://www.ftb.ca.gov/tax-pros/california-tax-education-council.html",
+          "covers": "state income tax, e-file rules; penalizes preparers not registered with CTEC"
+        }
+      ],
+      "lookup_url": "https://ctec.org/verify",
+      "rules": {
+        "cite": "Cal. Bus. & Prof. Code sections 22250 to 22259 (Tax Preparation Act); Rev. & Tax. Code 19167(d)",
+        "url": "https://ctec.org/about-us/legislative-authority/"
+      },
+      "note": "CPAs, enrolled agents and California attorneys are exempt from CTEC registration.",
+      "source_urls": [
+        "https://ctec.org/verify",
+        "https://ctec.org/about-us/legislative-authority/",
+        "https://www.ftb.ca.gov/tax-pros/california-tax-education-council.html",
+        "https://taxadmin.org/fta-members/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Colorado Department of Revenue",
+          "url": "https://www.colorado.gov/tax",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Connecticut Department of Revenue Services",
+          "url": "https://portal.ct.gov/drs/practitioners/paid-preparers/preparers",
+          "covers": "issues paid preparer and RAL or RAC facilitator permits; state tax administration and e-file rules"
+        }
+      ],
+      "lookup_url": "https://portal.ct.gov/DCP/License-Services-Division/License-Division/Verify-a-License-Permit-or-Registration",
+      "rules": null,
+      "note": "A permit is required for anyone paid to prepare more than 10 Connecticut or federal income tax returns for Connecticut clients; DRS links to the Department of Consumer Protection lookup.",
+      "source_urls": [
+        "https://portal.ct.gov/drs/practitioners/paid-preparers/preparers",
+        "https://portal.ct.gov/drs/fraud/tax-preparers/hiring-a-preparer",
+        "https://taxadmin.org/fta-members/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Delaware Division of Revenue",
+          "url": "https://revenue.delaware.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Washington, D.C.: Office of the Chief Financial Officer",
+          "url": "https://cfo.dc.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Florida Department of Revenue",
+          "url": "https://floridarevenue.com/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Georgia Department of Revenue",
+          "url": "https://dor.georgia.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Hawaii Department of Taxation",
+          "url": "https://tax.hawaii.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Idaho State Tax Commission",
+          "url": "https://tax.idaho.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Illinois Department of Revenue",
+          "url": "https://www2.illinois.gov/rev/",
+          "covers": "state tax administration, e-file rules; enforces the State Tax Preparer Oversight Act and can bar preparers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "State Tax Preparer Oversight Act, 35 ILCS 35; 86 Ill. Adm. Code 100.9910",
+        "url": "https://ilga.gov/ftp/JCAR/AdminCode/086/08600100GG99100R.html"
+      },
+      "note": "No state preparer license; IRS PTIN still required, and Illinois returns must show it.",
+      "source_urls": [
+        "https://ilga.gov/ftp/JCAR/AdminCode/086/08600100GG99100R.html",
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Indiana Department of Revenue",
+          "url": "https://www.in.gov/dor/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Iowa Department of Revenue",
+          "url": "https://tax.iowa.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Kansas Department of Revenue",
+          "url": "https://www.ksrevenue.org/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Kentucky Department of Revenue",
+          "url": "https://revenue.ky.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Louisiana Department of Revenue",
+          "url": "https://revenue.louisiana.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Maine Revenue Services",
+          "url": "https://www.maine.gov/revenue/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Maryland Board of Individual Tax Preparers (Maryland Department of Labor)",
+          "url": "https://labor.maryland.gov/license/taxprep/",
+          "covers": "registers individual tax preparers who serve Marylanders"
+        },
+        {
+          "name": "Office of the Comptroller of Maryland",
+          "url": "https://www.marylandtaxes.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": "https://www.dllr.state.md.us/cgi-bin/ElectronicLicensing/OP_search/OP_search.cgi?calling_app=TAX::TAX_qselect",
+      "rules": {
+        "cite": "Md. Code, Business Occupations and Professions, Title 21; COMAR 09.38",
+        "url": "https://labor.maryland.gov/license/law/taxpreplaw.shtml"
+      },
+      "note": "",
+      "source_urls": [
+        "https://labor.maryland.gov/license/taxprep/",
+        "https://labor.maryland.gov/license/law/taxpreplaw.shtml",
+        "https://taxadmin.org/fta-members/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Massachusetts Department of Revenue",
+          "url": "https://www.mass.gov/orgs/massachusetts-department-of-revenue",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Michigan Department of Treasury",
+          "url": "https://www.michigan.gov/treasury",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Minnesota Department of Revenue",
+          "url": "https://www.revenue.state.mn.us/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Mississippi Department of Revenue",
+          "url": "https://dor.ms.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Missouri Department of Revenue",
+          "url": "https://dor.mo.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Montana Department of Revenue",
+          "url": "https://mtrevenue.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Nebraska Department of Revenue",
+          "url": "https://revenue.nebraska.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Nevada Secretary of State",
+          "covers": "registers document preparation services, which include paid tax return preparers (NRS 240A.100)"
+        },
+        {
+          "name": "State of Nevada Department of Taxation",
+          "url": "https://tax.nv.gov/",
+          "covers": "state tax administration (Nevada has no personal income tax)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "NRS Chapter 240A, Document Preparation Services (tax return preparers in NRS 240A.030)",
+        "url": "https://www.leg.state.nv.us/NRS/NRS-240A.html"
+      },
+      "note": "CPAs and Nevada attorneys are exempt; the Secretary of State's site showed a bot check, so its page and lookup are not linked.",
+      "source_urls": [
+        "https://www.leg.state.nv.us/NRS/NRS-240A.html",
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "New Hampshire Department of Revenue Administration",
+          "url": "https://revenue.nh.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "New Jersey Division of Taxation",
+          "url": "https://www.state.nj.us/treasury/taxation/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "New Mexico Taxation and Revenue Department",
+          "url": "https://tax.newmexico.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New York State Department of Taxation and Finance",
+          "url": "https://tax.ny.gov/",
+          "covers": "registers paid tax return preparers and refund anticipation loan or check facilitators; state tax administration and e-file rules"
+        }
+      ],
+      "lookup_url": "https://www.tax.ny.gov/tp/reg/tpreg_list.htm",
+      "rules": {
+        "cite": "N.Y. Tax Law section 32, Registration of tax return preparers",
+        "url": "https://www.nysenate.gov/legislation/laws/TAX/32"
+      },
+      "note": "The department's searchable list of registered preparers is published on data.ny.gov.",
+      "source_urls": [
+        "https://www.tax.ny.gov/tp/reg/tpreg_list.htm",
+        "https://www.nysenate.gov/legislation/laws/TAX/32",
+        "https://taxadmin.org/fta-members/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "North Carolina Department of Revenue",
+          "url": "https://www.ncdor.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "North Dakota Office of the State Tax Commissioner",
+          "url": "https://www.nd.gov/tax/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Ohio Department of Taxation",
+          "url": "https://tax.ohio.gov/",
+          "covers": "enforces the preparer e-file requirement for Ohio income tax returns and decides opt-out requests and penalty waivers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "R.C. 5747.082, Use of electronic filing by tax preparers",
+        "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.082"
+      },
+      "note": "No state preparer license; IRS PTIN still required. Preparers of more than eleven original Ohio returns must e-file them.",
+      "source_urls": [
+        "https://codes.ohio.gov/ohio-revised-code/section-5747.082",
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Oklahoma Tax Commission",
+          "url": "https://www.ok.gov/tax",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oregon Board of Tax Practitioners",
+          "url": "https://www.oregon.gov/obtp/Pages/index.aspx",
+          "covers": "licenses tax preparers and tax consultants who prepare Oregon personal income tax returns for pay"
+        },
+        {
+          "name": "Oregon Department of Revenue",
+          "url": "https://www.oregon.gov/DOR/Pages/index.aspx",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": "https://public.orlicensing.oregon.gov/OBTPPublic/LPRBrowser.aspx",
+      "rules": {
+        "cite": "ORS 673.605 to 673.740",
+        "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors673.html"
+      },
+      "note": "Paid preparers of Oregon personal income tax returns must be licensed or registered with the board.",
+      "source_urls": [
+        "https://www.oregon.gov/obtp/Pages/index.aspx",
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors673.html",
+        "https://taxadmin.org/fta-members/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Revenue",
+          "url": "https://www.revenue.pa.gov/Pages/default.aspx",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "State of Rhode Island Department of Taxation",
+          "url": "https://www.tax.ri.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Revenue",
+          "url": "https://dor.sc.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "South Dakota Department of Revenue",
+          "url": "https://dor.sd.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Tennessee Department of Revenue",
+          "url": "https://www.tn.gov/revenue/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Office of the Comptroller of Texas",
+          "url": "https://comptroller.texas.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Utah State Tax Commission",
+          "url": "https://tax.utah.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Vermont Department of Taxes",
+          "url": "https://tax.vermont.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Virginia Department of Taxation",
+          "url": "https://tax.virginia.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Washington Department of Revenue",
+          "url": "https://dor.wa.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "West Virginia Tax Division",
+          "url": "https://tax.wv.gov/Pages/default.aspx",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "State of Wisconsin Department of Revenue",
+          "url": "https://www.revenue.wi.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "Wyoming Department of Revenue",
+          "url": "https://revenue.wyo.gov/",
+          "covers": "state tax administration, e-file rules and preparer notices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "No state preparer license; IRS PTIN still required.",
+      "source_urls": [
+        "https://taxadmin.org/fta-members/",
+        "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/07/ARC18_Volume1_MSP_07_ReturnPreparer.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://taxadmin.org/tax-agencies/",
+      "on": "2026-12-21",
+      "result": "state list loads by script map; no names or links in fetched text"
+    },
+    {
+      "url": "https://nvsosuat.nv.gov/licensing/document-preparation-services",
+      "on": "2026-12-21",
+      "result": "test site; redirected to https://www.nvsos.gov/"
+    },
+    {
+      "url": "https://www.nvsos.gov/",
+      "on": "2026-12-21",
+      "result": "bot-protection page (Incapsula); not read"
+    }
+  ],
+  "gaps": [
+    "The list of states that regulate paid preparers comes from the Taxpayer Advocate's 2018 report (seven states: CA, CT, IL, MD, NV, NY, OR). No newer official all-state list was found, so a state that added a preparer law after 2018 would be missed; every other row is marked no-state-license on that basis.",
+    "Illinois is on that 2018 list, but its State Tax Preparer Oversight Act sets PTIN, signing and bar rules rather than a state license, so it is marked no-state-license with the Act as its rule.",
+    "Connecticut: the paid preparer permit statute was not read on an official page, so the row carries the DRS program pages and the permit lookup but no statute citation.",
+    "Nevada: the Secretary of State's site showed a bot check, so the agency page and any registrant search are not linked; the row rests on NRS 240A.",
+    "New York's verify page links a searchable list on data.ny.gov (the state open data portal); the row links the Tax Department's own page.",
+    "Revenue department names and links for the 44 rows without a state preparer program are as the Federation of Tax Administrators lists them and were not each opened; a few may have moved (for example Colorado and Oklahoma). Rhode Island and Wyoming were listed with http links and are written here as https.",
+    "The District of Columbia row names the Office of the Chief Financial Officer as FTA lists it; DC's Office of Tax and Revenue within it was not separately confirmed.",
+    "State preparer e-file mandates and preparer notices were read only for Ohio (R.C. 5747.082); other states' e-file rules are not linked.",
+    "The shared web search and fetch budgets ran out during this work, which limited the number of statutes and lookup pages read."
+  ]
+}

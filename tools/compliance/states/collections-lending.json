@@ -1,0 +1,854 @@
+{
+  "course": "collections-lending",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses consumer lenders (small loans and installment loans) and, where the state licenses them, collection agencies.",
+  "national": [
+    {
+      "title": "NMLS Consumer Access (license lookup for companies licensed through NMLS)",
+      "url": "https://www.nmlsconsumeraccess.org/",
+      "publisher": "Conference of State Bank Supervisors / State Regulatory Registry LLC",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "Non-depository Financial Services Regulators (CSBS contacts directory)",
+      "url": "https://www.csbs.org/csbs-mortgage-contacts-directory",
+      "publisher": "Conference of State Bank Supervisors",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Department of Financial Protection and Innovation",
+          "url": "https://dfpi.ca.gov/regulated-industries/california-financing-law/",
+          "covers": "California Financing Law lender and broker licenses; debt collector licenses"
+        }
+      ],
+      "lookup_url": "https://portal.dfpi.ca.gov/csp?id=ssp_license_search",
+      "rules": {
+        "cite": "California Financing Law, Fin. Code 22000 et seq.; Debt Collection Licensing Act, Fin. Code 100000 et seq.",
+        "url": null
+      },
+      "note": "Both licenses are applied for through NMLS; debt collector licenses also show on NMLS Consumer Access.",
+      "source_urls": [
+        "https://dfpi.ca.gov/regulated-industries/california-financing-law/",
+        "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Connecticut Department of Banking, Consumer Credit Division",
+          "url": "https://portal.ct.gov/dob/consumer-credit-division/consumer-credit-division/consumer-credit-main",
+          "covers": "consumer collection agency licenses (records filed through NMLS)"
+        }
+      ],
+      "lookup_url": "https://portal.ct.gov/dob/about-dob/index-pages/verify-a-license",
+      "rules": {
+        "cite": "Conn. Gen. Stat. 36a-800 to 36a-814 (consumer collection agencies)",
+        "url": null
+      },
+      "note": "The small loan lender license was not confirmed on a page read here.",
+      "source_urls": [
+        "https://portal.ct.gov/DOB/Consumer-Credit-Licensing-Info/Consumer-Credit-Licensing-Information/Collection-Agency-Licensing-Information"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Florida Office of Financial Regulation",
+          "url": "https://flofr.gov/",
+          "covers": "consumer finance licenses; consumer and commercial collection agency licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The Office's license-type list includes consumer finance and consumer collection agency licenses; statute chapters were not confirmed.",
+      "source_urls": [
+        "https://flofr.gov/sitepages/documents/FinanceCodes.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Georgia Department of Banking and Finance",
+          "url": "https://dbf.georgia.gov/installment-lenders/installment-lender-license-search-administrative-action-search",
+          "covers": "installment lender licenses"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": null,
+      "note": "The department points license checks for installment lenders to NMLS Consumer Access; collection agency licensing was not checked.",
+      "source_urls": [
+        "https://dbf.georgia.gov/node/14601"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana Department of Financial Institutions",
+          "url": "https://www.in.gov/dfi/licensing-and-applications/consumer-credit-licensing",
+          "covers": "consumer loan license (through NMLS) and small loan license (filed with the department)"
+        },
+        {
+          "name": "Indiana Secretary of State, Securities Division",
+          "url": "https://securities.sos.in.gov/general-information/collection-agency/",
+          "covers": "collection agency licenses (through NMLS)"
+        }
+      ],
+      "lookup_url": "https://extranet.dfi.in.gov/",
+      "rules": {
+        "cite": "Indiana Code 25-11 (collection agencies); consumer and small loan licenses under the Indiana Code as linked by the DFI",
+        "url": null
+      },
+      "note": "Collection agency licenses can be checked on NMLS Consumer Access.",
+      "source_urls": [
+        "https://www.in.gov/dfi/licensing-and-applications/consumer-credit-licensing",
+        "https://securities.sos.in.gov/general-information/collection-agency/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Department of Financial Institutions",
+          "url": "https://kfi.ky.gov/",
+          "covers": "consumer loan company licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "KRS Subtitle 286.4 (consumer loan companies; license required, KRS 286.4-420)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38632"
+      },
+      "note": "Collection agency licensing was not checked.",
+      "source_urls": [
+        "https://www.csbs.org/csbs-mortgage-contacts-directory",
+        "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38632"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Bureau of Consumer Credit Protection",
+          "url": "https://www.maine.gov/pfr/consumercredit/industry/licensing.htm",
+          "covers": "supervised lenders (including payday lenders) and debt collectors"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": null,
+      "note": "One bureau licenses both supervised lenders and debt collectors, both through NMLS.",
+      "source_urls": [
+        "https://www.maine.gov/pfr/consumercredit/industry/licensing.htm",
+        "https://www.maine.gov/pfr/consumercredit/license_search.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of Financial Regulation (Maryland Department of Labor)",
+          "url": "https://labor.maryland.gov/finance/industry/collag.shtml",
+          "covers": "consumer lender, installment lender and collection agency licenses (through NMLS)"
+        }
+      ],
+      "lookup_url": "https://labor.maryland.gov/finance/industry/licsearch.shtml",
+      "rules": {
+        "cite": "Maryland Collection Agency Licensing Act, Md. Code, Bus. Reg. 7-101 et seq.",
+        "url": null
+      },
+      "note": "The Commissioner's NMLS transition notice (2017) lists consumer lenders, installment lenders and collection agencies as licensed through NMLS.",
+      "source_urls": [
+        "https://labor.maryland.gov/finance/industry/collag.shtml",
+        "https://www.dllr.state.md.us/finance/industry/frnmlstran.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of Insurance and Financial Services",
+          "url": "https://www.michigan.gov/en/difs/industry/con-finance-mortgage",
+          "covers": "regulatory loan (consumer loan) and deferred presentment licenses"
+        },
+        {
+          "name": "Michigan Department of Licensing and Regulatory Affairs, Bureau of Professional Licensing (Board of Collection Agencies)",
+          "url": "https://www.michigan.gov/lara/bureau-list/bpl/occ/prof/collection-agencies",
+          "covers": "collection agency licenses"
+        }
+      ],
+      "lookup_url": "https://difs.state.mi.us/locators",
+      "rules": {
+        "cite": "Regulatory Loan Act; Deferred Presentment Service Transactions Act; Occupational Code (1980 PA 299) Article 9 for collection agencies",
+        "url": null
+      },
+      "note": "Collection agency licensees are searched in LARA's license search, not the DIFS locator.",
+      "source_urls": [
+        "https://www.michigan.gov/en/difs/industry/con-finance-mortgage",
+        "https://www.michigan.gov/lara/bureau-list/bpl/occ/prof/collection-agencies"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Nebraska Collection Agency Licensing Board (Secretary of State, chairman)",
+          "url": "https://sos.nebraska.gov/node/176",
+          "covers": "collection agency licenses (applied for through NMLS)"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": {
+        "cite": "Nebraska Collection Agency Act; rules at 433 NAC Chapter 2",
+        "url": "https://www.nebraska.gov/rules-and-regs/regsearch/Rules/Secretary_of_State/Title-433/Chapter-2.pdf"
+      },
+      "note": "Which agency licenses Nebraska consumer installment lenders was not confirmed on a page read here.",
+      "source_urls": [
+        "https://sos.nebraska.gov/node/176"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Nevada Department of Business & Industry Financial Institutions Division",
+          "url": "https://www.fid.nv.gov/licensing/installment-loans/",
+          "covers": "installment loan licenses (applied for through NMLS); collection agency and collection manager licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "NRS Chapter 675 (installment loans)",
+        "url": null
+      },
+      "note": "The division's licensing menu also lists collection agency and collection manager licenses.",
+      "source_urls": [
+        "https://www.fid.nv.gov/licensing/installment-loans/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Division of Financial Institutions (Department of Commerce)",
+          "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/guides-and-resources/references-and-resources",
+          "covers": "small loan, short-term loan, general loan and consumer installment loan licenses"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": {
+        "cite": "R.C. Chapter 1321 (Small Loan Law 1321.01-.19; Short-Term Loan Law 1321.35-.48; Consumer Installment Loan Act incl. 1321.64)",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1321"
+      },
+      "note": "Ohio has no state license for collection agencies; R.C. 1319.12 and 1319.16 still apply.",
+      "source_urls": [
+        "https://com.ohio.gov/divisions-and-programs/financial-institutions/consumer-finance/guides-and-resources/references-and-resources",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-1321",
+        "https://codes.ohio.gov/ohio-revised-code/section-1321.64",
+        "https://clients.ohiosbdc.ohio.gov/DocumentMaster.aspx?doc=2604",
+        "https://www.nmlsconsumeraccess.org/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Department of Banking and Securities",
+          "url": "https://www.pa.gov/agencies/dobs/non-bank-licensees",
+          "covers": "consumer discount companies (consumer loans), pawnbrokers, sales finance"
+        }
+      ],
+      "lookup_url": "https://www.portal.dobs.pa.gov/pub/#pub/institutionsearch",
+      "rules": null,
+      "note": "The department's non-bank license list does not include collection agencies.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/dobs/non-bank-licensees"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Texas Office of Consumer Credit Commissioner",
+          "url": "https://occc.texas.gov/",
+          "covers": "regulated lenders, credit access businesses, pawnshops and other consumer credit licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The agency's home page shows license renewals moving to NMLS; third-party debt collector rules were not checked.",
+      "source_urls": [
+        "https://occc.texas.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Washington State Department of Financial Institutions",
+          "url": "https://dfi.wa.gov/consumer-loan-companies",
+          "covers": "consumer loan company and payday lender licenses"
+        }
+      ],
+      "lookup_url": "https://dfi.wa.gov/consumers/verify-license",
+      "rules": null,
+      "note": "The department's industry page does not cover collection agencies; who licenses them in Washington was not checked.",
+      "source_urls": [
+        "https://www.dfi.wa.gov/",
+        "https://dfi.wa.gov/industry"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "West Virginia Division of Financial Institutions",
+          "url": "https://dfi.wv.gov/regulated-consumer-lender",
+          "covers": "regulated consumer lender license"
+        },
+        {
+          "name": "West Virginia Tax Commissioner (State Tax Department)",
+          "url": "https://code.wvlegislature.gov/47-16-4/",
+          "covers": "collection agency licenses and bonds"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "W. Va. Code Chapter 46A, Article 4 (regulated consumer lenders); W. Va. Code 47-16 (collection agencies)",
+        "url": "https://code.wvlegislature.gov/47-16-4/"
+      },
+      "note": "",
+      "source_urls": [
+        "https://dfi.wv.gov/regulated-consumer-lender",
+        "https://code.wvlegislature.gov/47-16-4/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Wisconsin Department of Financial Institutions",
+          "url": "https://dfi.wi.gov/Pages/FinancialServices/LicensedFinancial/CollectionAgency.aspx",
+          "covers": "loan company, payday lender and collection agency licenses (applied for through NMLS)"
+        }
+      ],
+      "lookup_url": "https://external.dfi.wi.gov/apps/blispublicsearch/lfs-licensees",
+      "rules": {
+        "cite": "Wis. Stat. 218.04 and Wis. Admin. Code ch. DFI-Bkg 74 (collection agencies); Wis. Stat. 224.35 (NMLS use)",
+        "url": null
+      },
+      "note": "Licensees also show on NMLS Consumer Access.",
+      "source_urls": [
+        "https://dfi.wi.gov/Pages/FinancialServices/LicensedFinancial/CollectionAgency.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://mortgage.nationwidelicensingsystem.org/slr/Pages/default.aspx",
+      "on": "2026-12-21",
+      "result": "page loaded with no body text (script-rendered); state licensing requirements not readable"
+    },
+    {
+      "url": "https://mortgage.nationwidelicensingsystem.org/slr/Pages/DynamicLicenses.aspx?StateID=il",
+      "on": "2026-12-21",
+      "result": "page loaded with no body text (script-rendered); license list not readable"
+    },
+    {
+      "url": "https://publish.nationwidelicensingsystem.org/slr/PublishedStateDocuments/PA-CDC-Description.pdf",
+      "on": "2026-12-21",
+      "result": "refused: shared fetch budget exhausted"
+    },
+    {
+      "url": "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/",
+      "on": "2026-12-21",
+      "result": "refused: shared fetch budget exhausted"
+    },
+    {
+      "url": "https://www.occc.state.tx.us/",
+      "on": "2026-12-21",
+      "result": "not fetched: site robots.txt unreachable (old domain)"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/",
+      "on": "2026-12-21",
+      "result": "read, but the home page did not show consumer lender or debt collector licensing; New York row left not-checked"
+    },
+    {
+      "url": "https://www.banking.nh.gov/consumer-credit-licensees-registrants",
+      "on": "2026-12-21",
+      "result": "read, but the page did not show the license lists or agency name; New Hampshire row left not-checked"
+    },
+    {
+      "url": "https://www.nccob.gov/public/",
+      "on": "2026-12-21",
+      "result": "read, but the home page did not name consumer finance licensing or give lookup addresses; North Carolina row left not-checked"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdocc/documents/rosters/11.26.2026.SL-US.pdf",
+      "on": "2026-12-21",
+      "result": "failed at the site (client error)"
+    },
+    {
+      "url": "https://www.azdfi.gov/",
+      "on": "2026-12-21",
+      "result": "not fetched: site robots.txt unreachable (old domain)"
+    },
+    {
+      "url": "https://difi.az.gov/",
+      "on": "2026-12-21",
+      "result": "read, but the home page did not name consumer lender or collection agency licensing; Arizona row left not-checked"
+    },
+    {
+      "url": "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/aboutNMLS/BusinessReports/2019Q4%20Debt%20Collection%20Fact%20Sheet.pdf",
+      "on": "2026-12-21",
+      "result": "read; lists states licensing debt collectors in NMLS as of Dec 31, 2019 (AZ, CT, ID, IN-SOS, MA, MD, ND, OR, RI, WY) but gives no agency names, so used only as a lead"
+    }
+  ],
+  "gaps": [
+    "The NMLS Resource Center state licensing requirements pages load their content by script and returned no readable text, so no row relies on them; each row was built from the state agency's own pages or code.",
+    "34 rows are not-checked: the shared fetch budget (400 an hour for all agents) was exhausted for most of this session and web search ran out, so only about 30 pages could be read. Rows left not-checked: AL, AK, AZ, AR, CO, DE, DC, HI, ID, IL, IA, KS, LA, MA, MN, MS, MO, MT, NH, NJ, NM, NY, NC, ND, OK, OR, RI, SC, SD, TN, UT, VT, VA, WY.",
+    "The CSBS 'Non-depository Financial Services Regulators' directory names a regulator for every state, but it is a mortgage contacts list with dated agency names and http links (for example California 'Department of Business Oversight', now DFPI), so it was used only to confirm Kentucky's agency name and was not used to fill other rows.",
+    "NMLS's 2019 debt collection fact sheet lists ten states that license debt collectors through NMLS (AZ, CT, ID, IN Secretary of State, MA, MD, ND, OR, RI, WY); it is dated December 31, 2019 and names no agencies, so it was not used to fill rows.",
+    "Several rows name the collection agency licensor but not the consumer lender licensor (Maryland lender licensing comes from a 2017 NMLS transition notice; Connecticut and Nebraska lender licensing was not confirmed).",
+    "Texas: the Office of Consumer Credit Commissioner is confirmed, but which Finance Code chapters apply, whether regulated lenders are now licensed through NMLS, and the Secretary of State third-party debt collector bond were not read.",
+    "Florida: the Office of Financial Regulation's license-type list shows consumer finance and consumer collection agency licenses, but Fla. Stat. ch. 516 and ch. 559 were not read and no license search page was read.",
+    "Pennsylvania: the Department of Banking and Securities page lists the agencies' NMLS licenses without consumer discount companies, so whether CDC licenses are searchable on NMLS Consumer Access was not confirmed; the PA institution search is used as the lookup.",
+    "Kentucky, Washington and Georgia: whether these states license collection agencies was not checked.",
+    "Many pages came back as stored copies dated earlier in November or December 2026 from the fetch tool; their content was read today but the live page may have changed since the stored copy."
+  ]
+}

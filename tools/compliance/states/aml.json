@@ -1,0 +1,1175 @@
+{
+ "course": "aml",
+ "as_of": "2026-12-21",
+ "what": "The state financial regulator that licenses money transmitters (and, where the same agency does it, check cashers), with its license lookup and the state money transmission law.",
+ "national": [
+  {
+   "title": "Multistate MSB Licensing Program Phase One Checklist (participating states and agency contacts, updated April 7, 2026)",
+   "url": "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+   "publisher": "NMLS (State Regulatory Registry LLC, a CSBS subsidiary)",
+   "kind": "official",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "title": "MTMA Legislative Update, August 2026 (states that enacted the Money Transmission Modernization Act)",
+   "url": "https://www.csbs.org/mtma-legislative-update-august-2026",
+   "publisher": "Conference of State Bank Supervisors (CSBS)",
+   "kind": "official",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "title": "Non-depository Financial Services Regulators directory",
+   "url": "https://www.csbs.org/csbs-mortgage-contacts-directory",
+   "publisher": "Conference of State Bank Supervisors (CSBS)",
+   "kind": "official",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "title": "NMLS Consumer Access (public license lookup for companies licensed through NMLS)",
+   "url": "https://www.nmlsconsumeraccess.org/",
+   "publisher": "NMLS (State Regulatory Registry LLC)",
+   "kind": "official",
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Alabama Securities Commission",
+     "url": "https://asc.alabama.gov/for-industry/registration/monetary-transmission/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "Alabama Monetary Transmission Act, Ala. Code Title 8, Chapter 7A",
+    "url": null
+   },
+   "note": "Applications are made on the Commission's Form MT by mail; the page does not mention NMLS or a license lookup.",
+   "source_urls": [
+    "https://asc.alabama.gov/for-industry/registration/monetary-transmission/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Alaska Division of Banking and Securities (Department of Commerce, Community, and Economic Development)",
+     "url": "https://www.commerce.alaska.gov/web/dbs/ConsumerFinance/MoneyServiceBusinesses",
+     "covers": "money services businesses"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Alaska Uniform Money Services Act, AS 06.55",
+    "url": null
+   },
+   "note": "All licensing is done through NMLS, and the division links NMLS Consumer Access for lookups.",
+   "source_urls": [
+    "https://www.commerce.alaska.gov/web/dbs/ConsumerFinance/MoneyServiceBusinesses"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Arizona Department of Financial Institutions (AZDFI)",
+     "url": "https://difi.az.gov/industry/financial-enterprises/money-transmitters",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "AZDFI takes money transmitter applications and renewals through NMLS; Arizona adopted the MTMA in 2022 (Ch. 236).",
+   "source_urls": [
+    "https://www.csbs.org/csbs-mortgage-contacts-directory",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://difi.az.gov/industry/financial-enterprises/money-transmitters"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Arkansas Securities Department",
+     "url": "https://securities.arkansas.gov/money-services-2/",
+     "covers": "money transmitters; currency exchangers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Arkansas Uniform Money Services Act",
+    "url": null
+   },
+   "note": "The Department receives all money services business applications through NMLS; Arkansas adopted parts of the MTMA (H.B. 1438, 2023).",
+   "source_urls": [
+    "https://securities.arkansas.gov/money-services-2/",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "California Department of Financial Protection and Innovation",
+     "url": "https://dfpi.ca.gov/regulated-industries/money-transmitters/directory-of-money-transmitters/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://dfpi.ca.gov/regulated-industries/money-transmitters/directory-of-money-transmitters/",
+   "rules": null,
+   "note": "DFPI publishes its own directory of licensed money transmitters and takes money transmitter applications through NMLS; California adopted parts of the MTMA (A.B. 1498, 2022; A.B. 1116, 2023).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://dfpi.ca.gov/regulated-industries/money-transmitters/directory-of-money-transmitters/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Colorado Division of Banking",
+     "url": "https://banking.colorado.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Secondary source only (Cornell copy of 3 CCR 701-7, April 2025 version): the Division licenses money transmitters through NMLS; Colorado then adopted the MTMA (H.B. 25-1201, effective July 17, 2025).",
+   "source_urls": [
+    "https://www.law.cornell.edu/regulations/colorado/3-CCR-701-7",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Connecticut Department of Banking",
+     "url": "https://portal.ct.gov/dob",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Licenses money transmitters through NMLS and has its own Verify a License page; the NMLS checklist lists check cashing under the same department.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://portal.ct.gov/dob",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Office of the State Bank Commissioner",
+     "url": "https://banking.delaware.gov/apply-for-a-license/sale-of-checks/",
+     "covers": "sale of checks and transmission of money"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "Delaware Code Title 5, Chapter 23",
+    "url": null
+   },
+   "note": "Delaware's license is the Sale of Checks, Drafts or Money Orders License; the office lists licensed non-depository institutions on its site.",
+   "source_urls": [
+    "https://banking.delaware.gov/apply-for-a-license/sale-of-checks/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Department of Insurance, Securities and Banking",
+     "url": "https://disb.dc.gov/node/1546401",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "DISB lists the Money Transmitter and Check Casher licenses with requirements on NMLS and points to NMLS Consumer Access to verify providers.",
+   "source_urls": [
+    "https://disb.dc.gov/node/1546401"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Florida Office of Financial Regulation",
+     "url": "https://flofr.gov/",
+     "covers": "money services businesses"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "Chapter 560, Florida Statutes; Rule 69V-560.1012, F.A.C.",
+    "url": null
+   },
+   "note": "Money services business forms and fees go through the Office's own REAL System (real.flofr.com), not NMLS; the form read carried no date.",
+   "source_urls": [
+    "https://flofr.gov/sitepages/documents/OFR-560-01-Applications.pdf"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Georgia Department of Banking and Finance, Non-Depository Financial Institutions Division",
+     "url": "https://dbf.georgia.gov/money-service-businesses/money-transmitters",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://dbf.georgia.gov/money-service-businesses/msb-license-search-administrative-action-search",
+   "rules": null,
+   "note": "The department licenses both money transmitters and check cashers and runs its own MSB license search; money transmitter licensing goes through NMLS.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://dbf.georgia.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Division of Financial Institutions, Department of Commerce and Consumer Affairs",
+     "url": "https://cca.hawaii.gov/dfi/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "Hawaii Revised Statutes Chapter 489D",
+    "url": null
+   },
+   "note": "Hawaii adopted parts of the MTMA (2022 and 2023); whether filings go through NMLS was not confirmed.",
+   "source_urls": [
+    "https://cca.hawaii.gov/?p=4825",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Idaho Department of Finance",
+     "url": "https://www.finance.idaho.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Illinois Department of Financial and Professional Regulation, Consumer Credit Section",
+     "url": "https://www.idfpr.com/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; Illinois adopted the MTMA (S.B. 3412, effective January 1, 2026).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.idfpr.com/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Indiana Department of Financial Institutions",
+     "url": "https://www.in.gov/dfi/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Licenses money transmitters through NMLS; Indiana adopted the Money Transmission Modernization Act (S.B. 458, 2023), and DFI also has its own license lookup.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.in.gov/dfi/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Iowa Division of Banking (Department of Insurance and Financial Services)",
+     "url": "https://idob.iowa.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "The Finance Bureau takes money transmitter licenses through NMLS, and the division also has its own license verification page; Iowa adopted the MTMA (H.F. 675, 2023).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://idob.iowa.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Kansas Office of the State Bank Commissioner",
+     "url": "https://osbckansas.gov/consumer-mortgage-lending/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS and has its own company lookup; Kansas adopted the MTMA (H.B. 2560, effective January 1, 2025).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.osbckansas.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Kentucky Department of Financial Institutions",
+     "url": "https://kfi.ky.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Licenses money transmitters through NMLS (Non-Depository Division); the department also posts its own license search.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://kfi.ky.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Louisiana Office of Financial Institutions",
+     "url": "https://ofi.la.gov/non-depository/money-orders-transmitters/",
+     "covers": "money order sellers and money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Licenses money transmitters through NMLS and runs a separate check casher program; the statute was not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://ofi.la.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Maine Department of Professional & Financial Regulation, Bureau of Consumer Credit Protection",
+     "url": "https://www.maine.gov/pfr/consumercredit/index.shtml",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read. The NMLS checklist lists check cashing under the same agency.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Office of the Commissioner of Financial Regulation",
+     "url": "https://labor.maryland.gov/FINANCE/industry/moneytran.shtml",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Maryland Money Transmission Act, Md. Code Ann., Fin. Inst. section 12-401 et seq.; COMAR 09.03.14",
+    "url": null
+   },
+   "note": "Licenses money transmitters through NMLS and also offers its own search for regulated businesses; the NMLS checklist lists check cashing under the same office.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://labor.maryland.gov/FINANCE/industry/moneytran.shtml"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Massachusetts Division of Banks",
+     "url": "https://www.mass.gov/orgs/division-of-banks",
+     "covers": "money transmitters; check sellers; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "M.G.L. c. 169B, the money transmission law enacted by Chapter 312 of the Acts of 2024",
+    "url": null
+   },
+   "note": "Massachusetts enacted the MTMA in 2024; the April 2026 NMLS checklist still lists Foreign Transmittal Agency and Check Seller licenses, plus check cashing, under this division.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.mass.gov/ocabr/government/oca-agencies/dob-lp/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Michigan Department of Insurance and Financial Services",
+     "url": "https://www.michigan.gov/difs",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Licenses money transmitters through NMLS (Consumer Finance Section); DIFS also runs its own license locator.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.michigan.gov/difs"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Minnesota Department of Commerce, Financial Institutions Division",
+     "url": "https://mn.gov/commerce/money/non-depository/money-services-business/index.jsp",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS (the checklist also lists its check-cashing-only license) and has its own license lookup; Minnesota adopted the MTMA (2023).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://mn.gov/commerce/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Mississippi Department of Banking and Consumer Finance",
+     "url": "https://www.dbcf.state.ms.us/",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Regulates money transmitters and check cashers and takes money transmitter licenses through NMLS; Mississippi adopted the MTMA (H.B. 1428, 2025).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.dbcf.state.ms.us/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Missouri Division of Finance",
+     "url": "https://finance.mo.gov/consumer-credit-licensing/money-ordermoney-transmitter",
+     "covers": "money order and money transmitter licenses"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Mo. Rev. Stat. sections 361.900 to 361.1035 (Money Transmission Modernization Act)",
+    "url": null
+   },
+   "note": "Missouri uses NMLS for money transmitter applications, renewals and changes, and has adopted the MTMA.",
+   "source_urls": [
+    "https://finance.mo.gov/consumer-credit-licensing/money-ordermoney-transmitter"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "status": "no-state-license",
+   "agencies": [
+    {
+     "name": "Montana Division of Banking",
+     "url": "https://banking.mt.gov/moneytransmitters",
+     "covers": "none (does not regulate money transmitters)"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Montana does not license money transmitters: the Division of Banking said in April 2023 it does not regulate them.",
+   "source_urls": [
+    "https://banking.mt.gov/News/The-Challenge-of-Being-the-Only-State-Not-Regulating-Money-Transmitters"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Nebraska Department of Banking and Finance",
+     "url": "https://www.ndbf.nebraska.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Nevada Department of Business & Industry Financial Institutions Division",
+     "url": "https://fid.nv.gov/Licensing/Money_Transmitter/ISSUERS_OF_INSTRUMENTS_FOR_TRANSMISSION_OR_PAYMENT_OF_MONEY",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Nevada Revised Statutes Chapter 671",
+    "url": null
+   },
+   "note": "Applications and fees go through NMLS; Nevada adopted the MTMA (A.B. 21, 2023).",
+   "source_urls": [
+    "https://fid.nv.gov/Licensing/Money_Transmitter/ISSUERS_OF_INSTRUMENTS_FOR_TRANSMISSION_OR_PAYMENT_OF_MONEY",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "New Hampshire Banking Department",
+     "url": "https://banking.nh.gov/consumer-credit-licensees-registrants/money-transmitters",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "N.H. RSA Chapter 399-G",
+    "url": null
+   },
+   "note": "New licensing goes through NMLS; New Hampshire adopted the MTMA (H.B. 1241, 2024).",
+   "source_urls": [
+    "https://banking.nh.gov/consumer-credit-licensees-registrants/money-transmitters",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory",
+    "https://www.csbs.org/mtma-legislative-update-august-2026"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "New Jersey Department of Banking and Insurance",
+     "url": "https://nj.gov/dobi/bankdedfund/ded_moneytran.htm",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "N.J.A.C. 3:23 (money transmitter rules; annual report at N.J.A.C. 3:23-4.1)",
+    "url": null
+   },
+   "note": "The department licenses money transmitters; the statute and its licensee search were not read.",
+   "source_urls": [
+    "https://nj.gov/dobi/bankdedfund/ded_moneytran.htm"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "New Mexico Financial Institutions Division (Regulation and Licensing Department)",
+     "url": "https://www.rld.state.nm.us/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Agency named from the CSBS directory and the department's home page; the money services law and lookup were not read.",
+   "source_urls": [
+    "https://www.csbs.org/csbs-mortgage-contacts-directory",
+    "https://www.rld.state.nm.us/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "New York State Department of Financial Services",
+     "url": "https://www.dfs.ny.gov/apps_and_licensing/money_transmitters",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "New York Banking Law Article 13-B (Sections 640-652-b); Superintendent's Regulations Parts 406, 416, 417",
+    "url": null
+   },
+   "note": "DFS manages the money transmitter license through NMLS and also supervises check cashers.",
+   "source_urls": [
+    "https://www.dfs.ny.gov/apps_and_licensing/money_transmitters"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "North Carolina Commissioner of Banks Office",
+     "url": "https://www.nccob.gov/public/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; the agency's home page lists no money transmitter lookup of its own.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.nccob.gov/public/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "North Dakota Department of Financial Institutions, Consumer Division",
+     "url": "https://www.nd.gov/dfi/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Ohio Division of Financial Institutions (Superintendent of Financial Institutions, Ohio Department of Commerce)",
+     "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/financial-institutions",
+     "covers": "money transmitters; check-cashing businesses"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "R.C. Chapter 1315 (Transmitters of Money; Check-Cashing Businesses)",
+    "url": "https://codes.ohio.gov/ohio-revised-code/chapter-1315"
+   },
+   "note": "Licenses money transmitters through NMLS; the same chapter covers check-cashing licenses (R.C. 1315.21-1315.22).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://codes.ohio.gov/ohio-revised-code/chapter-1315",
+    "https://codes.ohio.gov/ohio-revised-code/section-1315.04"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Oklahoma Banking Department",
+     "url": "https://oklahoma.gov/banking/forms/money-transmitters.html",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": {
+    "cite": "Oklahoma Money Transmission Modernization Act (H.B. 3521), effective November 1, 2026",
+    "url": null
+   },
+   "note": "New money transmitter applications are filed on NMLS; since S.B. 1083 (2025) digital asset kiosk operators also need the license.",
+   "source_urls": [
+    "https://oklahoma.gov/banking/forms/money-transmitters.html"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Oregon Division of Financial Regulation",
+     "url": "https://dfr.oregon.gov/",
+     "covers": "money transmitters; check cashing"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS (the license also covers check cashing, per the NMLS checklist) and has its own license check page.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://dfr.oregon.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Pennsylvania Department of Banking and Securities",
+     "url": "https://www.pa.gov/agencies/dobs",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Money transmitters and check cashers renew their licenses through NMLS; the governing statute was not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.pa.gov/agencies/dobs",
+    "https://www.pa.gov/services/dobs/apply-for-and-manage-non-depository-licenses"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Rhode Island Department of Business Regulation, Division of Banking",
+     "url": "https://dbr.ri.gov/banking-securities-and-charitable-organizations/banking",
+     "covers": "currency transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Rhode Island calls its license a Currency Transmitter License and takes it through NMLS; the department also has its own license lookup, and the NMLS checklist lists check cashing here too.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://dbr.ri.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "South Carolina Office of the Attorney General, Money Services Division",
+     "url": "https://www.scag.gov/inside-the-office/legal-services-division/money-services/",
+     "covers": "money transmitters; check cashers; currency exchange"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "South Carolina is unusual: its Attorney General licenses money services through NMLS; it adopted the MTMA (H.B. 5068, effective January 1, 2025).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.scag.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "South Dakota Division of Banking",
+     "url": "https://banking.sd.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Tennessee Department of Financial Institutions",
+     "url": "https://www.tennessee.gov/tdfi/",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; Tennessee adopted the MTMA (S.B. 268, effective January 1, 2024), and the NMLS checklist lists check cashing under the same department.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.tennessee.gov/tdfi/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Texas Department of Banking",
+     "url": "https://www.dob.texas.gov/money-services-businesses",
+     "covers": "money services businesses"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS and has its own licensed-company search; in December 2026 the site said some web applications were offline after a cybersecurity incident.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.dob.texas.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Utah Department of Financial Institutions",
+     "url": "https://www.dfi.utah.gov/",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read. The NMLS checklist lists check cashing under the same agency.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Vermont Department of Financial Regulation",
+     "url": "https://dfr.vermont.gov/",
+     "covers": "money transmitters; check cashing and currency exchange"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter and check cashing/currency exchange licenses through NMLS; Vermont adopted the MTMA (H.B. 659, effective July 1, 2024).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://dfr.vermont.gov/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Virginia Bureau of Financial Institutions (State Corporation Commission)",
+     "url": "https://www.scc.virginia.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "Code of Virginia Title 6.2, Chapter 19.1 (Money Transmitters), enacted 2025, c. 214",
+    "url": "https://law.lis.virginia.gov/vacodefull/title6.2/chapter19.1"
+   },
+   "note": "Virginia's new money transmitter chapter (H.B. 1942) is its MTMA adoption, effective July 1, 2026, and uses NMLS.",
+   "source_urls": [
+    "https://www.csbs.org/csbs-mortgage-contacts-directory",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://law.lis.virginia.gov/vacodefull/title6.2/chapter19.1"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Washington State Department of Financial Institutions",
+     "url": "https://dfi.wa.gov/",
+     "covers": "money transmitters; check cashers"
+    }
+   ],
+   "lookup_url": "https://dfi.wa.gov/consumers/verify-license",
+   "rules": {
+    "cite": "Chapter 19.230 RCW (Uniform Money Services Act); Check Cashers and Sellers Act for check cashers",
+    "url": null
+   },
+   "note": "DFI licenses money transmitters and check cashers through NMLS; check sellers now need a money transmitter license.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://dfi.wa.gov/check-cashers/licensing"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "West Virginia Division of Financial Institutions",
+     "url": "https://dfi.wv.gov/",
+     "covers": "money transmitters; check and money order sellers; currency exchange"
+    }
+   ],
+   "lookup_url": null,
+   "rules": {
+    "cite": "W. Va. Code Chapter 32A, Article 2 (Checks and Money Order Sales, Money Transmission Services, Transportation and Currency Exchange)",
+    "url": "https://code.wvlegislature.gov/32A-2-1/"
+   },
+   "note": "The commissioner licenses under this article, and the code and the division's site both refer to NMLS; the lookup was not read.",
+   "source_urls": [
+    "https://dfi.wv.gov/",
+    "https://code.wvlegislature.gov/32A-2-1/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "status": "checked",
+   "agencies": [
+    {
+     "name": "Wisconsin Department of Financial Institutions",
+     "url": "https://www.wdfi.org/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": "https://www.nmlsconsumeraccess.org/",
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; Wisconsin adopted the MTMA (S.B. 668, effective January 1, 2025).",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/mtma-legislative-update-august-2026",
+    "https://www.wdfi.org/"
+   ],
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "status": "partial",
+   "agencies": [
+    {
+     "name": "Wyoming Department of Audit, Division of Banking",
+     "url": "https://wyomingbankingdivision.wyo.gov/",
+     "covers": "money transmitters"
+    }
+   ],
+   "lookup_url": null,
+   "rules": null,
+   "note": "Takes money transmitter licenses through NMLS; statute and lookup not read.",
+   "source_urls": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/stateresourcecenter/Shared%20Documents/Multistate%20MSB%20Licensing%20Program%20Phase%20One%20Checklist.pdf",
+    "https://www.csbs.org/csbs-mortgage-contacts-directory"
+   ],
+   "retrieved_on": "2026-12-21"
+  }
+ ],
+ "attempts": [
+  {
+   "url": "https://com.ohio.gov/wps/portal/gov/com/divisions-and-programs/financial-institutions/money-transmitters/guides-and-resources/money-transmitter-resources",
+   "on": "2026-12-21",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/money-transmitters/applications-and-forms/surrender",
+   "on": "2026-12-21",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/financial-institutions",
+   "on": "2026-12-21",
+   "result": "client error, page not retrieved"
+  },
+  {
+   "url": "https://mortgage.nationwidelicensingsystem.org/slr/Pages/Multistate-MSB-Licensing-Agreement-Program.aspx",
+   "on": "2026-12-21",
+   "result": "page loaded with no content (script-only page)"
+  },
+  {
+   "url": "https://www.nmlsconsumeraccess.org/",
+   "on": "2026-12-21",
+   "result": "page served only an outdated-browser notice; search itself not tested"
+  },
+  {
+   "url": "https://www.dfi.utah.gov/",
+   "on": "2026-12-21",
+   "result": "robots.txt could not be read; page not fetched"
+  },
+  {
+   "url": "https://www.ct.gov/dob/site/default.asp",
+   "on": "2026-12-21",
+   "result": "returned binary data; nothing read"
+  },
+  {
+   "url": "https://www.ndbf.nebraska.gov/",
+   "on": "2026-12-21",
+   "result": "robots.txt could not be read; page not fetched"
+  }
+ ],
+ "gaps": [
+  "Partial rows (ID, ME, NE, ND, SD, UT, WY) take the agency name from the NMLS Multistate MSB Licensing Program checklist (April 7, 2026) and the agency web address from the CSBS non-depository regulators directory; those agency sites were not opened, and the CSBS directory is older (several of its addresses had moved), so these addresses should be opened before publishing. Virginia's agency address is the SCC home page, shortened from the directory's older Bureau of Financial Institutions address. The UT and NE sites refused automated reads (robots.txt unreachable).",
+  "Colorado is partial from a secondary source only (Cornell's copy of 3 CCR 701-7, April 2025 version); Colorado's own Division of Banking pages were not read. New Mexico is partial: agency from the CSBS directory and the RLD home page; its money services law and lookup were not read.",
+  "Where a row's lookup is NMLS Consumer Access, NMLS use was confirmed from the NMLS multistate checklist or the agency's own page; the NMLS Consumer Access search itself served only a browser notice to our reader and was not tested.",
+  "Statute citations are given only where a page read named them; most NMLS-state rows give no statute because no statute page was read in this pass. Statute links are left blank unless the statute page itself was read (Ohio, Virginia, West Virginia).",
+  "Ohio's Department of Commerce site (com.ohio.gov) refused every fetch, so Ohio's agency address comes from search and the Ohio row rests on the Revised Code and the NMLS checklist.",
+  "MTMA adoption notes come from the CSBS MTMA Legislative Update (August 2026, read as a stored copy). Oklahoma's own page says its MTMA (H.B. 3521) took effect November 1, 2026, which postdates that CSBS update; other states may have changed since August 2026.",
+  "Check-casher coverage is noted only where a page read showed it; whether a different agency licenses check cashers was not checked in any state.",
+  "Several pages were served from the fetch tool's stored copies dated October to December 2026 rather than live same-day reads.",
+  "The shared fetch and search budgets ran out during this pass, which is why the partial rows above were not upgraded."
+ ]
+}

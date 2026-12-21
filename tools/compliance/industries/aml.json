@@ -228,10 +228,13 @@
     {
      "q": "Do I need an Ohio license to cash checks for a fee?",
      "a": "yes",
-     "detail": "Ohio bars running a check-cashing business without a license from the Superintendent of Financial Institutions. Banks, mortgage lenders and certain retail sellers are excluded from the definition.",
-     "citation": "Ohio R.C. 1315.21, 1315.22(A)",
+     "detail": "Ohio bars running a check-cashing business without a license from the Superintendent of Financial Institutions. Banks, mortgage lenders and certain retail sellers are excluded from the definition. Ohio law caps the fees: a nonrefundable investigation fee of up to $250 for a business based in Ohio (up to $1,000 if based outside Ohio), and an annual license fee of up to $500 for each location ($250 for a first license issued on or after July 1). Renewal is yearly. The exact amounts the Division charges are set under those caps and were not confirmed here, so check with the Division before you file.",
+     "citation": "Ohio R.C. 1315.21, 1315.22(A), 1315.22(D), 1315.23",
      "source_ids": [
-      "orc-1315"
+      "orc-1315",
+      "orc-1315-22",
+      "orc-1315-23",
+      "oac-1301-8-8-02"
      ]
     },
     {
@@ -247,7 +250,9 @@
    "source_ids": [
     "lii-1022-380",
     "lii-1010-430",
-    "orc-1315"
+    "orc-1315",
+    "orc-1315-22",
+    "orc-1315-23"
    ]
   },
   {
@@ -2073,6 +2078,30 @@
    "title": "GAO-22-104792, Bank Secrecy Act: Views on Proposals to Improve Banking Access for Entities Transferring Funds to High-Risk Countries (Dec. 2021)",
    "url": "https://www.gao.gov/assets/gao-22-104792.pdf",
    "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "orc-1315-22",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio R.C. 1315.22, Application for license to operate check-cashing business (fee caps in division (D))",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1315.22",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "orc-1315-23",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio R.C. 1315.23, Check-cashing license investigation, issuance and annual renewal (effective Dec. 29, 2023)",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1315.23",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "oac-1301-8-8-02",
+   "kind": "statute",
+   "publisher": "Ohio Laws and Administrative Rules (codes.ohio.gov)",
+   "title": "Ohio Adm.Code 1301:8-8-02, Check-cashing licenses (effective Sept. 19, 2016)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1301:8-8-02",
+   "retrieved_on": "2026-12-21"
   }
  ],
  "attempts": [
@@ -2100,10 +2129,20 @@
    "url": "https://www.law.cornell.edu/cfr/text/31/1027.320",
    "on": "2026-12-19",
    "result": "client error; eCFR part 1027 table shows it reserved"
+  },
+  {
+   "url": "https://mortgage.nationwidelicensingsystem.org/slr/PublishedStateDocuments/OH-DFIRenewalChecklist.pdf",
+   "on": "2026-12-21",
+   "result": "returned an empty page shell; no checklist or fees retrieved"
+  },
+  {
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-1301:8-11",
+   "on": "2026-12-21",
+   "result": "not fetched; shared fetch budget exhausted"
   }
  ],
  "gaps": [
-  "Ohio: only the Chapter 1315 table of sections and key licensing sections (1315.02-1315.07, 1315.21-1315.22) were read; check-cashing renewal (R.C. 1315.23 and later) and the Ohio Administrative Code fee rules were not read, so no Ohio fee amounts are given.",
+  "Ohio check-cashing fees: R.C. 1315.22(D) sets only maximums (investigation fee up to $250 in Ohio or $1,000 out of state; annual license fee up to $500 per location), R.C. 1315.23 and Ohio Adm.Code 1301:8-8-02 state no dollar amounts, and the Division of Financial Institutions' applications page lists no fees, so the amounts actually charged were not confirmed. Ohio money transmitter fees and any money transmitter fee rule were not read. The codes.ohio.gov pages for these sections were served from the fetch tool's stored copies dated October to December 2026.",
   "state_directory left null: the CSBS non-depository regulator directory and the NMLS state licensing pages were found in search but not read.",
   "FinCEN's MSB registration form number (commonly FinCEN Form 107) was not confirmed from a page read; the regulation says only 'such form as FinCEN may specify'.",
   "Several eCFR and Cornell pages were served from the research tool's cached copies dated October to December 2026; no amendments to these sections after those dates were found, but a same-day check of each was not possible.",

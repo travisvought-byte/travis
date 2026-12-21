@@ -1,0 +1,725 @@
+{
+  "course": "auto-dealers",
+  "as_of": "2026-12-21",
+  "what": "The state agency or board that licenses new and used motor vehicle dealers (and, where the state still does, their salespeople).",
+  "national": [],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "California Department of Motor Vehicles, Occupational Licensing",
+          "url": "https://dmv.ca.gov/portal/vehicle-industry-services/occupational-licensing/occupational-licenses/vehicle-dealer-license",
+          "covers": "vehicle dealer licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Cal. Vehicle Code § 11700 et seq.",
+        "url": null
+      },
+      "note": "The DMV dealer license page cites the Vehicle Code; it gives no public license lookup link.",
+      "source_urls": [
+        "https://dmv.ca.gov/portal/vehicle-industry-services/occupational-licensing/occupational-licenses/vehicle-dealer-license"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Department of Highway Safety and Motor Vehicles",
+          "url": "https://www.flhsmv.gov/",
+          "covers": "motor vehicle dealer licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Fla. Stat. § 320.27 (2026), Motor vehicle dealers",
+        "url": "https://m.flsenate.gov/statutes/320.27"
+      },
+      "note": "",
+      "source_urls": [
+        "https://m.flsenate.gov/statutes/320.27",
+        "https://www.flhsmv.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Illinois Secretary of State",
+          "url": "https://www.ilsos.gov/",
+          "covers": "new vehicle dealer licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "625 ILCS 5/5-101 (Illinois Vehicle Code, Chapter 5)",
+        "url": "https://ilga.gov/legislation/ilcs/documents/062500050K5-101.htm"
+      },
+      "note": "",
+      "source_urls": [
+        "https://ilga.gov/legislation/ilcs/documents/062500050K5-101.htm",
+        "https://www.ilsos.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana Secretary of State, Auto Dealer Services Division",
+          "url": "https://in.gov/sos/dealer/frequently-asked-questions",
+          "covers": "new and used dealers, auctions, salvage recyclers, transfer dealers"
+        }
+      ],
+      "lookup_url": "https://www.in.gov/sos/dealer/valid-dealers",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://faqs.in.gov/hc/en-us/articles/115005045887-How-do-I-become-an-auto-dealer",
+        "https://in.gov/sos/dealer/frequently-asked-questions",
+        "https://www.in.gov/sos/dealer/valid-dealers"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Motor Vehicle Commission",
+          "url": "https://mvc.ky.gov/Pages/default.aspx",
+          "covers": "motor vehicle dealers and salespersons"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "KRS Chapter 190 (license required, KRS 190.030)",
+        "url": "https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=57064"
+      },
+      "note": "The Commission posts a PDF list of renewed dealers rather than a search tool.",
+      "source_urls": [
+        "https://mvc.ky.gov/Pages/default.aspx",
+        "https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=57064"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Department of State, Business Compliance and Regulation Division",
+          "url": "https://www.michigan.gov/sos/industry-services/vehicle-dealers",
+          "covers": "vehicle dealer licensing and regulation"
+        }
+      ],
+      "lookup_url": "https://dsvsesvc.sos.state.mi.us/TAP/_/",
+      "rules": {
+        "cite": "Michigan Vehicle Code, MCL 257.248",
+        "url": "https://legislature.mi.gov/documents/mcl/pdf/MCL-257-248.pdf"
+      },
+      "note": "License verification is under Dealer Services in the Department of State's e-Services.",
+      "source_urls": [
+        "https://www.michigan.gov/sos/industry-services/vehicle-dealers",
+        "https://legislature.mi.gov/documents/mcl/pdf/MCL-257-248.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New York State Department of Motor Vehicles",
+          "url": "https://dmv.ny.gov/business/find-a-dmv-regulated-business",
+          "covers": "automobile and truck dealer registrations"
+        }
+      ],
+      "lookup_url": "https://process.dmv.ny.gov/FacilityLookup/",
+      "rules": null,
+      "note": "New York registers dealers; the DMV lookup shows only businesses with a current, valid registration.",
+      "source_urls": [
+        "https://dmv.ny.gov/business/find-a-dmv-regulated-business"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Bureau of Motor Vehicles, Dealer Licensing Section",
+          "url": "https://autodealers.ohio.gov/home",
+          "covers": "new and used motor vehicle dealer and salvage dealer licenses"
+        },
+        {
+          "name": "Ohio Motor Vehicle Dealers Board",
+          "url": "https://autodealers.ohio.gov/wps/portal/gov/autodealers/resources-for-dealers/board-resources/board-resources",
+          "covers": "dealer training curriculum and license cases"
+        }
+      ],
+      "lookup_url": "https://bmvonline.dps.ohio.gov/search/dealer/",
+      "rules": {
+        "cite": "R.C. Chapter 4517; Ohio Adm.Code Chapter 4501:1-3",
+        "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.10"
+      },
+      "note": "Since April 9, 2025 Ohio no longer requires a salesperson license; licenses issued before then run until they expire and cannot be renewed (R.C. 4517.10).",
+      "source_urls": [
+        "https://bmv.ohio.gov/military-expedited-dealer-license-applications.aspx",
+        "https://autodealers.ohio.gov/home",
+        "https://bmvonline.dps.ohio.gov/search/dealer/",
+        "https://codes.ohio.gov/ohio-revised-code/section-4517.10"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "State Board of Vehicle Manufacturers, Dealers, and Salespersons",
+          "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/vehicle-manufacturers-dealers-salespersons",
+          "covers": "vehicle dealers, salespersons, auctions, manufacturers and distributors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Board of Vehicles Act, Act 84 of 1983 (P.L. 306); 49 Pa. Code Chapter 19",
+        "url": "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=1983&sessInd=0&actNum=84"
+      },
+      "note": "A board in the Department of State licenses dealers and salespersons; PennDOT handles titles and dealer plates.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/vehicle-manufacturers-dealers-salespersons",
+        "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=1983&sessInd=0&actNum=84"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Department of Motor Vehicles",
+          "url": "https://www.txdmv.gov/dealers/dealer-services",
+          "covers": "dealer, manufacturer, distributor and converter licenses"
+        }
+      ],
+      "lookup_url": "https://texasdmv.my.salesforce-sites.com/dealers",
+      "rules": null,
+      "note": "The Dealer License Lookup linked from the TxDMV page runs on a Salesforce-hosted address rather than a .gov one.",
+      "source_urls": [
+        "https://www.txdmv.gov/dealers/dealer-services"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Motor Vehicle Dealer Board",
+          "url": "https://mvdb.virginia.gov/about/",
+          "covers": "motor vehicle, RV, motorcycle and trailer dealers"
+        }
+      ],
+      "lookup_url": "https://mvdb.virginia.gov/search-active-dealers/",
+      "rules": null,
+      "note": "Virginia's dealer board is separate from its DMV and has licensed RV, motorcycle and trailer dealers since July 1, 2015.",
+      "source_urls": [
+        "https://mvdb.virginia.gov/about/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "West Virginia Division of Motor Vehicles, Dealer Services",
+          "url": "https://transportation.wv.gov/DMV/Dealers/Pages/Dealers-Licensing.aspx",
+          "covers": "dealer licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "W. Va. Code Chapter 17A, Article 6",
+        "url": "https://code.wvlegislature.gov/17A-6/"
+      },
+      "note": "",
+      "source_urls": [
+        "https://transportation.wv.gov/DMV/Dealers/Pages/Dealers-Licensing.aspx",
+        "https://code.wvlegislature.gov/17A-6/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.dos.pa.gov/ProfessionalLicensing/Documents/50-State-Licensing-Comparison/Vehicle.pdf",
+      "on": "2026-12-21",
+      "result": "302 redirect to a site search page; document not available"
+    },
+    {
+      "url": "https://www.dos.nh.gov/commissions-boards-bureaus/motor-vehicle-industry-board",
+      "on": "2026-12-21",
+      "result": "not fetched: shared fetch budget exhausted (proxy 403)"
+    }
+  ],
+  "gaps": [
+    "No official list of every state's dealer licensing agency was found (the Pennsylvania Department of State's 50-state vehicle licensing comparison PDF now redirects to a site search), so each row was confirmed on that state's own pages.",
+    "The shared web-fetch budget (400 an hour for all agents) and the per-turn web search budget both ran out after 12 states, so 39 rows are not-checked and need a later pass: AL, AK, AZ, AR, CO, CT, DE, DC, GA, HI, ID, IA, KS, LA, ME, MD, MA, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NC, ND, OK, OR, RI, SC, SD, TN, UT, VT, WA, WI, WY.",
+    "For CA, TX, NY, VA, MI and IN the lookup link or law citation was taken from the agency's own page; the lookup tool or statute text itself was not opened.",
+    "Florida and Illinois agencies were confirmed from the statute that names them; their dealer licensing program pages were not read (the FLHSMV and ILSOS home pages read did not show dealer links), so the agency URL is the home page.",
+    "Whether each state still licenses individual salespeople was not checked except Ohio (ended April 9, 2025), Pennsylvania and Kentucky (both license salespersons per their agency pages).",
+    "Several pages were served from the fetch tool's stored copies dated between October and December 2026; retrieved_on is the date they were read for this file."
+  ]
+}

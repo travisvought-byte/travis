@@ -1,0 +1,988 @@
+{
+  "course": "landlords",
+  "as_of": "2026-12-21",
+  "what": "States generally do not license small residential landlords, so each row shows the state's residential landlord-tenant law and the state office that publishes a tenant/landlord guide or takes housing complaints.",
+  "national": [],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arkansas Attorney General, Public Protection",
+          "url": "https://arkansasag.gov/divisions/public-protection/homes/landlord-and-tenant-rights/",
+          "covers": "Landlord and Tenant Rights consumer page"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The AG page refers to Arkansas law and the security-deposit law without a citation; the statute was not read.",
+      "source_urls": [
+        "https://arkansasag.gov/",
+        "https://arkansasag.gov/divisions/public-protection/homes/",
+        "https://arkansasag.gov/divisions/public-protection/homes/landlord-and-tenant-rights/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "California Department of Real Estate",
+          "url": "https://dre.ca.gov/files/pdf/tenant_brochure_14-264.pdf",
+          "covers": "Quick Guide for Tenants and the California Tenants guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The statute (Civil Code) page was not read.",
+      "source_urls": [
+        "https://dre.ca.gov/files/pdf/tenant_brochure_14-264.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Delaware Department of Justice, Fraud and Consumer Protection Division",
+          "url": "https://attorneygeneral.delaware.gov/fraud/cpu/landlord/",
+          "covers": "Landlord Tenant Code page, tenant summary and brochures"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "25 Del. C. Part III, Residential Landlord-Tenant Code (Chapters 51-59)",
+        "url": "https://delcode.delaware.gov/title25/index.html"
+      },
+      "note": "",
+      "source_urls": [
+        "https://attorneygeneral.delaware.gov/",
+        "https://attorneygeneral.delaware.gov/fraud/cpu/landlord/",
+        "https://delcode.delaware.gov/title25/index.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the Tenant Advocate",
+          "url": "https://ota.dc.gov/",
+          "covers": "tenant questions, landlord disputes, Tenant Bill of Rights"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "D.C. Code Title 42, Chapter 35 (Rental Housing Generally)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/titles/42/chapters/35"
+      },
+      "note": "",
+      "source_urls": [
+        "https://ota.dc.gov/",
+        "https://code.dccouncil.gov/us/dc/council/code/titles/42/chapters/35"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Department of Commerce and Consumer Affairs, Office of Consumer Protection",
+          "url": "https://cca.hawaii.gov/ocp/landlord-tenant/",
+          "covers": "landlord-tenant information service and handbook"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The OCP page cites the Residential Landlord-Tenant Code, HRS Chapter 521; the legislature's page was not read.",
+      "source_urls": [
+        "https://cca.hawaii.gov/ocp/landlord-tenant/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Idaho Office of Attorney General",
+          "url": "https://www.ag.idaho.gov/content/uploads/2026/07/LandlordTenant.pdf",
+          "covers": "Landlord and Tenant Manual (July 2026)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Idaho Code Title 6, Chapter 3 (Forcible Entry and Unlawful Detainer), with tenancy sections in Title 55",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/Title6/T6CH3/"
+      },
+      "note": "Idaho has no single landlord-tenant act; the AG manual cites eviction law in Title 6 and tenancy sections in Title 55.",
+      "source_urls": [
+        "https://www.ag.idaho.gov/",
+        "https://www.ag.idaho.gov/content/uploads/2026/07/LandlordTenant.pdf",
+        "https://legislature.idaho.gov/statutesrules/idstat/Title6/T6CH3/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Illinois Attorney General",
+          "url": "https://illinoisattorneygeneral.gov/Page-Attachments/LandlordAndTenantRightsLaws.pdf",
+          "covers": "landlord and tenant rights and laws guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Illinois has no single landlord-tenant code; the AG guide names separate acts such as the Security Deposit Return Act and the Landlord and Tenant Act.",
+      "source_urls": [
+        "https://illinoisattorneygeneral.gov/Page-Attachments/LandlordAndTenantRightsLaws.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Indiana Attorney General, Homeowner Protection Unit",
+          "url": "https://www.in.gov/attorneygeneral/consumers/regprof-complaints/homeowner-protection",
+          "covers": "complaints about predatory landlord-tenant practices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The state FAQ says no state agency regulates landlords and cites the Indiana Code (for example IC 32-31-8-5).",
+      "source_urls": [
+        "https://www.in.gov/attorneygeneral/consumers/",
+        "https://faqs.in.gov/hc/en-us/articles/115005053267-Are-there-any-laws-or-codes-pertaining-to-Tenant-Landlord-issues-"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Attorney General",
+          "url": "https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/home/Pages/rental-housing.aspx",
+          "covers": "rental housing consumer page"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "KRS Chapter 383, Uniform Residential Landlord and Tenant Act (KRS 383.500 to 383.715)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=35719"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/home/Pages/rental-housing.aspx",
+        "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=35719"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maryland Department of Housing and Community Development, Tenant and Landlord Affairs",
+          "url": "https://dhcd.maryland.gov/Tenant-Landlord-Affairs/Pages/Tenants-Bill-of-Rights.aspx",
+          "covers": "Tenants' Bill of Rights"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "DHCD says some counties and cities license rental units; the state statute page was not read.",
+      "source_urls": [
+        "https://dhcd.maryland.gov/Tenant-Landlord-Affairs/Pages/Tenants-Bill-of-Rights.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Massachusetts Office of the Attorney General",
+          "url": "https://www.mass.gov/guides/the-attorney-generals-guide-to-landlord-and-tenant-rights",
+          "covers": "Attorney General's Guide to Landlord and Tenant Rights"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "M.G.L. Chapter 186 (Estates for Years and at Will)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186"
+      },
+      "note": "The AG guide also relies on the State Sanitary Code (105 CMR 410) for habitability.",
+      "source_urls": [
+        "https://www.mass.gov/guides/the-attorney-generals-guide-to-landlord-and-tenant-rights",
+        "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Michigan Department of Attorney General, Consumer Protection",
+          "url": "https://michigan.gov/consumerprotection/protect-yourself/renters-rights",
+          "covers": "renters' rights page"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The AG page cites the Landlord and Tenant Relationships Act, MCL 554.601 et seq.; the legislature's site could not be read.",
+      "source_urls": [
+        "https://michigan.gov/consumerprotection/protect-yourself/renters-rights"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of Minnesota Attorney General",
+          "url": "https://www.ag.state.mn.us/Consumer/Handbooks/LT/default.asp",
+          "covers": "Landlords and Tenants: Rights and Responsibilities handbook"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Minn. Stat. Chapter 504B (Landlord and Tenant)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/504B"
+      },
+      "note": "Landlords must tell residential tenants the AG handbook is available (Minn. Stat. 504B.181).",
+      "source_urls": [
+        "https://www.ag.state.mn.us/Consumer/Handbooks/LT/default.asp",
+        "https://www.revisor.mn.gov/statutes/cite/504B"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the Attorney General for the State of Missouri",
+          "url": "https://ago.mo.gov/wp-content/uploads/Landlord-Tenant-Law-CH.pdf",
+          "covers": "Missouri's Landlord-Tenant Law publication"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "RSMo Chapter 441 (Landlord and Tenant), with eviction procedure in Chapters 534 and 535",
+        "url": "https://revisor.mo.gov/main/OneChapter.aspx?chapter=441"
+      },
+      "note": "The AG booklet (revised September 2025) names Chapters 441, 534 and 535.",
+      "source_urls": [
+        "https://ago.mo.gov/",
+        "https://ago.mo.gov/divisions/consumer/",
+        "https://ago.mo.gov/get-help/programs-services-from-a-z/publications/",
+        "https://ago.mo.gov/wp-content/uploads/Landlord-Tenant-Law-CH.pdf",
+        "https://revisor.mo.gov/main/OneChapter.aspx?chapter=441"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Community Affairs, Division of Housing and Community Resources",
+          "url": "https://www.nj.gov/dca/codes/publications/pdf_lti/t_i_r.pdf",
+          "covers": "Truth in Renting guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The DCA guide cites the Truth in Renting Act (N.J.S.A. 46:8-43 to -51), the Anti-Eviction Act and a landlord registration law (N.J.S.A. 46:8-27 to -37); statute pages were not read.",
+      "source_urls": [
+        "https://www.nj.gov/dca/codes/publications/pdf_lti/t_i_r.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the New York Attorney General",
+          "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+          "covers": "Residential Tenants' Rights Guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "N.Y. Real Property Law Article 7 (Landlord and Tenant)",
+        "url": "https://www.nysenate.gov/legislation/laws/RPP/A7"
+      },
+      "note": "Evictions are governed separately by the Real Property Actions and Proceedings Law.",
+      "source_urls": [
+        "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+        "https://www.nysenate.gov/legislation/laws/RPP/A7"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "North Carolina Department of Justice",
+          "url": "https://ncdoj.gov/protecting-consumers/home-repair-and-products/renters-and-foreclosure/",
+          "covers": "renters' rights in foreclosure; consumer complaints"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "N.C. Gen. Stat. Chapter 42 (Landlord and Tenant), Article 5 Residential Rental Agreements",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html"
+      },
+      "note": "The NC DOJ page found covers renters in foreclosure; it says the office does not represent individuals in private cases.",
+      "source_urls": [
+        "https://ncdoj.gov/protecting-consumers/",
+        "https://ncdoj.gov/protecting-consumers/home-repair-and-products/renters-and-foreclosure/",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Attorney General, Civil Rights Section",
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Business/Fair-Housing-Guide.aspx",
+          "covers": "Fair Housing Guide for Landlords"
+        },
+        {
+          "name": "Ohio Civil Rights Commission",
+          "url": "https://civ.ohio.gov/",
+          "covers": "housing discrimination charges (R.C. 4112.05)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "R.C. Chapter 5321 (Landlords and Tenants)",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-5321"
+      },
+      "note": "Ohio has no state landlord license; owners file contact information with the county auditor under R.C. 5323.02.",
+      "source_urls": [
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Business/Fair-Housing-Guide.aspx",
+        "https://codes.ohio.gov/ohio-revised-code/section-4112.05",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-5321"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oregon Department of Justice, Consumer Protection",
+          "url": "https://www.doj.state.or.us/consumer-protection/consumer-toolkits/property-management-toolkit/",
+          "covers": "Property Management Toolkit (rental listings, property managers, manufactured home parks)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "ORS Chapter 90, Residential Landlord and Tenant Act",
+        "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+      },
+      "note": "The DOJ page found is a consumer toolkit on rentals and property managers, not a full landlord-tenant guide.",
+      "source_urls": [
+        "https://www.doj.state.or.us/consumer-protection/",
+        "https://www.doj.state.or.us/consumer-protection/consumer-toolkits/property-management-toolkit/",
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Pennsylvania Office of Attorney General",
+          "url": "https://www.attorneygeneral.gov/wp-content/uploads/2025/03/ConsumerTenant-Landlord-Guide.pdf",
+          "covers": "tenant and landlord consumer guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Landlord and Tenant Act of 1951, 68 P.S. 250.101 et seq. (Act 20 of 1951)",
+        "url": "https://www.legis.state.pa.us/wu01/li/li/us/pdf/1951/0/0020..pdf"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.attorneygeneral.gov/wp-content/uploads/2025/03/ConsumerTenant-Landlord-Guide.pdf",
+        "https://www.legis.state.pa.us/wu01/li/li/us/pdf/1951/0/0020..pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Consumer Affairs",
+          "url": "https://consumer.sc.gov/consumer-resources/consumer-faqs/housing-mortgages",
+          "covers": "housing FAQs, landlord-tenant law video and rental scam guide"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "S.C. Code Title 27, Chapter 40, Residential Landlord and Tenant Act",
+        "url": "https://www.scstatehouse.gov/code/t27c040.php"
+      },
+      "note": "",
+      "source_urls": [
+        "https://consumer.sc.gov/",
+        "https://consumer.sc.gov/consumer-resources/consumer-faqs/housing-mortgages",
+        "https://www.scstatehouse.gov/code/t27c040.php"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the Attorney General of Texas, Consumer Protection",
+          "url": "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/renters-rights",
+          "covers": "renter's rights page and deposit complaints"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Texas Property Code Chapter 92 (Residential Tenancies)",
+        "url": "https://tcss.legis.texas.gov/docs/PR/htm/PR.92.htm"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/renters-rights",
+        "https://tcss.legis.texas.gov/docs/PR/htm/PR.92.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Virginia Department of Housing and Community Development",
+          "url": "https://www.dhcd.virginia.gov/landlord-tenant-resources",
+          "covers": "Statement of Tenant Rights and Responsibilities and landlord-tenant handbook"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Virginia Residential Landlord and Tenant Act, Code of Virginia Title 55.1, from section 55.1-1200",
+        "url": "https://law.lis.virginia.gov/vacodepopularnames/virginia-residential-landlord-and-tenant-act/"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.dhcd.virginia.gov/landlord-tenant-resources",
+        "https://law.lis.virginia.gov/vacodepopularnames/virginia-residential-landlord-and-tenant-act/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Washington State Office of the Attorney General",
+          "url": "https://www.atg.wa.gov/landlord-tenant",
+          "covers": "landlord-tenant page; rent stabilization complaints"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "RCW Chapter 59.18, Residential Landlord-Tenant Act",
+        "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18"
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.atg.wa.gov/landlord-tenant",
+        "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Office of the West Virginia Attorney General",
+          "url": "https://ago.wv.gov/consumerprotection/Documents/Renter%27s%20Rights%20Brochure_2016.pdf",
+          "covers": "renter's rights brochure"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "W. Va. Code Chapter 37, Article 6 (Landlord and Tenant)",
+        "url": "https://code.wvlegislature.gov/37-6/"
+      },
+      "note": "",
+      "source_urls": [
+        "https://ago.wv.gov:443/consumerprotection/Documents/Renter%27s%20Rights%20Brochure_2016.pdf",
+        "https://code.wvlegislature.gov/37-6/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Wisconsin Department of Agriculture, Trade and Consumer Protection",
+          "url": "https://datcp.wi.gov/Pages/Publications/LandlordTenantGuide.aspx",
+          "covers": "Landlord/Tenant Guide and consumer complaints"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Wis. Stat. Chapter 704 (Landlord and Tenant)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/704"
+      },
+      "note": "",
+      "source_urls": [
+        "https://datcp.wi.gov/",
+        "https://datcp.wi.gov/Pages/Publications/LandlordTenantGuide.aspx",
+        "https://docs.legis.wisconsin.gov/statutes/statutes/704"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://civ.ohio.gov/",
+      "on": "2026-12-21",
+      "result": "client error; page not retrieved"
+    },
+    {
+      "url": "https://hud.gov/states/district_of_columbia/renting/tenantrights",
+      "on": "2026-12-21",
+      "result": "page text had no state agency links; not used"
+    },
+    {
+      "url": "https://www.legislature.mi.gov/(S(eyy4hspodudxn0l0zsp5ir5z))/mileg.aspx?page=getObject&objectname=mcl-act-348-of-1972",
+      "on": "2026-12-21",
+      "result": "robots disallowed; not retrieved"
+    },
+    {
+      "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/files/Form-57626-HPU-Complaint-Form-1_1.pdf",
+      "on": "2026-12-21",
+      "result": "404"
+    },
+    {
+      "url": "https://www.fdacs.gov/Consumer-resources/landlord-tenant-law-in-florida",
+      "on": "2026-12-21",
+      "result": "robots disallowed; not retrieved"
+    },
+    {
+      "url": "https://landlordtenant.dre.ca.gov/resources/guidebook/index.html",
+      "on": "2026-12-21",
+      "result": "robots.txt unreachable; not retrieved"
+    },
+    {
+      "url": "https://www.ag.state.mn.us/Consumer/Publications/LandlordsandTenants.asp",
+      "on": "2026-12-21",
+      "result": "client error; not retrieved (the handbook was read at another AG address)"
+    },
+    {
+      "url": "https://datcp.wi.gov/Pages/Programs_Services/LandlordTenant.aspx",
+      "on": "2026-12-21",
+      "result": "client error; not retrieved (wrong address; the guide was found from DATCP's home page)"
+    },
+    {
+      "url": "https://dca.georgia.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant handbook link, so no Georgia agency was confirmed"
+    },
+    {
+      "url": "https://housing.az.gov/general-public/landlord-tenant-act",
+      "on": "2026-12-21",
+      "result": "client error; not retrieved"
+    },
+    {
+      "url": "https://housing.az.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://coag.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=CIV&division=3.&title=5.&part=4.&chapter=2.",
+      "on": "2026-12-21",
+      "result": "client error; not retrieved"
+    },
+    {
+      "url": "https://dojmt.gov/consumer/",
+      "on": "2026-12-21",
+      "result": "read; page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://www.iowaattorneygeneral.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://www.doj.nh.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://www.maine.gov/ag/consumer/",
+      "on": "2026-12-21",
+      "result": "read; page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/",
+      "on": "2026-12-21",
+      "result": "client error; not retrieved"
+    },
+    {
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-.htm",
+      "on": "2026-12-21",
+      "result": "shared fetch budget exhausted, then client error on retry; not retrieved"
+    },
+    {
+      "url": "https://riag.ri.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://ag.nv.gov/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link"
+    },
+    {
+      "url": "https://www.myfloridalegal.com/",
+      "on": "2026-12-21",
+      "result": "read; home page showed no landlord-tenant link, so no Florida agency was confirmed"
+    }
+  ],
+  "gaps": [
+    "No official all-state list of landlord-tenant offices was found; HUD's per-state tenant rights pages list mostly legal aid and fair housing groups, not state offices, so each row was built from the state's own pages.",
+    "No state checked here runs a statewide landlord license; lookup_url is null in every row. New Jersey's DCA guide cites a landlord registration law (N.J.S.A. 46:8-27 to -37), but no statewide lookup was confirmed.",
+    "25 rows are not-checked because the shared web search budget for this run ran out after the first 11 states and the shared fetch budget was repeatedly exhausted: AL, AK, AZ, CO, CT, FL, GA, IA, KS, LA, ME, MS, MT, NE, NV, NH, NM, ND, OK, RI, SD, TN, UT, VT, WY. For AZ, CO, FL, GA, IA, ME, MT, NH, NV and RI the agency home pages were tried but showed no landlord-tenant page (see attempts).",
+    "Florida's Department of Agriculture and Consumer Services landlord-tenant page blocks automated access (robots), so Florida's office was not confirmed; the statute is Fla. Stat. Chapter 83 Part II but it was not read.",
+    "Partial rows (CA, IL, IN, MI, NJ, MD, HI, AR) have the office confirmed but the statute page was not read or could not be retrieved (Michigan's legislature site disallows automated access; Hawaii's capitol site returned errors; California's leginfo returned an error).",
+    "Kentucky's statute page lists the Uniform Residential Landlord and Tenant Act within KRS 383; whether it applies statewide or only where a city or county adopts it was not checked.",
+    "Arkansas's statute (Ark. Code Title 18) was not read; the AG page gives no citation."
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "course": "pawn-metals",
+  "as_of": "2026-12-21",
+  "what": "The state agency that licenses pawnbrokers (and, where confirmed, a state agency that licenses or registers precious metals or secondhand dealers), or a note that pawnbrokers are licensed only by cities or counties.",
+  "national": [
+    {
+      "title": "NMLS Consumer Access (license lookup for companies licensed through the Nationwide Multistate Licensing System)",
+      "url": "https://www.nmlsconsumeraccess.org/",
+      "publisher": "State Regulatory Registry LLC, a subsidiary of the Conference of State Bank Supervisors",
+      "kind": "official",
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "title": "State Pawn Shop Laws (links to state pages; used only to find official statute and agency links for North Carolina and Georgia)",
+      "url": "https://www.nationalpawnbrokers.org/members-only-portal/state-pawn-shop-laws/",
+      "publisher": "National Pawnbrokers Association",
+      "kind": "secondary",
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Alaska Department of Commerce, Community, and Economic Development, Division of Corporations, Business and Professional Licensing",
+          "url": "https://www.commerce.alaska.gov/web/portals/5/pub/pawnbrokersstatutes.pdf",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "AS 08.76.100 et seq.",
+        "url": "https://www.commerce.alaska.gov/web/portals/5/pub/pawnbrokersstatutes.pdf"
+      },
+      "note": "The agency link is the Division's published pawnbroker statutes and regulations (rev. April 18, 2025).",
+      "source_urls": [
+        "https://www.commerce.alaska.gov/web/portals/5/pub/pawnbrokersstatutes.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "A.R.S. 44-1621 to 44-1631 (Pawnbrokers), s. 44-1627",
+        "url": "https://www.azleg.gov/ars/44/01627.htm"
+      },
+      "note": "Licensed by the sheriff of the county where the pawnbroker regularly does business.",
+      "source_urls": [
+        "https://www.azleg.gov/arsDetail/?title=44",
+        "https://www.azleg.gov/ars/44/01627.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "no-state-license",
+      "agencies": [
+        {
+          "name": "California Department of Justice, Secondhand Dealer and Pawnbroker Unit",
+          "url": "https://oag.ca.gov/secondhand",
+          "covers": "background checks and license numbers for locally issued pawnbroker and secondhand dealer licenses; CAPSS reporting"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "California Financial Code s. 21000 et seq. (pawnbrokers); Business and Professions Code s. 21625 et seq. (secondhand dealers)",
+        "url": null
+      },
+      "note": "Licenses are issued by the local chief of police or sheriff; the state DOJ runs the background check and the CAPSS reporting system.",
+      "source_urls": [
+        "https://oag.ca.gov/secondhand"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "C.G.S. Chapter 409 (Pawnbrokers and Secondhand Dealers), s. 21-40",
+        "url": "https://www.cga.ct.gov/current/pub/chap_409.htm"
+      },
+      "note": "Licensed by the local chief of police; where a town has no police department, the Commissioner of Emergency Services and Public Protection licenses.",
+      "source_urls": [
+        "https://www.cga.ct.gov/current/pub/chap_409.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Delaware State Police",
+          "url": "https://dsp.delaware.gov/",
+          "covers": "pawnbrokers, secondhand dealers and scrap metal processors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "24 Del. C. Chapter 23, Subchapter II (Licensing), ss. 2310-2311",
+        "url": "https://delcode.delaware.gov/title24/c023/sc02/index.html"
+      },
+      "note": "Licenses expire each December 31; applicants also need a Delaware business license from the Division of Revenue.",
+      "source_urls": [
+        "https://delcode.delaware.gov/title24/c023/index.html",
+        "https://delcode.delaware.gov/title24/c023/sc02/index.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Mayor of the District of Columbia",
+          "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-2884.03",
+          "covers": "pawnbroker licenses"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "D.C. Code 47-2884.03",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-2884.03"
+      },
+      "note": "The Code sends applications to the Mayor; the agency link is the Code section because the delegated licensing office was not confirmed.",
+      "source_urls": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/47-2884.03"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Florida Department of Agriculture and Consumer Services",
+          "url": "https://www.fdacs.gov/",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Florida Statutes Chapter 539 (Florida Pawnbroking Act), s. 539.001",
+        "url": "https://flsenate.gov/Laws/Statutes/2024/Chapter539/All"
+      },
+      "note": "The statute names the Department of Agriculture and Consumer Services, not the Office of Financial Regulation.",
+      "source_urls": [
+        "https://flrules.org/gateway/statute.asp?id=539.001",
+        "https://flsenate.gov/Laws/Statutes/2024/Chapter539/All"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "O.C.G.A. 44-12-130 through 44-12-138",
+        "url": null
+      },
+      "note": "Municipalities may license pawnbrokers; the Department of Banking and Finance says it does not license or regulate them.",
+      "source_urls": [
+        "https://dbf.georgia.gov/pawnshops-title-pawn"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Illinois Department of Financial and Professional Regulation, Division of Banking",
+          "url": "https://idfpr.illinois.gov/banks/cbt/pawnbrok.html",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": "https://idfpr.illinois.gov/licenselookup/banks/licenseinfo.html",
+      "rules": {
+        "cite": "Pawnbroker Regulation Act of 2023 (Public Act 103-0585)",
+        "url": null
+      },
+      "note": "The 2023 Act, signed March 22, 2024, replaced the older Pawnbroker Regulation Act.",
+      "source_urls": [
+        "https://idfpr.illinois.gov/banks/cbt/pawnbrok.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Indiana Department of Financial Institutions",
+          "url": "https://in.gov/dfi/files/50292-Pawnbroker-license.pdf",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The Department's application form (State Form 50292) cites the Indiana Pawnbroking Act, IC 28-7-5; applications go to the Department directly, not through NMLS.",
+      "source_urls": [
+        "https://in.gov/dfi/files/50292-Pawnbroker-license.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "KRS Chapter 226",
+        "url": "https://apps.legislature.ky.gov/Law/statutes/chapter.aspx?id=38345"
+      },
+      "note": "Licensed by cities or counties; the city legislative body or county fiscal court approves the pawnbroker's bond.",
+      "source_urls": [
+        "https://apps.legislature.ky.gov/Law/statutes/chapter.aspx?id=38345",
+        "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=10600"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Louisiana Office of Financial Institutions",
+          "url": "https://ofi.la.gov/non-depository/pawnbrokers/faqs/",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": "https://ofi.la.gov/non-depository/pawnbrokers/licensees/",
+      "rules": null,
+      "note": "Pawnbroker licensees have records in NMLS; the statute citation was not read.",
+      "source_urls": [
+        "https://ofi.la.gov/non-depository/pawnbrokers/faqs/",
+        "https://ofi.la.gov/non-depository/pawnbrokers/licensees/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Bureau of Consumer Credit Protection (Maine Department of Professional and Financial Regulation)",
+          "url": "https://www.maine.gov/pfr/consumercredit/industry/licensing.htm",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Pawnbrokers are not yet on NMLS; the Bureau plans to move them there.",
+      "source_urls": [
+        "https://www.maine.gov/pfr/consumercredit/industry/licensing.htm",
+        "https://www.maine.gov/pfr/consumercredit/industry/licensing/nmls.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "M.G.L. c. 140, s. 70",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section70"
+      },
+      "note": "Licensed locally: the Boston police commissioner, the Lowell license commission, other city councils and town select boards, where local by-laws allow.",
+      "source_urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section70"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "MCL 446.201 et seq. (1917 PA 273)",
+        "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-446-201.pdf"
+      },
+      "note": "Licensed by the chief executive officer of the local governmental unit where the shop operates.",
+      "source_urls": [
+        "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-446-201.pdf",
+        "https://legislature.mi.gov/documents/mcl/pdf/mcl-446-219.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Minn. Stat. Chapter 325J (Pawnbrokers), s. 325J.02",
+        "url": "https://www.revisor.mn.gov/statutes/cite/325J/full"
+      },
+      "note": "Licensed by the municipality: a town, a city, or a county that chooses to license pawnbrokers by ordinance.",
+      "source_urls": [
+        "https://www.revisor.mn.gov/statutes/cite/325J",
+        "https://www.revisor.mn.gov/statutes/cite/325J/full"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Mississippi Department of Banking and Consumer Finance",
+          "url": "https://dbcf.ms.gov/consumer-finance/",
+          "covers": "pawnbrokers (Nonbank Division)"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": {
+        "cite": "Mississippi Pawnshop Act, Miss. Code 75-67-301 et seq.",
+        "url": null
+      },
+      "note": "Applications and renewals go through NMLS.",
+      "source_urls": [
+        "https://dbcf.ms.gov/consumer-finance/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "RSMo 367.011 to 367.060 (Pawnbroker Loans), s. 367.043",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=367.043"
+      },
+      "note": "RSMo 367.043 lets each municipality or county issue pawnshop licenses; it names no state licensing agency.",
+      "source_urls": [
+        "https://revisor.mo.gov/main/OneChapter.aspx?chapter=367",
+        "https://revisor.mo.gov/main/OneSection.aspx?section=367.043"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Neb. Rev. Stat. 69-202",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=69-202"
+      },
+      "note": "The governing body of the city or village (or its designee) approves the pawnbroker permit.",
+      "source_urls": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=69-202"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New Jersey Department of Banking and Insurance",
+          "url": "https://www.nj.gov/dobi/banklicensing/pawnbroker.html",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": "https://www.nj.gov/dobi/licenseesearch/licsearch.htm",
+      "rules": {
+        "cite": "N.J.S.A. 45:22-2 et seq. (Pawnbrokers Act)",
+        "url": null
+      },
+      "note": "",
+      "source_urls": [
+        "https://www.nj.gov/dobi/banklicensing/pawnbroker.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "N.Y. General Business Law Article 5 (Collateral Loan Brokers), s. 41",
+        "url": "https://www.nysenate.gov/legislation/laws/GBS/41"
+      },
+      "note": "Pawnbrokers (collateral loan brokers in the statute) are licensed by the mayor or local licensing authority, not a state agency.",
+      "source_urls": [
+        "https://www.nysenate.gov/legislation/laws/GBS/41"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "N.C. Gen. Stat. Chapter 66, Article 45 (Pawnbrokers, Metal Dealers, and Scrap Dealers), G.S. 66-390",
+        "url": "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_66/Article_45.pdf"
+      },
+      "note": "Licensed by the city if the shop is inside city limits, otherwise by the county; the statute link is the General Assembly's own site.",
+      "source_urls": [
+        "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_66/Article_45.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Ohio Division of Financial Institutions (Ohio Department of Commerce)",
+          "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/financial-institutions",
+          "covers": "pawnbrokers and precious metals dealers"
+        }
+      ],
+      "lookup_url": "https://elicense2-secure.com.ohio.gov/Lookup/GenerateRoster.aspx",
+      "rules": {
+        "cite": "R.C. Chapter 4727 (pawnbrokers); R.C. Chapter 4728 (precious metals dealers)",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4727"
+      },
+      "note": "Each location needs its own license; licensees also show on NMLS Consumer Access.",
+      "source_urls": [
+        "https://elicense2-secure.com.ohio.gov/Lookup/GenerateRoster.aspx",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4727"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oklahoma Department of Consumer Credit",
+          "url": "https://oklahoma.gov/okdocc/licenses-we-regulate/pawn-broker.html",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": "https://oklahoma.gov/okdocc/licenses-we-regulate.html",
+      "rules": {
+        "cite": "Oklahoma Pawnshop Act, 59 O.S. 1501-1515; OAC Title 160",
+        "url": null
+      },
+      "note": "The lookup link is the Department's license rosters page.",
+      "source_urls": [
+        "https://oklahoma.gov/okdocc.html",
+        "https://oklahoma.gov/okdocc/licenses-we-regulate/pawn-broker.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Oregon Department of Consumer and Business Services (Division of Financial Regulation)",
+          "url": "https://dfr.oregon.gov/",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "ORS Chapter 726 (Pawnbrokers Act), ORS 726.040",
+        "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors726.html"
+      },
+      "note": "The license comes from the Director of the Department; a $25,000 bond or letter of credit is required.",
+      "source_urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors726.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Department of Banking and Securities",
+          "url": "https://www.pa.gov/agencies/dobs/non-bank-licensees.html",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": "https://www.nmlsconsumeraccess.org/",
+      "rules": {
+        "cite": "Pawnbrokers License Act (1937)",
+        "url": "https://www.legis.state.pa.us/CFDOCS/LEGIS/LI/uconsCheck.cfm?txtType=HTM&yr=1937&sessInd=0&smthLwInd=0&act=0051"
+      },
+      "note": "Licensed through NMLS; license status is on NMLS Consumer Access.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/dobs/non-bank-licensees.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "R.I. Gen. Laws Chapter 19-26 (Pawnbrokers), s. 19-26-2",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE19/19-26/INDEX.htm"
+      },
+      "note": "Section 19-26-2 provides for a city or town license; the chapter shows no state license.",
+      "source_urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE19/19-26/INDEX.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Consumer Affairs",
+          "url": "https://consumer.sc.gov/",
+          "covers": "pawnbrokers (certificate of authority for each location)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "S.C. Code Title 40, Chapter 39 (Pawnbrokers), s. 40-39-20",
+        "url": "https://www.scstatehouse.gov/code/t40c039.php"
+      },
+      "note": "Each location needs a certificate of authority; felony convictions bar applicants.",
+      "source_urls": [
+        "https://www.scstatehouse.gov/code/t40c039.php"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Tenn. Code 45-6-201 et seq. (Tennessee Pawnbrokers Act), ss. 45-6-205 and 45-6-206",
+        "url": "https://law.justia.com/codes/tennessee/title-45/chapter-6/part-2/section-45-6-206/"
+      },
+      "note": "The county clerk reviews license eligibility and no state agency is named; statute text read on Justia (2025 code), not an official site.",
+      "source_urls": [
+        "https://law.justia.com/codes/tennessee/title-45/chapter-6/part-2/section-45-6-205/",
+        "https://law.justia.com/codes/tennessee/title-45/chapter-6/part-2/section-45-6-206/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Office of Consumer Credit Commissioner",
+          "url": "https://occc.texas.gov/industry/pawnshops-and-pawn-employees",
+          "covers": "pawnshops and pawnshop employees"
+        }
+      ],
+      "lookup_url": "https://alecs.occc.texas.gov/Generic/AdvanceSearch",
+      "rules": {
+        "cite": "Texas Finance Code Chapter 371 (Pawnshops)",
+        "url": "https://statutes.capitol.texas.gov/Docs/FI/htm/FI.371.htm"
+      },
+      "note": "",
+      "source_urls": [
+        "https://occc.texas.gov/industry/pawnshops-and-pawn-employees"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Code of Virginia Title 54.1, Chapter 40 (Pawnbrokers), s. 54.1-4001",
+        "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter40/section54.1-4001/"
+      },
+      "note": "Licensed by the county, city or town, only with authority from the local circuit court.",
+      "source_urls": [
+        "https://law.lis.virginia.gov/vacode/title54.1/chapter40/",
+        "https://law.lis.virginia.gov/vacode/title54.1/chapter40/section54.1-4001/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Chapter 19.60 RCW (Pawnbrokers and Secondhand Dealers)",
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.60"
+      },
+      "note": "The chapter sets no state pawnbroker license; RCW 19.60.075 leaves licensing to cities and counties, and precious metal dealers need a local business license (RCW 19.60.077).",
+      "source_urls": [
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=19.60",
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=19.60&full=true"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "no-state-license",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": {
+        "cite": "W. Va. Code Chapter 47, Article 26",
+        "url": "https://code.wvlegislature.gov/47-26/"
+      },
+      "note": "State law sets record and reporting rules but no state license; counties and cities may add requirements by ordinance.",
+      "source_urls": [
+        "https://code.wvlegislature.gov/47-26/",
+        "https://code.wvlegislature.gov/47-26-4/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Wyoming Division of Banking",
+          "url": "https://wyomingbankingdivision.wyo.gov/consumer-lending/license-and-registration",
+          "covers": "pawnbrokers"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The Division takes all license applications through NMLS and renews them each November 1 to December 31.",
+      "source_urls": [
+        "https://wyomingbankingdivision.wyo.gov/consumer-lending/license-and-registration"
+      ],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdocc/documents/rosters/10.22.2026.PB-ALL.pdf",
+      "on": "2026-12-21",
+      "result": "client error, nothing retrieved"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/134/71",
+      "on": "2026-12-21",
+      "result": "site robots.txt could not be read; not fetched"
+    },
+    {
+      "url": "https://le.utah.gov/xcode/Title13/Chapter32A/13-32a.html",
+      "on": "2026-12-21",
+      "result": "page loaded only site navigation; chapter text not shown"
+    },
+    {
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol09_Ch0436-0474/HRS0445/HRS_0445-0131.htm",
+      "on": "2026-12-21",
+      "result": "client error, nothing retrieved"
+    },
+    {
+      "url": "https://www.gencourt.state.nh.us/rsa/html/XXXI/398/398-mrg.htm",
+      "on": "2026-12-21",
+      "result": "redirected to gc.nh.gov, which returned a client error"
+    },
+    {
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch16/016_007_0006.html",
+      "on": "2026-12-21",
+      "result": "site robots.txt could not be read; not fetched"
+    },
+    {
+      "url": "https://www.ndlegis.gov/cencode/t51c14.pdf",
+      "on": "2026-12-21",
+      "result": "read, but it is the revolving charge accounts chapter, not pawnbrokers"
+    }
+  ],
+  "gaps": [
+    "Nevada: NRS Chapter 646 (read) sets pawn records and daily reports to the sheriff or police chief but no license section; who licenses pawnbrokers (likely counties and cities) was not confirmed, so the row is not-checked.",
+    "Alabama: the State Banking Department home page and its licensee search page were read, but neither mentions pawnshops, so the pawn regulator was not confirmed and the row is not-checked.",
+    "Maryland: Business Regulation Title 12 (ss. 12-101 and 12-301 read on mgaleg.maryland.gov) requires a state license for dealers, which include pawnbrokers, issued by 'the Secretary', but the pages read did not name the Secretary's department, so the row is not-checked.",
+    "Tennessee: the license issuer was inferred from Tenn. Code 45-6-206, where the county clerk decides eligibility; the official Tennessee Code site was not read (Justia copy only).",
+    "Montana: MCA Title 31, Chapter 1, Part 4 (Pawnbrokers) was read as a section index; it covers interest, the register and penalties and has no license section, but who (if anyone) licenses pawnbrokers was not confirmed, so the row is not-checked.",
+    "Not-checked because the fetch and search budgets shared by all agents ran out before they were researched: Arkansas, Colorado, Idaho, Iowa, New Mexico, North Dakota, South Dakota and Vermont.",
+    "Not-checked because the official page failed or could not be read (see attempts): Hawaii, Kansas, New Hampshire, Utah and Wisconsin.",
+    "No official all-state list of pawnbroker regulators was found. NMLS Consumer Access is listed only as the lookup that Pennsylvania and Mississippi name; it was not checked state by state.",
+    "Second entries for state precious metals or secondhand dealer licensing were added only where the same agency or statute was read (Ohio's Division of Financial Institutions licenses both; Delaware's State Police license secondhand dealers and scrap metal processors with pawnbrokers). Florida's secondhand dealer registration (Ch. 538), Texas's crafted precious metal dealer registration and similar state programs were not checked.",
+    "Several state pages were served from the research tool's stored copies dated October to December 2026 rather than read live today; agency names and citations shown are as those copies gave them.",
+    "Statute citations were taken from agency pages without reading the statute itself for New Jersey (N.J.S.A. 45:22-2), Mississippi (75-67-301), Oklahoma (59 O.S. 1501), Illinois (Public Act 103-0585) and California; those rules entries carry a citation but no statute link.",
+    "Florida: the statute names the Department of Agriculture and Consumer Services as the licensing agency; its pawnbroker licensing page and any license lookup were not read. Agency home links for Florida, Oregon, Delaware and South Carolina are the agencies' home pages, which were not themselves read.",
+    "Missouri: RSMo 367.043 leaves pawnshop licensing to municipalities and counties; whether the Missouri Division of Finance has any separate role was not checked."
+  ]
+}

@@ -1,0 +1,1177 @@
+{
+  "course": "salons",
+  "as_of": "2026-12-21",
+  "what": "The state board or agency that licenses cosmetologists, barbers and salons (both boards where barbering is separate), plus the state agency for tattoo and body piercing studios where a page read here shows it.",
+  "national": [],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Alabama Board of Cosmetology and Barbering",
+          "url": "https://www.aboc.alabama.gov/",
+          "covers": "cosmetology and barbering"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board page links a license verification search and its regulations page; neither was read.",
+      "source_urls": [
+        "https://www.aboc.alabama.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board of Barbers and Hairdressers (Division of Corporations, Business and Professional Licensing)",
+          "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofBarbersHairdressers.aspx",
+          "covers": "barbers, hairdressers, hair braiders, estheticians, manicurists, tattooists, permanent cosmetic colorists, body piercers, shops, schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "AS 08.13, Barbers and Hairdressers; 12 AAC 09",
+        "url": "https://www.commerce.alaska.gov/web/portals/5/pub/BAH_Stats_Regs.pdf"
+      },
+      "note": "The same state board licenses tattooists, permanent cosmetic colorists and body piercers (AS 08.13.070); its license search was not read.",
+      "source_urls": [
+        "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofBarbersHairdressers.aspx",
+        "https://www.commerce.alaska.gov/web/portals/5/pub/BAH_Stats_Regs.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arizona Barbering & Cosmetology Board",
+          "url": "https://bcb.az.gov/about",
+          "covers": "barbers, aestheticians, nail technology, hairstyling, cosmetology, salons, barber shops, schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The separate barber and cosmetology boards were consolidated under HB2029, signed August 6, 2021.",
+      "source_urls": [
+        "https://bcb.az.gov/about"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Arkansas Department of Health, Cosmetology Section",
+          "url": "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/cosmetology/",
+          "covers": "cosmetology and body art (tattoo and body piercing)"
+        },
+        {
+          "name": "State Board of Barber Examiners (Arkansas Department of Labor and Licensing)",
+          "url": "https://labor.arkansas.gov/licensing/state-board-of-barber-examiners/frequently-asked-questions/",
+          "covers": "barbers, barber shops"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The Department of Health handles cosmetology and body art under one Cosmetology and Body Art Rule; its verification site and rule were not read.",
+      "source_urls": [
+        "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/cosmetology/",
+        "https://labor.arkansas.gov/licensing/state-board-of-barber-examiners/frequently-asked-questions/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board of Barbering and Cosmetology",
+          "url": "https://barbercosmo.ca.gov/licensees/licensees.shtml",
+          "covers": "barbering, cosmetology, esthetics, manicuring, establishments"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Barbering and Cosmetology Act, Business and Professions Code Division 3, Chapter 10 (sections 7301 to 7427)",
+        "url": "https://barbercosmo.ca.gov/laws_regs/laws.shtml"
+      },
+      "note": "The board's contact addresses are on the Department of Consumer Affairs domain; its licensee page points to a Verify a License service whose address was not shown.",
+      "source_urls": [
+        "https://barbercosmo.ca.gov/licensees/licensees.shtml",
+        "https://barbercosmo.ca.gov/laws_regs/laws.shtml"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Office of Barber & Cosmetology Licensure (Division of Professions and Occupations)",
+          "url": "https://dpo.colorado.gov/BarberCosmetology",
+          "covers": "barbers, cosmetologists, hairstylists, estheticians, nail technicians, shops and salons"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://dpo.colorado.gov/BarberCosmetology"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Connecticut Department of Public Health",
+          "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations/hairdresser",
+          "covers": "hairdressers and cosmeticians, estheticians, eyelash technicians, nail technicians; barber and hairdresser school approval"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "C.G.S. Chapter 387, Hairdressers and Cosmeticians, Estheticians, Eyelash Technicians and Nail Technicians",
+        "url": "https://cga.ct.gov/current/PUB/chap_387.htm"
+      },
+      "note": "The Department licenses; Chapter 387 also names the Connecticut Examining Board for Barbers, Hairdressers and Cosmeticians.",
+      "source_urls": [
+        "https://portal.ct.gov/dph/practitioner-licensing--investigations/hairdresser",
+        "https://cga.ct.gov/current/PUB/chap_387.htm"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board of Cosmetology and Barbering (Division of Professional Regulation)",
+          "url": "https://dpr.delaware.gov/boards/cosmetology",
+          "covers": "cosmetology, barbering, aesthetics, electrology, nail technology, shops and salons, schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "24 Del. C. Chapter 51, Cosmetology and Barbering and Licensure of Aestheticians",
+        "url": "https://delcode.delaware.gov/title24/c051/sc01/index.html"
+      },
+      "note": "The board page links a DELPROS license verification, which was not read.",
+      "source_urls": [
+        "https://dpr.delaware.gov/boards/cosmetology",
+        "https://delcode.delaware.gov/title24/c051/sc01/index.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "District of Columbia Board of Barber and Cosmetology (Department of Licensing and Consumer Protection)",
+          "url": "https://dlcp.dc.gov/node/1617376",
+          "covers": "barbers, cosmetologists (braiding, electrolysis, esthetics, manicuring), body artists, instructors, managers, facility owners"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The same board licenses body artists; its license verification portal and regulations were not read.",
+      "source_urls": [
+        "https://dlcp.dc.gov/node/1617376"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board of Cosmetology (Department of Business and Professional Regulation)",
+          "url": "https://www2.myfloridalicense.com/professional-regulations/cosmetology/",
+          "covers": "cosmetology, salons"
+        },
+        {
+          "name": "Barbers' Board (Department of Business and Professional Regulation)",
+          "url": "https://www2.myfloridalicense.com/barbers/",
+          "covers": "barbering, barbershops"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Chapter 477, Florida Statutes; Chapter 61G5, Florida Administrative Code",
+        "url": "https://www2.myfloridalicense.com/cosmetology/statutes-and-rules/"
+      },
+      "note": "Both board pages say licenses are verified through DBPR's records search; its direct address was not shown.",
+      "source_urls": [
+        "https://www2.myfloridalicense.com/professional-regulations/cosmetology/",
+        "https://www2.myfloridalicense.com/barbers/",
+        "https://www2.myfloridalicense.com/cosmetology/statutes-and-rules/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Georgia State Board of Cosmetology and Barbers (Secretary of State, Professional Licensing Boards Division)",
+          "url": "https://sos.ga.gov/board-cosmetology-and-barbers",
+          "covers": "cosmetology, barbering"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "O.C.G.A. Title 43, Chapter 10 (Barbers and Cosmetologists); Ga. Comp. R. & Regs. Chapter 240",
+        "url": "https://sos.ga.gov/page/georgia-state-board-cosmetology-and-barbers-rules-and-laws"
+      },
+      "note": "The board page links a licensee search on the Secretary of State's GOALS system, which was not read.",
+      "source_urls": [
+        "https://sos.ga.gov/board-cosmetology-and-barbers",
+        "https://sos.ga.gov/page/georgia-state-board-cosmetology-and-barbers-rules-and-laws"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Board of Barbering and Cosmetology (Professional and Vocational Licensing)",
+          "url": "https://cca.hawaii.gov/pvl/boards/barber/",
+          "covers": "barbers, barber shops, beauty operators, beauty shops, instructors, schools, apprentices"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board page links the state's Verify a Professional search and its HRS and HAR page; neither was read.",
+      "source_urls": [
+        "https://cca.hawaii.gov/pvl/boards/barber/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Barber and Cosmetology Services Licensing Board (Idaho Division of Occupational and Professional Licenses)",
+          "url": "https://dopl.idaho.gov/bcb/",
+          "covers": "barbers, barber stylists, cosmetologists, electrologists, estheticians, nail technicians, establishments, schools, instructors"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Idaho Code Title 54, Chapter 58, Barber and Cosmetology Services Act; IDAPA 24.28.01",
+        "url": "https://dopl.idaho.gov/bcb/bcb-statutes-rules-and-guidance/"
+      },
+      "note": "The division's site links a statewide license search; it was not read.",
+      "source_urls": [
+        "https://dopl.idaho.gov/",
+        "https://dopl.idaho.gov/bcb/",
+        "https://dopl.idaho.gov/bcb/bcb-statutes-rules-and-guidance/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Illinois Department of Financial and Professional Regulation (Division of Professional Regulation)",
+          "url": "https://idfpr.illinois.gov/profs/cosmo.html",
+          "covers": "cosmetologists, cosmetology schools and teachers, salon and shop registration"
+        },
+        {
+          "name": "Illinois Department of Financial and Professional Regulation (barber licensing)",
+          "url": "https://idfpr.illinois.gov/profs/Barber.html",
+          "covers": "barbers, barber teachers and schools, salon and shop registration"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The license pages links its law as the Barber, Cosmetology, Esthetics, and Nail Technology Act of 1985 (225 ILCS 410); the act page and the license lookup were not read.",
+      "source_urls": [
+        "https://idfpr.illinois.gov/profs/cosmo.html",
+        "https://idfpr.illinois.gov/profs/Barber.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Indiana State Board of Cosmetology and Barber Examiners (Indiana Professional Licensing Agency)",
+          "url": "https://in.gov/pla/professions/cosmetology-and-barber-home/cosmetology-and-barber-licensing-information",
+          "covers": "cosmetology, barbering, beauty culture salons, mobile salons"
+        }
+      ],
+      "lookup_url": "https://mylicense.in.gov/EVerification/Search.aspx",
+      "rules": null,
+      "note": "",
+      "source_urls": [
+        "https://in.gov/pla/professions/cosmetology-and-barber-home/cosmetology-and-barber-licensing-information",
+        "https://mylicense.in.gov/EVerification/Search.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Iowa Department of Inspections, Appeals, & Licensing (Barbering & Cosmetology)",
+          "url": "https://dial.iowa.gov/licenses/barbering-cosmetology",
+          "covers": "barbering and cosmetology, electrologists, estheticians, nail technologists, instructors, establishments, natural hair braiding registry"
+        },
+        {
+          "name": "Iowa Department of Inspections, Appeals, & Licensing (Tattoo)",
+          "url": "https://dial.iowa.gov/licenses/tattoo",
+          "covers": "tattoo artist and tattoo establishment permits (Iowa Code 10A.531; 481 IAC Chapter 492)"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The same state department handles barbering, cosmetology and tattoo permits; the pages read do not name a board or confirm a lookup.",
+      "source_urls": [
+        "https://dial.iowa.gov/",
+        "https://dial.iowa.gov/licenses/barbering-cosmetology",
+        "https://dial.iowa.gov/licenses/tattoo"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Kentucky Board of Cosmetology",
+          "url": "https://kbc.ky.gov/",
+          "covers": "cosmetology, esthetics, nail technology"
+        },
+        {
+          "name": "Kentucky Board of Barbering",
+          "url": "https://barbering.ky.gov/",
+          "covers": "barbering, barber shops"
+        }
+      ],
+      "lookup_url": "https://kyboc.mylicense.com/verification/",
+      "rules": {
+        "cite": "KRS Chapter 317A (cosmetology)",
+        "url": "https://apps.legislature.ky.gov/Law/Statutes/chapter.aspx?id=38831"
+      },
+      "note": "Barber and barber shop licenses are checked at https://secure.kentucky.gov/formservices/Barbering/BarberSearch/search.",
+      "source_urls": [
+        "https://kbc.ky.gov/",
+        "https://barbering.ky.gov/",
+        "https://apps.legislature.ky.gov/Law/Statutes/chapter.aspx?id=38831"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Maryland Board of Cosmetologists (Maryland Department of Labor)",
+          "url": "https://labor.maryland.gov/license/cos/",
+          "covers": "cosmetologists, limited estheticians, eyelash technicians, salon permits"
+        },
+        {
+          "name": "State Board of Barbers",
+          "url": null,
+          "covers": "barbering"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The cosmetology board page names the separate State Board of Barbers and cites Business Occupations and Professions Article Title 5 and COMAR 09.22; its license search was not read.",
+      "source_urls": [
+        "https://labor.maryland.gov/license/cos/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board of Registration of Cosmetology and Barbering (Division of Occupational Licensure)",
+          "url": "https://www.mass.gov/orgs/board-of-registration-of-cosmetology-and-barbering",
+          "covers": "cosmetology, barbering and electrology individuals, businesses and schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "M.G.L. c. 13, s. 42; c. 112, ss. 87T to 87KK and 61 to 65E; 240 CMR 2.00 to 11.00",
+        "url": "https://www.mass.gov/lists/statutes-and-regulations-cosmetology-and-barbering"
+      },
+      "note": "The board page links a state license check page, which was not read.",
+      "source_urls": [
+        "https://www.mass.gov/orgs/board-of-registration-of-cosmetology-and-barbering",
+        "https://www.mass.gov/lists/statutes-and-regulations-cosmetology-and-barbering"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Michigan Board of Cosmetology",
+          "url": "https://www.michigan.gov/en/lara/bureau-list/bpl/occ/prof/cosmetology",
+          "covers": "cosmetology, cosmetology establishments"
+        },
+        {
+          "name": "Michigan State Board of Barbers",
+          "url": "https://michigan.gov/lara/bureau-list/bpl/occ/prof/barbers",
+          "covers": "barbering, barbershops"
+        }
+      ],
+      "lookup_url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+      "rules": {
+        "cite": "Occupational Code, Public Act 299 of 1980, Article 12 (cosmetology, MCL 339.1201 to 339.1218) and Article 11 (barbers)",
+        "url": "https://www.legislature.mi.gov/documents/mcl/pdf/MCL-299-1980-12.pdf"
+      },
+      "note": "Both boards sit in LARA's Bureau of Professional Licensing.",
+      "source_urls": [
+        "https://www.michigan.gov/en/lara/bureau-list/bpl/occ/prof/cosmetology",
+        "https://michigan.gov/lara/bureau-list/bpl/occ/prof/barbers",
+        "https://www.legislature.mi.gov/documents/mcl/pdf/MCL-299-1980-12.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Mississippi State Board of Cosmetology",
+          "url": "https://www.msbc.ms.gov/",
+          "covers": "cosmetology and related professions"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board's page also calls it the MS Cosmetology and Barbering Board in a meeting notice; whether it now licenses barbers was not confirmed.",
+      "source_urls": [
+        "https://www.msbc.ms.gov/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Board of Cosmetology and Barber Examiners (Division of Professional Registration)",
+          "url": "https://pr.mo.gov/cosbar.asp",
+          "covers": "cosmetology, barbering, medical estheticians, hair braiding"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board page links the state MOPRO license search and a rules and statutes page; neither was read.",
+      "source_urls": [
+        "https://pr.mo.gov/cosbar.asp"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nebraska Department of Health and Human Services, Licensure Unit (Cosmetology, Electrology, Esthetics, Nail Technology, and Body Art board)",
+          "url": "https://dhhs.ne.gov/licensure/Pages/default.aspx",
+          "covers": "cosmetology, electrology, esthetics, nail technology, body art"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Body art sits with cosmetology under the health department; barbers are not on the department's board list and their licensing agency was not read.",
+      "source_urls": [
+        "https://dhhs.ne.gov/licensure/Pages/default.aspx",
+        "https://dhhs.ne.gov/licensure/Documents/brdmbr.pdf"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Nevada State Board of Cosmetology",
+          "url": "https://www.nvcosmo.com/",
+          "covers": "hair, nail and skin care services, establishments, schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "cosmetology.nv.gov forwards to the board's site; it links NRS and NAC Chapter 644A and a licensee lookup, not read; barbers were not covered by pages read.",
+      "source_urls": [
+        "https://www.nvcosmo.com/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "New Jersey State Board of Cosmetology and Hairstyling",
+          "url": "https://njconsumeraffairs.gov/cos",
+          "covers": "barbers, beauticians, cosmetology-hairstylists, manicurists, skin care specialists, teachers, shops and schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "One board licenses both barbering and cosmetology; its page is on the Division of Consumer Affairs site.",
+      "source_urls": [
+        "https://njconsumeraffairs.gov/cos"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New Mexico Board of Barbers and Cosmetologists (Regulation & Licensing Department)",
+          "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/barbers-and-cosmetologists/",
+          "covers": "barbers, cosmetologists, estheticians, electrologists, hairdressers, manicurists and pedicurists, establishments, schools"
+        }
+      ],
+      "lookup_url": "https://www.rld.nm.gov/about-us/public-information-hub/verify-a-license/",
+      "rules": null,
+      "note": "The board page links the department's Verify a License page; the department also has a separate Body Art Practitioners board, not read here.",
+      "source_urls": [
+        "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/barbers-and-cosmetologists/",
+        "https://www.rld.nm.gov/about-us/public-information-hub/verify-a-license/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "New York State Department of State, Division of Licensing Services",
+          "url": "https://dos.ny.gov/appearance-enhancement-business",
+          "covers": "appearance enhancement businesses and practitioners (salons, spas, beauty treatment), barbers"
+        }
+      ],
+      "lookup_url": "https://dos.ny.gov/appearance-enhancement-licensee-search",
+      "rules": null,
+      "note": "One agency licenses barbers (Barbering License Law) and appearance enhancement (Appearance Enhancement Law); its licensee search covers appearance enhancement and points to license data on Open NY.",
+      "source_urls": [
+        "https://dos.ny.gov/barber",
+        "https://dos.ny.gov/appearance-enhancement-business",
+        "https://dos.ny.gov/appearance-enhancement-licensee-search"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "North Carolina Board of Cosmetic Art Examiners",
+          "url": "https://nccosmeticarts.com/faq.aspx",
+          "covers": "cosmetologists, estheticians, natural hair care specialists, apprentices, salons, schools"
+        },
+        {
+          "name": "North Carolina Board of Barber and Electrolysis Examiners",
+          "url": "https://bbee.nc.gov/",
+          "covers": "barbers, barber shops, electrologists, laser hair practitioners"
+        }
+      ],
+      "lookup_url": "https://nccosmeticarts.com/onlineservices/Verification.aspx",
+      "rules": {
+        "cite": "G.S. Chapter 86B, Barber and Electrolysis Practice Act (barbers); cosmetic art is G.S. Chapter 88B",
+        "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_86B.html"
+      },
+      "note": "Barbering is under a combined Board of Barber and Electrolysis Examiners, which runs its own verification page; the lookup here covers cosmetic art licensees.",
+      "source_urls": [
+        "https://nccosmeticarts.com/faq.aspx",
+        "https://bbee.nc.gov/",
+        "https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_86B.html",
+        "https://nccosmeticarts.com/onlineservices/Verification.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "North Dakota State Board of Cosmetology",
+          "url": "https://www.ndcosmetology.com/",
+          "covers": "cosmetologists, estheticians, advanced estheticians, manicurists, instructors, schools, establishments"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board says its public license lookup is expected in January 2027 and links NDCC Chapter 43-11 (not read); barbers were not covered by the page read.",
+      "source_urls": [
+        "https://www.ndcosmetology.com/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "State Cosmetology and Barber Board",
+          "url": "https://cos.ohio.gov/",
+          "covers": "cosmetology, barbering, salons, barber shops"
+        },
+        {
+          "name": "Ohio Department of Health",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-9",
+          "covers": "statewide tattoo and body piercing rules (Ohio Adm.Code Chapter 3701-9)"
+        }
+      ],
+      "lookup_url": "https://elicense.ohio.gov/OH_VerifyLicense",
+      "rules": {
+        "cite": "R.C. Chapter 4713",
+        "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4713"
+      },
+      "note": "Local boards of health approve and inspect tattoo and body piercing businesses under the state rules.",
+      "source_urls": [
+        "https://cos.ohio.gov/",
+        "https://elicense.ohio.gov/OH_VerifyLicense",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-4713",
+        "https://codes.ohio.gov/ohio-administrative-code/chapter-3701-9"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Oklahoma State Board of Cosmetology and Barbering",
+          "url": "https://oklahoma.gov/cosmo.html",
+          "covers": "cosmetology, barbering, esthetics, manicuring, threading, eyelash extensions, instructors, establishments"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "One board licenses both barbering and cosmetology; its rule book was linked but not read.",
+      "source_urls": [
+        "https://oklahoma.gov/cosmo.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Board of Cosmetology (Health Licensing Office, Oregon Health Authority)",
+          "url": "https://www.oregon.gov/oha/ph/hlo/Pages/Board-Cosmetology.aspx",
+          "covers": "barbers, estheticians, hair designers, nail technologists, natural hair care"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "The board page links the Health Licensing Office license lookup and its laws and rules page; neither was read.",
+      "source_urls": [
+        "https://www.oregon.gov/oha/ph/hlo/Pages/Board-Cosmetology.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "State Board of Cosmetology",
+          "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/cosmetology",
+          "covers": "cosmetology, salons"
+        },
+        {
+          "name": "State Board of Barber Examiners",
+          "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/barber-examiners",
+          "covers": "barbering, barber shops"
+        }
+      ],
+      "lookup_url": "https://www.pa.gov/services/dos/verify-a-professional-or-occupational-license",
+      "rules": {
+        "cite": "49 Pa. Code Chapter 7 (cosmetology) and Chapter 3 (barbers)",
+        "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/049/chapter7/chap7toc.html&d="
+      },
+      "note": "Both boards sit in the Department of State's Bureau of Professional and Occupational Affairs; licenses are checked in PALS.",
+      "source_urls": [
+        "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/cosmetology",
+        "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/barber-examiners",
+        "https://www.pa.gov/services/dos/verify-a-professional-or-occupational-license"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Rhode Island Department of Health (Barbering, Hairdressing and Cosmetology)",
+          "url": "https://health.ri.gov/licensing/barbering-hairdressing-and-cosmetology",
+          "covers": "barbering, hairdressing and cosmetology"
+        },
+        {
+          "name": "Rhode Island Department of Health (Tattooing / Body Piercing)",
+          "url": "https://health.ri.gov/licensing/tattooing-body-piercing",
+          "covers": "tattooing and body piercing"
+        }
+      ],
+      "lookup_url": "https://healthri.mylicense.com/verification",
+      "rules": null,
+      "note": "The health department licenses both; its verification site searches barbers, hairdressers/cosmetologists, tattoo artists and body piercing technicians.",
+      "source_urls": [
+        "https://health.ri.gov/",
+        "https://health.ri.gov/licensing",
+        "https://healthri.mylicense.com/verification"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "South Carolina Department of Labor, Licensing and Regulation: Cosmetology",
+          "url": "https://llr.sc.gov/cosmo/",
+          "covers": "cosmetology"
+        },
+        {
+          "name": "South Carolina Department of Labor, Licensing and Regulation: Barber Examiners",
+          "url": "https://llr.sc.gov/bar/",
+          "covers": "barbering"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Board names are as LLR's professions list gives them; LLR's site links a Licensee Lookup that was not read, and that list has no tattoo entry.",
+      "source_urls": [
+        "https://llr.sc.gov/",
+        "https://llr.sc.gov/professions.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "South Dakota Cosmetology Commission (Department of Labor & Regulation)",
+          "url": "https://dlr.sd.gov/cosmetology/default.aspx",
+          "covers": "cosmetology, esthetics and nail technology operators, salons, booths, schools"
+        },
+        {
+          "name": "South Dakota Board of Barber Examiners",
+          "url": "https://dlr.sd.gov/barber/default.aspx",
+          "covers": "barbers"
+        }
+      ],
+      "lookup_url": "https://apps.sd.gov/LD19Cosmetology/LicenseVerification.aspx",
+      "rules": null,
+      "note": "The commission's page says it does not regulate barbers, electrology, body or ear piercing, or permanent makeup and tattooing.",
+      "source_urls": [
+        "https://dlr.sd.gov/cosmetology/default.aspx",
+        "https://apps.sd.gov/LD19Cosmetology/LicenseVerification.aspx"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Tennessee Board of Cosmetology and Barber Examiners (Department of Commerce and Insurance)",
+          "url": "https://www.tn.gov/commerce/regboards/cosmo",
+          "covers": "cosmetologists, aestheticians, manicurists, natural hair stylists, hair braiders, eyelash specialists, barbers, cosmetology and barber shops and schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "T.C.A. Title 62, Chapter 3 (barbers) and Chapter 4 (cosmetology)",
+        "url": "https://tn.gov/commerce/regboards/cosmo/rules-and-laws/laws.html"
+      },
+      "note": "The board's laws page points to LexisNexis for the Tennessee Code text; its license verification search was not read.",
+      "source_urls": [
+        "https://www.tn.gov/commerce/regboards/cosmo",
+        "https://tn.gov/commerce/regboards/cosmo/rules-and-laws/laws.html"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Texas Department of Licensing and Regulation",
+          "url": "https://www.tdlr.texas.gov/licensesearch/licfile.asp",
+          "covers": "barbering and cosmetology practitioners, establishments and schools"
+        }
+      ],
+      "lookup_url": "https://www.tdlr.texas.gov/licensesearch/licfile.asp",
+      "rules": null,
+      "note": "The lookup link is TDLR's page of downloadable license files, which includes barbering and cosmetology practitioners and establishments; it links to TDLR's single-license search.",
+      "source_urls": [
+        "https://www.tdlr.texas.gov/licensesearch/licfile.asp"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Division of Professional Licensing (Utah Department of Commerce)",
+          "url": "https://commerce.utah.gov/dopl/cosmetology/",
+          "covers": "cosmetology and associated professions"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Licensed under the Utah Cosmetology and Associated Professions Licensing Act (Utah Code Title 58, Chapter 11a); the state license verification search was not read.",
+      "source_urls": [
+        "https://commerce.utah.gov/dopl/cosmetology/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Board for Barbers and Cosmetology (Department of Professional and Occupational Regulation)",
+          "url": "https://www.dpor.virginia.gov/Boards/Barber",
+          "covers": "barbers, cosmetologists, nail and wax technicians, estheticians, tattooers, body piercers, salons, shops, spas, parlors and schools"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "18VAC41 (Board for Barbers and Cosmetology): Chapter 20 barbering and cosmetology, Chapter 50 tattooing, Chapter 60 body piercing, Chapter 70 esthetics",
+        "url": "https://law.lis.virginia.gov/admincodeexpand/title18/agency41/"
+      },
+      "note": "The same state board licenses tattooers, body piercers and their parlors; the statute is Code of Virginia Title 54.1, Chapter 7.",
+      "source_urls": [
+        "https://www.dpor.virginia.gov/Boards/Barber",
+        "https://law.lis.virginia.gov/admincodeexpand/title18/agency41/"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "status": "partial",
+      "agencies": [
+        {
+          "name": "Washington State Department of Licensing",
+          "url": "https://www.dol.wa.gov/business/cosmetology/get_cosmetologist.html",
+          "covers": "cosmetologists, hair designers, barbers, manicurists, estheticians, salons, shops, mobile units, tattoo and permanent cosmetics"
+        }
+      ],
+      "lookup_url": null,
+      "rules": null,
+      "note": "Confirmed on the Department of Revenue's beauty services licensing guide, which sends readers to the Department of Licensing.",
+      "source_urls": [
+        "https://dor.wa.gov/education/industry-guides/beauty-and-wellness-services/specific-licensing-requirements"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "West Virginia State Board of Barbers and Cosmetologists",
+          "url": "https://www.wvbbc.com/",
+          "covers": "barbering, cosmetology, salons"
+        }
+      ],
+      "lookup_url": "https://www.wvbbc.com/License-Services/Verify-A-License",
+      "rules": {
+        "cite": "W. Va. Code Chapter 30, Article 27",
+        "url": "https://code.wvlegislature.gov/30-27-5/"
+      },
+      "note": "The board's verify page links out to a separate name search, which was not opened.",
+      "source_urls": [
+        "https://www.wv.gov/agencies/barbers-and-cosmetologists-board",
+        "https://www.wvbbc.com/",
+        "https://code.wvlegislature.gov/30-27-5/",
+        "https://www.wvbbc.com/License-Services/Verify-A-License"
+      ],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "status": "not-checked",
+      "agencies": [],
+      "lookup_url": null,
+      "rules": null,
+      "note": "",
+      "source_urls": [],
+      "retrieved_on": "2026-12-21"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "status": "checked",
+      "agencies": [
+        {
+          "name": "Wyoming Board of Cosmetology",
+          "url": "https://cosmetology.wyo.gov/",
+          "covers": "salons, schools and individual practitioners, including braiding and facial makeup; the site has a barber information section"
+        }
+      ],
+      "lookup_url": null,
+      "rules": {
+        "cite": "Wyoming Board of Cosmetology statutes (Wyoming Statutes Title 33) and board rules",
+        "url": "https://cosmetology.wyo.gov/rules-regulations"
+      },
+      "note": "Board name as its rules page labels its statutes; whether it licenses barbers was not confirmed.",
+      "source_urls": [
+        "https://cosmetology.wyo.gov/",
+        "https://cosmetology.wyo.gov/rules-regulations"
+      ],
+      "retrieved_on": "2026-12-21"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.oplc.nh.gov/",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://sos.vermont.gov/barbers-cosmetologists/",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://sos.vermont.gov/opr/",
+      "on": "2026-12-21",
+      "result": "read, but the page text held no profession links"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/professionallicensing/",
+      "on": "2026-12-21",
+      "result": "read, but it did not name the barbering and cosmetology program"
+    },
+    {
+      "url": "https://boards.bsd.dli.mt.gov/barbers-cosmetologists",
+      "on": "2026-12-21",
+      "result": "failed (client error); the boards home page read did not name the board"
+    },
+    {
+      "url": "https://dhhs.ne.gov/licensure/Pages/Cosmetology.aspx",
+      "on": "2026-12-21",
+      "result": "failed (client error); the licensure home page read did not list the program"
+    },
+    {
+      "url": "https://lsbc.louisiana.gov/",
+      "on": "2026-12-21",
+      "result": "not retrieved (site's robots.txt could not be read)"
+    },
+    {
+      "url": "https://dopl.idaho.gov/bar/",
+      "on": "2026-12-21",
+      "result": "failed (client error); the division home page then gave the board's page"
+    },
+    {
+      "url": "https://www.oplc.nh.gov/board-barbering-cosmetology-and-esthetics",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://dsps.wi.gov/Pages/Professions/Cosmetologist/Default.aspx",
+      "on": "2026-12-21",
+      "result": "bot check (CAPTCHA) shown; not read"
+    },
+    {
+      "url": "https://sos.vermont.gov/barbering-cosmetology/",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://llr.sc.gov/cos/",
+      "on": "2026-12-21",
+      "result": "404 page, redirects to the LLR home page"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/professionallicensing/professions/barbering-cosmetology",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://mn.gov/boards/cosmetology/",
+      "on": "2026-12-21",
+      "result": "redirected to a bot-check service; not followed"
+    },
+    {
+      "url": "https://www.kboc.ks.gov/",
+      "on": "2026-12-21",
+      "result": "not retrieved (site's robots.txt could not be read)"
+    },
+    {
+      "url": "https://pr.mo.gov/tattoo.asp",
+      "on": "2026-12-21",
+      "result": "failed (client error)"
+    },
+    {
+      "url": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+      "on": "2026-12-21",
+      "result": "not retrieved (site disallows automated reading)"
+    },
+    {
+      "url": "https://nictesting.org/state-boards/",
+      "on": "2026-12-21",
+      "result": "failed (client error); nothing retrieved"
+    },
+    {
+      "url": "https://nictesting.org/members/",
+      "on": "2026-12-21",
+      "result": "login page only; no state board list shown"
+    }
+  ],
+  "gaps": [
+    "No official all-state list was read: the National-Interstate Council of State Boards of Cosmetology's state board page failed and its members page is behind a login, so every row rests on the state's own pages and national is empty.",
+    "Eight states are not-checked: Kansas and Louisiana (board sites' robots.txt could not be read), Minnesota and Wisconsin (bot checks, not worked around), Maine, Montana, New Hampshire and Vermont (pages tried failed or did not name the board). The shared web search allowance ran out for the turn, so their board pages could not be found another way.",
+    "Tattoo and body piercing agencies are named only where a page read here showed them: Ohio (Department of Health rules, local health boards approve), Virginia, Alaska and the District of Columbia (same board as cosmetology), Arkansas and Nebraska (health department with cosmetology), Iowa and Rhode Island (same department, separate program) and Washington (Department of Licensing). Other states' tattoo agencies were not researched, including whether tattoo is licensed only by counties or cities.",
+    "Partial rows name the agency from its own page; their license lookup and law links were seen on that page but not opened, so they are left null.",
+    "Barber licensing was not confirmed for Nevada, North Dakota, Mississippi, Utah, Wyoming and Nebraska (pages read covered cosmetology only or were unclear).",
+    "Several pages were served from the fetch tool's stored copies dated between October and December 2026 rather than fetched live today; the rows still record the read date as 2026-12-21.",
+    "Texas: the lookup link is TDLR's downloadable license files page; the single-license search page itself was not read. Tattoo in Texas was not researched.",
+    "Florida, Illinois, Georgia, Massachusetts, Tennessee, Delaware and others link state license searches that were not opened (some are script-driven systems)."
+  ]
+}

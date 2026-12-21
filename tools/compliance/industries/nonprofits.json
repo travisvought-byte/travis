@@ -60,12 +60,14 @@
   },
   {
    "step": "Register with the Ohio Attorney General within six months of forming",
-   "detail": "Most Ohio charities, and charities that solicit in Ohio, register through the AG's online system. Have your IRS determination letter and articles or charter ready.",
+   "detail": "Most Ohio charities, and charities that solicit in Ohio, register through the AG's online system. Have your IRS determination letter and articles or charter ready. The online system shows the fee owed, and payment is by credit card or electronic check only; mailed checks have not been accepted since September 2020. The AG's pages read do not say whether a card or processing fee is added.",
    "citation": "R.C. 109.26; R.C. 1716.02",
    "source_ids": [
     "ohioag-registration",
     "orc-109-26",
-    "orc-1716-02"
+    "orc-1716-02",
+    "ohag-online-reg-sheet",
+    "ohag-epay-2020"
    ]
   },
   {
@@ -2109,6 +2111,22 @@
    "title": "Annual electronic filing requirement for small exempt organizations: Form 990-N (e-Postcard)",
    "url": "https://www.irs.gov/charities-non-profits/annual-electronic-filing-requirement-for-small-exempt-organizations-form-990-n-e-postcard",
    "retrieved_on": "2026-12-19"
+  },
+  {
+   "id": "ohag-online-reg-sheet",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General, Charitable Law Section",
+   "title": "Charitable Registration in Ohio: initial registration and annual financial reports (information sheet)",
+   "url": "https://charitable.ohioago.gov/Charity-Registration/Publications/Online-Charitable-Registration-Information-Sheet",
+   "retrieved_on": "2026-12-21"
+  },
+  {
+   "id": "ohag-epay-2020",
+   "kind": "regulator",
+   "publisher": "Ohio Attorney General, Charitable Law Section",
+   "title": "Legal change requires electronic payments for charitable registration fees (September 22, 2020)",
+   "url": "https://charitable.ohioago.gov/getdoc/46f39ddf-ba4a-47b9-a658-2e19706f9c3e",
+   "retrieved_on": "2026-12-21"
   }
  ],
  "attempts": [
@@ -2158,7 +2176,7 @@
   "Current status (2026) of the Single Portal Initiative is not known; the newest source read is from 2017. NASCO's state survey read is dated October 7, 2022.",
   "Whether the March 31, 2026 dismissal in National Religious Broadcasters v. Bessent was appealed is not known; the source read is secondary (KPMG).",
   "The four-year loss-of-exemption test for electing charities is described only as 'excessive lobbying over four years'; the 150% figure was not confirmed.",
-  "Ohio AG fee and late-fee figures come from R.C. 109.31 and 1716.02 as read; the AG's online system was not opened, so any online processing fee is not known.",
+  "Ohio AG fee and late-fee figures come from R.C. 109.31 and 1716.02 as read. The AG's information sheet and its September 2020 electronic-payment notice say fees are paid online by card or electronic check but do not mention any card or processing fee; the online system itself was not opened, so whether one is added at checkout is not known.",
   "Single Audit due dates were not confirmed."
  ]
 }
