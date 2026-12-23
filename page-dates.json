@@ -1,222 +1,222 @@
 {
-"about/index.html": {
-"sha256": "317036db5f2c4fd49dab73c715ad2b864893f0bee3fe2cad0dd2a545211e446f",
-"date": "2026-12-16"
+"about/index.html":{
+"sha256":"317036db5f2c4fd49dab73c715ad2b864893f0bee3fe2cad0dd2a545211e446f",
+"date":"2026-12-16"
 },
-"adults/index.html": {
-"sha256": "9696b723c6b1245f31f630593d56786d2f31b575e35fdd5f5fdf311117f33bee",
-"date": "2026-12-10"
+"adults/index.html":{
+"sha256":"9696b723c6b1245f31f630593d56786d2f31b575e35fdd5f5fdf311117f33bee",
+"date":"2026-12-10"
 },
-"banking/index.html": {
-"sha256": "83e9ca007c20485ab6ef60a10acdc60ea2845dde21e14c029bbfe323182e3574",
-"date": "2026-12-17"
+"banking/index.html":{
+"sha256":"83e9ca007c20485ab6ef60a10acdc60ea2845dde21e14c029bbfe323182e3574",
+"date":"2026-12-17"
 },
-"beekeepers/index.html": {
-"sha256": "b92feb807d372a78fab85173d3b931db8f9aba1e194c54635b5274f379d278fd",
-"date": "2026-12-23"
+"beekeepers/gather/index.html":{
+"sha256":"b55009ab1e21c432d401e59134c4741b824b45dfe98805fbd6a5bb0c5e4e78d4",
+"date":"2026-12-23"
 },
-"beekeepers/gather/index.html": {
-"sha256": "b55009ab1e21c432d401e59134c4741b824b45dfe98805fbd6a5bb0c5e4e78d4",
-"date": "2026-12-23"
+"beekeepers/index.html":{
+"sha256":"b92feb807d372a78fab85173d3b931db8f9aba1e194c54635b5274f379d278fd",
+"date":"2026-12-23"
 },
-"beekeepers/jar/index.html": {
-"sha256": "c2c68933742a75d14bc61c10ed45ffb3b63ba891445821bce0ef395c563ca9f7",
-"date": "2026-12-23"
+"beekeepers/jar/index.html":{
+"sha256":"c2c68933742a75d14bc61c10ed45ffb3b63ba891445821bce0ef395c563ca9f7",
+"date":"2026-12-23"
 },
-"beekeepers/move/index.html": {
-"sha256": "b00c864b082a8477db0da5507fee501e29e69281ee98c8ace157860fa683c548",
-"date": "2026-12-23"
+"beekeepers/move/index.html":{
+"sha256":"b00c864b082a8477db0da5507fee501e29e69281ee98c8ace157860fa683c548",
+"date":"2026-12-23"
 },
-"beekeepers/raise/index.html": {
-"sha256": "c4258895cafffa7273e84cd3c856876424b0fc6e0a205e20fc9aad117fedb754",
-"date": "2026-12-23"
+"beekeepers/raise/index.html":{
+"sha256":"c4258895cafffa7273e84cd3c856876424b0fc6e0a205e20fc9aad117fedb754",
+"date":"2026-12-23"
 },
-"beekeepers/sell/index.html": {
-"sha256": "30062681e129a172e7cb54a70ccda08be97d4f40da9ffab97cd86f527c791316",
-"date": "2026-12-23"
+"beekeepers/sell/index.html":{
+"sha256":"30062681e129a172e7cb54a70ccda08be97d4f40da9ffab97cd86f527c791316",
+"date":"2026-12-23"
 },
-"beekeepers/settle/index.html": {
-"sha256": "1b5f1d095024f30140cb23b1f5175692beaa57fdb124bdc78a76a8a346fb6d08",
-"date": "2026-12-23"
+"beekeepers/settle/index.html":{
+"sha256":"1b5f1d095024f30140cb23b1f5175692beaa57fdb124bdc78a76a8a346fb6d08",
+"date":"2026-12-23"
 },
-"beekeepers/start/index.html": {
-"sha256": "e8fecdb6cc412ccf64b15de4524a876a351ef4254720327de29850f3cd1fc343",
-"date": "2026-12-23"
+"beekeepers/start/index.html":{
+"sha256":"e8fecdb6cc412ccf64b15de4524a876a351ef4254720327de29850f3cd1fc343",
+"date":"2026-12-23"
 },
-"beekeepers/states/index.html": {
-"sha256": "72eca6a4aaa36ec6e7d118d021ee8a6ad8efc7e2f46dfa635c0e9acf69f3d16e",
-"date": "2026-12-23"
+"beekeepers/states/index.html":{
+"sha256":"72eca6a4aaa36ec6e7d118d021ee8a6ad8efc7e2f46dfa635c0e9acf69f3d16e",
+"date":"2026-12-23"
 },
-"compliance/accessibility/index.html": {
-"sha256": "caa0dbf8552f3af62f4e848d7c444437116bd2790567b78349420df23573c592",
-"date": "2026-12-19"
+"compliance/accessibility/index.html":{
+"sha256":"caa0dbf8552f3af62f4e848d7c444437116bd2790567b78349420df23573c592",
+"date":"2026-12-19"
 },
-"compliance/alcohol/index.html": {
-"sha256": "34e98d389a067b0797489eed3594e733bccfc58408021706a4d00eaf603a7b7d",
-"date": "2026-12-19"
+"compliance/alcohol/index.html":{
+"sha256":"34e98d389a067b0797489eed3594e733bccfc58408021706a4d00eaf603a7b7d",
+"date":"2026-12-19"
 },
-"compliance/aml/index.html": {
-"sha256": "71b19726eb91d713eec0264f7f8b65c2ae646c47364136e5384b65f9bdc66386",
-"date": "2026-12-20"
+"compliance/aml/index.html":{
+"sha256":"71b19726eb91d713eec0264f7f8b65c2ae646c47364136e5384b65f9bdc66386",
+"date":"2026-12-20"
 },
-"compliance/basics/index.html": {
-"sha256": "af8de93f591c0cd8da211c4a6397fb312892c487a924ac10dba7d8865d8aa4a2",
-"date": "2026-12-19"
+"compliance/basics/index.html":{
+"sha256":"af8de93f591c0cd8da211c4a6397fb312892c487a924ac10dba7d8865d8aa4a2",
+"date":"2026-12-19"
 },
-"compliance/builder/index.html": {
-"sha256": "d93197d7f899cd786e088041a003f59a839787a286a333fb1dc44f8de50cf2be",
-"date": "2026-12-20"
+"compliance/builder/index.html":{
+"sha256":"d93197d7f899cd786e088041a003f59a839787a286a333fb1dc44f8de50cf2be",
+"date":"2026-12-20"
 },
-"compliance/charitable-gaming/index.html": {
-"sha256": "47b5dd0e69530d5efb79347f3f0e489769c5742e325a10e18e337d8a5246ccad",
-"date": "2026-12-19"
+"compliance/charitable-gaming/index.html":{
+"sha256":"47b5dd0e69530d5efb79347f3f0e489769c5742e325a10e18e337d8a5246ccad",
+"date":"2026-12-19"
 },
-"compliance/childcare/index.html": {
-"sha256": "b3cb25472c62e95a71bc3fd6f9f9d0d9daa308346ccf9428769c72c6a1939084",
-"date": "2026-12-19"
+"compliance/childcare/index.html":{
+"sha256":"b3cb25472c62e95a71bc3fd6f9f9d0d9daa308346ccf9428769c72c6a1939084",
+"date":"2026-12-19"
 },
-"compliance/data-security/index.html": {
-"sha256": "013e1dab2993ce283b66a22e0df247077694942f5425e126296af8f18311e2e4",
-"date": "2026-12-19"
+"compliance/data-security/index.html":{
+"sha256":"013e1dab2993ce283b66a22e0df247077694942f5425e126296af8f18311e2e4",
+"date":"2026-12-19"
 },
-"compliance/employers/index.html": {
-"sha256": "d9322a145deba3f94969729179209af8ecc8cc88618cff1d07afd505eaba5784",
-"date": "2026-12-19"
+"compliance/employers/index.html":{
+"sha256":"d9322a145deba3f94969729179209af8ecc8cc88618cff1d07afd505eaba5784",
+"date":"2026-12-19"
 },
-"compliance/firearms/index.html": {
-"sha256": "9b835b13bd332fccf96ecd356ff24476a6a869587584c1c3252117d2c6c60e98",
-"date": "2026-12-19"
+"compliance/firearms/index.html":{
+"sha256":"9b835b13bd332fccf96ecd356ff24476a6a869587584c1c3252117d2c6c60e98",
+"date":"2026-12-19"
 },
-"compliance/food/index.html": {
-"sha256": "6c935d5f6a87efc79a10604aa10410491abb9b7a9b7badab5bbcbea10cf01fbc",
-"date": "2026-12-19"
+"compliance/food/index.html":{
+"sha256":"6c935d5f6a87efc79a10604aa10410491abb9b7a9b7badab5bbcbea10cf01fbc",
+"date":"2026-12-19"
 },
-"compliance/health-privacy/index.html": {
-"sha256": "adf47e4423641ae922ec8efb06a80994b5338516065150cb2239efb92dbff85c",
-"date": "2026-12-19"
+"compliance/health-privacy/index.html":{
+"sha256":"adf47e4423641ae922ec8efb06a80994b5338516065150cb2239efb92dbff85c",
+"date":"2026-12-19"
 },
-"compliance/index.html": {
-"sha256": "904d9453c5866f8bb80dba01589790b6eab4a022f2f70f1e9912273c477c37a1",
-"date": "2026-12-20"
+"compliance/index.html":{
+"sha256":"904d9453c5866f8bb80dba01589790b6eab4a022f2f70f1e9912273c477c37a1",
+"date":"2026-12-20"
 },
-"compliance/nonprofits/index.html": {
-"sha256": "dfd2765fff335939e861f061b3432d8b2c590721a3111ce91fe0e470bf4d9705",
-"date": "2026-12-19"
+"compliance/nonprofits/index.html":{
+"sha256":"dfd2765fff335939e861f061b3432d8b2c590721a3111ce91fe0e470bf4d9705",
+"date":"2026-12-19"
 },
-"compliance/reform/index.html": {
-"sha256": "1fa3646ad35711207a8c225db4aabbd0c77c269b71ada49f137c10bfd0489f18",
-"date": "2026-12-19"
+"compliance/reform/index.html":{
+"sha256":"1fa3646ad35711207a8c225db4aabbd0c77c269b71ada49f137c10bfd0489f18",
+"date":"2026-12-19"
 },
-"compliance/tobacco-vape/index.html": {
-"sha256": "4bd2f6d76ea0055089ebaa201a2da732ab6ef48fae78bf7809a117cd167c9df9",
-"date": "2026-12-19"
+"compliance/tobacco-vape/index.html":{
+"sha256":"4bd2f6d76ea0055089ebaa201a2da732ab6ef48fae78bf7809a117cd167c9df9",
+"date":"2026-12-19"
 },
-"compliance/trucking/index.html": {
-"sha256": "312b91d9e66f5928863984aaf8e8e3675d603e2705a940a39185eb9443a8bf14",
-"date": "2026-12-19"
+"compliance/trucking/index.html":{
+"sha256":"312b91d9e66f5928863984aaf8e8e3675d603e2705a940a39185eb9443a8bf14",
+"date":"2026-12-19"
 },
-"egalitarian/index.html": {
-"sha256": "4d7601bc8faf7fffea09b6d3c6873c1bb1c2f3b2d1866a56c917fa30bdc2b3cb",
-"date": "2026-12-23"
+"egalitarian/index.html":{
+"sha256":"4d7601bc8faf7fffea09b6d3c6873c1bb1c2f3b2d1866a56c917fa30bdc2b3cb",
+"date":"2026-12-23"
 },
-"egalitarian/platform.html": {
-"sha256": "fb9b3e436c8bdf0ff2f603eccd670ea8dfe2b34155c1485bbaec809f0197b4b9",
-"date": "2026-12-23"
+"egalitarian/platform.html":{
+"sha256":"fb9b3e436c8bdf0ff2f603eccd670ea8dfe2b34155c1485bbaec809f0197b4b9",
+"date":"2026-12-23"
 },
-"grants/ai.html": {
-"sha256": "2ec445895d18372b12b06b2c361e6e6fa0e77428a67287376168606432eedd0d",
-"date": "2026-12-19"
+"grants/ai.html":{
+"sha256":"2ec445895d18372b12b06b2c361e6e6fa0e77428a67287376168606432eedd0d",
+"date":"2026-12-19"
 },
-"grants/featured.html": {
-"sha256": "f082eee3c91c38db55e6d83c258d36228aba2f2f5122911105ef52f359eae241",
-"date": "2026-12-19"
+"grants/featured.html":{
+"sha256":"f082eee3c91c38db55e6d83c258d36228aba2f2f5122911105ef52f359eae241",
+"date":"2026-12-19"
 },
-"grants/federal.html": {
-"sha256": "231986b028abb172f5fb7edc5832f68d3c660268decd7d4b217ceb0bb1b09bf2",
-"date": "2026-12-19"
+"grants/federal.html":{
+"sha256":"231986b028abb172f5fb7edc5832f68d3c660268decd7d4b217ceb0bb1b09bf2",
+"date":"2026-12-19"
 },
-"grants/find.html": {
-"sha256": "ccdf6219114906c7856ec59d5d578e4e472f9107808b18eba67d722995a0c579",
-"date": "2026-12-19"
+"grants/find.html":{
+"sha256":"ccdf6219114906c7856ec59d5d578e4e472f9107808b18eba67d722995a0c579",
+"date":"2026-12-19"
 },
-"grants/foundations.html": {
-"sha256": "ddf13975c3020ade6540090b7d9d03cbb4b5503897f0ef911c7eb44a6f6c4205",
-"date": "2026-12-19"
+"grants/foundations.html":{
+"sha256":"ddf13975c3020ade6540090b7d9d03cbb4b5503897f0ef911c7eb44a6f6c4205",
+"date":"2026-12-19"
 },
-"grants/funding.html": {
-"sha256": "3935dbdbc544c5fe2d78886baaf294bdfd509b8974e2ec188ab36de61db55714",
-"date": "2026-12-19"
+"grants/funding.html":{
+"sha256":"3935dbdbc544c5fe2d78886baaf294bdfd509b8974e2ec188ab36de61db55714",
+"date":"2026-12-19"
 },
-"grants/index.html": {
-"sha256": "2ba0f6132a3a2d2364a0c825ff600de9436eeb4e3cb49b247386d270beb760e9",
-"date": "2026-12-19"
+"grants/index.html":{
+"sha256":"2ba0f6132a3a2d2364a0c825ff600de9436eeb4e3cb49b247386d270beb760e9",
+"date":"2026-12-19"
 },
-"grants/myths.html": {
-"sha256": "cb802b0c9e582f884db3f74dc5d539356bd5f6a6edc0ca72b6ad52b47531ba22",
-"date": "2026-12-19"
+"grants/myths.html":{
+"sha256":"cb802b0c9e582f884db3f74dc5d539356bd5f6a6edc0ca72b6ad52b47531ba22",
+"date":"2026-12-19"
 },
-"grants/open.html": {
-"sha256": "c5bb7e7646b042a75920c1ba44b1529cd2170d93dda7ce97cd9a2c332d2156d6",
-"date": "2026-12-23"
+"grants/open.html":{
+"sha256":"c5bb7e7646b042a75920c1ba44b1529cd2170d93dda7ce97cd9a2c332d2156d6",
+"date":"2026-12-23"
 },
-"grants/pay.html": {
-"sha256": "5394450f6f55dfab7225744936d54015a47bb300eb61bb6bed61f0491e31377c",
-"date": "2026-12-19"
+"grants/pay.html":{
+"sha256":"5394450f6f55dfab7225744936d54015a47bb300eb61bb6bed61f0491e31377c",
+"date":"2026-12-19"
 },
-"grants/plan.html": {
-"sha256": "93fed36f0ecb019f98816be74deb7255c05868bdfc67c7008a9a25d5f1299c9a",
-"date": "2026-12-19"
+"grants/plan.html":{
+"sha256":"93fed36f0ecb019f98816be74deb7255c05868bdfc67c7008a9a25d5f1299c9a",
+"date":"2026-12-19"
 },
-"grants/play.html": {
-"sha256": "aaecbbd4f3378058289289cfa30671932d3553fe81ff2c81177d04568a6d2ca8",
-"date": "2026-12-19"
+"grants/play.html":{
+"sha256":"aaecbbd4f3378058289289cfa30671932d3553fe81ff2c81177d04568a6d2ca8",
+"date":"2026-12-19"
 },
-"grants/ready.html": {
-"sha256": "c934f398926ae0f80c6762600f1328a53cbade7d59bbb674ba2cda52a3f6c253",
-"date": "2026-12-19"
+"grants/ready.html":{
+"sha256":"c934f398926ae0f80c6762600f1328a53cbade7d59bbb674ba2cda52a3f6c253",
+"date":"2026-12-19"
 },
-"grants/sources.html": {
-"sha256": "ff0f779029927c7de94c33eba3a13bc69fa3c88b0564cd5ce1be86ebde78f8bd",
-"date": "2026-12-19"
+"grants/sources.html":{
+"sha256":"ff0f779029927c7de94c33eba3a13bc69fa3c88b0564cd5ce1be86ebde78f8bd",
+"date":"2026-12-19"
 },
-"grants/sponsor.html": {
-"sha256": "708bca9fa41112ee8c50bb7806ad68d28e30b89c61d4be0c95c98b09358145e5",
-"date": "2026-12-19"
+"grants/sponsor.html":{
+"sha256":"708bca9fa41112ee8c50bb7806ad68d28e30b89c61d4be0c95c98b09358145e5",
+"date":"2026-12-19"
 },
-"grants/write.html": {
-"sha256": "a95050f1349d4c103a8e3c9abbc7c2479fad57de17fea4a138858e352cd00f5c",
-"date": "2026-12-19"
+"grants/write.html":{
+"sha256":"a95050f1349d4c103a8e3c9abbc7c2479fad57de17fea4a138858e352cd00f5c",
+"date":"2026-12-19"
 },
-"index.html": {
-"sha256": "3f8266eb4585f571f81c028ce8e16d6762ab21cb0b4d96e5acda0907a41844ea",
-"date": "2026-12-23"
+"index.html":{
+"sha256":"3f8266eb4585f571f81c028ce8e16d6762ab21cb0b4d96e5acda0907a41844ea",
+"date":"2026-12-23"
 },
-"lightuponlight/index.html": {
-"sha256": "30184389e74a418975ed408b2abe759bedbb0d22decc93e600e215753f5606a4",
-"date": "2026-12-10"
+"lightuponlight/index.html":{
+"sha256":"30184389e74a418975ed408b2abe759bedbb0d22decc93e600e215753f5606a4",
+"date":"2026-12-10"
 },
-"open-data/index.html": {
-"sha256": "1cc6b42be0a14fc6855e512ac3dd8f6ae25125012d16bac5a82602d87ff576b0",
-"date": "2026-12-10"
+"open-data/index.html":{
+"sha256":"1cc6b42be0a14fc6855e512ac3dd8f6ae25125012d16bac5a82602d87ff576b0",
+"date":"2026-12-10"
 },
-"privacy/index.html": {
-"sha256": "e4a4f3e553eea5a8fa52619cb1adab83b4d99121a2245a08793d67dae3f69875",
-"date": "2026-12-10"
+"privacy/index.html":{
+"sha256":"e4a4f3e553eea5a8fa52619cb1adab83b4d99121a2245a08793d67dae3f69875",
+"date":"2026-12-10"
 },
-"share/index.html": {
-"sha256": "6c894400d42cf03c0374689039b706f403ba778f01a501c01ac814ca7e0d4ec7",
-"date": "2026-12-08"
+"share/index.html":{
+"sha256":"6c894400d42cf03c0374689039b706f403ba778f01a501c01ac814ca7e0d4ec7",
+"date":"2026-12-08"
 },
-"shop/aids/index.html": {
-"sha256": "f147db922a01d752f801b5cb576e174fb410697ead7f4d74f3eeaeaa34eeb688",
-"date": "2026-12-10"
+"shop/aids/index.html":{
+"sha256":"f147db922a01d752f801b5cb576e174fb410697ead7f4d74f3eeaeaa34eeb688",
+"date":"2026-12-10"
 },
-"shop/index.html": {
-"sha256": "602de90840279bb06bc29ac4cf260cc86d31678184c8b5f15b01980afc66ac29",
-"date": "2026-12-10"
+"shop/index.html":{
+"sha256":"602de90840279bb06bc29ac4cf260cc86d31678184c8b5f15b01980afc66ac29",
+"date":"2026-12-10"
 },
-"truth/index.html": {
-"sha256": "c84aa96ffa07c85e8994367471b633e69e2c72724dbe867b7ea63c13ad5968bd",
-"date": "2026-12-10"
+"truth/index.html":{
+"sha256":"c84aa96ffa07c85e8994367471b633e69e2c72724dbe867b7ea63c13ad5968bd",
+"date":"2026-12-10"
 }
 }
