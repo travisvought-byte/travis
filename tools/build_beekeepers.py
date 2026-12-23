@@ -33,7 +33,7 @@ S = {
  "tax": ("Ohio State University sales tax bulletin", "https://farmoffice.osu.edu/sites/aglaw/files/site-library/LawBulletins/SalesTaxVendorsLicenseMarkets.pdf"),
  "cfr": ("21 CFR 1.225 to 1.243", "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-H"),
  "fdafee": ("FDA", "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/questions-regarding-whether-food-facilities-are-required-pay-registration-fees-and-private"),
- "fdaqa": ("FDA registration questions and answers", "https://fda.gov/media/85043/download"),
+ "fdaqa": ("FDA registration questions and answers", "https://www.fda.gov/media/85043/download"),
  "sani": ("21 CFR 1.904", "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-O"),
  "fdahoney": ("FDA honey labeling guidance", "https://www.fda.gov/media/110846/download"),
  "cdc": ("CDC", "https://www.cdc.gov/botulism/prevention.html"),
@@ -53,7 +53,7 @@ S = {
  "pa": ("Pennsylvania's honey guide, January 2024", "https://www.pastatebeekeepers.org/resources/Documents/Selling%20Honey%20in%20PA-%20Guidance%20for%20Industry%20Jan%202024.pdf"),
  "shelby": ("Shelby, North Carolina", "https://www.shelbyinfo.com/beekeepers-get-honey-house-cms-3499"),
  "sare": ("USDA-funded honey marketing project in Hawaii", "https://projects.sare.org/project-reports/fw22-409/"),
- "coop": ("Bee management textbook on cooperatives", "https://beekeep.info/a-treatise-on-modern-honey-bee-management/reducing-risk-through-cooperatives/"),
+ "coop": ("Sioux Honey's own history", "https://siouxhoney.com/our-story/"),
  "ex1": ("The Honey Exchange, Maine", "https://thehoneyexchange.com/pages/honey-extraction-services"),
  "ex2": ("Gypsy Shoals Farm, Alabama", "https://gypsyshoalsfarm.com/products/honey-extraction-services-self-service-or-full-service"),
  "ex3": ("Bee Spokane, Washington", "https://www.beespokane.com/honey-extraction"),
@@ -335,7 +335,6 @@ def main_page():
 <li><b>The driver who never stores anything.</b> Ohio's definition covers a premises where food is "held or handled for distribution." I found nothing from the state on a driver who picks up and delivers the same day. Ask the Department of Agriculture's food safety office before you start: 614-728-6250.</li>
 <li><b>What a honey house should charge in Ohio.</b> I found published prices in Maine, Alabama and Washington, and none in Ohio. If you publish one, <a href="/contact/">send it to me</a>.</li>
 <li><b>Honey is seasonal.</b> Ohio honey comes off in a few weeks of summer and fall, and stores sell it all year, so somebody has to store it. Pure honey keeps, which is why this works at all, but plan the shelf space.</li>
-<li><b>Honey co-ops have a mixed record.</b> A USDA co-op specialist said few beekeeping co-ops have lasted, and Sioux Honey, started by five beekeepers in 1921, is the big exception. That's why this plan starts as separate businesses with one agreement, not a new company. <span class="cite">{src("coop", "Source")}</span></li>
 </ul>
 
 {h2("ohio", "map", "Ohio help for beekeepers")}
@@ -744,7 +743,7 @@ def start_page():
 <li><b>More stores on the same loop.</b> That raises the driver's pay and costs almost nothing.</li>
 <li><b>A second route,</b> with its own driver, once the first loop fills a day.</li>
 <li><b>A second drop-off in the next county.</b> Copy the agreement. Don't stretch one host across 60 miles.</li>
-<li><b>A formal co-op</b> when the shared account gets big enough to need one. Beekeepers own it, vote on the split and hire the other jobs.</li>
+<li><b>A formal co-op</b> when the shared account gets big enough to need one. Beekeepers own it, vote on the split and hire the other jobs. Sioux Honey started that way in 1921 with five beekeepers. <span class="cite">{src("coop")}</span></li>
 </ul>
 {kit("The agreement, the first meeting and the sheet that puts a name on every job.", [
  doc("agreement", "The honey chain agreement", "One page, plain words, everyone signs the same copy.", fields(["Name of this group", "Area it covers", "Start date"]) + """<ol class="terms">
