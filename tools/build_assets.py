@@ -135,7 +135,7 @@ LASTMOD = "2026-11-27"
     f'  <url><loc>{SITE}share/</loc><lastmod>2026-11-21</lastmod></url>\n'
     f'  <url><loc>{SITE}open-data/</loc><lastmod>2026-11-24</lastmod></url>\n'
     f'  <url><loc>{SITE}adults/</loc><lastmod>2026-11-26</lastmod></url>\n'
-    f'  <url><loc>{SITE}beekeepers/</loc><lastmod>2026-11-29</lastmod></url>\n'
+    + ''.join(f'  <url><loc>{SITE}beekeepers/{x}</loc><lastmod>2026-12-23</lastmod></url>\n' for x in ('', 'raise/', 'jar/', 'gather/', 'move/', 'sell/', 'settle/', 'start/', 'states/')) +
     f'  <url><loc>{SITE}egalitarian/</loc><lastmod>2026-12-01</lastmod></url>\n'
     f'  <url><loc>{SITE}egalitarian/platform.html</loc><lastmod>2026-12-01</lastmod></url>\n'
     f'  <url><loc>{SITE}grants/</loc><lastmod>2026-11-28</lastmod></url>\n'

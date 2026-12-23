@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Line symbols for the honey guide, 24px grid, drawn for this site. Decoration beside words that say the same thing. -->
+<defs>
+<symbol id="hive" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20h17M5 20c0-8 3-14 7-14s7 6 7 14M12 6V4M6.2 15.5h11.6M7.4 11h9.2M10.5 20a1.5 1.5 0 0 1 3 0"/></symbol>
+<symbol id="jar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v3.5H7zM8 6.5C6.2 7.5 5.5 8.7 5.5 10.5v8A2.5 2.5 0 0 0 8 21h8a2.5 2.5 0 0 0 2.5-2.5v-8c0-1.8-.7-3-2.5-4M5.5 12.5h13v5h-13"/></symbol>
+<symbol id="crate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h17v11h-17zM3.5 14.5h17M12 2.5v5M9.5 5.2L12 7.7l2.5-2.5"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h11v10.5h-11zM13.5 9.5h4l4 4v3h-8M8.5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM19.5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></symbol>
+<symbol id="store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4h15l1.5 5a2.3 2.3 0 0 1-4.5 0 2.3 2.3 0 0 1-4.5 0 2.3 2.3 0 0 1-4.5 0A2.3 2.3 0 0 1 3 9zM5 11.5V20h14v-8.5M10 20v-5h4v5"/></symbol>
+<symbol id="ledger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h14v17H5zM8 7.5h8M8 11h8M8 14.5h3M14 14.5h2M8 17.5h3M14 17.5h2"/></symbol>
+<symbol id="start" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM5.5 13a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6zM18.5 13a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6zM7 20v-1.5a5 5 0 0 1 10 0V20M2.5 18.5a3.4 3.4 0 0 1 4-2.8M21.5 18.5a3.4 3.4 0 0 0-4-2.8"/></symbol>
+<symbol id="map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></symbol>
+<symbol id="law" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5V20M8 20h8M5 6.5h14M5 6.5L2.5 13a2.8 2.8 0 0 0 5 0zM19 6.5L16.5 13a2.8 2.8 0 0 0 5 0z"/></symbol>
+<symbol id="money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM14.8 9c-.5-.9-1.5-1.4-2.8-1.4-1.6 0-2.8.8-2.8 2.1 0 3 5.8 1.4 5.8 4.5 0 1.3-1.3 2.2-3 2.2-1.4 0-2.5-.6-3-1.6M12 6v12"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3zM12 10v4.5M12 17.3v.2"/></symbol>
+<symbol id="kit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5H6.5A1.5 1.5 0 0 0 5 6v13.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H15M9 3h6v3H9zM9 13.5l2 2 4-4"/></symbol>
+<symbol id="loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a8 8 0 0 1 14-4.5L20 9M20 4v5h-5M20 13a8 8 0 0 1-14 4.5L4 15M4 20v-5h5"/></symbol>
+<symbol id="print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3.5h10V9M7 17H4V10h16v7h-3M7 14h10v6.5H7z"/></symbol>
+</defs>
+</svg>
