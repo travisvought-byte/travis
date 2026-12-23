@@ -14,7 +14,7 @@ a:hover{text-decoration-color:var(--brass)}
 .top a{text-decoration:none;padding:.2rem 0}
 .crumb{font-family:var(--display);font-size:.95rem;margin:1.25rem 0 0;color:var(--slate)}
 h1,h2,h3,h4{font-family:var(--display);line-height:1.2}
-h1{font-size:clamp(2rem,5.5vw,3.1rem);margin:1.25rem 0 1rem;letter-spacing:-.02em;max-width:20ch;font-weight:800}
+h1{font-size:clamp(2rem,5.5vw,3.1rem);margin:1.25rem 0 1rem;letter-spacing:-.02em;max-width:22ch;text-wrap:balance;font-weight:800}
 h2{font-size:1.6rem;margin:3.25rem 0 .75rem;padding-top:1.1rem;border-top:2px solid var(--spruce);display:flex;align-items:center;gap:.6rem}
 h2 svg{flex:none;width:1.8rem;height:1.8rem;color:var(--brass-ink)}
 h3{font-size:1.15rem;margin:1.75rem 0 .4rem}
@@ -88,9 +88,10 @@ p{margin:0 0 1rem}
 .jump a{display:inline-block;padding:.4rem .8rem;border:1px solid var(--rule);border-radius:2rem;background:var(--sheet);font-family:var(--display);font-size:1rem;text-decoration:none}
 .jump a:hover,.jump a:focus-visible{background:var(--spruce);color:var(--paper)}
 /* tables */
-.scroll{overflow-x:auto;margin:1rem 0;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem}
+.scroll{position:relative;overflow-x:auto;margin:1rem 0;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem}
 table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.4}
 caption{text-align:left;font:700 1.05rem/1.3 var(--display);padding:.8rem .9rem .4rem}
+caption span{position:sticky;left:.9rem;display:inline-block;max-width:calc(100vw - 4.5rem)}
 th,td{text-align:left;vertical-align:top;padding:.55rem .9rem;border-top:1px solid var(--rule)}
 thead th{font-family:var(--display);border-top:0}
 tbody th{font-family:var(--display);font-weight:600}
@@ -136,6 +137,7 @@ ul.tick input{margin-top:.1rem}
 .sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.4rem 1.5rem;margin:1.5rem 0 .5rem}
 .sig div{border-top:1.5px solid currentColor;padding-top:.25rem;font:500 .95rem/1.3 var(--display);margin-top:1.6rem}
 .labels{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem;margin:1rem 0}
+@media screen{.lab:nth-child(n+2){display:none}}
 .lab{border:1.5px solid #143229;background:#fff;color:#143229;border-radius:.4rem;padding:.7rem .8rem;text-align:center;font:500 .85rem/1.3 var(--display);min-height:11rem;display:flex;flex-direction:column;justify-content:center}
 .lab b{font-size:1.5rem;line-height:1.1}
 .lab .wt{font-weight:700;font-size:1rem;margin-top:.35rem}
@@ -159,7 +161,9 @@ footer p{margin:0 0 .5rem}
 @media (max-width:34rem){.wrap{padding:1rem}.hand{grid-template-columns:1fr}.lede{font-size:1.2rem}h2{font-size:1.4rem}th,td{padding:.5rem .6rem}.notice{padding:.9rem 1rem}.notice svg{width:1.8rem;height:1.8rem}}
 @media (forced-colors:active){.stack span,.key,.bars .bar{forced-color-adjust:none;border:1px solid CanvasText}.steps>li::before,.cards .when{border:1px solid CanvasText}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@page labels{size:letter;margin:.5in .25in}
 @media print{
+ caption span{position:static;max-width:none}
  body{background:#fff;color:#000;font-size:10.5pt}
  .top,.crumb,.btns,.nav6,.jump,.skip,.noprint,script{display:none!important}
  .wrap{max-width:none;padding:0}
@@ -175,6 +179,7 @@ footer p{margin:0 0 .5rem}
  body.one footer,body.one .kit details.now>summary{display:none!important}
  body.one .paper{padding:0}
  .log td{height:1.9rem}
- .labels{grid-template-columns:repeat(2,4in);gap:0}
+ body.one #labels .paper>:not(.labels){display:none!important}
+ .labels{page:labels;grid-template-columns:repeat(2,4in);gap:0;margin:0}
  .lab{height:2in;min-height:0;border-radius:0;break-inside:avoid;border-color:#999}
 }

@@ -15,7 +15,7 @@ OUT = ROOT / "beekeepers"
 FRAG = ROOT / "tools" / "beekeepers"
 BASE = "https://travisvought.com/beekeepers/"
 CHECKED = "December 23, 2026"
-V = "20261223"
+V = "20261223b"
 
 # ---- sources, each read on the date in CHECKED unless it says otherwise ----
 S = {
@@ -166,13 +166,13 @@ def table(cap, heads, rows, foot=None, numcols=()):
     def tr(r):
         return "<tr>" + "".join((f'<th scope="row">{c}</th>' if i == 0 else f'<td{" class=num" if i in numcols else ""}>{c}</td>') for i, c in enumerate(r)) + "</tr>"
     ft = f"<tfoot>{tr(foot)}</tfoot>" if foot else ""
-    lab = html.escape(cap.split(".")[0])
-    return f'<div class="scroll" tabindex="0" role="region" aria-label="{lab}"><table><caption>{cap}</caption><thead><tr>{hd}</tr></thead><tbody>{"".join(tr(r) for r in rows)}</tbody>{ft}</table></div>'
+    lab = html.escape(cap.split(". ")[0])
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{lab}"><table><caption><span>{cap}</span></caption><thead><tr>{hd}</tr></thead><tbody>{"".join(tr(r) for r in rows)}</tbody>{ft}</table></div>'
 
 def log(cap, heads, n):
     hd = "".join(f'<th scope="col">{x}</th>' for x in heads)
     row = "<tr>" + "<td></td>" * len(heads) + "</tr>"
-    return f'<div class="scroll" tabindex="0" role="region" aria-label="{html.escape(cap)}"><table class="log"><caption>{cap}</caption><thead><tr>{hd}</tr></thead><tbody>{row * n}</tbody></table></div>'
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{html.escape(cap)}"><table class="log"><caption><span>{cap}</span></caption><thead><tr>{hd}</tr></thead><tbody>{row * n}</tbody></table></div>'
 
 def ticks(items):
     return '<ul class="tick">' + "".join(f'<li><label><input type="checkbox"><span>{i}</span></label></li>' for i in items) + "</ul>"
