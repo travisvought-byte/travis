@@ -87,6 +87,8 @@ p{margin:0 0 1rem}
 .jump{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0}
 .jump a{display:inline-block;padding:.4rem .8rem;border:1px solid var(--rule);border-radius:2rem;background:var(--sheet);font-family:var(--display);font-size:1rem;text-decoration:none}
 .jump a:hover,.jump a:focus-visible{background:var(--spruce);color:var(--paper)}
+@media screen and (min-width:44rem){.glance{grid-template-columns:1fr 1fr}}
+.cards+p{margin-top:1.1rem}
 /* tables */
 .scroll{position:relative;overflow-x:auto;margin:1rem 0;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem}
 table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.4}
