@@ -116,12 +116,12 @@
 "date":"2026-12-19"
 },
 "egalitarian/index.html":{
-"sha256":"4d7601bc8faf7fffea09b6d3c6873c1bb1c2f3b2d1866a56c917fa30bdc2b3cb",
-"date":"2026-12-23"
+"sha256":"003a5a07cb2de8c0a11c205315472832f95f2fd28bd0977522bd6629279848aa",
+"date":"2026-12-25"
 },
 "egalitarian/platform.html":{
-"sha256":"fb9b3e436c8bdf0ff2f603eccd670ea8dfe2b34155c1485bbaec809f0197b4b9",
-"date":"2026-12-23"
+"sha256":"bbc49fbb249c9a1e1770303809dbf3ffefda1b8ec0472e4480b891db9e54630d",
+"date":"2026-12-25"
 },
 "grants/ai.html":{
 "sha256":"2ec445895d18372b12b06b2c361e6e6fa0e77428a67287376168606432eedd0d",
@@ -188,8 +188,8 @@
 "date":"2026-12-19"
 },
 "index.html":{
-"sha256":"3f8266eb4585f571f81c028ce8e16d6762ab21cb0b4d96e5acda0907a41844ea",
-"date":"2026-12-23"
+"sha256":"696f366521c9fc1944721fca6de30e10c0707b60869d1bfbd8d4d141a0fc643f",
+"date":"2026-12-25"
 },
 "lightuponlight/index.html":{
 "sha256":"30184389e74a418975ed408b2abe759bedbb0d22decc93e600e215753f5606a4",

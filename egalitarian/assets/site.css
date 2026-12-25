@@ -41,7 +41,9 @@ h3{font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.25
 
 .statement{background:var(--sheet);border-left:6px solid var(--brass);padding:2rem 2rem 1.75rem;margin:0;max-width:46rem}
 .statement p{font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.45;margin:0 0 1rem}
-.statement footer{font-family:var(--display);font-size:.9rem;color:var(--slate)}
+.statement p:last-child{margin-bottom:0}
+.sub{font-size:1.3rem;margin:1.75rem 0 .5rem}
+.sub+.intro{margin-bottom:1rem}
 
 .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1rem;list-style:none;padding:0;margin:0}
 .pillars li{background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem;padding:1.4rem}
@@ -52,7 +54,7 @@ h3{font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.25
 .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:0 2.5rem;list-style:none;padding:0;margin:0}
 .principles li{display:flex;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--rule)}
 .principles p{margin:0;font-size:1rem}
-.src{display:block;font-family:var(--display);font-size:.8rem;color:var(--slate);margin-top:.3rem}
+.principles .touch{font-family:var(--display);font-size:.88rem;line-height:1.5;color:var(--slate);margin-top:.45rem}
 
 .contrast{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
 .card{background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem;padding:1.4rem}
@@ -75,7 +77,9 @@ blockquote cite{display:block;font-style:normal;font-family:var(--display);font-
 .plank dt{font-family:var(--display);font-weight:700;color:var(--brass-ink)}
 .plank dd{margin:0}
 .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem;padding:0;list-style:none}
-.tags li{font-family:var(--display);font-size:.78rem;border:1px solid var(--rule);border-radius:999px;padding:.15rem .65rem;color:var(--slate)}
+.tags li{font-family:var(--display);font-size:.78rem;border:1px solid var(--rule);border-radius:999px;color:var(--slate)}
+.tags a{display:block;padding:.2rem .65rem;text-decoration:none}
+.tags a:hover{text-decoration:underline}
 @media (max-width:34rem){.plank dl{grid-template-columns:1fr}.plank dd{margin-bottom:.5rem}}
 
 table{border-collapse:collapse;width:100%;font-size:1rem;background:var(--sheet)}
