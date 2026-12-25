@@ -18,7 +18,7 @@ GIVE = "https://www.zeffy.com/en-US/donation-form/giving-tuesday-no-veteran-left
 EMAIL = "travis@vethomeguard.org"
 REEFER = "https://the-reefer.com/cannabis-compliance.html"
 REEFER_BUILDER = "https://the-reefer.com/cannabis-compliance-templates.html"
-REEFER_DOCS = "https://the-reefer.com/cannabis-compliance-documents.html"  # one free policy per state rule, 40 programs (December 21, 2026)
+REEFER_DOCS = "https://the-reefer.com/cannabis-compliance-documents.html"  # one free policy per state rule: cannabis programs, and hemp businesses in 11 states (December 24, 2026)
 REEFER_AOV = "https://the-reefer.com/ohio-anything-of-value-policy.html"  # OAC 1301:18-9-07, effective January 1, 2027 (read December 20, 2026)
 
 # Course order on the home page: the foundation first, then by how many businesses each reaches.
@@ -37,9 +37,9 @@ RELATED = {
     "childcare": [("Yoga Mom Talk", "https://www.yogamomtalk.com/", "Resources for mothers and parents in every state")],
     "employers": [("Earth Rules", "https://earthrules.org/", "Life skills, including work and money basics")],
     "aml": [("Cannabis banking under FinCEN's 2026 guidance", "https://travisvought.com/banking/", "For cannabis businesses and their banks"), ("Ohio cannabis anything-of-value policy", REEFER_AOV, "Required of Ohio licensees from January 1, 2027")],
-    "tobacco-vape": [("The Reefer: cannabis compliance", REEFER, "Licensed cannabis rules for 40 state programs")],
+    "tobacco-vape": [("The Reefer: cannabis and hemp compliance", REEFER, "Cannabis license rules by state, and hemp store rules in 11 states")],
     "data-security": [("Earth Rules: AI guide", "https://earthrules.org/ai/", "What AI is good for, with pros and cons")],
-    "hemp": [("The Reefer: cannabis compliance", REEFER, "Licensed cannabis rules for 40 state programs"),
+    "hemp": [("The Reefer: hemp business guides", REEFER + "#hemp", "State hemp licenses, rules and free policies for 11 states, plus every state cannabis program"),
              ("OhioWeed", "https://ohioweed.org/", "Ohio cannabis and hemp directory")],
     "home-care": [("Mobility Talk", "https://mobilitytalk.org/", "Disability and mobility resources and advocacy"),
                   ("Veteran resource guide", "https://guide.vethomeguard.org/", "Care and benefits for veterans and families")],
@@ -424,7 +424,7 @@ def home(courses):
         b.append(f'<li><a href="/compliance/{c["id"]}/">{ico(c["icon"], "big")}<b>{esc(c["short"])}</b>'
                  f'<span>{esc(c["audience"])}</span><small>{len(c["lessons"])} lessons · {nq_c} answers · {len(c["templates"])} templates</small></a></li>')
     b.append(f'<li><a href="{REEFER}">{ico("leaf", "big")}<b>Cannabis businesses</b>'
-             '<span>Growers, processors, dispensaries and labs: 40 state programs compared, on The Reefer.</span><small>Lives on the-reefer.com</small></a></li>')
+             '<span>Growers, processors, dispensaries, labs and hemp businesses: a guide for every state, on The Reefer.</span><small>Lives on the-reefer.com</small></a></li>')
     b.append(f'<li><a href="{REEFER_AOV}">{ico("scale", "big")}<b>Ohio cannabis: anything-of-value policy</b>'
              '<span>Required of every Ohio cannabis licensee from January 1, 2027 under OAC 1301:18-9-07: the rule in plain words, a checklist and a full policy to fill in free.</span><small>Lives on the-reefer.com</small></a></li>')
     b.append(f'<li><a href="{REEFER_DOCS}">{ico("leaf", "big")}<b>Cannabis: free policy documents by state</b>'
@@ -519,7 +519,7 @@ def builder(courses):
         if c["id"] == "basics":
             continue
         b.append(f'<label><input type="checkbox" name="course" value="{c["id"]}"> {ico(c["icon"])}<span><b>{esc(c["short"])}</b><small>{esc(short_text(c["audience"], 110))}</small></span></label>')
-    b.append(f'</div><p class="muted">Cannabis business? Use the <a href="{REEFER_BUILDER}">cannabis policy builder on The Reefer</a>, which knows 40 state programs. Ready-made documents for your state are in the <a href="{REEFER_DOCS}">free cannabis policy library</a>. Ohio licensee? The <a href="{REEFER_AOV}">anything-of-value policy</a> Ohio requires from January 1, 2027 is free there too. The core program documents below fit every business, so you can build them here too.</p></fieldset>')
+    b.append(f'</div><p class="muted">Cannabis business? Use the <a href="{REEFER_BUILDER}">cannabis and hemp policy builder on The Reefer</a>, which knows every state’s rules. Ready-made documents for your state are in the <a href="{REEFER_DOCS}">free cannabis policy library</a>. Ohio licensee? The <a href="{REEFER_AOV}">anything-of-value policy</a> Ohio requires from January 1, 2027 is free there too. The core program documents below fit every business, so you can build them here too.</p></fieldset>')
     b.append('<fieldset><legend><span class="num">2</span>How big is it?</legend><div class="sizes-pick">')
     for i, (k, name, what) in enumerate(SIZES):
         chk = " checked" if k == "small" else ""
